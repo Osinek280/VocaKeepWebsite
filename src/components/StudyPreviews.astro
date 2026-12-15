@@ -1,0 +1,255 @@
+---
+import { getImage } from "astro:assets";
+import wallpaper from "../assets/screens/wallpaper.png";
+import emulator from "../assets/screens/choose-translation.png";
+import { withBase } from "../site";
+
+const background = await getImage({
+  src: wallpaper,
+  width: 780,
+  format: "webp",
+  quality: 88,
+});
+const status = await getImage({
+  src: emulator,
+  width: 600,
+  format: "webp",
+  quality: 100,
+});
+---
+
+<div class="cards">
+  <article>
+    <h3>Android widgets</h3>
+    <p>
+      Check your daily plan at a glance. Resize the widget to fit your home
+      screen.
+    </p>
+    <div class="widgets" aria-hidden="true">
+      <div class="panel compact">
+        <div>
+          <span>16 to study</span>
+          Review: 13:36 (9.12)
+          <br />
+          Today: 7 min
+        </div>
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m4 12 5 5 11-11" />
+        </svg>
+      </div>
+      <div class="panel">
+        <div>
+          <span>16 entries waiting</span>
+          4 new · about 5 min
+          <br />
+          Review: 13:36 - 9.12.2026
+        </div>
+        <div class="elapsed">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 6v6l4 2" />
+          </svg>
+          <div>
+            <b>7 min</b>Today
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+  <article>
+    <h3>Study reminders</h3>
+    <p>
+      Get a notification when reviews are ready or pick a time that fits your
+      day.
+    </p>
+    <div
+      class="device"
+      aria-hidden="true"
+      style={{ backgroundImage: "url(" + background.src + ")" }}
+    >
+      <div
+        class="status"
+        style={{ backgroundImage: "url(" + status.src + ")" }}
+      ></div>
+      <div class="date">Dec 15, Tue</div>
+      <div class="time">21:17</div>
+      <div class="notification">
+        <div
+          class="app"
+          style={{ backgroundImage: "url(" + withBase("/favicon.svg") + ")" }}
+        >
+          VocaKeep · now
+        </div>
+        <strong>Time for a short review?</strong>
+        You have 16 words to review. Have a moment for a short session?
+      </div>
+    </div>
+  </article>
+</div>
+<style>
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+  article {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #eae2fb;
+    border-radius: 28px;
+    padding: clamp(1.25rem, 2.5vw, 2rem);
+    padding-bottom: 0;
+  }
+  article + article {
+    background: #fae7da;
+  }
+  h3 {
+    font-weight: 700;
+    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+    line-height: 1.13;
+    letter-spacing: -0.035em;
+  }
+  p {
+    margin-block: 0.75rem 1.75rem;
+    color: #5d536f;
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  .widgets,
+  .device {
+    container-type: inline-size;
+    width: min(100%, 360px);
+    margin: auto auto 0;
+  }
+  .widgets {
+    display: grid;
+    justify-items: start;
+    gap: clamp(1.25rem, 2vw, 1.75rem);
+    margin-block: auto;
+    padding-bottom: 2rem;
+  }
+  .panel,
+  .elapsed {
+    display: flex;
+    align-items: center;
+  }
+  .panel {
+    width: 100%;
+    box-shadow: 0 6px 16px #39226112;
+    border-radius: 6cqw;
+    background: #fcf8ff;
+    color: #60546e;
+    font-size: 3.95cqw;
+    line-height: 1.35;
+    padding: 4cqw 4.5cqw;
+    justify-content: space-between;
+  }
+  .compact {
+    width: 56%;
+    align-items: flex-end;
+  }
+  .compact svg {
+    width: 5.5cqw;
+    color: #237047;
+  }
+  .panel span {
+    display: block;
+    font-size: 1.45em;
+    color: #261b38;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+  }
+  .elapsed {
+    padding-left: 2cqw;
+    border-left: 1px solid #d7c9eb;
+    gap: 1.5cqw;
+    align-self: stretch;
+  }
+  .elapsed svg {
+    width: 9cqw;
+    color: var(--color-brand);
+  }
+  .elapsed b {
+    display: block;
+    color: var(--color-brand);
+    font-size: 1.3em;
+  }
+  .device {
+    width: min(100%, 324px);
+    aspect-ratio: 1/1.055;
+    border: 7px solid #241e2e;
+    border-bottom: 0;
+    border-radius: 36px 36px 0 0;
+    background-size: 100% auto;
+    box-shadow: 0 14px 34px #42231136;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .status {
+    height: 10cqw;
+    /* Keep the emulator status icons without its second clock. */
+    clip-path: inset(0 0 0 75%);
+    background-size: 100% auto;
+    filter: invert(1) grayscale(1) contrast(2);
+    mix-blend-mode: screen;
+  }
+  .date,
+  .time {
+    text-shadow: 0 1px 5px #15212b44;
+  }
+  .date {
+    margin-top: 10cqw;
+    font-size: 5cqw;
+    line-height: 7cqw;
+  }
+  .time {
+    font-size: 25cqw;
+    font-weight: 600;
+    line-height: 23cqw;
+    letter-spacing: -0.025em;
+  }
+  .notification {
+    margin: 8cqw 3.6cqw 0;
+    border-radius: 6cqw;
+    padding: 4cqw 5cqw;
+    background: #1b1b1bf7;
+    color: #e5e5e5;
+    text-align: left;
+    font-size: 3.7cqw;
+    line-height: 1.36;
+  }
+  .app {
+    background: left center / 6cqw no-repeat;
+    padding-left: 8cqw;
+    line-height: 6cqw;
+    color: #dedbe6;
+  }
+  strong {
+    display: block;
+    color: white;
+    font-size: 4.35cqw;
+    margin: 1.8cqw 0 0.7cqw;
+  }
+  @media (max-width: 740px) {
+    .cards {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

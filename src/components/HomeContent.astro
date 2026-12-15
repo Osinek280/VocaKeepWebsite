@@ -1,4 +1,5 @@
 ---
+import StudyPreviews from "./StudyPreviews.astro";
 import ExercisePreview from "./ExercisePreview.astro";
 import AppScreen from "./AppScreen.astro";
 import review from "../assets/screens/choose-translation.png";
@@ -7,14 +8,16 @@ import { externalLinks, withBase } from "../site";
 
 const modes = [
   {
-    title: "Everyday practice",
+    label: "Everyday practice",
+    title: "Keep the words you’ve learned fresh.",
     text: "Learn new entries or review what’s due. Spaced repetition uses your answers to decide when each entry comes back.",
     image: review,
     alt: "A multiple-choice exercise asking for the English translation of the Italian phrase in ritardo",
     link: "Explore spaced repetition",
   },
   {
-    title: "Focused learning",
+    label: "Focused learning",
+    title: "Got a test coming up?",
     text: "Choose a set for Friday’s test. Practise in short rounds and pick up where you left off without changing your regular review dates.",
     image: test,
     alt: "Focused learning in VocaKeep with progress for a unit quiz and travel phrases",
@@ -49,13 +52,22 @@ const sources = [
         <div class="art">
           <AppScreen src={mode.image} alt={mode.alt} />
         </div>
-        <h3>{mode.title}</h3>
-        <p>{mode.text}</p>
-        <a href={withBase("/features/")}>
-          {mode.link} <span aria-hidden="true">→</span>
-        </a>
+        <div>
+          <span class="label">{mode.label}</span>
+          <h3>{mode.title}</h3>
+          <p>{mode.text}</p>
+          <a href={withBase("/features/")}>
+            {mode.link} <span aria-hidden="true">→</span>
+          </a>
+        </div>
       </article>
     ))}
+  </div>
+</section>
+<section class="return" aria-labelledby="return">
+  <div class="wrap">
+    <h2 id="return">Make it easier to get back to studying.</h2>
+    <StudyPreviews />
   </div>
 </section>
 <section class="wrap lists" aria-labelledby="lists">
@@ -138,44 +150,56 @@ const sources = [
   a:hover {
     text-decoration: underline;
   }
-  .three,
-  .modes {
+  .three {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: clamp(1rem, 3vw, 2.5rem);
     margin-top: 3rem;
   }
+
   .modes {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: grid;
+    gap: clamp(3rem, 8vw, 6rem);
+    margin-top: 3rem;
     text-align: left;
   }
+  .modes article {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 10%;
+  }
+  .label {
+    color: var(--color-brand);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+  .modes h3 {
+    margin-top: 1rem;
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    letter-spacing: -0.05em;
+  }
   .art {
-    background: #ffe5cf;
+    background: var(--color-brand-soft);
+    overflow: hidden;
+    border-radius: 28px;
     display: grid;
     place-items: start center;
-    overflow: hidden;
-    height: 418px;
-    padding-top: 2rem;
-    border-radius: 28px;
-    margin-bottom: 1.8rem;
+    height: clamp(365px, 37vw, 408px);
+    padding-top: 1.75rem;
   }
-  article + article .art {
-    background: var(--color-brand-soft);
+  .modes article:nth-child(even) .art {
+    order: 1;
+    background: #fae7da;
   }
-  article {
-    display: flex;
-    flex-direction: column;
+  .return {
+    background: #f7f4fc;
+    border-block: 1px solid var(--color-line);
   }
-  article p {
-    margin-bottom: 1.25rem;
-    max-width: 43ch;
-  }
-  article a {
-    margin-top: auto;
-    align-self: start;
-  }
-  .lists {
-    border-top: 1px solid var(--color-line);
+  .return .wrap {
+    text-align: left;
   }
   .lists svg {
     height: 30px;
@@ -228,11 +252,17 @@ const sources = [
     }
   }
   @media (max-width: 740px) {
-    .three,
-    .modes {
+    .three {
       grid-template-columns: 1fr;
       gap: 2.25rem;
       margin-top: 2rem;
+    }
+    .modes article {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+    .modes article:nth-child(even) .art {
+      order: 0;
     }
     .wrap {
       max-width: 445px;
@@ -240,7 +270,6 @@ const sources = [
     .art {
       height: 352px;
       padding-top: 1.5rem;
-      margin-bottom: 1.25rem;
     }
     .lists li {
       display: grid;

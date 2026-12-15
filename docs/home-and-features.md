@@ -14,8 +14,9 @@
 1. **Practise your own vocabulary.** Własny słownik dla różnych języków. Słowa, zwroty, idiomy, zdania i liczby to typy wpisów.
 2. **Explore the exercises.** Trzy grupy prezentują pięć typów zadań na zrzutach z Androida. Przełączniki działają bez JavaScript.
 3. **What are you studying for?** Everyday practice pokazuje regularne powtórki, a Focused learning pozwala przygotować zestaw na sprawdzian bez zmiany terminów powtórek. Linki prowadzą do /features/ do czasu przygotowania sekcji docelowych.
-4. **More ways to add vocabulary** przedstawia CSV, udostępnianie z Androida oraz gotowe zestawy.
-5. **Start practising with VocaKeep.** Baner z pobieraniem aplikacji i porównaniem planów nad jasną stopką.
+4. **Make it easier to get back to studying.** Dwie karty pokazują widżet Androida i przykładowe powiadomienie o powtórkach.
+5. **More ways to add vocabulary** przedstawia CSV, udostępnianie z Androida oraz gotowe zestawy.
+6. **Start practising with VocaKeep.** Baner z pobieraniem aplikacji i porównaniem planów nad jasną stopką.
 
 ## Podgląd ćwiczeń na Home
 
