@@ -37,10 +37,16 @@ for formatting on save; install the workspace's recommended extensions.
 
 ## Pages and shared layout
 
-- `/` — hero with a download action and the app home screen.
+- `/` — personal dictionary, a selector with three exercise previews, everyday and focused practice, import options and pricing links.
 - `/pricing/` — monthly, yearly and lifetime plans, a 7-day subscription trial and Google Play billing FAQ.
 - `/features/`, `/ios-waitlist/` — centered placeholders.
-- `/privacy-policy/`, `/terms-of-service/` — documents with lorem ipsum.
+- `/privacy-policy/`, `/terms-of-service/` — draft website and Android documents.
+
+The `legal` object in `src/site.ts` holds sample operator details, proposed
+retention periods and the draft flag. Verify these and the purchase terms
+before publication. GA4 is described as planned and is disabled.
+See the [Home and Features proposal](docs/home-and-features.md) for copy,
+screen references and the launch checklist (in Polish).
 
 The site currently uses English only. Header and footer are shared through
 `BaseLayout.astro`; document pages use `DocumentLayout.astro`.
@@ -55,8 +61,11 @@ Transition animations are disabled. Direct URLs and navigation without
 JavaScript still serve complete static HTML. The browser displays its vertical scrollbar only when the page content
 requires scrolling. The footer background spans the entire available width.
 
-The current placeholder pages use `noindex, follow`. Replace the document copy
-and review indexing settings before publication.
+All pages default to `noindex, follow`. For launch set `SITE_URL` to the
+production origin, `BASE_PATH` to `/` for a root deployment and `INDEX_HOME`
+to `true` in the build environment. Only Home will be indexable. GitHub's
+`*.github.io` test host always keeps noindex. Check the real Google Play URL
+before launch.
 
 ## Branding
 
@@ -66,9 +75,13 @@ colors follow `LightAppColors` in the application's `ui/theme/Color.kt`.
 Inter (400, 500, 600, 700) is served locally. Pricing additionally loads weights
 800 and 900 for its headings.
 
-App screenshots live in `src/assets/screens/`. Only screens used by the site are
-copied from the prototype; currently this is the English `home.png` used in the
-hero. Astro generates responsive WebP images from that source.
+Full app screenshots in `src/assets/screens/` are lossless 1560 × 3376 PNGs from
+the Pixel 8a API 36 emulator at 640 dpi. The English Compose screens show
+sample data and a minimal Android status bar with the time, Wi-Fi and
+battery icons. Notifications are hidden. The `exercises/` subfolder contains
+1560 px wide crops from the emulator for the three exercise previews.
+Astro generates responsive WebP images
+at quality 100. Only the hero loads eagerly.
 
 ## GitHub Pages and CI
 

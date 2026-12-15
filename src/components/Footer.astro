@@ -12,10 +12,16 @@ const primaryLinks = [
   ...navigationLinks,
 ];
 const currentPath = Astro.url.pathname.replace(/\/$/, "");
+const isHome = currentPath === withBase("/").replace(/\/$/, "");
 ---
 
-<footer class="w-full border-t border-line bg-footer p-[50px]">
-  <div class="mx-auto grid max-w-[1000px] gap-[30px] sm:grid-cols-2 sm:gap-x-[70px] lg:min-h-[228px] lg:grid-cols-[124px_1fr_331px] lg:gap-[70px]">
+<footer
+  class:list={[
+    "w-full bg-footer px-6 pb-10 md:px-11",
+    isHome ? "pt-12 md:pt-16" : "border-t border-line pt-10 md:pt-12",
+  ]}
+>
+  <div class="mx-auto grid max-w-[1000px] gap-y-8 min-[340px]:grid-cols-[1fr_1.2fr] min-[340px]:gap-x-5 sm:gap-x-[70px] lg:grid-cols-[124px_1fr_331px]">
     <nav aria-label="Primary footer navigation">
       <h2 class="mb-[15px] text-base leading-[1.2] font-bold">Primary</h2>
       <ul class="flex flex-col gap-2.5 text-base leading-[1.2]">
@@ -62,7 +68,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
         ))}
       </ul>
     </nav>
-    <div class="mt-[30px] min-w-0 sm:col-span-2 sm:mt-0 lg:col-span-1">
+    <div class="min-w-0 min-[340px]:col-span-2 lg:col-span-1">
       <p class="max-w-[331px] text-base leading-[1.2] font-medium text-muted">
         Have a question about VocaKeep?
         <br />
@@ -87,7 +93,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
       </a>
     </div>
   </div>
-  <div class="mt-[60px] border-t border-line pt-[30px] text-base leading-[1.2] font-medium text-muted">
+  <div class="mx-auto mt-9 max-w-[1000px] border-t border-line pt-6 text-sm leading-normal font-medium text-muted">
     © {year} {site.name}. All rights reserved.
   </div>
 </footer>

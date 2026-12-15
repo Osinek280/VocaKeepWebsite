@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import { legal, site, externalLinks } from "../site";
 interface Props {
   title: string;
 }
@@ -9,7 +10,7 @@ const { title } = Astro.props;
 <BaseLayout title={title} description={`${title} for VocaKeep.`}>
   <div class="px-2.5 pt-6 pb-[60px] md:px-[60px] md:pt-[60px]">
     <div class="mb-[18px] text-center">
-      <h1 class="text-sm font-medium md:text-xl">{title}</h1>
+      <h1 class="text-3xl font-bold tracking-tight md:text-5xl">{title}</h1>
       <p class="mt-[18px] text-sm text-muted md:text-xl">
         Updated <time datetime="2026-12-15">December 15, 2026</time>
       </p>
@@ -18,7 +19,25 @@ const { title } = Astro.props;
       aria-label={title}
       class="mx-auto max-w-[800px] rounded-[20px] border border-line bg-white px-6 py-10 shadow-[0_3px_6px_0_#2a1a4a0f] sm:p-10"
     >
-      <slot />
+      <div class="document-copy">
+        {legal.draft && (
+          <p class="rounded-xl bg-brand-soft p-4 text-sm">
+            <strong>Draft for review.</strong> The operator details are
+            fictional. Retention periods and commercial terms are proposed.
+          </p>
+        )}
+        <slot name="intro" />
+        <address class="not-italic">
+          <strong>{legal.operator}</strong>
+          <br />
+          {legal.address}
+          <br />
+          {legal.registration}
+          <br />
+          <a href={externalLinks.contact}>{site.email}</a>
+        </address>
+        <slot />
+      </div>
     </article>
   </div>
 </BaseLayout>

@@ -1,0 +1,271 @@
+---
+import { Image } from "astro:assets";
+import choice from "../assets/screens/exercises/choice.png";
+import typed from "../assets/screens/exercises/typed.png";
+import gap from "../assets/screens/exercises/gap.png";
+
+const exercises = [
+  {
+    id: "choose",
+    name: "Choose a translation",
+    short: "Choose",
+    text: "Pick the meaning of a word or phrase from a list of translations.",
+    image: choice,
+    alt: "The German word der Bahnhof with train station selected from three English translations.",
+  },
+  {
+    id: "type",
+    name: "Type the translation",
+    short: "Type",
+    text: "Type the translation from memory and check your answer.",
+    image: typed,
+    alt: "The answer see you soon is marked correct for the French phrase à bientôt.",
+  },
+  {
+    id: "gap",
+    name: "Fill in the gap",
+    short: "Fill the gap",
+    text: "Use a sentence you saved as a clue to remember the missing word.",
+    image: gap,
+    alt: "We played a game to ___ the ice. The learner has typed “br” in the answer field.",
+  },
+];
+---
+
+<section id="how-it-works" aria-labelledby="exercise-heading">
+  <div class="content">
+    <h2 id="exercise-heading">Three ways to practise</h2>
+    <fieldset>
+      <legend class="sr-only">Choose an exercise to preview</legend>
+      <div class="picker">
+        {exercises.map(({ id, name, short, text, image, alt }, i) => (
+          <>
+            <input
+              id={id}
+              type="radio"
+              name="exercise-preview"
+              class="sr-only"
+              checked={i === 0}
+              aria-controls={id + "-example"}
+              aria-describedby={id + "-description"}
+            />
+            <label for={id}>
+              <span class="long">{name}</span>
+              <span class="short">{short}</span>
+              <span class="description" aria-hidden="true">
+                {text}
+              </span>
+            </label>
+            <figure id={id + "-example"}>
+              <div class="crop">
+                <Image
+                  src={image}
+                  alt={alt}
+                  format="webp"
+                  quality={100}
+                  widths={[440, 780, 1170, 1560]}
+                  sizes="(max-width: 470px) calc(100vw - 48px), (max-width: 740px) 422px, (max-width: 1000px) 43vw, 420px"
+                  loading="lazy"
+                />
+              </div>
+              <figcaption id={id + "-description"}>{text}</figcaption>
+            </figure>
+          </>
+        ))}
+      </div>
+    </fieldset>
+  </div>
+</section>
+<style>
+  section {
+    background: #f5f2fc;
+  }
+  .content {
+    max-width: 1000px;
+    width: calc(100% - 88px);
+    margin-inline: auto;
+    padding-block: clamp(3rem, 6vw, 5rem);
+  }
+  h2 {
+    text-align: center;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1.13;
+    text-wrap: balance;
+    margin-bottom: clamp(2rem, 4vw, 3rem);
+  }
+  .picker {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px clamp(2rem, 6vw, 5rem);
+    position: relative;
+    align-items: center;
+  }
+  label {
+    grid-column: 1;
+    cursor: pointer;
+    padding: 1.25rem 1.5rem;
+    border-radius: 18px;
+    border: 1px solid transparent;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-content: center;
+    align-self: stretch;
+    gap: 6px 12px;
+    transition: background 0.15s;
+  }
+  label:hover {
+    background: #ffffff80;
+  }
+  input:focus-visible + label {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  input:checked + label {
+    background: white;
+    border-color: var(--color-line);
+    box-shadow: 0 6px 20px #2a1a4a0a;
+  }
+  label:after {
+    content: "";
+    grid-column: 2;
+    grid-row: 1/3;
+    align-self: center;
+    width: 10px;
+    height: 10px;
+    border-top: 2px solid;
+    border-right: 2px solid;
+    transform: rotate(45deg);
+    color: #9286ab;
+  }
+  input:checked + label:after {
+    color: var(--color-brand);
+  }
+  .long {
+    font-size: clamp(1.2rem, 2vw, 1.4rem);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.25;
+  }
+  .description,
+  figcaption {
+    color: var(--color-muted);
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+  .short,
+  figure,
+  figcaption {
+    display: none;
+  }
+  input:checked + label + figure {
+    display: grid;
+  }
+  figure {
+    grid-column: 2;
+    grid-row: 1/4;
+    justify-items: center;
+    min-width: 0;
+    align-content: center;
+    position: relative;
+    isolation: isolate;
+    min-height: min(37vw, 370px);
+  }
+  .crop::before {
+    content: "";
+    position: absolute;
+    inset: -2% 1%;
+    transform: rotate(-5deg);
+    background: #ffd6b3;
+    border-radius: 24px;
+    z-index: -1;
+  }
+  #type-example .crop::before {
+    background: #bce9d6;
+    transform: rotate(5deg);
+  }
+  #gap-example .crop::before {
+    background: #d6c6fa;
+  }
+  .crop {
+    width: min(100%, 420px);
+    position: relative;
+    border-radius: 24px;
+    box-shadow:
+      0 14px 36px #2a1a4a14,
+      0 2px 6px #2a1a4a0a;
+  }
+  img {
+    border-radius: inherit;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  @media (max-width: 850px) {
+    .content {
+      width: calc(100% - 48px);
+    }
+    label {
+      padding: 1rem;
+    }
+  }
+  @media (max-width: 740px) {
+    input {
+      top: 22px;
+    }
+    .content {
+      max-width: 422px;
+    }
+    .picker {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem 4px;
+    }
+    label {
+      grid-column: auto;
+      grid-row: 1;
+      display: grid;
+      place-items: center;
+      grid-template-columns: 1fr;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.15;
+      padding: 0.75rem 0.125rem;
+      text-align: center;
+      min-height: 44px;
+    }
+    input:checked + label {
+      background: var(--color-brand);
+      color: white;
+      border-color: transparent;
+    }
+    .long,
+    .description,
+    label:after {
+      display: none;
+    }
+    .short,
+    figcaption {
+      display: block;
+    }
+    figure {
+      grid-column: 1/-1;
+      grid-row: 2;
+      gap: 1.25rem;
+      min-height: 0;
+      grid-template-rows: auto min(88vw - 42px, 372px);
+      align-items: center;
+    }
+    .crop {
+      grid-row: 2;
+    }
+
+    figcaption {
+      grid-row: 1;
+      min-height: 3em;
+      text-align: center;
+      text-wrap: balance;
+    }
+  }
+</style>

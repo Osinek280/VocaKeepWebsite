@@ -11,6 +11,7 @@ permissions:
 env:
   SITE_URL: ${{ vars.SITE_URL || 'https://osinek280.github.io' }}
   BASE_PATH: ${{ vars.BASE_PATH || '/VocaKeepWebsite' }}
+  INDEX_HOME: ${{ vars.INDEX_HOME || 'false' }}
 
 jobs:
   check:

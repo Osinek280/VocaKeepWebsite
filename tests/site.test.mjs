@@ -13,6 +13,7 @@ const routes = [
   "terms-of-service/",
 ];
 const dist = resolve("dist");
+const origin = process.env.SITE_URL || "https://osinek280.github.io";
 
 for (const route of routes) {
   test(`static page and local references: ${base}${route}`, () => {
@@ -22,11 +23,25 @@ for (const route of routes) {
     assert.match(html, /<h1[\s>]/);
     assert.match(html, /<title>VocaKeep \| [^<]+<\/title>/);
 
-    const references = [...html.matchAll(/\b(?:href|src)="([^"]+)"/g)];
+    const canonical = new URL(base + route, origin);
+    assert.ok(html.includes(`rel="canonical" href="${canonical.href}"`));
+    assert.ok(html.includes(`property="og:url" content="${canonical.href}"`));
+    if (route)
+      assert.ok(html.includes('name="robots" content="noindex, follow"'));
+
+    const references = Array.from(
+      html.matchAll(/\b(?:href|src)="([^"]+)"/g),
+      (match) => match[1],
+    );
+    for (const [, candidates] of html.matchAll(/\bsrcset="([^"]+)"/g)) {
+      for (const candidate of candidates.split(",")) {
+        references.push(candidate.trim().split(/\s+/)[0]);
+      }
+    }
     assert.ok(references.length > 10, "Expected navigation and assets");
-    for (const [, reference] of references) {
-      const url = new URL(reference, `https://example.test${base}${route}`);
-      if (url.origin !== "https://example.test") continue;
+    for (const reference of references) {
+      const url = new URL(reference, canonical);
+      if (url.origin !== canonical.origin) continue;
       assert.ok(
         url.pathname.startsWith(base),
         `Outside deployment path: ${reference}`,
@@ -68,3 +83,67 @@ for (const route of routes) {
     assert.ok(html.includes(`src="${base}brand/logo-horizontal.svg"`));
   });
 }
+
+test("legal pages explain the separate analytics choices and link to each other", () => {
+  const page = (route) =>
+    readFileSync(resolve(dist, route, "index.html"), "utf8").match(
+      /<article\b.*?<\/article>/s,
+    )[0];
+  const privacy = page("privacy-policy");
+  const terms = page("terms-of-service");
+  for (const html of [privacy, terms]) {
+    assert.doesNotMatch(html, /lorem ipsum/i);
+    assert.match(html, /<address\b/);
+    assert.match(html, /mailto:support@vocakeep\.com/);
+  }
+  assert.match(privacy, /Google Analytics 4/);
+  assert.match(privacy, /PostHog/);
+  assert.match(privacy, /App usage data/);
+  assert.ok(privacy.includes('href="' + base + 'terms-of-service/"'));
+  assert.ok(terms.includes('href="' + base + 'privacy-policy/"'));
+  assert.match(terms, /store\/account\/subscriptions/);
+});
+
+test("home presents the Android app, screenshots and production SEO", () => {
+  const html = readFileSync(resolve(dist, "index.html"), "utf8");
+  const canonical = new URL(base, origin);
+  const indexed =
+    process.env.INDEX_HOME === "true" &&
+    !canonical.hostname.endsWith(".github.io");
+  assert.ok(
+    html.includes(
+      'name="robots" content="' + (indexed ? "index" : "noindex") + ', follow"',
+    ),
+  );
+  assert.equal(html.match(/<h1\b/g)?.length, 1);
+  const main = html.match(/<main\b.*?<\/main>/s)[0];
+  assert.ok(main.match(/<h2\b/g)?.length >= 4);
+  assert.match(html, /spaced repetition/i);
+  const app = JSON.parse(
+    html.match(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)[1],
+  );
+  assert.equal(app.url, canonical.href);
+  assert.equal(app.operatingSystem, "Android");
+  assert.ok(app.screenshot.startsWith(canonical.href));
+  assert.ok(html.includes(`property="og:image" content="${app.screenshot}"`));
+  const images = main.match(/<img\b[^>]*>/g);
+  assert.ok(images[0].includes(new URL(app.screenshot).pathname));
+  assert.equal(images.length, 6);
+  const preview = main.match(/<section id="how-it-works".*?<\/section>/s)[0];
+  assert.equal(preview.match(/<img\b/g)?.length, 3);
+  assert.equal(preview.match(/<input\b[^>]*checked/g)?.length, 1);
+  for (const id of ["choose", "type", "gap"]) {
+    assert.ok(preview.includes(`id="${id}"`));
+    assert.ok(preview.includes(`for="${id}"`));
+    assert.ok(preview.includes(`aria-controls="${id}-example"`));
+    assert.ok(preview.includes(`id="${id}-example"`));
+    assert.ok(preview.includes(`aria-describedby="${id}-description"`));
+    assert.ok(preview.includes(`id="${id}-description"`));
+  }
+  assert.match(images[0], /fetchpriority="high"/);
+  for (const image of images) {
+    assert.match(image, /alt="[^"]+"/);
+    assert.match(image, /1560w/);
+  }
+  assert.ok(images.slice(1).every((img) => img.includes('loading="lazy"')));
+});

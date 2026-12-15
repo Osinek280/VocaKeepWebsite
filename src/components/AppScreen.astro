@@ -1,0 +1,66 @@
+---
+import { Image } from "astro:assets";
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  hero?: boolean;
+}
+const { src, alt, hero = false } = Astro.props;
+---
+
+<figure class:list={["phone", { hero }]}>
+  <Image
+    src={src}
+    alt={alt}
+    format="webp"
+    quality={100}
+    widths={[360, 600, 900, 1200, 1560]}
+    sizes={
+      hero
+        ? "(max-width: 630px) 172px, (max-width: 850px) 205px, 292px"
+        : "(max-width: 630px) 215px, 254px"
+    }
+    loading={hero ? "eager" : "lazy"}
+    fetchpriority={hero ? "high" : "auto"}
+  />
+</figure>
+
+<style>
+  .phone {
+    width: min(76%, 254px);
+    overflow: hidden;
+    border: 1px solid #605768;
+    border-radius: 2rem;
+    padding: 6px;
+    background: #241e2e;
+    box-shadow: 0 17px 38px #28194134;
+  }
+  .hero {
+    width: min(77%, 292px);
+    transform: rotate(-3deg);
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1.58rem;
+  }
+  @media (max-width: 850px) {
+    .hero {
+      width: min(79%, 205px);
+    }
+  }
+  @media (max-width: 630px) {
+    .phone {
+      width: min(86%, 215px);
+      border-radius: 1.35rem;
+      padding: 4px;
+    }
+    .hero {
+      width: clamp(130px, 21svh, 172px);
+    }
+    img {
+      border-radius: 1.05rem;
+    }
+  }
+</style>

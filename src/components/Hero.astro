@@ -1,15 +1,16 @@
 ---
-import { Image } from "astro:assets";
-import homeScreen from "../assets/screens/home.png";
+import AppScreen from "./AppScreen.astro";
+import homeScreen from "../assets/screens/daily-plan.png";
 import { externalLinks } from "../site";
 ---
 
 <section class="hero" aria-labelledby="hero-heading">
   <div class="hero-copy">
-    <h1 id="hero-heading">Remember the words you need.</h1>
+    <h1 id="hero-heading">Practise your own vocabulary.</h1>
     <p class="hero-intro">
-      Keep your own vocabulary in one place. Practise in context and remember it
-      when it matters.
+      Keep words, phrases, idioms, sentences and numbers in one personal
+      dictionary. Turn what you save into exercises in the languages you’re
+      learning.
     </p>
     <div class="hero-action">
       <a class="hero-download" href={externalLinks.playStore}>
@@ -19,22 +20,18 @@ import { externalLinks } from "../site";
         Download on Android
       </a>
       <p class="hero-trial">
-        7 days free. Then $4.99 / month. Cancel in Google Play.
+        7 days free, then $4.99/month.
+        <br />
+        Cancel in Google Play.
       </p>
     </div>
   </div>
   <div class="hero-art">
-    <figure class="hero-phone">
-      <Image
-        src={homeScreen}
-        alt="VocaKeep home screen with a daily study plan and vocabulary practice"
-        format="webp"
-        widths={[300, 600]}
-        sizes="(max-width: 630px) 172px, (max-width: 850px) 205px, 292px"
-        loading="eager"
-        fetchpriority="high"
-      />
-    </figure>
+    <AppScreen
+      hero
+      src={homeScreen}
+      alt="VocaKeep daily study plan with new words, reviews and a weekly activity chart"
+    />
   </div>
 </section>
 
@@ -42,7 +39,7 @@ import { externalLinks } from "../site";
   .hero {
     display: grid;
     width: min(1000px, calc(100% - 88px));
-    flex: 1;
+    flex: none;
     grid-template-columns: 1.27fr 1fr;
     align-items: center;
     gap: clamp(2rem, 5vw, 5rem);
@@ -60,6 +57,7 @@ import { externalLinks } from "../site";
   }
 
   .hero-intro {
+    text-wrap: pretty;
     max-width: 36ch;
     margin-top: 1.5rem;
     color: var(--color-muted);
@@ -130,34 +128,10 @@ import { externalLinks } from "../site";
     transform: rotate(-6deg);
   }
 
-  .hero-phone {
-    width: min(77%, 292px);
-    overflow: hidden;
-    border: 1px solid #605768;
-    border-radius: 2rem;
-    padding: 6px;
-    background: #241e2e;
-    box-shadow: 0 17px 38px #28194134;
-    transform: rotate(-3deg);
-  }
-
-  .hero-phone img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 1.58rem;
-    padding-top: 10px;
-    background: #fdfbf7;
-  }
-
   @media (max-width: 850px) {
     .hero {
       width: calc(100% - 48px);
       gap: 1.75rem;
-    }
-
-    .hero-phone {
-      width: min(79%, 205px);
     }
   }
 
@@ -166,7 +140,7 @@ import { externalLinks } from "../site";
       width: calc(100% - 48px);
       grid-template-columns: 1fr;
       gap: 1.5rem;
-      padding-block: 1.5rem 2rem;
+      padding-block: 2rem 3rem;
     }
 
     .hero-copy {
@@ -211,17 +185,6 @@ import { externalLinks } from "../site";
     .hero-art::before {
       right: 3%;
       width: 78%;
-    }
-
-    .hero-phone {
-      width: clamp(130px, 21svh, 172px);
-      border-radius: 1.35rem;
-      padding: 4px;
-    }
-
-    .hero-phone img {
-      border-radius: 1.05rem;
-      padding-top: 6px;
     }
   }
 

@@ -1,8 +1,57 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
+import HomeContent from "../components/HomeContent.astro";
+import { getImage } from "astro:assets";
+import homeScreen from "../assets/screens/daily-plan.png";
+import { withBase } from "../site";
+const description =
+  "Build your own dictionary on Android. Practise words, phrases and idioms with multiple choice, typing exercises and spaced repetition in VocaKeep.";
+const screenshot = await getImage({
+  src: homeScreen,
+  format: "webp",
+  width: 900,
+  quality: 100,
+});
+const image = new URL(screenshot.src, Astro.site);
+const app = {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  name: "VocaKeep",
+  url: new URL(withBase("/"), Astro.site),
+  operatingSystem: "Android",
+  applicationCategory: "EducationalApplication",
+  description,
+  screenshot: image,
+  featureList: [
+    "Personal dictionary across languages",
+    "Multiple-choice and typed translations",
+    "Fill-in-the-gap exercises",
+    "Spaced repetition",
+    "Flashcards",
+    "CSV import",
+    "Focused learning",
+  ],
+};
 ---
 
-<BaseLayout title="Home">
+<BaseLayout
+  home
+  title="Vocabulary Practice & Spaced Repetition for Android"
+  description={description}
+>
+  <Fragment slot="head">
+    <meta property="og:image" content={image} />
+    <meta
+      property="og:image:alt"
+      content="Daily vocabulary plan in VocaKeep for Android"
+    />
+    <script
+      type="application/ld+json"
+      is:inline
+      set:html={JSON.stringify(app)}
+    />
+  </Fragment>
   <Hero />
+  <HomeContent />
 </BaseLayout>

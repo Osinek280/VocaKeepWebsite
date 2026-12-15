@@ -1,8 +1,157 @@
 ---
 import DocumentLayout from "../layouts/DocumentLayout.astro";
-import LoremDocument from "../components/LoremDocument.astro";
+import { externalLinks, legal, withBase } from "../site";
+const { retention } = legal;
 ---
 
 <DocumentLayout title="Privacy Policy">
-  <LoremDocument title="Privacy Policy for VocaKeep" />
+  <p slot="intro">
+    This policy covers the VocaKeep website and Android app. The operator below
+    is responsible for how we use your personal data and is the data controller.
+    Contact us here with any privacy request.
+  </p>
+
+  <h2>Visiting the website</h2>
+  <p>
+    GitHub Pages hosts this site. Your browser sends your IP address, the
+    requested page and technical request information so the site can load.
+    GitHub logs visitor IP addresses for security. We rely on our legitimate
+    interest in running a reliable site and preventing abuse. GitHub controls
+    its security log retention under its{" "}
+    <a href={externalLinks.githubPrivacy}>privacy statement</a>.
+  </p>
+
+  <h2 id="analytics">Google Analytics on the website</h2>
+  <p>
+    Google Analytics 4 (GA4) is planned. This version of the site does not load
+    it or set analytics cookies. When we introduce it, we will ask for your
+    consent before loading the Google tag. You will be able to decline and still
+    use the whole site.
+  </p>
+  <p>
+    With permission, we will use Google Analytics to see which pages people
+    visit and how often they follow links to Google Play. A click tells us that
+    someone opened a link. It cannot confirm an installation or purchase.
+  </p>
+  <ul>
+    <li>
+      Google will process a browser identifier, page paths, referral
+      information, visit times, interactions, browser and device details,
+      language and approximate location derived from your IP address.
+    </li>
+    <li>
+      The <code>_ga</code> cookie distinguishes browsers and <code>_ga_*</code>{" "}
+      maintains session information. Their planned lifetime is up to{" "}
+      {retention.gaCookies} from the last update. Browser settings may shorten
+      it. See <a href={externalLinks.analyticsCookies}>Google’s cookie guide</a>
+      .
+    </li>
+    <li>
+      We plan to retain user and event data for {retention.gaEvents}. Aggregated
+      reports may remain available longer. We do not plan to use this data for
+      personalised ads or combine it with your app activity.
+    </li>
+  </ul>
+  <p>
+    We will remember your choice in this browser for {retention.cookieChoice} to
+    honour your preference. You will be able to change it at any time through
+    Cookie settings in the footer. Clearing site data removes the saved choice.
+    Each browser has its own settings.
+  </p>
+
+  <h2>Your dictionary on Android</h2>
+  <p>
+    You can build a dictionary without a VocaKeep account. Entries, examples,
+    tags, study history, goals and preferences are stored on your device to
+    provide the features you request. Text you share from another app opens in
+    the editor. You decide what to save.
+  </p>
+  <p>
+    You can delete entries or clear the app’s storage in Android settings.
+    Android backup and device transfer may copy your data according to your
+    device settings. Exported CSV or JSON files can remain after you uninstall
+    the app. A JSON export can include review history. Delete unwanted copies
+    wherever you saved or shared them.
+  </p>
+
+  <h2>Translation, audio and reminders</h2>
+  <p>
+    Google ML Kit translates supported terms on the device after downloading
+    language models. Google may collect technical information such as device and
+    app details, identifiers, model downloads, performance and errors. See{" "}
+    <a href={externalLinks.mlKitData}>ML Kit data disclosures</a>. Your selected
+    Android speech engine receives text you choose to hear and may use online
+    services. These services operate separately from optional app analytics.
+  </p>
+  <p>
+    If you enable study reminders or add a widget, information about your study
+    plan may be visible on your lock or home screen. You can change notification
+    settings or remove the widget on your device.
+  </p>
+
+  <h2>Optional Android analytics</h2>
+  <p>
+    Only if you agree in the app, we send usage events to our PostHog project in
+    the EU to understand which features help learners and where errors occur. A
+    random installation ID lets us recognise repeat visits. Events include
+    screens, study modes, languages, counts, results, durations, settings, error
+    categories, app version and device information.
+  </p>
+  <p>
+    These events exclude your vocabulary text, translations, examples, answers,
+    search terms, tag names, profile name and file names. We do not record your
+    screen. We plan to keep events for up to {retention.posthog}.
+  </p>
+  <p>
+    Change your choice in <strong>Settings → App usage data</strong>. Declining
+    leaves all features available. Withdrawal stops collection and clears queued
+    events on your device. It cannot recall requests in transit or automatically
+    erase events already received. Your website choice is separate.
+  </p>
+
+  <h2>Support and purchases</h2>
+  <p>
+    When you email us, our email provider processes your address, message and
+    any attachments. We use them to handle your request or fulfil our contract
+    with you. For general enquiries, we rely on our legitimate interest in
+    answering questions. Without a reply address we cannot respond. We keep
+    correspondence for up to {retention.support} after closing the enquiry, or
+    longer if required by law or needed to resolve a dispute.
+  </p>
+  <p>
+    For purchases through Google Play, Google handles payment details. We may
+    use order references, plan and purchase status to provide access and resolve
+    billing issues under our contract. We keep necessary records for the
+    duration of your entitlement and any legally required accounting period. See
+    the <a href={withBase("/terms-of-service/")}>Terms of Service</a>.
+  </p>
+
+  <h2>International processing</h2>
+  <p>
+    Our hosting, email and technology providers may process information outside
+    the European Economic Area. Where required, we use an applicable adequacy
+    decision or safeguards such as the European Commission’s standard
+    contractual clauses. Contact us for details or a copy of the applicable
+    safeguards. See also{" "}
+    <a href={externalLinks.googlePrivacy}>Google’s privacy policy</a>.
+  </p>
+
+  <h2>Your rights</h2>
+  <p>
+    Under the GDPR, where applicable, you can request access, correction,
+    erasure, restriction or a portable copy of your data. You can object to
+    processing based on legitimate interests and withdraw consent at any time.
+    Withdrawal leaves earlier lawful processing unaffected. We do not make
+    automated decisions with legal or similarly significant effects about you.
+  </p>
+  <p>
+    <a href={externalLinks.contact}>Email us</a> and tell us which service your
+    request concerns. We may need information to locate the relevant records or
+    verify your identity. You can also complain to your local data protection
+    authority or <a href={externalLinks.dataAuthority}>Poland’s UODO</a>.
+  </p>
+  <p>
+    We will update the date above when this policy changes and request fresh
+    consent when required.
+  </p>
 </DocumentLayout>
