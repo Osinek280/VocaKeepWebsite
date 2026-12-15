@@ -1,0 +1,24 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+---
+
+<BaseLayout title={title} description={`${title} for VocaKeep.`}>
+  <div class="px-2.5 pt-6 pb-[60px] md:px-[60px] md:pt-[60px]">
+    <div class="mb-[18px] text-center">
+      <h1 class="text-sm font-medium md:text-xl">{title}</h1>
+      <p class="mt-[18px] text-sm text-muted md:text-xl">
+        Updated <time datetime="2026-12-15">December 15, 2026</time>
+      </p>
+    </div>
+    <article
+      aria-label={title}
+      class="mx-auto max-w-[800px] rounded-[20px] border border-line bg-white px-6 py-10 shadow-[0_3px_6px_0_#2a1a4a0f] sm:p-10"
+    >
+      <slot />
+    </article>
+  </div>
+</BaseLayout>

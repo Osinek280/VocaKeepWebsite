@@ -1,1 +1,89 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", Arial, sans-serif;
+  --color-brand: #4c2a85;
+  --color-brand-hover: #2a1a4a;
+  --color-ink: #2a1a4a;
+  --color-muted: #6b6480;
+  --color-footer: #fdfbf7;
+  --color-line: #e6e1f0;
+}
+
+@layer base {
+  html {
+    overflow-y: scroll;
+  }
+
+  body {
+    margin: 0;
+    color: var(--color-ink);
+    background: white;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a,
+  button,
+  summary {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 5px;
+  }
+}
+
+@layer components {
+  .document-copy {
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+
+  .document-copy > * + * {
+    margin-top: 20px;
+  }
+
+  .document-copy h2 {
+    margin-top: 32px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .document-copy h3 {
+    margin-top: 24px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .document-copy ul {
+    padding-left: 22px;
+    list-style: disc;
+  }
+
+  .document-copy li + li {
+    margin-top: 6px;
+  }
+
+  .document-copy a {
+    color: var(--color-brand);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .footer-link {
+    width: fit-content;
+    color: var(--color-brand);
+    line-height: 1.6;
+  }
+
+  .footer-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
