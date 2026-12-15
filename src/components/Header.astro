@@ -14,7 +14,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
           aria-current={
             currentPath === href.replace(/\/$/, "") ? "page" : undefined
           }
-          class="inline-flex h-8 items-center text-base transition-colors hover:text-brand"
+          class="header-link inline-flex h-8 items-center text-base"
         >
           {label}
         </a>
@@ -62,7 +62,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
             aria-current={
               currentPath === href.replace(/\/$/, "") ? "page" : undefined
             }
-            class="rounded-lg px-4 py-3 transition-colors hover:bg-footer"
+            class="header-link rounded-lg px-4 py-3"
           >
             {label}
           </a>
