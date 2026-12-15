@@ -36,6 +36,14 @@
 }
 
 @layer components {
+  .site-header {
+    --header-top-space: 20px;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0;
+    padding: var(--header-top-space) 20px 0;
+  }
+
   /* Rounded fallback; continuous superellipse corners on supporting browsers. */
   .squircle {
     border-radius: var(--squircle-radius, 3rem);

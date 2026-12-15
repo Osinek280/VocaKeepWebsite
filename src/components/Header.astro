@@ -4,7 +4,7 @@ import { navigationLinks, externalLinks, withBase } from "../site";
 const currentPath = Astro.url.pathname.replace(/\/$/, "");
 ---
 
-<header class="relative z-10 mx-[20px] mt-5 bg-white">
+<header class="site-header z-10 bg-white">
   <div class="mx-auto flex h-20 max-w-[1120px] items-center justify-between gap-[24px] p-[24px]">
     <Wordmark href={withBase("/")} />
     <nav aria-label="Main navigation" class="hidden items-center gap-6 md:flex">
