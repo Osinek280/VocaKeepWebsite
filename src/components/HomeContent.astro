@@ -49,7 +49,7 @@ const sources = [
   <div class="modes">
     {modes.map((mode) => (
       <article>
-        <div class="art">
+        <div class="art squircle">
           <AppScreen src={mode.image} alt={mode.alt} />
         </div>
         <div>
@@ -65,7 +65,7 @@ const sources = [
   </div>
 </section>
 <section class="return" aria-labelledby="return">
-  <div class="wrap">
+  <div class="wrap squircle">
     <h2 id="return">Make it easier to get back to studying.</h2>
     <StudyPreviews />
   </div>
@@ -74,7 +74,7 @@ const sources = [
   <h2 id="lists">More ways to add vocabulary</h2>
   <ul class="three">
     {sources.map(([title, text, path]) => (
-      <li>
+      <li class="squircle">
         <svg
           viewBox="0 0 24 24"
           fill="none"
@@ -96,10 +96,10 @@ const sources = [
   </a>
 </section>
 <section class="closing" aria-labelledby="start">
-  <div class="wrap">
+  <div class="wrap squircle">
     <h2 id="start">Start practising with VocaKeep.</h2>
     <div class="actions">
-      <a class="download" href={externalLinks.playStore}>
+      <a class="download squircle" href={externalLinks.playStore}>
         Download on Android
       </a>
       <a href={withBase("/pricing/")}>
@@ -159,15 +159,22 @@ const sources = [
 
   .modes {
     display: grid;
-    gap: clamp(3rem, 8vw, 6rem);
+    gap: clamp(3rem, 7vw, 5rem);
     margin-top: 3rem;
     text-align: left;
   }
   .modes article {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1.1fr 1fr;
     align-items: center;
-    gap: 10%;
+    gap: 8%;
+  }
+  .modes article:nth-child(even) {
+    grid-template-columns: 1fr 1.1fr;
+  }
+  .study > h2 {
+    max-width: 16ch;
+    text-align: left;
   }
   .label {
     color: var(--color-brand);
@@ -184,28 +191,42 @@ const sources = [
   .art {
     background: var(--color-brand-soft);
     overflow: hidden;
-    border-radius: 28px;
+    --squircle-radius: 5rem;
     display: grid;
     place-items: start center;
-    height: clamp(365px, 37vw, 408px);
-    padding-top: 1.75rem;
+    height: clamp(385px, 40vw, 440px);
+    padding-top: 2.5rem;
   }
   .modes article:nth-child(even) .art {
     order: 1;
     background: #fae7da;
   }
   .return {
-    background: #f7f4fc;
-    border-block: 1px solid var(--color-line);
+    padding-block: 1rem;
   }
   .return .wrap {
+    width: min(1120px, calc(100% - 48px));
+    padding: clamp(2rem, 5vw, 4rem);
+    background: #f7f4fc;
+    --squircle-radius: 5rem;
     text-align: left;
+  }
+  .return h2 {
+    max-width: 20ch;
+  }
+  .lists li {
+    --squircle-radius: 2.5rem;
+    padding: 2rem 1.5rem;
+    text-align: left;
+  }
+  .lists li:nth-child(2) {
+    transform: translateY(1.25rem);
   }
   .lists svg {
     height: 30px;
     width: 30px;
     color: var(--color-brand);
-    margin: 0 auto 1.25rem;
+    margin-bottom: 1.5rem;
   }
   .lists a {
     margin-top: 2.5rem;
@@ -216,7 +237,7 @@ const sources = [
   }
   .closing .wrap {
     background: var(--color-ink);
-    border-radius: 28px;
+    --squircle-radius: 4rem;
     padding: clamp(2.5rem, 5vw, 4rem) clamp(1.25rem, 4vw, 3rem);
   }
   .closing p {
@@ -240,7 +261,7 @@ const sources = [
     background: white;
     color: var(--color-brand);
     padding: 1rem 1.5rem;
-    border-radius: 100px;
+    --squircle-radius: 1.5rem;
   }
   .download:hover {
     background: var(--color-brand-soft);
@@ -257,7 +278,12 @@ const sources = [
       gap: 2.25rem;
       margin-top: 2rem;
     }
-    .modes article {
+    .lists .three {
+      width: min(100%, 19rem);
+      margin-inline: auto;
+    }
+    .modes article,
+    .modes article:nth-child(even) {
       grid-template-columns: 1fr;
       gap: 1.25rem;
     }
@@ -268,6 +294,7 @@ const sources = [
       max-width: 445px;
     }
     .art {
+      --squircle-radius: 3.5rem;
       height: 352px;
       padding-top: 1.5rem;
     }
@@ -276,6 +303,14 @@ const sources = [
       grid-template-columns: 32px minmax(0, 1fr);
       column-gap: 1rem;
       text-align: left;
+      padding: 1.5rem;
+    }
+    .lists li:nth-child(2) {
+      transform: none;
+    }
+    .return .wrap {
+      --squircle-radius: 3rem;
+      padding: 2rem 1.25rem;
     }
     .lists svg {
       grid-row: span 2;
@@ -288,7 +323,7 @@ const sources = [
       gap: 1.25rem;
     }
     .closing .wrap {
-      border-radius: 22px;
+      --squircle-radius: 2.5rem;
     }
     .closing h2 {
       font-size: clamp(1.65rem, 7.5vw, 2rem);

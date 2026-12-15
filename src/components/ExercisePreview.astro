@@ -56,7 +56,7 @@ const groups = [
 ];
 ---
 
-<section id="how-it-works" aria-labelledby="exercise-heading">
+<section id="how-it-works" class="squircle" aria-labelledby="exercise-heading">
   <div class="content">
     <h2 id="exercise-heading">Explore the exercises</h2>
     <fieldset>
@@ -73,7 +73,7 @@ const groups = [
               aria-controls={id + "-example"}
               aria-describedby={id + "-description"}
             />
-            <label class="group-label" for={id}>
+            <label class="group-label squircle" for={id}>
               <span>{name}</span>
               <span class="description" aria-hidden="true">
                 {text}
@@ -129,16 +129,19 @@ const groups = [
 <style>
   section {
     background: #f5f2fc;
+    width: min(1200px, calc(100% - 48px));
+    margin-inline: auto;
+    --squircle-radius: 5rem;
   }
   .content {
     container-type: inline-size;
     max-width: 1000px;
-    width: calc(100% - 88px);
+    width: calc(100% - 96px);
     margin-inline: auto;
     padding-block: clamp(3rem, 6vw, 5rem);
   }
   h2 {
-    text-align: center;
+    text-align: left;
     font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 700;
     letter-spacing: -0.05em;
@@ -168,7 +171,7 @@ const groups = [
   .group-label {
     grid-column: 1;
     padding: 1.25rem 1.5rem;
-    border-radius: 18px;
+    --squircle-radius: 2rem;
     border: 1px solid transparent;
     display: grid;
     grid-template-columns: 1fr auto;
@@ -311,8 +314,16 @@ const groups = [
     }
   }
   @media (max-width: 740px) {
+    section {
+      width: calc(100% - 24px);
+      --squircle-radius: 3rem;
+    }
+    h2 {
+      text-align: center;
+    }
     .content {
       max-width: 422px;
+      width: calc(100% - 32px);
     }
     .picker {
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -327,7 +338,7 @@ const groups = [
       display: grid;
       place-items: center;
       grid-template-columns: 1fr;
-      border-radius: 999px;
+      --squircle-radius: 1.25rem;
       font-size: clamp(0.8rem, 3.8vw, 0.95rem);
       font-weight: 600;
       letter-spacing: -0.025em;

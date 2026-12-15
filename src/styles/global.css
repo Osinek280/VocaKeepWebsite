@@ -36,6 +36,12 @@
 }
 
 @layer components {
+  /* Rounded fallback; continuous superellipse corners on supporting browsers. */
+  .squircle {
+    border-radius: var(--squircle-radius, 3rem);
+    corner-shape: squircle;
+  }
+
   .document-copy {
     line-height: 1.65;
     overflow-wrap: anywhere;
