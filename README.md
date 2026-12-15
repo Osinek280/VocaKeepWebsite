@@ -23,3 +23,13 @@ npm run preview
 ```
 
 The build checks types before generating the static website in `dist/`.
+
+## Formatting
+
+```sh
+npm run format
+npm run format:check
+```
+
+Prettier formats Astro files and sorts Tailwind classes. VS Code is configured
+for formatting on save; install the workspace's recommended extensions.
