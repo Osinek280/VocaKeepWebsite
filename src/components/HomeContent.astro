@@ -109,6 +109,7 @@ const sources = [
   }
   h2,
   h3 {
+    overflow-wrap: anywhere;
     font-weight: 700;
     line-height: 1.13;
     text-wrap: balance;
@@ -243,7 +244,7 @@ const sources = [
     }
     .lists li {
       display: grid;
-      grid-template-columns: 32px 1fr;
+      grid-template-columns: 32px minmax(0, 1fr);
       column-gap: 1rem;
       text-align: left;
     }

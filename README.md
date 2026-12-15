@@ -37,7 +37,7 @@ for formatting on save; install the workspace's recommended extensions.
 
 ## Pages and shared layout
 
-- `/` — personal dictionary, a selector with three exercise previews, everyday and focused practice, import options and pricing links.
+- `/` — personal dictionary, five exercise previews in three groups, everyday and focused practice, import options and pricing links.
 - `/pricing/` — monthly, yearly and lifetime plans, a 7-day subscription trial and Google Play billing FAQ.
 - `/features/`, `/ios-waitlist/` — centered placeholders.
 - `/privacy-policy/`, `/terms-of-service/` — draft website and Android documents.
@@ -79,7 +79,7 @@ Full app screenshots in `src/assets/screens/` are lossless 1560 × 3376 PNGs fro
 the Pixel 8a API 36 emulator at 640 dpi. The English Compose screens show
 sample data and a minimal Android status bar with the time, Wi-Fi and
 battery icons. Notifications are hidden. The `exercises/` subfolder contains
-1560 px wide crops from the emulator for the three exercise previews.
+1560 px wide crops from the emulator for the five exercise previews.
 Astro generates responsive WebP images
 at quality 100. Only the hero loads eagerly.
 

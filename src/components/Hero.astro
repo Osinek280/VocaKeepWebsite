@@ -48,6 +48,7 @@ import { externalLinks } from "../site";
   }
 
   h1 {
+    overflow-wrap: anywhere;
     max-width: 12ch;
     font-size: clamp(2.75rem, 5vw, 4rem);
     font-weight: 700;
@@ -63,6 +64,10 @@ import { externalLinks } from "../site";
     color: var(--color-muted);
     font-size: 1.2rem;
     line-height: 1.5;
+  }
+
+  .hero-copy {
+    min-width: 0;
   }
 
   .hero-action {

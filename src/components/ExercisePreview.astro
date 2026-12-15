@@ -1,44 +1,68 @@
 ---
 import { Image } from "astro:assets";
 import choice from "../assets/screens/exercises/choice.png";
-import typed from "../assets/screens/exercises/typed.png";
+import typed from "../assets/screens/exercises/translation-typed.png";
+import context from "../assets/screens/exercises/context.png";
 import gap from "../assets/screens/exercises/gap.png";
+import card from "../assets/screens/exercises/card.png";
 
-const exercises = [
+const groups = [
   {
-    id: "choose",
-    name: "Choose a translation",
-    short: "Choose",
-    text: "Pick the meaning of a word or phrase from a list of translations.",
-    image: choice,
-    alt: "The German word der Bahnhof with train station selected from three English translations.",
+    id: "translation",
+    name: "Translation",
+    text: "Choose the translation of a word or phrase, or type it from memory.",
+    examples: [
+      {
+        mode: "Choose",
+        image: choice,
+        alt: "The German word der Bahnhof with train station selected from three English translations.",
+      },
+      {
+        mode: "Type",
+        image: typed,
+        alt: "The typed answer “train station” is marked correct for der Bahnhof.",
+      },
+    ],
   },
   {
-    id: "type",
-    name: "Type the translation",
-    short: "Type",
-    text: "Type the translation from memory and check your answer.",
-    image: typed,
-    alt: "The answer see you soon is marked correct for the French phrase à bientôt.",
+    id: "context",
+    name: "In context",
+    text: "Choose or type the missing word in a sentence you saved.",
+    examples: [
+      {
+        mode: "Choose",
+        image: context,
+        alt: "We played a game to ___ the ice. The learner selects “break” from four options.",
+      },
+      {
+        mode: "Type",
+        image: gap,
+        alt: "We played a game to ___ the ice. The learner has typed “br” in the answer field.",
+      },
+    ],
   },
   {
-    id: "gap",
-    name: "Fill in the gap",
-    short: "Fill the gap",
-    text: "Use a sentence you saved as a clue to remember the missing word.",
-    image: gap,
-    alt: "We played a game to ___ the ice. The learner has typed “br” in the answer field.",
+    id: "flashcards",
+    name: "Flashcards",
+    text: "Recall the meaning, reveal the answer and rate how easy it was to remember.",
+    examples: [
+      {
+        mode: null,
+        image: card,
+        alt: "The revealed translation “see you soon” with an example and four ratings for scheduling the next review.",
+      },
+    ],
   },
 ];
 ---
 
 <section id="how-it-works" aria-labelledby="exercise-heading">
   <div class="content">
-    <h2 id="exercise-heading">Three ways to practise</h2>
+    <h2 id="exercise-heading">Explore the exercises</h2>
     <fieldset>
       <legend class="sr-only">Choose an exercise to preview</legend>
       <div class="picker">
-        {exercises.map(({ id, name, short, text, image, alt }, i) => (
+        {groups.map(({ id, name, text, examples }, i) => (
           <>
             <input
               id={id}
@@ -49,27 +73,53 @@ const exercises = [
               aria-controls={id + "-example"}
               aria-describedby={id + "-description"}
             />
-            <label for={id}>
-              <span class="long">{name}</span>
-              <span class="short">{short}</span>
+            <label class="group-label" for={id}>
+              <span>{name}</span>
               <span class="description" aria-hidden="true">
                 {text}
               </span>
             </label>
-            <figure id={id + "-example"}>
-              <div class="crop">
-                <Image
-                  src={image}
-                  alt={alt}
-                  format="webp"
-                  quality={100}
-                  widths={[440, 780, 1170, 1560]}
-                  sizes="(max-width: 470px) calc(100vw - 48px), (max-width: 740px) 422px, (max-width: 1000px) 43vw, 420px"
-                  loading="lazy"
-                />
+            <div class="panel" id={id + "-example"}>
+              <p id={id + "-description"}>{text}</p>
+              <div class="variants" role="group" aria-label={name + " preview"}>
+                {examples.map(({ mode, image, alt }, j) => {
+                  const key = mode ? id + "-" + mode.toLowerCase() : id;
+                  return (
+                    <>
+                      {mode && (
+                        <>
+                          <input
+                            class="sr-only"
+                            id={key}
+                            type="radio"
+                            name={id + "-mode"}
+                            checked={j === 0}
+                            aria-controls={key + "-screen"}
+                          />
+                          <label class="mode" for={key}>
+                            {mode}
+                          </label>
+                        </>
+                      )}
+                      <figure
+                        id={key + "-screen"}
+                        class:list={{ single: !mode }}
+                      >
+                        <Image
+                          src={image}
+                          alt={alt}
+                          format="webp"
+                          quality={100}
+                          widths={[440, 780, 1170, 1560]}
+                          sizes="(max-width: 430px) calc(100vw - 48px), (max-width: 740px) 380px, (max-width: 960px) 41vw, 380px"
+                          loading="lazy"
+                        />
+                      </figure>
+                    </>
+                  );
+                })}
               </div>
-              <figcaption id={id + "-description"}>{text}</figcaption>
-            </figure>
+            </div>
           </>
         ))}
       </div>
@@ -81,6 +131,7 @@ const exercises = [
     background: #f5f2fc;
   }
   .content {
+    container-type: inline-size;
     max-width: 1000px;
     width: calc(100% - 88px);
     margin-inline: auto;
@@ -97,23 +148,15 @@ const exercises = [
   }
   .picker {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px clamp(2rem, 6vw, 5rem);
     position: relative;
     align-items: center;
   }
   label {
-    grid-column: 1;
     cursor: pointer;
-    padding: 1.25rem 1.5rem;
-    border-radius: 18px;
-    border: 1px solid transparent;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-content: center;
-    align-self: stretch;
-    gap: 6px 12px;
-    transition: background 0.15s;
+    color: var(--color-ink);
+    font-weight: 600;
   }
   label:hover {
     background: #ffffff80;
@@ -122,12 +165,27 @@ const exercises = [
     outline: 2px solid var(--color-brand);
     outline-offset: 3px;
   }
-  input:checked + label {
+  .group-label {
+    grid-column: 1;
+    padding: 1.25rem 1.5rem;
+    border-radius: 18px;
+    border: 1px solid transparent;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-content: center;
+    align-self: stretch;
+    gap: 6px 12px;
+    font-size: clamp(1.2rem, 2vw, 1.4rem);
+    font-weight: 700;
+    letter-spacing: -0.035em;
+    line-height: 1.25;
+  }
+  input:checked + .group-label {
     background: white;
     border-color: var(--color-line);
     box-shadow: 0 6px 20px #2a1a4a0a;
   }
-  label:after {
+  .group-label::after {
     content: "";
     grid-column: 2;
     grid-row: 1/3;
@@ -139,62 +197,104 @@ const exercises = [
     transform: rotate(45deg);
     color: #9286ab;
   }
-  input:checked + label:after {
+  input:checked + .group-label::after {
     color: var(--color-brand);
   }
-  .long {
-    font-size: clamp(1.2rem, 2vw, 1.4rem);
-    font-weight: 700;
-    letter-spacing: -0.035em;
-    line-height: 1.25;
-  }
   .description,
-  figcaption {
+  p {
     color: var(--color-muted);
+    font-size: 1rem;
+    font-weight: 400;
     line-height: 1.5;
     text-wrap: pretty;
+    letter-spacing: normal;
   }
-  .short,
-  figure,
-  figcaption {
+  p {
     display: none;
   }
-  input:checked + label + figure {
-    display: grid;
+  /* Stack the previews in the same grid cells to reserve space for the tallest image. */
+  input:not(:checked) + label + .panel,
+  input:not(:checked) + label + figure {
+    visibility: hidden;
   }
-  figure {
+  .panel {
     grid-column: 2;
     grid-row: 1/4;
-    justify-items: center;
+    display: grid;
     min-width: 0;
-    align-content: center;
-    position: relative;
-    isolation: isolate;
-    min-height: min(37vw, 370px);
+    align-self: stretch;
+    align-items: center;
+    justify-items: center;
   }
-  .crop::before {
+  .variants {
+    position: relative;
+    display: grid;
+    width: min(100%, 380px);
+    align-self: stretch;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    isolation: isolate;
+    row-gap: 2rem;
+  }
+  .mode {
+    grid-row: 1;
+    width: min(100%, 6.5625rem);
+    padding: 0.75rem 0.25rem;
+    font-size: 0.925rem;
+    line-height: 1.25rem;
+    text-align: center;
+    border-radius: 999px;
+    background: var(--color-brand-soft);
+    color: var(--color-brand);
+  }
+  input:first-of-type + .mode {
+    justify-self: end;
+    margin-right: 2px;
+  }
+  input:last-of-type + .mode {
+    margin-left: 2px;
+  }
+  input:checked + .mode {
+    background: var(--color-brand);
+    color: white;
+  }
+  figure {
+    position: relative;
+    grid-column: 1/-1;
+    grid-row: 2;
+    border-radius: 24px;
+    box-shadow:
+      0 14px 36px #2a1a4a14,
+      0 2px 6px #2a1a4a0a;
+  }
+  figure.single {
+    grid-row: 1/3;
+    align-self: center;
+  }
+  #translation-example figure {
+    margin-top: 6%;
+  }
+  #context-example .variants,
+  #flashcards-example .variants {
+    max-width: 344px;
+  }
+  figure::before {
     content: "";
     position: absolute;
     inset: -2% 1%;
     transform: rotate(-5deg);
     background: #ffd6b3;
-    border-radius: 24px;
+    border-radius: inherit;
     z-index: -1;
   }
-  #type-example .crop::before {
-    background: #bce9d6;
-    transform: rotate(5deg);
-  }
-  #gap-example .crop::before {
+  #context-example figure::before {
     background: #d6c6fa;
   }
-  .crop {
-    width: min(100%, 420px);
-    position: relative;
-    border-radius: 24px;
-    box-shadow:
-      0 14px 36px #2a1a4a14,
-      0 2px 6px #2a1a4a0a;
+  #flashcards-example figure::before,
+  #translation-type-screen::before {
+    background: #bce9d6;
+    transform: rotate(5deg);
   }
   img {
     border-radius: inherit;
@@ -206,66 +306,75 @@ const exercises = [
     .content {
       width: calc(100% - 48px);
     }
-    label {
+    .group-label {
       padding: 1rem;
     }
   }
   @media (max-width: 740px) {
-    input {
-      top: 22px;
-    }
     .content {
       max-width: 422px;
     }
     .picker {
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.5rem 4px;
+      gap: 1.25rem 3px;
     }
-    label {
+    input {
+      top: 22px;
+    }
+    .group-label {
       grid-column: auto;
       grid-row: 1;
       display: grid;
       place-items: center;
       grid-template-columns: 1fr;
       border-radius: 999px;
-      font-size: 0.9rem;
+      font-size: clamp(0.8rem, 3.8vw, 0.95rem);
       font-weight: 600;
+      letter-spacing: -0.025em;
       line-height: 1.15;
-      padding: 0.75rem 0.125rem;
+      padding: 0.75rem 0;
       text-align: center;
       min-height: 44px;
     }
-    input:checked + label {
+    input:checked + .group-label {
       background: var(--color-brand);
       color: white;
       border-color: transparent;
     }
-    .long,
-    .description,
-    label:after {
+    .group-label::after,
+    .description {
       display: none;
     }
-    .short,
-    figcaption {
-      display: block;
-    }
-    figure {
+    .panel {
       grid-column: 1/-1;
-      grid-row: 2;
-      gap: 1.25rem;
-      min-height: 0;
-      grid-template-rows: auto min(88vw - 42px, 372px);
-      align-items: center;
+      gap: 1rem;
+      grid-template-rows: subgrid;
+      grid-row: 2/4;
     }
-    .crop {
-      grid-row: 2;
-    }
-
-    figcaption {
-      grid-row: 1;
-      min-height: 3em;
+    p {
+      display: block;
       text-align: center;
       text-wrap: balance;
+    }
+    .mode {
+      background: white;
+    }
+    input:checked + .mode {
+      color: var(--color-brand);
+      background: #e5dbf8;
+      box-shadow: inset 0 0 0 1.5px var(--color-brand);
+    }
+  }
+  @container (max-width: 16rem) {
+    .picker {
+      grid-template-columns: 1fr;
+    }
+    .group-label {
+      grid-column: 1;
+      grid-row: auto;
+    }
+    .panel {
+      grid-row: 4/6;
     }
   }
 </style>

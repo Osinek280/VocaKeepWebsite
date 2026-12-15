@@ -12,14 +12,12 @@
 ## Home w obecnej wersji
 
 1. **Practise your own vocabulary.** Własny słownik dla różnych języków. Słowa, zwroty, idiomy, zdania i liczby to typy wpisów.
-2. **Three ways to practise.** Trzy przykłady z Androida pokazują wybór tłumaczenia, wpisanie tłumaczenia i wpisanie brakującego słowa. Przełącznik działa bez JavaScript.
+2. **Explore the exercises.** Trzy grupy prezentują pięć typów zadań na zrzutach z Androida. Przełączniki działają bez JavaScript.
 3. **What are you studying for?** Everyday practice pokazuje regularne powtórki, a Focused learning pozwala przygotować zestaw na sprawdzian bez zmiany terminów powtórek. Linki prowadzą do /features/ do czasu przygotowania sekcji docelowych.
 4. **More ways to add vocabulary** przedstawia CSV, udostępnianie z Androida oraz gotowe zestawy.
 5. **Start practising with VocaKeep.** Baner z pobieraniem aplikacji i porównaniem planów nad jasną stopką.
 
-## Propozycja rozwinięcia podglądu ćwiczeń
-
-Zachować trzy pozycje w selektorze. Nagłówek „Explore the exercises” pozwala uniknąć sugestii, że aplikacja oferuje tylko trzy typy zadań.
+## Podgląd ćwiczeń na Home
 
 | Pozycja     | Warianty w podglądzie            | Ekrany Androida              |
 | ----------- | -------------------------------- | ---------------------------- |
@@ -27,7 +25,7 @@ Zachować trzy pozycje w selektorze. Nagłówek „Explore the exercises” pozw
 | In context  | Choose / Type                    | CHOOSE_MISSING, TYPE_MISSING |
 | Flashcards  | Odkrycie tłumaczenia i samoocena | FLASHCARD                    |
 
-W dwóch pierwszych pozycjach zmienia się sposób odpowiedzi na to samo pytanie. Przykład z luką wymaga odpowiedniego zdania. Dla fiszek wystarczy pokazać odsłoniętą odpowiedź z oceną. Zachować na starcie wybór tłumaczenia. Przed wdrożeniem przygotować spójne pary zrzutów i sprawdzić przełączanie klawiaturą.
+Domyślnie widać wybór tłumaczenia „der Bahnhof”. W grupie In context użytkownik uzupełnia idiom „break the ice”. W obu grupach zmienia się sposób odpowiedzi na to samo pytanie. Każda zachowuje ostatni wybór podczas przełączania grup. Fiszka pokazuje odsłoniętą odpowiedź z przyciskami samooceny.
 
 ## Features, od góry
 

@@ -128,22 +128,53 @@ test("home presents the Android app, screenshots and production SEO", () => {
   assert.ok(html.includes(`property="og:image" content="${app.screenshot}"`));
   const images = main.match(/<img\b[^>]*>/g);
   assert.ok(images[0].includes(new URL(app.screenshot).pathname));
-  assert.equal(images.length, 6);
-  const preview = main.match(/<section id="how-it-works".*?<\/section>/s)[0];
-  assert.equal(preview.match(/<img\b/g)?.length, 3);
-  assert.equal(preview.match(/<input\b[^>]*checked/g)?.length, 1);
-  for (const id of ["choose", "type", "gap"]) {
-    assert.ok(preview.includes(`id="${id}"`));
-    assert.ok(preview.includes(`for="${id}"`));
-    assert.ok(preview.includes(`aria-controls="${id}-example"`));
-    assert.ok(preview.includes(`id="${id}-example"`));
-    assert.ok(preview.includes(`aria-describedby="${id}-description"`));
-    assert.ok(preview.includes(`id="${id}-description"`));
-  }
+  assert.equal(images.length, 8);
   assert.match(images[0], /fetchpriority="high"/);
   for (const image of images) {
     assert.match(image, /alt="[^"]+"/);
     assert.match(image, /1560w/);
   }
   assert.ok(images.slice(1).every((img) => img.includes('loading="lazy"')));
+});
+
+test("exercise selector covers all five Android exercises and defaults to choosing a translation", () => {
+  const html = readFileSync(resolve(dist, "index.html"), "utf8");
+  const preview = html.match(/<section id="how-it-works".*?<\/section>/s)[0];
+  const radios = preview.match(/<input\b[^>]+>/g);
+  const groups = ["translation", "context", "flashcards"];
+  const screens = [];
+  function checkGroup(name, ids, suffix) {
+    const buttons = radios.filter((button) =>
+      button.includes(`name="${name}"`),
+    );
+    assert.equal(buttons.length, ids.length);
+    ids.forEach((id, i) => {
+      const button = buttons.find((button) => button.includes(`id="${id}"`));
+      assert.ok(button, id);
+      assert.equal(button.includes("checked"), i === 0);
+      assert.ok(preview.includes(`for="${id}"`));
+      assert.ok(button.includes(`aria-controls="${id}-${suffix}"`));
+      assert.ok(preview.includes(`id="${id}-${suffix}"`));
+    });
+  }
+  checkGroup("exercise-preview", groups, "example");
+  for (const id of groups) {
+    assert.ok(preview.includes(`aria-describedby="${id}-description"`));
+    assert.ok(preview.includes(`id="${id}-description"`));
+    if (id === "flashcards") {
+      screens.push(id);
+    } else {
+      const modes = [`${id}-choose`, `${id}-type`];
+      checkGroup(`${id}-mode`, modes, "screen");
+      screens.push(...modes);
+    }
+  }
+  assert.equal(radios.length, 7);
+  const sources = screens.map((id) => {
+    const figure = preview.match(
+      new RegExp(`<figure id="${id}-screen".*?</figure>`, "s"),
+    )[0];
+    return figure.match(/<img\b[^>]*\bsrc="([^"]+)"/)[1];
+  });
+  assert.equal(new Set(sources).size, 5);
 });
