@@ -37,7 +37,8 @@ for formatting on save; install the workspace's recommended extensions.
 
 ## Pages and shared layout
 
-- `/`, `/pricing/`, `/features/`, `/ios-waitlist/` — centered placeholders.
+- `/` — hero with a download action and the app home screen.
+- `/pricing/`, `/features/`, `/ios-waitlist/` — centered placeholders.
 - `/privacy-policy/`, `/terms-of-service/` — documents with lorem ipsum.
 
 The site currently uses English only. Header and footer are shared through
@@ -62,6 +63,10 @@ Brand assets are copied without modification from the Android application's
 `design/brand/logo_horizontal.svg` and `design/brand/logo_mark.svg`. Website
 colors follow `LightAppColors` in the application's `ui/theme/Color.kt`.
 Inter (400, 500, 600, 700) is served locally.
+
+App screenshots live in `src/assets/screens/`. Only screens used by the site are
+copied from the prototype; currently this is the English `home.png` used in the
+hero. Astro generates responsive WebP images from that source.
 
 ## GitHub Pages and CI
 
