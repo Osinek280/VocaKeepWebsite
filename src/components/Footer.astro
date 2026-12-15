@@ -1,7 +1,16 @@
 ---
-import { documentLinks, navigationLinks, externalLinks, site } from "../site";
+import {
+  documentLinks,
+  navigationLinks,
+  externalLinks,
+  site,
+  withBase,
+} from "../site";
 const year = new Date().getFullYear();
-const primaryLinks = [{ href: "/", label: "Home" }, ...navigationLinks];
+const primaryLinks = [
+  { href: withBase("/"), label: "Home" },
+  ...navigationLinks,
+];
 const currentPath = Astro.url.pathname.replace(/\/$/, "");
 ---
 

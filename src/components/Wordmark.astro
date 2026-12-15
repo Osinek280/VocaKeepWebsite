@@ -1,4 +1,5 @@
 ---
+import { withBase } from "../site";
 interface Props {
   href: string;
 }
@@ -7,7 +8,7 @@ const { href } = Astro.props;
 
 <a href={href} class="inline-flex shrink-0" aria-label="VocaKeep — Home">
   <img
-    src="/brand/logo-horizontal.svg"
+    src={withBase("/brand/logo-horizontal.svg")}
     alt="VocaKeep"
     width="140"
     height="40"

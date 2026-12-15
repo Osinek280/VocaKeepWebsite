@@ -1,3 +1,6 @@
+export const withBase = (path: string) =>
+  `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${path.replace(/^\//, "")}`;
+
 export const site = {
   name: "VocaKeep",
   email: "support@vocakeep.com",
@@ -10,12 +13,12 @@ export const externalLinks = {
 } as const;
 
 export const documentLinks = [
-  { href: "/privacy-policy/", label: "Privacy Policy" },
-  { href: "/terms-of-service/", label: "Terms of Service" },
+  { href: withBase("/privacy-policy/"), label: "Privacy Policy" },
+  { href: withBase("/terms-of-service/"), label: "Terms of Service" },
 ] as const;
 
 export const navigationLinks = [
-  { href: "/pricing/", label: "Pricing" },
-  { href: "/features/", label: "Features" },
-  { href: "/ios-waitlist/", label: "iOS" },
+  { href: withBase("/pricing/"), label: "Pricing" },
+  { href: withBase("/features/"), label: "Features" },
+  { href: withBase("/ios-waitlist/"), label: "iOS" },
 ] as const;

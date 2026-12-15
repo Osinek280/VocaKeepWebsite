@@ -1,12 +1,12 @@
 ---
 import Wordmark from "./Wordmark.astro";
-import { navigationLinks, externalLinks } from "../site";
+import { navigationLinks, externalLinks, withBase } from "../site";
 const currentPath = Astro.url.pathname.replace(/\/$/, "");
 ---
 
 <header class="relative z-10 mx-5 mt-5 bg-white">
   <div class="mx-auto flex h-20 max-w-[1120px] items-center justify-between gap-6 p-6">
-    <Wordmark href="/" />
+    <Wordmark href={withBase("/")} />
     <nav aria-label="Main navigation" class="hidden items-center gap-6 md:flex">
       {navigationLinks.map(({ href, label }) => (
         <a

@@ -18,12 +18,13 @@ npm run dev
 
 ```sh
 npm run format:check
-npm run build
+npm test
 npm run preview
 ```
 
 The build checks types before generating the static website in `dist/`.
-Use `npm run check` to check types independently.
+Use `npm run check` to check types independently. `npm test` builds the site
+and checks all six generated pages, local links, assets, anchors and active navigation.
 
 ## Formatting
 
@@ -61,3 +62,28 @@ Brand assets are copied without modification from the Android application's
 `design/brand/logo_horizontal.svg` and `design/brand/logo_mark.svg`. Website
 colors follow `LightAppColors` in the application's `ui/theme/Color.kt`.
 Inter (400, 500, 600, 700) is served locally.
+
+## GitHub Pages and CI
+
+`.github/workflows/ci-pages.yml` checks formatting, types, the production build
+and static page tests on every push (all branches) and pull request. GitHub
+runs these checks after a commit is pushed, not after a local-only commit.
+You can also run the workflow manually from the Actions tab.
+
+After checks pass on `main`, the workflow publishes the exact tested `dist/`
+artifact to GitHub Pages. Other branches and pull requests only run checks.
+
+Enable **Settings > Pages > Build and deployment > Source > GitHub Actions**
+in the repository before the first deployment. No deployment secret is needed.
+
+The repository is public and GitHub Pages is enabled with the Actions source.
+The default address is https://osinek280.github.io/VocaKeepWebsite/.
+
+Production builds use `/VocaKeepWebsite` as the base path. To change the domain
+or publish at the domain root, set repository Actions variables `SITE_URL`
+(the origin, for example `https://vocakeep.com`) and `BASE_PATH` (`/` for the
+root, or `/another-path` for a subdirectory). Use the same environment variables
+for local builds. Internal navigation, logo and favicon follow the base path.
+
+To require passing checks before merging, add `Format, types and tests` as a
+required status check in the branch rules for `main`.

@@ -5,6 +5,7 @@ import "@fontsource/inter/600.css";
 import "@fontsource/inter/700.css";
 import "../styles/global.css";
 import { ClientRouter } from "astro:transitions";
+import { withBase } from "../site";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 
@@ -22,7 +23,7 @@ const { title, description = "VocaKeep — remember the words you need." } =
     <meta charset="utf-8" />
     <ClientRouter fallback="swap" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
     <title>{title} | VocaKeep</title>
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, follow" />
