@@ -20,7 +20,7 @@ for (const route of routes) {
     assert.match(html, /<html[^>]+lang="en"/);
     assert.match(html, /<main[^>]+id="main"/);
     assert.match(html, /<h1[\s>]/);
-    assert.match(html, /<title>[^<]+\| VocaKeep<\/title>/);
+    assert.match(html, /<title>VocaKeep \| [^<]+<\/title>/);
 
     const references = [...html.matchAll(/\b(?:href|src)="([^"]+)"/g)];
     assert.ok(references.length > 10, "Expected navigation and assets");
