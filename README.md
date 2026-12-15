@@ -49,9 +49,8 @@ to the Google Play homepage.
 
 Astro's ClientRouter handles internal navigation without full document reloads.
 Transition animations are disabled. Direct URLs and navigation without
-JavaScript still serve complete static HTML. A consistently reserved vertical scrollbar keeps
-the header aligned between short pages and longer documents; the footer
-background spans the entire viewport.
+JavaScript still serve complete static HTML. The browser displays its vertical scrollbar only when the page content
+requires scrolling. The footer background spans the entire available width.
 
 The current placeholder pages use `noindex, follow`. Replace the document copy
 and review indexing settings before publication.
