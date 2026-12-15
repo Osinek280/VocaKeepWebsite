@@ -1,8 +1,385 @@
 ---
+import "@fontsource/inter/800.css";
+import "@fontsource/inter/900.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import PagePlaceholder from "../components/PagePlaceholder.astro";
+import { externalLinks } from "../site";
+
+const features = [
+  "Your own vocabulary and examples",
+  "Personalised spaced reviews",
+  "Before a test mode",
+  "CSV import and starter sets",
+  "Offline translations with language packs",
+  "Widget & reminders",
+];
+const plans = [
+  {
+    name: "Monthly",
+    price: "$4.99",
+    period: "/month",
+    note: "Billed monthly.",
+  },
+  {
+    name: "Yearly",
+    price: "$49.99",
+    period: "/year",
+    note: "Save $9.89 a year compared with paying monthly.",
+  },
+  {
+    name: "Lifetime",
+    price: "$149.99",
+    period: "once",
+    note: "One purchase. No recurring payments.",
+  },
+];
+const questions = [
+  [
+    "Is there a free plan?",
+    "You can try every feature free for 7 days with a monthly or yearly subscription. Continued access requires a subscription or a lifetime purchase.",
+  ],
+  [
+    "How does the free trial work?",
+    "The 7-day free trial gives you access to all VocaKeep features. Choose a monthly or yearly subscription in the app and start your trial through Google Play. After the trial, your chosen subscription automatically renews as a paid subscription unless you cancel before the trial ends. Google Play shows your first payment date and amount before you confirm. The trial applies to subscriptions, not the lifetime purchase.",
+  ],
+  [
+    "Do all plans include the same features?",
+    "Yes. Every plan includes all the features listed above. Choose the payment option that works for you.",
+  ],
+  [
+    "How do I manage or cancel my subscription?",
+    "Open Google Play using the account you purchased with. Go to Payments & subscriptions, then Subscriptions, select VocaKeep and follow the cancellation steps. You keep access until the end of your paid period. Uninstalling the app does not cancel your subscription.",
+  ],
+  [
+    "Is Lifetime a subscription?",
+    "No. Lifetime is a one-time purchase through Google Play that gives you lifetime access to VocaKeep features. It does not renew and does not need to be cancelled.",
+  ],
+  [
+    "Can I use VocaKeep on iPhone?",
+    "VocaKeep is currently available on Android. An iOS version is planned.",
+  ],
+];
 ---
 
-<BaseLayout title="Pricing">
-  <PagePlaceholder title="Pricing" />
+<BaseLayout
+  title="Pricing"
+  description="Try VocaKeep free for 7 days. Choose monthly at $4.99, yearly at $49.99, or lifetime at $149.99. Purchases through Google Play."
+>
+  <div class="pricing-page">
+    <section class="pricing-heading" aria-labelledby="pricing-title">
+      <h1 id="pricing-title">Pricing</h1>
+      <p>
+        Start a subscription with a 7-day free trial.
+        <br />
+        Full access to every VocaKeep feature.
+      </p>
+    </section>
+
+    <section class="pricing-plans" aria-label="VocaKeep plans">
+      {plans.map((plan) => (
+        <article class="pricing-card">
+          <h2>{plan.name}</h2>
+          <p class="pricing-amount">
+            <span>{plan.price}</span>
+            <span class="pricing-period">{plan.period}</span>
+          </p>
+          <ul>
+            {features.map((feature) => (
+              <li>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <circle cx="10" cy="10" r="10" />
+                  <path
+                    d="m5.5 10 3 3 6-6"
+                    fill="none"
+                    stroke="white"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>{feature}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="pricing-note">{plan.note}</p>
+        </article>
+      ))}
+    </section>
+
+    <div class="pricing-purchase">
+      <a class="pricing-download" href={externalLinks.playStore}>
+        Download VocaKeep
+      </a>
+      <p>
+        Choose your plan in the Android app. Purchases are handled by Google
+        Play.
+      </p>
+      <p>
+        Prices shown in USD. Your local price and purchase terms are shown in
+        Google Play before you confirm. After the trial, subscriptions renew
+        automatically unless cancelled before the trial ends.
+      </p>
+    </div>
+
+    <section class="pricing-faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <div>
+        {questions.map(([question, answer]) => (
+          <details>
+            <summary>
+              {question}
+              <span class="faq-plus" aria-hidden="true">
+                +
+              </span>
+            </summary>
+            <p>{answer}</p>
+          </details>
+        ))}
+      </div>
+      <div class="pricing-help">
+        <a href={externalLinks.subscriptions}>
+          Manage your subscription in Google Play{" "}
+          <span aria-hidden="true">↗</span>
+        </a>
+        <p>
+          Have another question?{" "}
+          <a href={externalLinks.contact}>Get in touch</a>.
+        </p>
+      </div>
+    </section>
+  </div>
 </BaseLayout>
+
+<style>
+  .pricing-page {
+    width: min(1120px, calc(100% - 80px));
+    margin-inline: auto;
+    padding-block: 10px 0;
+  }
+  .pricing-heading {
+    padding-block: 20px;
+    text-align: center;
+  }
+  h1 {
+    font-size: 65px;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+  }
+  .pricing-heading p {
+    max-width: 500px;
+    margin: 5px auto 0;
+    color: var(--color-muted);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+    text-wrap: balance;
+  }
+  .pricing-plans {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 40px auto;
+  }
+  .pricing-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    border: 1px solid var(--color-line);
+    border-radius: 20px;
+    padding: 30px;
+    gap: 20px;
+    box-shadow: 0 3px 6px #2a1a4a0f;
+  }
+  .pricing-card h2 {
+    font-size: 31px;
+    font-weight: 600;
+    letter-spacing: normal;
+    line-height: 1.5;
+  }
+  .pricing-amount {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .pricing-amount > span:first-child {
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -3px;
+  }
+  .pricing-period {
+    color: var(--color-muted);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .pricing-card ul {
+    display: grid;
+    gap: 10px;
+    padding-top: 10px;
+  }
+  .pricing-card li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--color-muted);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    min-height: 24px;
+  }
+  .pricing-card svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin: 2px;
+    color: var(--color-brand);
+  }
+  .pricing-note {
+    margin-top: auto;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .pricing-purchase {
+    max-width: 760px;
+    margin: 32px auto 0;
+    text-align: center;
+  }
+  .pricing-download {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100px;
+    padding: 15px 25px;
+    background: var(--color-brand);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.3;
+    transition: background-color 140ms ease;
+  }
+  .pricing-download:hover {
+    background: var(--color-brand-hover);
+  }
+  .pricing-purchase p {
+    margin-top: 14px;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .pricing-purchase p + p {
+    margin-top: 8px;
+  }
+  .pricing-faq {
+    padding: 40px;
+    margin: 40px auto 0;
+  }
+  .pricing-faq h2 {
+    margin-bottom: 60px;
+    text-align: center;
+    font-size: 57px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    text-wrap: balance;
+  }
+  details {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .pricing-faq > div {
+    max-width: 900px;
+    margin-inline: auto;
+  }
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+    min-height: 64px;
+    cursor: pointer;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq-plus {
+    flex-shrink: 0;
+    color: var(--color-brand);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1;
+  }
+  details[open] .faq-plus {
+    transform: rotate(45deg);
+  }
+  details p {
+    padding: 0 20px 20px;
+    color: var(--color-muted);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: -0.4px;
+  }
+  .pricing-help {
+    margin-top: 30px;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+  }
+  .pricing-help p {
+    margin-top: 12px;
+  }
+  .pricing-help a {
+    color: var(--color-brand);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  @media (max-width: 850px) {
+    .pricing-page {
+      width: calc(100% - 40px);
+    }
+  }
+  @media (max-width: 900px) {
+    .pricing-plans {
+      max-width: 420px;
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 680px) {
+    .pricing-heading {
+      padding: 20px 10px;
+    }
+    h1 {
+      font-size: 33px;
+      line-height: 36px;
+      letter-spacing: -0.5px;
+    }
+    .pricing-heading p {
+      font-size: 13px;
+    }
+    .pricing-faq {
+      padding: 40px 10px;
+    }
+  }
+  @media (max-width: 360px) {
+    .pricing-faq h2 {
+      font-size: 44px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pricing-download {
+      transition: none;
+    }
+  }
+</style>

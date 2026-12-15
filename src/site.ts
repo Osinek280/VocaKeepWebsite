@@ -9,6 +9,7 @@ export const site = {
 // Keep all external navigation destinations here, including email links.
 export const externalLinks = {
   playStore: "https://play.google.com/store",
+  subscriptions: "https://play.google.com/store/account/subscriptions",
   contact: `mailto:${site.email}`,
 } as const;
 
