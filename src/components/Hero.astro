@@ -124,14 +124,28 @@ import { externalLinks } from "../site";
     position: absolute;
     z-index: -1;
     top: 13%;
-    right: -3%;
-    width: 108%;
+    right: 5%;
+    width: 90%;
     aspect-ratio: 1;
     border-radius: 38%;
     corner-shape: squircle;
-    background: #f8c9a3;
+    background: #fae3cf;
     content: "";
     transform: rotate(-12deg);
+  }
+
+  .hero-art::after {
+    position: absolute;
+    z-index: -1;
+    bottom: 3%;
+    left: -5%;
+    width: 36%;
+    aspect-ratio: 1;
+    border-radius: 38%;
+    corner-shape: squircle;
+    background: var(--color-brand-soft);
+    content: "";
+    transform: rotate(12deg);
   }
 
   @media (max-width: 850px) {
@@ -186,11 +200,6 @@ import { externalLinks } from "../site";
       justify-self: center;
       place-items: center;
       padding: 0.5rem 1rem;
-    }
-
-    .hero-art::before {
-      right: -1%;
-      width: 100%;
     }
   }
 

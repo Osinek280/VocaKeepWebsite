@@ -65,7 +65,7 @@ const sources = [
   </div>
 </section>
 <section class="return" aria-labelledby="return">
-  <div class="wrap squircle">
+  <div class="wrap">
     <h2 id="return">Make it easier to get back to studying.</h2>
     <StudyPreviews />
   </div>
@@ -202,13 +202,11 @@ const sources = [
     background: #fae7da;
   }
   .return {
-    padding-block: 1rem;
+    background: #f7f4fc;
   }
   .return .wrap {
-    width: min(1120px, calc(100% - 48px));
-    padding: clamp(2rem, 5vw, 4rem);
-    background: #f7f4fc;
-    --squircle-radius: 5rem;
+    width: min(1000px, calc(100% - 48px));
+    padding: clamp(3rem, 6vw, 5rem) 0;
     text-align: left;
   }
   .return h2 {
@@ -216,11 +214,16 @@ const sources = [
   }
   .lists li {
     --squircle-radius: 2.5rem;
+    background: #f8f6fc;
     padding: 2rem 1.5rem;
     text-align: left;
   }
   .lists li:nth-child(2) {
+    background: #fdf2e9;
     transform: translateY(1.25rem);
+  }
+  .lists li:nth-child(3) {
+    background: #eef6f1;
   }
   .lists svg {
     height: 30px;
@@ -300,20 +303,17 @@ const sources = [
     }
     .lists li {
       display: grid;
-      grid-template-columns: 32px minmax(0, 1fr);
-      column-gap: 1rem;
+      grid-template-columns: 30px minmax(0, 1fr);
+      column-gap: 0.75rem;
       text-align: left;
-      padding: 1.5rem;
+      padding: 1.5rem 1rem;
     }
     .lists li:nth-child(2) {
       transform: none;
     }
-    .return .wrap {
-      --squircle-radius: 3rem;
-      padding: 2rem 1.25rem;
-    }
     .lists svg {
       grid-row: span 2;
+      margin-bottom: 0;
     }
     .lists p {
       margin-top: 0.4rem;

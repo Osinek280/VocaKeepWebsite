@@ -250,9 +250,11 @@ const status = await getImage({
     font-size: 4.35cqw;
     margin: 1.8cqw 0 0.7cqw;
   }
-  @media (max-width: 740px) {
+  @media (max-width: 900px) {
     .cards {
       grid-template-columns: 1fr;
+      max-width: 32rem;
+      margin-inline: auto;
     }
     article + article {
       margin-top: 0;
