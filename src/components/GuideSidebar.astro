@@ -1,0 +1,27 @@
+---
+import Sidebar from "@astrojs/starlight/components/Sidebar.astro";
+---
+
+<Sidebar />
+
+{/* Run after Starlight restores the menu, before the first paint. Waiting for
+    document.fonts.ready here visibly moves the menu after navigation. */}
+<script is:inline>
+  (() => {
+    const sidebar = document.getElementById("starlight__sidebar");
+    function revealArticle() {
+      if (!sidebar?.clientHeight) return;
+      const current = sidebar.querySelector('a[aria-current="page"]');
+      if (!current?.getClientRects().length) return;
+      const item = current.getBoundingClientRect();
+      const pane = sidebar.getBoundingClientRect();
+      if (item.top < pane.top) sidebar.scrollTop += item.top - pane.top - 12;
+      else if (item.bottom > pane.bottom)
+        sidebar.scrollTop += item.bottom - pane.bottom + 12;
+    }
+    revealArticle();
+    sidebar?.addEventListener("toggle", (event) => {
+      if (event.newState === "open") revealArticle();
+    });
+  })();
+</script>

@@ -1,0 +1,50 @@
+---
+import PageSidebar from "@astrojs/starlight/components/PageSidebar.astro";
+---
+
+<PageSidebar />
+
+<script>
+  // Several headings can share the last possible scroll position. Starlight’s
+  // observer only sees the one near the top. Honour a visible fragment there,
+  // and use the final section when the reader scrolls all the way down.
+  const outlines = document.querySelectorAll<
+    HTMLElement & { current: HTMLAnchorElement }
+  >("starlight-toc, mobile-starlight-toc");
+  const headings = [
+    ...document.querySelectorAll<HTMLElement>("main :is(h1,h2,h3)[id]"),
+  ];
+  let wasAtEnd = false;
+  function syncEnd() {
+    const root = document.documentElement;
+    const atEnd = scrollY + root.clientHeight >= root.scrollHeight - 1;
+    if (!atEnd && !wasAtEnd) return;
+    wasAtEnd = atEnd;
+    const top = parseFloat(getComputedStyle(root).scrollPaddingTop);
+    const target = headings.find(
+      (h) => h.matches(":target") && h.getBoundingClientRect().top >= top - 1,
+    );
+    const active = atEnd
+      ? (target ?? headings.at(-1))
+      : headings.findLast((h) => h.getBoundingClientRect().top <= top + 8);
+    if (!active) return;
+    for (const outline of outlines) {
+      const link = [...outline.querySelectorAll("a")].find(
+        (a) => a.hash === "#" + active.id,
+      );
+      // Use the same setter as Starlight to update both aria-current and the mobile label.
+      if (link && "current" in outline && !link.hasAttribute("aria-current"))
+        outline.current = link;
+    }
+  }
+  window.addEventListener("scroll", syncEnd, { passive: true });
+  window.addEventListener("hashchange", syncEnd);
+  window.addEventListener("pageshow", syncEnd);
+  window.addEventListener("resize", syncEnd);
+  for (const outline of outlines) {
+    new MutationObserver(syncEnd).observe(outline, {
+      subtree: true,
+      attributeFilter: ["aria-current"],
+    });
+  }
+</script>

@@ -1,13 +1,17 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
 
 const base = `${(process.env.BASE_PATH || "/VocaKeepWebsite").replace(/\/$/, "")}/`;
+const guideRoutes = readdirSync("src/content/docs/features")
+  .filter((name) => name.endsWith(".md"))
+  .map((name) => name.replace(/\.md$/, ""))
+  .map((slug) => (slug === "index" ? "features/" : `features/${slug}/`));
 const routes = [
   "",
   "pricing/",
-  "features/",
+  ...guideRoutes,
   "ios-waitlist/",
   "privacy-policy/",
   "terms-of-service/",
@@ -15,13 +19,47 @@ const routes = [
 const dist = resolve("dist");
 const origin = process.env.SITE_URL || "https://osinek280.github.io";
 
+test("the guide links every topic and gives each article a working outline", () => {
+  const home = readFileSync(resolve(dist, "index.html"), "utf8");
+  for (const slug of ["focused-learning", "spaced-repetition"]) {
+    assert.ok(home.includes(`href="${base}features/${slug}/"`));
+  }
+  for (const route of guideRoutes) {
+    const html = readFileSync(resolve(dist, route, "index.html"), "utf8");
+    assert.match(html, /name="generator" content="Starlight v/);
+    assert.match(html, /<site-search\b/);
+    assert.doesNotMatch(html, /<footer\b|Download VocaKeep/);
+    assert.ok(html.includes(`href="${base}"`));
+    const menu = html.match(/<nav class="sidebar\b.*?<\/nav>/s)[0];
+    for (const target of guideRoutes)
+      assert.ok(menu.includes(`href="${base}${target}"`), target);
+    const article = html.match(/<main\b.*?<\/main>/s)[0];
+    assert.equal(article.match(/<h1\b/g)?.length, 1);
+    const ids = [...article.matchAll(/<h2 id="([^"]+)"/g)].map(
+      (match) => match[1],
+    );
+    assert.ok(ids.length >= 2);
+    const outline = html.match(/<starlight-toc\b.*?<\/starlight-toc>/s)[0];
+    for (const id of ids) assert.ok(outline.includes(`href="#${id}"`));
+  }
+});
+
 for (const route of routes) {
   test(`static page and local references: ${base}${route}`, () => {
     const html = readFileSync(resolve(dist, route, "index.html"), "utf8");
     assert.match(html, /<html[^>]+lang="en"/);
-    assert.match(html, /<main[^>]+id="main"/);
+    const guide = guideRoutes.includes(route);
+    assert.match(
+      html,
+      guide ? /<main\b[^>]*data-pagefind-body/ : /<main[^>]+id="main"/,
+    );
     assert.match(html, /<h1[\s>]/);
-    assert.match(html, /<title>VocaKeep \| [^<]+<\/title>/);
+    assert.match(
+      html,
+      guide
+        ? /<title>[^<]+ \| VocaKeep Guide<\/title>/
+        : /<title>VocaKeep \| [^<]+<\/title>/,
+    );
 
     const canonical = new URL(base + route, origin);
     assert.ok(html.includes(`rel="canonical" href="${canonical.href}"`));

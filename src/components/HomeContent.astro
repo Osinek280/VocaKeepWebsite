@@ -14,6 +14,7 @@ const modes = [
     image: review,
     alt: "A multiple-choice exercise asking for the English translation of the Italian phrase in ritardo",
     link: "Explore spaced repetition",
+    topic: "spaced-repetition",
   },
   {
     label: "Focused learning",
@@ -22,6 +23,7 @@ const modes = [
     image: test,
     alt: "Focused learning in VocaKeep with progress for a unit quiz and travel phrases",
     link: "Explore focused learning",
+    topic: "focused-learning",
   },
 ];
 const sources = [
@@ -56,7 +58,7 @@ const sources = [
           <span class="label">{mode.label}</span>
           <h3>{mode.title}</h3>
           <p>{mode.text}</p>
-          <a href={withBase("/features/")}>
+          <a href={withBase(`/features/${mode.topic}/`)}>
             {mode.link} <span aria-hidden="true">→</span>
           </a>
         </div>

@@ -1,0 +1,7 @@
+---
+import PageTitle from "@astrojs/starlight/components/PageTitle.astro";
+const { description } = Astro.locals.starlightRoute.entry.data;
+---
+
+<PageTitle />
+<p class="guide-lead">{description}</p>
