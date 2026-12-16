@@ -57,7 +57,7 @@ const { src, alt, hero = false } = Astro.props;
       padding: 4px;
     }
     .hero {
-      width: clamp(130px, 21svh, 172px);
+      width: var(--hero-phone-width, 172px);
     }
     img {
       border-radius: 1.05rem;

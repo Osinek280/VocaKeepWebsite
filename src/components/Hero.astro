@@ -8,9 +8,8 @@ import { externalLinks } from "../site";
   <div class="hero-copy">
     <h1 id="hero-heading">Practise your own vocabulary.</h1>
     <p class="hero-intro">
-      Keep words, phrases, idioms, sentences and numbers in one personal
-      dictionary. Turn what you save into exercises in the languages you’re
-      learning.
+      Save words and phrases in your own dictionary. Practise them with
+      exercises made for you.
     </p>
     <div class="hero-action">
       <a class="hero-download squircle" href={externalLinks.playStore}>
@@ -157,6 +156,8 @@ import { externalLinks } from "../site";
 
   @media (max-width: 630px) {
     .hero {
+      /* Reserve room for copy and browser chrome before sizing the artwork. */
+      --hero-phone-width: clamp(100px, calc((100svh - 425px) / 2.2), 172px);
       width: calc(100% - 48px);
       grid-template-columns: 1fr;
       gap: 1.5rem;
@@ -196,25 +197,10 @@ import { externalLinks } from "../site";
     }
 
     .hero-art {
-      width: min(100%, 260px);
+      width: min(100%, calc(var(--hero-phone-width) * 1.5));
       justify-self: center;
       place-items: center;
       padding: 0.5rem 1rem;
-    }
-  }
-
-  @media (max-width: 630px) and (max-height: 740px) {
-    .hero {
-      gap: 1rem;
-      padding-top: 0.75rem;
-    }
-
-    .hero-intro {
-      margin-top: 0.75rem;
-    }
-
-    .hero-action {
-      margin-top: 1rem;
     }
   }
 
