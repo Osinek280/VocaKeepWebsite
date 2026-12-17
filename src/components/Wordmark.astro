@@ -1,12 +1,18 @@
 ---
 import { withBase } from "../site";
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
 interface Props {
   href: string;
 }
 const { href } = Astro.props;
 ---
 
-<a href={href} class="inline-flex shrink-0" aria-label="VocaKeep — Home">
+<a
+  href={href}
+  class="inline-flex shrink-0"
+  aria-label={`VocaKeep — ${t("Home")}`}
+>
   <img
     src={withBase("/brand/logo-horizontal.svg")}
     alt="VocaKeep"

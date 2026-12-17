@@ -1,0 +1,67 @@
+---
+import { getI18n, locales, localizedPath, defaultLocale } from "../i18n";
+const { locale, path } = getI18n(Astro.url);
+const languagePaths = Object.fromEntries(
+  locales.map((language) => [language, localizedPath(path, language)]),
+);
+---
+
+<script
+  is:inline
+  data-astro-rerun
+  data-language-preference
+  define:vars={{ locale, languagePaths, defaultLocale }}
+>
+  (() => {
+    const supported = (language) =>
+      typeof language === "string" && Object.hasOwn(languagePaths, language);
+    let saved = null;
+    let savedAt = -1;
+    for (const storageName of ["localStorage", "sessionStorage"]) {
+      try {
+        const raw = window[storageName].getItem("vocakeep-language");
+        let language = raw;
+        let updatedAt = 0;
+        if (raw?.startsWith("{")) {
+          const preference = JSON.parse(raw);
+          if (
+            !Number.isSafeInteger(preference.updatedAt) ||
+            preference.updatedAt < 0
+          )
+            continue;
+          language = preference.language;
+          updatedAt = preference.updatedAt;
+        }
+        // A newer session copy can win when localStorage is readable but not writable.
+        if (supported(language) && updatedAt > savedAt) {
+          saved = language;
+          savedAt = updatedAt;
+        }
+      } catch {
+        // Browser language still works when storage is disabled.
+      }
+    }
+    const url = new URL(window.location.href);
+    // Keep manual switching usable even if both storage mechanisms are blocked.
+    const manual = url.searchParams.get("vk-language");
+    if (url.searchParams.has("vk-language")) {
+      url.searchParams.delete("vk-language");
+      window.history.replaceState(window.history.state, "", url);
+    }
+    const browserLanguages = navigator.languages?.length
+      ? navigator.languages
+      : [navigator.language || defaultLocale];
+    const browserLanguage = browserLanguages
+      .map((language) => language.toLowerCase().split(/[-_]/)[0])
+      .find(supported);
+    const language = supported(manual)
+      ? manual
+      : saved || browserLanguage || defaultLocale;
+    if (language === locale) return;
+    const target = new URL(languagePaths[language], url);
+    target.search = url.search;
+    // Guide heading IDs are translated; a source-language fragment may not exist.
+    target.hash = url.pathname.includes("/features/") ? "" : url.hash;
+    window.location.replace(target.pathname + target.search + target.hash);
+  })();
+</script>

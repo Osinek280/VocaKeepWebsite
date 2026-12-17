@@ -1,4 +1,6 @@
 ---
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
 import { getImage } from "astro:assets";
 import wallpaper from "../assets/screens/wallpaper.png";
 import emulator from "../assets/screens/choose-translation.png";
@@ -20,18 +22,19 @@ const status = await getImage({
 
 <div class="cards">
   <article class="squircle">
-    <h3>Android widgets</h3>
+    <h3>{t("Android widgets")}</h3>
     <p>
-      Check your daily plan at a glance. Resize the widget to fit your home
-      screen.
+      {t(
+        "Check your daily plan at a glance. Resize the widget to fit your home screen.",
+      )}
     </p>
     <div class="widgets" aria-hidden="true">
       <div class="panel compact">
         <div>
-          <span>16 to study</span>
-          Review: 13:36 (9.12)
+          <span>{t("16 to study")}</span>
+          {t("Review: 13:36 (9.12)")}
           <br />
-          Today: 7 min
+          {t("Today: 7 min")}
         </div>
         <svg
           viewBox="0 0 24 24"
@@ -46,10 +49,10 @@ const status = await getImage({
       </div>
       <div class="panel">
         <div>
-          <span>16 entries waiting</span>
-          4 new · about 5 min
+          <span>{t("16 entries waiting")}</span>
+          {t("4 new · about 5 min")}
           <br />
-          Review: 13:36 - 9.12.2026
+          {t("Review: 13:36 - 9.12.2026")}
         </div>
         <div class="elapsed">
           <svg
@@ -63,17 +66,19 @@ const status = await getImage({
             <path d="M12 6v6l4 2" />
           </svg>
           <div>
-            <b>7 min</b>Today
+            <b>{t("7 min")}</b>
+            {t("Today")}
           </div>
         </div>
       </div>
     </div>
   </article>
   <article class="squircle">
-    <h3>Study reminders</h3>
+    <h3>{t("Study reminders")}</h3>
     <p>
-      Get a notification when reviews are ready or pick a time that fits your
-      day.
+      {t(
+        "Get a notification when reviews are ready or pick a time that fits your day.",
+      )}
     </p>
     <div
       class="device"
@@ -84,17 +89,17 @@ const status = await getImage({
         class="status"
         style={{ backgroundImage: "url(" + status.src + ")" }}
       ></div>
-      <div class="date">Dec 15, Tue</div>
+      <div class="date">{t("Dec 15, Tue")}</div>
       <div class="time">21:17</div>
       <div class="notification">
         <div
           class="app"
           style={{ backgroundImage: "url(" + withBase("/favicon.svg") + ")" }}
         >
-          VocaKeep · now
+          {t("VocaKeep · now")}
         </div>
-        <strong>Time for a short review?</strong>
-        You have 16 words to review. Have a moment for a short session?
+        <strong>{t("Time for a short review?")}</strong>
+        {t("You have 16 words to review. Have a moment for a short session?")}
       </div>
     </div>
   </article>

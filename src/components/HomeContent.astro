@@ -1,45 +1,55 @@
 ---
+import { getI18n } from "../i18n";
+const { t, href: localizedHref } = getI18n(Astro.url);
 import StudyPreviews from "./StudyPreviews.astro";
 import ExercisePreview from "./ExercisePreview.astro";
 import AppScreen from "./AppScreen.astro";
 import review from "../assets/screens/choose-translation.png";
 import test from "../assets/screens/focused-learning.png";
-import { externalLinks, withBase } from "../site";
+import { externalLinks } from "../site";
 
 const modes = [
   {
-    label: "Everyday practice",
-    title: "Keep the words you’ve learned fresh.",
-    text: "Learn new entries or review what’s due. Spaced repetition uses your answers to decide when each entry comes back.",
+    label: t("Everyday practice"),
+    title: t("Keep the words you’ve learned fresh."),
+    text: t(
+      "Learn new entries or review what’s due. Spaced repetition uses your answers to decide when each entry comes back.",
+    ),
     image: review,
-    alt: "A multiple-choice exercise asking for the English translation of the Italian phrase in ritardo",
-    link: "Explore spaced repetition",
+    alt: t(
+      "A multiple-choice exercise asking for the English translation of the Italian phrase in ritardo",
+    ),
+    link: t("Explore spaced repetition"),
     topic: "spaced-repetition",
   },
   {
-    label: "Focused learning",
-    title: "Got a test coming up?",
-    text: "Choose a set for Friday’s test. Practise in short rounds and pick up where you left off without changing your regular review dates.",
+    label: t("Focused learning"),
+    title: t("Got a test coming up?"),
+    text: t(
+      "Choose a set for Friday’s test. Practise in short rounds and pick up where you left off without changing your regular review dates.",
+    ),
     image: test,
-    alt: "Focused learning in VocaKeep with progress for a unit quiz and travel phrases",
-    link: "Explore focused learning",
+    alt: t(
+      "Focused learning in VocaKeep with progress for a unit quiz and travel phrases",
+    ),
+    link: t("Explore focused learning"),
     topic: "focused-learning",
   },
 ];
 const sources = [
   [
-    "Import a CSV",
-    "Bring in a vocabulary list from your spreadsheet.",
+    t("Import a CSV"),
+    t("Bring in a vocabulary list from your spreadsheet."),
     "M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h6",
   ],
   [
-    "Share from Android",
-    "Select text in a supported app and share it with VocaKeep.",
+    t("Share from Android"),
+    t("Select text in a supported app and share it with VocaKeep."),
     "M14 5h6v6 M20 5l-10 10 M10 5H4v15h15v-6",
   ],
   [
-    "Try a starter set",
-    "Choose a ready-made set and add your own examples.",
+    t("Try a starter set"),
+    t("Choose a ready-made set and add your own examples."),
     "M2 7l10-5 10 5-10 5z M2 12l10 5 10-5 M2 17l10 5 10-5",
   ],
 ];
@@ -47,7 +57,7 @@ const sources = [
 
 <ExercisePreview />
 <section class="wrap study" aria-labelledby="study">
-  <h2 id="study">What are you studying for?</h2>
+  <h2 id="study">{t("What are you studying for?")}</h2>
   <div class="modes">
     {modes.map((mode) => (
       <article>
@@ -58,7 +68,7 @@ const sources = [
           <span class="label">{mode.label}</span>
           <h3>{mode.title}</h3>
           <p>{mode.text}</p>
-          <a href={withBase(`/features/${mode.topic}/`)}>
+          <a href={localizedHref(`/features/${mode.topic}/`)}>
             {mode.link} <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -68,12 +78,12 @@ const sources = [
 </section>
 <section class="return" aria-labelledby="return">
   <div class="wrap">
-    <h2 id="return">Make it easier to get back to studying.</h2>
+    <h2 id="return">{t("Make it easier to get back to studying.")}</h2>
     <StudyPreviews />
   </div>
 </section>
 <section class="wrap lists" aria-labelledby="lists">
-  <h2 id="lists">More ways to add vocabulary</h2>
+  <h2 id="lists">{t("More ways to add vocabulary")}</h2>
   <ul class="three">
     {sources.map(([title, text, path]) => (
       <li class="squircle">
@@ -93,24 +103,25 @@ const sources = [
       </li>
     ))}
   </ul>
-  <a href={withBase("/features/")}>
-    Explore all features <span aria-hidden="true">→</span>
+  <a href={localizedHref("/features/")}>
+    {t("Explore all features")} <span aria-hidden="true">→</span>
   </a>
 </section>
 <section class="closing" aria-labelledby="start">
   <div class="wrap squircle">
-    <h2 id="start">Start practising with VocaKeep.</h2>
+    <h2 id="start">{t("Start practising with VocaKeep.")}</h2>
     <div class="actions">
       <a class="download squircle" href={externalLinks.playStore}>
-        Download on Android
+        {t("Download on Android")}
       </a>
-      <a href={withBase("/pricing/")}>
-        Compare plans <span aria-hidden="true">→</span>
+      <a href={localizedHref("/pricing/")}>
+        {t("Compare plans")} <span aria-hidden="true">→</span>
       </a>
     </div>
     <p>
-      7-day free trial on eligible subscriptions. Renews automatically unless
-      cancelled.
+      {t(
+        "7-day free trial on eligible subscriptions. Renews automatically unless cancelled.",
+      )}
     </p>
   </div>
 </section>

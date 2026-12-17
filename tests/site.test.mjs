@@ -16,7 +16,7 @@ const routes = [
   "privacy-policy/",
   "terms-of-service/",
 ];
-const dist = resolve("dist");
+const dist = resolve(process.env.DIST_DIR || "dist");
 const origin = process.env.SITE_URL || "https://osinek280.github.io";
 
 test("the guide links every topic and gives each article a working outline", () => {

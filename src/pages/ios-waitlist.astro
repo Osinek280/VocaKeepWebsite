@@ -1,8 +1,10 @@
 ---
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PagePlaceholder from "../components/PagePlaceholder.astro";
 ---
 
-<BaseLayout title="iOS Waitlist">
-  <PagePlaceholder title="iOS Waitlist" />
+<BaseLayout title={t("iOS Waitlist")}>
+  <PagePlaceholder title={t("iOS Waitlist")} />
 </BaseLayout>

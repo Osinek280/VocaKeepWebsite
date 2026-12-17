@@ -43,7 +43,7 @@
     padding: 10px 20px;
   }
 
-  @media (max-width: 767px) {
+  @media (max-width: 1023px) {
     .site-header {
       padding: 4px 0;
       border-bottom: 1px solid transparent;

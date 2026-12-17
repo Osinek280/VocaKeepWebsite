@@ -1,13 +1,15 @@
 ---
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
 const name = `guide-theme-${crypto.randomUUID()}`;
 const themes = [
-  { value: "light", label: "Switch to light theme" },
-  { value: "auto", label: "Switch to system theme" },
-  { value: "dark", label: "Switch to dark theme" },
+  { value: "light", label: t("Switch to light theme") },
+  { value: "auto", label: t("Switch to system theme") },
+  { value: "dark", label: t("Switch to dark theme") },
 ];
 ---
 
-<guide-theme-toggle role="radiogroup" aria-label="Color theme">
+<guide-theme-toggle role="radiogroup" aria-label={t("Color theme")}>
   {themes.map(({ value, label }) => (
     <label title={label}>
       <input

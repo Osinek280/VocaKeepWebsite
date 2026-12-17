@@ -24,7 +24,8 @@ npm run preview
 
 The build checks types before generating the static website in `dist/`.
 Use `npm run check` to check types independently. `npm test` builds the site
-and checks all six generated pages, local links, assets, anchors and active navigation.
+and checks all 150 generated pages, local links, assets, anchors, language selection
+and active navigation.
 
 ## Formatting
 
@@ -39,7 +40,8 @@ for formatting on save; install the workspace's recommended extensions.
 
 - `/` — personal dictionary, five exercise previews in three groups, everyday and focused practice, import options and pricing links.
 - `/pricing/` — monthly, yearly and lifetime plans, a 7-day subscription trial and Google Play billing FAQ.
-- `/features/`, `/ios-waitlist/` — centered placeholders.
+- `/features/` — searchable guide with 20 articles per language.
+- `/ios-waitlist/` — centered placeholder.
 - `/privacy-policy/`, `/terms-of-service/` — draft website and Android documents.
 
 The `legal` object in `src/site.ts` holds sample operator details, proposed
@@ -48,8 +50,51 @@ before publication. GA4 is described as planned and is disabled.
 See the [Home and Features proposal](docs/home-and-features.md) for copy,
 screen references and the launch checklist (in Polish).
 
-The site currently uses English only. Header and footer are shared through
+The site supports English, Polish, German, Spanish, French and Ukrainian.
+Header and footer are shared through
 `BaseLayout.astro`; document pages use `DocumentLayout.astro`.
+
+## Languages
+
+`src/i18n/locales.ts` is the shared language catalog for the website and
+Starlight guide. English retains the existing unprefixed URLs. Other languages
+use `/pl/`, `/de/`, `/es/`, `/fr/` and `/uk/` after the deployment base path.
+The localized page route renders the same page components; it adds no new
+product pages. The iOS page remains a placeholder, without a Brevo integration.
+
+UI, marketing and legal strings live in `src/i18n/messages/{locale}.json`.
+`getI18n(Astro.url)` supplies the current `locale`, translation function `t`
+and localized link helper `href`. Message keys are the original English copy.
+Guide articles live in `src/content/docs/{locale}/features/`; the English
+originals remain in `src/content/docs/features/`.
+
+Translations were prepared from automatic drafts, with corrections to shared
+navigation, marketing copy and app terminology. The longer guide and legal
+translations still need editorial review; translation completeness tests do
+not establish linguistic or legal accuracy. Legal documents retain their
+existing draft status and sample operator information.
+
+The language switcher uses native links and works without JavaScript. It
+preserves the current page; translated guide headings can have different
+anchors, so it does not carry a fragment into another language. With JavaScript,
+it also remembers explicit choices in `vocakeep-language` in localStorage.
+Every page automatically opens in the saved language, or otherwise the first
+supported language in the browser preferences, with English as the fallback.
+There is no confirmation banner. A small inline head script runs before the
+content and after Astro navigations, preserving the current page and query.
+Manual switching updates both storage copies with a timestamp. The newest
+valid choice wins, even when one storage is readable but not writable; existing
+plain language codes remain supported. If localStorage is unavailable,
+sessionStorage is used; when both are blocked, a temporary `vk-language` query
+parameter lets the manual selection take precedence on the destination page.
+It is then removed from the address. Without storage, that choice cannot persist
+across future visits. Translated guide heading fragments are not carried over.
+
+All translated HTML is produced at build time. There is no runtime translation
+service, backend or client-side message-catalog download. Marketing and legal
+pages have localized canonical URLs and `hreflang` alternatives; Starlight
+handles the guide metadata and localized search. Existing indexing rules apply
+to all languages.
 
 `src/site.ts` defines the shared product navigation, document links and site
 identity. All external destinations, including Google Play and email links,

@@ -1,81 +1,95 @@
 ---
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
 import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { externalLinks } from "../site";
 
 const features = [
-  "Personal dictionary and examples",
-  "Multiple choice, typing and gap exercises",
-  "Personalised spaced reviews",
-  "Focused learning with selected sets",
-  "CSV import and starter sets",
-  "Offline translations with language packs",
-  "Widget & reminders",
+  t("Personal dictionary and examples"),
+  t("Multiple choice, typing and gap exercises"),
+  t("Personalised spaced reviews"),
+  t("Focused learning with selected sets"),
+  t("CSV import and starter sets"),
+  t("Offline translations with language packs"),
+  t("Widget & reminders"),
 ];
 const plans = [
   {
-    name: "Monthly",
+    name: t("Monthly"),
     price: "$4.99",
-    period: "/month",
-    note: "Billed monthly.",
+    period: t("/month"),
+    note: t("Billed monthly."),
   },
   {
-    name: "Yearly",
+    name: t("Yearly"),
     price: "$49.99",
-    period: "/year",
-    note: "Save $9.89 a year compared with paying monthly.",
+    period: t("/year"),
+    note: t("Save $9.89 a year compared with paying monthly."),
   },
   {
-    name: "Lifetime",
+    name: t("Lifetime"),
     price: "$149.99",
-    period: "once",
-    note: "One purchase. No recurring payments.",
+    period: t("once"),
+    note: t("One purchase. No recurring payments."),
   },
 ];
 const questions = [
   [
-    "Is there a free plan?",
-    "You can try every feature free for 7 days with a monthly or yearly subscription. Continued access requires a subscription or a lifetime purchase.",
+    t("Is there a free plan?"),
+    t(
+      "You can try every feature free for 7 days with a monthly or yearly subscription. Continued access requires a subscription or a lifetime purchase.",
+    ),
   ],
   [
-    "How does the free trial work?",
-    "The 7-day free trial gives you access to all VocaKeep features. Choose a monthly or yearly subscription in the app and start your trial through Google Play. After the trial, your chosen subscription automatically renews as a paid subscription unless you cancel before the trial ends. Google Play shows your first payment date and amount before you confirm. The trial applies to subscriptions, not the lifetime purchase.",
+    t("How does the free trial work?"),
+    t(
+      "The 7-day free trial gives you access to all VocaKeep features. Choose a monthly or yearly subscription in the app and start your trial through Google Play. After the trial, your chosen subscription automatically renews as a paid subscription unless you cancel before the trial ends. Google Play shows your first payment date and amount before you confirm. The trial applies to subscriptions, not the lifetime purchase.",
+    ),
   ],
   [
-    "Do all plans include the same features?",
-    "Yes. Every plan includes all the features listed above. Choose the payment option that works for you.",
+    t("Do all plans include the same features?"),
+    t(
+      "Yes. Every plan includes all the features listed above. Choose the payment option that works for you.",
+    ),
   ],
   [
-    "How do I manage or cancel my subscription?",
-    "Open Google Play using the account you purchased with. Go to Payments & subscriptions, then Subscriptions, select VocaKeep and follow the cancellation steps. You keep access until the end of your paid period. Uninstalling the app does not cancel your subscription.",
+    t("How do I manage or cancel my subscription?"),
+    t(
+      "Open Google Play using the account you purchased with. Go to Payments & subscriptions, then Subscriptions, select VocaKeep and follow the cancellation steps. You keep access until the end of your paid period. Uninstalling the app does not cancel your subscription.",
+    ),
   ],
   [
-    "Is Lifetime a subscription?",
-    "No. Lifetime is a one-time purchase through Google Play that gives you lifetime access to VocaKeep features. It does not renew and does not need to be cancelled.",
+    t("Is Lifetime a subscription?"),
+    t(
+      "No. Lifetime is a one-time purchase through Google Play that gives you lifetime access to VocaKeep features. It does not renew and does not need to be cancelled.",
+    ),
   ],
   [
-    "Can I use VocaKeep on iPhone?",
-    "VocaKeep is currently available on Android. An iOS version is planned.",
+    t("Can I use VocaKeep on iPhone?"),
+    t("VocaKeep is currently available on Android. An iOS version is planned."),
   ],
 ];
 ---
 
 <BaseLayout
-  title="Pricing"
-  description="Try VocaKeep free for 7 days. Choose monthly at $4.99, yearly at $49.99, or lifetime at $149.99. Purchases through Google Play."
+  title={t("Pricing")}
+  description={t(
+    "Try VocaKeep free for 7 days. Choose monthly at $4.99, yearly at $49.99, or lifetime at $149.99. Purchases through Google Play.",
+  )}
 >
   <div class="pricing-page">
     <section class="pricing-heading" aria-labelledby="pricing-title">
-      <h1 id="pricing-title">Pricing</h1>
+      <h1 id="pricing-title">{t("Pricing")}</h1>
       <p>
-        Start a subscription with a 7-day free trial.
+        {t("Start a subscription with a 7-day free trial.")}
         <br />
-        Full access to every VocaKeep feature.
+        {t("Full access to every VocaKeep feature.")}
       </p>
     </section>
 
-    <section class="pricing-plans" aria-label="VocaKeep plans">
+    <section class="pricing-plans" aria-label={t("VocaKeep plans")}>
       {plans.map((plan) => (
         <article class="pricing-card">
           <h2>{plan.name}</h2>
@@ -108,21 +122,22 @@ const questions = [
 
     <div class="pricing-purchase">
       <a class="pricing-download" href={externalLinks.playStore}>
-        Download VocaKeep
+        {t("Download VocaKeep")}
       </a>
       <p>
-        Choose your plan in the Android app. Purchases are handled by Google
-        Play.
+        {t(
+          "Choose your plan in the Android app. Purchases are handled by Google Play.",
+        )}
       </p>
       <p>
-        Prices shown in USD. Your local price and purchase terms are shown in
-        Google Play before you confirm. After the trial, subscriptions renew
-        automatically unless cancelled before the trial ends.
+        {t(
+          "Prices shown in USD. Your local price and purchase terms are shown in Google Play before you confirm. After the trial, subscriptions renew automatically unless cancelled before the trial ends.",
+        )}
       </p>
     </div>
 
     <section class="pricing-faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Frequently asked questions</h2>
+      <h2 id="faq-title">{t("Frequently asked questions")}</h2>
       <div>
         {questions.map(([question, answer]) => (
           <details>
@@ -138,12 +153,12 @@ const questions = [
       </div>
       <div class="pricing-help">
         <a href={externalLinks.subscriptions}>
-          Manage your subscription in Google Play{" "}
+          {t("Manage your subscription in Google Play")}{" "}
           <span aria-hidden="true">↗</span>
         </a>
         <p>
-          Have another question?{" "}
-          <a href={externalLinks.contact}>Get in touch</a>.
+          {t("Have another question?")}{" "}
+          <a href={externalLinks.contact}>{t("Get in touch")}</a>.
         </p>
       </div>
     </section>

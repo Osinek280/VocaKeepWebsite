@@ -1,12 +1,14 @@
 ---
+import { getI18n } from "../i18n";
+const { t, href: localizedHref } = getI18n(Astro.url);
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
 import HomeContent from "../components/HomeContent.astro";
 import { getImage } from "astro:assets";
 import homeScreen from "../assets/screens/daily-plan.png";
-import { withBase } from "../site";
-const description =
-  "Build your own dictionary on Android. Practise words, phrases and idioms with multiple choice, typing exercises and spaced repetition in VocaKeep.";
+const description = t(
+  "Build your own dictionary on Android. Practise words, phrases and idioms with multiple choice, typing exercises and spaced repetition in VocaKeep.",
+);
 const screenshot = await getImage({
   src: homeScreen,
   format: "webp",
@@ -18,35 +20,35 @@ const app = {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
   name: "VocaKeep",
-  url: new URL(withBase("/"), Astro.site),
+  url: new URL(localizedHref("/"), Astro.site),
   operatingSystem: "Android",
   applicationCategory: "EducationalApplication",
   description,
   screenshot: image,
   featureList: [
-    "Personal dictionary across languages",
-    "Multiple-choice translations",
-    "Typed translations",
-    "Choosing a missing word in context",
-    "Typing a missing word in context",
-    "Spaced repetition",
-    "Flashcards",
-    "CSV import",
-    "Focused learning",
+    t("Personal dictionary across languages"),
+    t("Multiple-choice translations"),
+    t("Typed translations"),
+    t("Choosing a missing word in context"),
+    t("Typing a missing word in context"),
+    t("Spaced repetition"),
+    t("Flashcards"),
+    t("CSV import"),
+    t("Focused learning"),
   ],
 };
 ---
 
 <BaseLayout
   home
-  title="Vocabulary Practice & Spaced Repetition for Android"
+  title={t("Vocabulary Practice & Spaced Repetition for Android")}
   description={description}
 >
   <Fragment slot="head">
     <meta property="og:image" content={image} />
     <meta
       property="og:image:alt"
-      content="Daily vocabulary plan in VocaKeep for Android"
+      content={t("Daily vocabulary plan in VocaKeep for Android")}
     />
     <script
       type="application/ld+json"

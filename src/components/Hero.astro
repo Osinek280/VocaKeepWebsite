@@ -1,4 +1,6 @@
 ---
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
 import AppScreen from "./AppScreen.astro";
 import homeScreen from "../assets/screens/daily-plan.png";
 import { externalLinks } from "../site";
@@ -6,22 +8,23 @@ import { externalLinks } from "../site";
 
 <section class="hero" aria-labelledby="hero-heading">
   <div class="hero-copy">
-    <h1 id="hero-heading">Practise your own vocabulary.</h1>
+    <h1 id="hero-heading">{t("Practise your own vocabulary.")}</h1>
     <p class="hero-intro">
-      Save words and phrases in your own dictionary. Practise them with
-      exercises made for you.
+      {t(
+        "Save words and phrases in your own dictionary. Practise them with exercises made for you.",
+      )}
     </p>
     <div class="hero-action">
       <a class="hero-download squircle" href={externalLinks.playStore}>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M4 3.5a1 1 0 0 0-.3.7v15.6a1 1 0 0 0 .3.7L13 12 4 3.5Zm1.5-.8L16 8.6l-2 2L5.5 2.7Zm0 18.6 8.5-7.9 2 2-10.5 5.9ZM17.8 9.6l3 1.7a.8.8 0 0 1 0 1.4l-3 1.7-2.5-2.4 2.5-2.4Z" />
         </svg>
-        Download on Android
+        {t("Download on Android")}
       </a>
       <p class="hero-trial">
-        7 days free, then $4.99/month.
+        {t("7 days free, then $4.99/month.")}
         <br />
-        Cancel in Google Play.
+        {t("Cancel in Google Play.")}
       </p>
     </div>
   </div>
@@ -29,7 +32,9 @@ import { externalLinks } from "../site";
     <AppScreen
       hero
       src={homeScreen}
-      alt="VocaKeep daily study plan with new words, reviews and a weekly activity chart"
+      alt={t(
+        "VocaKeep daily study plan with new words, reviews and a weekly activity chart",
+      )}
     />
   </div>
 </section>

@@ -1,27 +1,35 @@
 ---
+import { getI18n } from "../i18n";
+const { t, href: localizedHref } = getI18n(Astro.url);
 import Search from "@astrojs/starlight/components/Search.astro";
+import LanguageSwitcher from "./LanguageSwitcher.astro";
 import ThemeSelect from "./GuideThemeSelect.astro";
 import { withBase } from "../site";
 ---
 
 <div class="guide-header">
-  <a class="brand" href={withBase("/features/")} aria-label="VocaKeep Guide">
+  <a
+    class="brand"
+    href={localizedHref("/features/")}
+    aria-label={t("VocaKeep Guide")}
+  >
     <img
       src={withBase("/brand/logo-horizontal.svg")}
       width="126"
       height="36"
       alt="VocaKeep"
     />
-    <span>Guide</span>
+    <span>{t("Guide")}</span>
   </a>
   <Search />
   <div class="actions">
+    <LanguageSwitcher compact />
     <a
       class="website"
-      href={withBase("/")}
-      aria-label="Back to VocaKeep website"
+      href={localizedHref("/")}
+      aria-label={t("Back to VocaKeep website")}
     >
-      <span>Website</span>
+      <span>{t("Website")}</span>
       <svg
         width="17"
         height="17"
@@ -60,6 +68,10 @@ import { withBase } from "../site";
     font-weight: 600;
     color: var(--sl-color-white);
   }
+  .brand,
+  .actions {
+    flex-shrink: 0;
+  }
   .brand span {
     margin-left: 14px;
     padding-left: 14px;
@@ -87,17 +99,28 @@ import { withBase } from "../site";
   @media (min-width: 50rem) {
     .guide-header {
       display: grid;
-      grid-template-columns: 1fr minmax(12rem, 26rem) 1fr;
+      grid-template-columns: max-content minmax(0, 1fr) max-content;
     }
     .actions {
       justify-self: end;
     }
     .guide-header :global(site-search button[data-open-modal]) {
       width: 100%;
-      max-width: none;
+      min-width: 0;
+      max-width: 26rem;
+      justify-self: center;
+    }
+  }
+  @media (min-width: 50rem) and (max-width: 70rem) {
+    .brand span,
+    .website span {
+      display: none;
     }
   }
   @media (max-width: 49.999rem) {
+    .brand span {
+      display: none;
+    }
     .brand {
       margin-right: auto;
     }
@@ -121,6 +144,14 @@ import { withBase } from "../site";
       margin-left: 6px;
       padding-left: 6px;
       font-size: 0.875rem;
+    }
+  }
+  @media (max-width: 22rem) {
+    .brand img {
+      width: 88px;
+    }
+    .actions {
+      gap: 0.5rem;
     }
   }
 </style>

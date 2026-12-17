@@ -1,18 +1,15 @@
 ---
-import {
-  documentLinks,
-  navigationLinks,
-  externalLinks,
-  site,
-  withBase,
-} from "../site";
+import { getI18n, routeInfo } from "../i18n";
+const { t, href: localizedHref } = getI18n(Astro.url);
+import { documentLinks, navigationLinks, externalLinks, site } from "../site";
 const year = new Date().getFullYear();
 const primaryLinks = [
-  { href: withBase("/"), label: "Home" },
+  { href: localizedHref("/"), label: "Home" },
   ...navigationLinks,
 ];
+const routePath = (href: string) => routeInfo(href).path;
 const currentPath = Astro.url.pathname.replace(/\/$/, "");
-const isHome = currentPath === withBase("/").replace(/\/$/, "");
+const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
 ---
 
 <footer
@@ -22,47 +19,55 @@ const isHome = currentPath === withBase("/").replace(/\/$/, "");
   ]}
 >
   <div class="mx-auto grid max-w-[1000px] gap-y-8 min-[340px]:grid-cols-[1fr_1.2fr] min-[340px]:gap-x-5 sm:gap-x-[70px] lg:grid-cols-[124px_1fr_331px]">
-    <nav aria-label="Primary footer navigation">
-      <h2 class="mb-[15px] text-base leading-[1.2] font-bold">Primary</h2>
+    <nav aria-label={t("Primary footer navigation")}>
+      <h2 class="mb-[15px] text-base leading-[1.2] font-bold">
+        {t("Primary")}
+      </h2>
       <ul class="flex flex-col gap-2.5 text-base leading-[1.2]">
         {primaryLinks.map(({ href, label }) => (
           <li>
             <a
-              href={href}
+              href={localizedHref(routePath(href))}
               aria-current={
-                currentPath === href.replace(/\/$/, "") ? "page" : undefined
+                currentPath ===
+                localizedHref(routePath(href)).replace(/\/$/, "")
+                  ? "page"
+                  : undefined
               }
               class="footer-link"
             >
-              {label}
+              {t(label)}
             </a>
           </li>
         ))}
         <li>
           <a href={externalLinks.playStore} class="footer-link">
-            Android App
+            {t("Android App")}
           </a>
         </li>
       </ul>
     </nav>
-    <nav aria-label="Other footer navigation">
-      <h2 class="mb-[15px] text-base leading-[1.2] font-bold">Other</h2>
+    <nav aria-label={t("Other footer navigation")}>
+      <h2 class="mb-[15px] text-base leading-[1.2] font-bold">{t("Other")}</h2>
       <ul class="flex flex-col gap-2.5 text-base leading-[1.2]">
         <li>
           <a href={externalLinks.contact} class="footer-link">
-            Contact
+            {t("Contact")}
           </a>
         </li>
         {documentLinks.map(({ href, label }) => (
           <li>
             <a
-              href={href}
+              href={localizedHref(routePath(href))}
               aria-current={
-                currentPath === href.replace(/\/$/, "") ? "page" : undefined
+                currentPath ===
+                localizedHref(routePath(href)).replace(/\/$/, "")
+                  ? "page"
+                  : undefined
               }
               class="footer-link"
             >
-              {label}
+              {t(label)}
             </a>
           </li>
         ))}
@@ -70,9 +75,9 @@ const isHome = currentPath === withBase("/").replace(/\/$/, "");
     </nav>
     <div class="min-w-0 min-[340px]:col-span-2 lg:col-span-1">
       <p class="max-w-[331px] text-base leading-[1.2] font-medium text-muted">
-        Have a question about VocaKeep?
+        {t("Have a question about VocaKeep?")}
         <br />
-        We’d love to hear from you.
+        {t("We’d love to hear from you.")}
       </p>
       <a
         href={externalLinks.contact}
@@ -94,6 +99,7 @@ const isHome = currentPath === withBase("/").replace(/\/$/, "");
     </div>
   </div>
   <div class="mx-auto mt-9 max-w-[1000px] border-t border-line pt-6 text-sm leading-normal font-medium text-muted">
-    © {year} {site.name}. All rights reserved.
+    © {year} {site.name}
+    {t(". All rights reserved.")}
   </div>
 </footer>

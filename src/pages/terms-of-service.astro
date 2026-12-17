@@ -1,113 +1,112 @@
 ---
+import { getI18n } from "../i18n";
+const { t, href: localizedHref } = getI18n(Astro.url);
 import DocumentLayout from "../layouts/DocumentLayout.astro";
-import { externalLinks, withBase } from "../site";
+import { externalLinks } from "../site";
 ---
 
-<DocumentLayout title="Terms of Service">
+<DocumentLayout title={t("Terms of Service")}>
   <p slot="intro">
-    These terms cover the VocaKeep website and Android app. The following
-    operator provides VocaKeep and handles support and complaints.
+    {t(
+      "These terms cover the VocaKeep website and Android app. The following operator provides VocaKeep and handles support and complaints.",
+    )}
   </p>
 
-  <h2>Using VocaKeep</h2>
+  <h2>{t("Using VocaKeep")}</h2>
   <p>
-    VocaKeep helps you collect vocabulary, practise with examples and schedule
-    reviews. You can browse the website without paying. The app requires a
-    compatible Android device. Check Google Play for compatibility and
-    availability in your region. Downloads, purchases and some speech services
-    require internet access and may use mobile data.
+    {t(
+      "VocaKeep helps you collect vocabulary, practise with examples and schedule reviews. You can browse the website without paying. The app requires a compatible Android device. Check Google Play for compatibility and availability in your region. Downloads, purchases and some speech services require internet access and may use mobile data.",
+    )}
   </p>
   <p>
-    You may use the app for personal study under a limited, non-exclusive
-    licence for the duration of your access. If local law requires a parent or
-    guardian’s permission to use the service or make a purchase, obtain it
-    first.
+    {t(
+      "You may use the app for personal study under a limited, non-exclusive licence for the duration of your access. If local law requires a parent or guardian’s permission to use the service or make a purchase, obtain it first.",
+    )}
   </p>
 
-  <h2>Your materials and our software</h2>
+  <h2>{t("Your materials and our software")}</h2>
   <p>
-    You retain your rights to your own entries and examples. Only import or
-    share materials you have permission to use. Respect other people’s privacy
-    and copyright. Do not interfere with the service, bypass payment controls or
-    redistribute our software, branding or starter sets without permission,
-    except where the law allows it.
+    {t(
+      "You retain your rights to your own entries and examples. Only import or share materials you have permission to use. Respect other people’s privacy and copyright. Do not interfere with the service, bypass payment controls or redistribute our software, branding or starter sets without permission, except where the law allows it.",
+    )}
   </p>
   <p>
-    Your dictionary is stored locally. Before changing phones, clearing storage
-    or uninstalling, export the entries you want to keep. Choose JSON with
-    learning progress to include review history. Check your saved file before
-    deleting the original.
+    {t(
+      "Your dictionary is stored locally. Before changing phones, clearing storage or uninstalling, export the entries you want to keep. Choose JSON with learning progress to include review history. Check your saved file before deleting the original.",
+    )}
   </p>
 
-  <h2>Study suggestions</h2>
+  <h2>{t("Study suggestions")}</h2>
   <p>
-    Review dates are estimates. Practice results cannot guarantee a particular
-    exam score. Machine translations and pronunciation can vary by language,
-    context and speech engine. Check suggested meanings before saving them.
+    {t(
+      "Review dates are estimates. Practice results cannot guarantee a particular exam score. Machine translations and pronunciation can vary by language, context and speech engine. Check suggested meanings before saving them.",
+    )}
   </p>
 
-  <h2>Plans and payment</h2>
+  <h2>{t("Plans and payment")}</h2>
   <p>
-    Our <a href={withBase("/pricing/")}>pricing page</a> describes the plans.
-    Purchases take place in the Android app through Google Play. Review the
-    local price, taxes, renewal dates, eligibility and payment terms shown by
-    Google Play before confirming.
+    {t("Our")} <a href={localizedHref("/pricing/")}>{t("pricing page")}</a>{" "}
+    {t(
+      "describes the plans. Purchases take place in the Android app through Google Play. Review the local price, taxes, renewal dates, eligibility and payment terms shown by Google Play before confirming.",
+    )}
   </p>
   <ul>
     <li>
-      <strong>Monthly and yearly subscriptions.</strong> Eligible subscribers
-      can try all features free for 7 days. Unless you cancel before the trial
-      ends, Google Play charges the price shown for your selected plan. The
-      subscription then renews each month or year until cancelled.
+      <strong>{t("Monthly and yearly subscriptions.")}</strong>{" "}
+      {t(
+        "Eligible subscribers can try all features free for 7 days. Unless you cancel before the trial ends, Google Play charges the price shown for your selected plan. The subscription then renews each month or year until cancelled.",
+      )}
     </li>
     <li>
-      <strong>Lifetime.</strong> A single payment gives lifetime access to
-      VocaKeep features. There is no trial or recurring charge for this
-      purchase.
+      <strong>{t("Lifetime.")}</strong>{" "}
+      {t(
+        "A single payment gives lifetime access to VocaKeep features. There is no trial or recurring charge for this purchase.",
+      )}
     </li>
   </ul>
 
-  <h2>Cancellation and refunds</h2>
+  <h2>{t("Cancellation and refunds")}</h2>
   <p>
-    Use the Google account you purchased with to{" "}
+    {t("Use the Google account you purchased with to")}{" "}
     <a href={externalLinks.subscriptions}>
-      manage subscriptions in Google Play
+      {t("manage subscriptions in Google Play")}
     </a>
-    . Select VocaKeep and follow the cancellation steps before your next
-    renewal. You keep access through the paid period. Uninstalling the app does
-    not cancel a subscription.
+    {t(
+      ". Select VocaKeep and follow the cancellation steps before your next renewal. You keep access through the paid period. Uninstalling the app does not cancel a subscription.",
+    )}
   </p>
   <p>
-    Cancellation stops future renewals. To request a refund for an existing
-    charge, follow{" "}
-    <a href={externalLinks.playRefunds}>Google Play’s refund process</a> or
-    contact us. Your statutory rights, including any right of withdrawal and
-    remedies for faulty digital content or services, remain in effect.
-  </p>
-
-  <h2>Support and complaints</h2>
-  <p>
-    <a href={externalLinks.contact}>Email support</a> or write to the address
-    above. Describe what happened, when it occurred and how we can reach you.
-    For purchase issues, include the Google Play order reference if available.
-    Never send passwords or full card details. We will investigate and reply
-    within the time required by applicable law.
-  </p>
-  <p>
-    Our <a href={withBase("/privacy-policy/")}>Privacy Policy</a> explains how
-    we handle messages, study data and optional analytics.
+    {t(
+      "Cancellation stops future renewals. To request a refund for an existing charge, follow",
+    )}{" "}
+    <a href={externalLinks.playRefunds}>{t("Google Play’s refund process")}</a>{" "}
+    {t(
+      "or contact us. Your statutory rights, including any right of withdrawal and remedies for faulty digital content or services, remain in effect.",
+    )}
   </p>
 
-  <h2>Updates and consumer rights</h2>
+  <h2>{t("Support and complaints")}</h2>
   <p>
-    We may update these terms to reflect changes to features, billing or legal
-    requirements. We will publish the revised terms here, update the date and
-    give advance notice of material changes affecting existing customers where
-    required. We will seek agreement where the law requires it.
+    <a href={externalLinks.contact}>{t("Email support")}</a>{" "}
+    {t(
+      "or write to the address above. Describe what happened, when it occurred and how we can reach you. For purchase issues, include the Google Play order reference if available. Never send passwords or full card details. We will investigate and reply within the time required by applicable law.",
+    )}
   </p>
   <p>
-    Nothing in these terms limits liability that cannot legally be excluded or
-    restricts the mandatory protections available to you under the laws of your
-    country of residence.
+    {t("Our")}{" "}
+    <a href={localizedHref("/privacy-policy/")}>{t("Privacy Policy")}</a>{" "}
+    {t("explains how we handle messages, study data and optional analytics.")}
+  </p>
+
+  <h2>{t("Updates and consumer rights")}</h2>
+  <p>
+    {t(
+      "We may update these terms to reflect changes to features, billing or legal requirements. We will publish the revised terms here, update the date and give advance notice of material changes affecting existing customers where required. We will seek agreement where the law requires it.",
+    )}
+  </p>
+  <p>
+    {t(
+      "Nothing in these terms limits liability that cannot legally be excluded or restricts the mandatory protections available to you under the laws of your country of residence.",
+    )}
   </p>
 </DocumentLayout>

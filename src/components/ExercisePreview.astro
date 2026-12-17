@@ -1,4 +1,6 @@
 ---
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
 import { Image } from "astro:assets";
 import choice from "../assets/screens/exercises/choice.png";
 import typed from "../assets/screens/exercises/translation-typed.png";
@@ -9,47 +11,61 @@ import card from "../assets/screens/exercises/card.png";
 const groups = [
   {
     id: "translation",
-    name: "Translation",
-    text: "Choose the translation of a word or phrase, or type it from memory.",
+    name: t("Translation"),
+    text: t(
+      "Choose the translation of a word or phrase, or type it from memory.",
+    ),
     examples: [
       {
         mode: "Choose",
         image: choice,
-        alt: "The German word der Bahnhof with train station selected from three English translations.",
+        alt: t(
+          "The German word der Bahnhof with train station selected from three English translations.",
+        ),
       },
       {
         mode: "Type",
         image: typed,
-        alt: "The typed answer “train station” is marked correct for der Bahnhof.",
+        alt: t(
+          "The typed answer “train station” is marked correct for der Bahnhof.",
+        ),
       },
     ],
   },
   {
     id: "context",
-    name: "In context",
-    text: "Choose or type the missing word in a sentence you saved.",
+    name: t("In context"),
+    text: t("Choose or type the missing word in a sentence you saved."),
     examples: [
       {
         mode: "Choose",
         image: context,
-        alt: "We played a game to ___ the ice. The learner selects “break” from four options.",
+        alt: t(
+          "We played a game to ___ the ice. The learner selects “break” from four options.",
+        ),
       },
       {
         mode: "Type",
         image: gap,
-        alt: "We played a game to ___ the ice. The learner has typed “br” in the answer field.",
+        alt: t(
+          "We played a game to ___ the ice. The learner has typed “br” in the answer field.",
+        ),
       },
     ],
   },
   {
     id: "flashcards",
-    name: "Flashcards",
-    text: "Recall the meaning, reveal the answer and rate how easy it was to remember.",
+    name: t("Flashcards"),
+    text: t(
+      "Recall the meaning, reveal the answer and rate how easy it was to remember.",
+    ),
     examples: [
       {
         mode: null,
         image: card,
-        alt: "The revealed translation “see you soon” with an example and four ratings for scheduling the next review.",
+        alt: t(
+          "The revealed translation “see you soon” with an example and four ratings for scheduling the next review.",
+        ),
       },
     ],
   },
@@ -58,9 +74,9 @@ const groups = [
 
 <section id="how-it-works" aria-labelledby="exercise-heading">
   <div class="content">
-    <h2 id="exercise-heading">Explore the exercises</h2>
+    <h2 id="exercise-heading">{t("Explore the exercises")}</h2>
     <fieldset>
-      <legend class="sr-only">Choose an exercise to preview</legend>
+      <legend class="sr-only">{t("Choose an exercise to preview")}</legend>
       <div class="picker">
         {groups.map(({ id, name, text, examples }, i) => (
           <>
@@ -81,7 +97,11 @@ const groups = [
             </label>
             <div class="panel" id={id + "-example"}>
               <p id={id + "-description"}>{text}</p>
-              <div class="variants" role="group" aria-label={name + " preview"}>
+              <div
+                class="variants"
+                role="group"
+                aria-label={name + " · " + t("Preview")}
+              >
                 {examples.map(({ mode, image, alt }, j) => {
                   const key = mode ? id + "-" + mode.toLowerCase() : id;
                   return (
@@ -97,7 +117,7 @@ const groups = [
                             aria-controls={key + "-screen"}
                           />
                           <label class="mode" for={key}>
-                            {mode}
+                            {mode ? t(mode) : ""}
                           </label>
                         </>
                       )}

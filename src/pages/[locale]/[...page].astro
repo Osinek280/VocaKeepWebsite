@@ -1,0 +1,31 @@
+---
+import { locales } from "../../i18n";
+import Home from "../index.astro";
+import Pricing from "../pricing.astro";
+import Waitlist from "../ios-waitlist.astro";
+import Privacy from "../privacy-policy.astro";
+import Terms from "../terms-of-service.astro";
+
+export function getStaticPaths() {
+  const pages = [
+    undefined,
+    "pricing",
+    "ios-waitlist",
+    "privacy-policy",
+    "terms-of-service",
+  ];
+  return locales
+    .filter((locale) => locale !== "en")
+    .flatMap((locale) => pages.map((page) => ({ params: { locale, page } })));
+}
+const pages = {
+  home: Home,
+  pricing: Pricing,
+  "ios-waitlist": Waitlist,
+  "privacy-policy": Privacy,
+  "terms-of-service": Terms,
+};
+const Page = pages[(Astro.params.page || "home") as keyof typeof pages];
+---
+
+<Page />
