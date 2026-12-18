@@ -24,7 +24,7 @@ npm run preview
 
 The build checks types before generating the static website in `dist/`.
 Use `npm run check` to check types independently. `npm test` builds the site
-and checks all 150 generated pages, local links, assets, anchors, language selection
+and checks all 156 generated pages, local links, assets, anchors, language selection
 and active navigation.
 
 ## Formatting
@@ -42,6 +42,7 @@ for formatting on save; install the workspace's recommended extensions.
 - `/pricing/` — monthly, yearly and lifetime plans, a 7-day subscription trial and Google Play billing FAQ.
 - `/features/` — searchable guide with 20 articles per language.
 - `/ios-waitlist/` — centered placeholder.
+- `/contact/` — bug reports, feature suggestions and feedback, currently via email.
 - `/privacy-policy/`, `/terms-of-service/` — draft website and Android documents.
 
 The `legal` object in `src/site.ts` holds sample operator details, proposed

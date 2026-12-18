@@ -5,6 +5,7 @@ import Pricing from "../pricing.astro";
 import Waitlist from "../ios-waitlist.astro";
 import Privacy from "../privacy-policy.astro";
 import Terms from "../terms-of-service.astro";
+import Contact from "../contact.astro";
 
 export function getStaticPaths() {
   const pages = [
@@ -13,6 +14,7 @@ export function getStaticPaths() {
     "ios-waitlist",
     "privacy-policy",
     "terms-of-service",
+    "contact",
   ];
   return locales
     .filter((locale) => locale !== "en")
@@ -24,6 +26,7 @@ const pages = {
   "ios-waitlist": Waitlist,
   "privacy-policy": Privacy,
   "terms-of-service": Terms,
+  contact: Contact,
 };
 const Page = pages[(Astro.params.page || "home") as keyof typeof pages];
 ---

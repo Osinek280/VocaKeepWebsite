@@ -15,6 +15,7 @@ const routes = [
   "ios-waitlist/",
   "privacy-policy/",
   "terms-of-service/",
+  "contact/",
 ];
 const dist = resolve(process.env.DIST_DIR || "dist");
 const origin = process.env.SITE_URL || "https://osinek280.github.io";

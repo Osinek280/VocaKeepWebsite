@@ -18,6 +18,7 @@ const routes = [
   "ios-waitlist/",
   "privacy-policy/",
   "terms-of-service/",
+  "contact/",
   ...docs.map((file) =>
     file === "index.md" ? "features/" : `features/${file.slice(0, -3)}/`,
   ),

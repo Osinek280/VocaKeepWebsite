@@ -1,0 +1,29 @@
+---
+import { getI18n } from "../i18n";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { externalLinks, site } from "../site";
+const { t } = getI18n(Astro.url);
+const description = t(
+  "Report a bug, suggest a feature or share any feedback about VocaKeep.",
+);
+---
+
+<BaseLayout title={t("Contact")} description={description}>
+  <section class="mx-auto w-full max-w-[800px] px-6 py-16 sm:py-20">
+    <h1 class="text-3xl font-bold tracking-tight sm:text-5xl">
+      {t("Contact")}
+    </h1>
+    <p class="mt-6 text-lg leading-relaxed text-muted">{description}</p>
+    <p class="mt-4 leading-relaxed text-muted">
+      {t(
+        "If you are reporting a bug, describe what happened and what you expected. Include your app version and device model if possible.",
+      )}
+    </p>
+    <a
+      href={externalLinks.contact}
+      class="mt-8 inline-flex max-w-full items-center justify-center rounded-xl bg-brand px-6 py-4 font-semibold text-white transition-colors hover:bg-brand-hover"
+    >
+      <span class="break-all">{site.email}</span>
+    </a>
+  </section>
+</BaseLayout>

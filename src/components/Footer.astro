@@ -51,7 +51,15 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
       <h2 class="mb-[15px] text-base leading-[1.2] font-bold">{t("Other")}</h2>
       <ul class="flex flex-col gap-2.5 text-base leading-[1.2]">
         <li>
-          <a href={externalLinks.contact} class="footer-link">
+          <a
+            href={localizedHref("/contact/")}
+            aria-current={
+              currentPath === localizedHref("/contact/").replace(/\/$/, "")
+                ? "page"
+                : undefined
+            }
+            class="footer-link"
+          >
             {t("Contact")}
           </a>
         </li>
