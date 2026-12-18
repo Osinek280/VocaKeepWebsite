@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
 
-const base = `${(process.env.BASE_PATH || "/VocaKeepWebsite").replace(/\/$/, "")}/`;
+const base = `${(process.env.BASE_PATH || "/").replace(/\/$/, "")}/`;
 const guideRoutes = readdirSync("src/content/docs/features")
   .filter((name) => name.endsWith(".md"))
   .map((name) => name.replace(/\.md$/, ""))

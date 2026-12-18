@@ -6,7 +6,7 @@ import { languages, defaultLocale } from "./src/i18n/locales.ts";
 
 export default defineConfig({
   site: process.env.SITE_URL || "https://osinek280.github.io",
-  base: process.env.BASE_PATH || "/VocaKeepWebsite",
+  base: process.env.BASE_PATH || "/",
   trailingSlash: "always",
   integrations: [
     starlight({

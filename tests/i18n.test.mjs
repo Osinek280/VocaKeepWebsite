@@ -6,7 +6,7 @@ import { runInNewContext } from "node:vm";
 import { locales as languages } from "../src/i18n/locales.ts";
 import { saveLanguagePreference } from "../src/i18n/preferences.ts";
 
-const base = `${(process.env.BASE_PATH || "/VocaKeepWebsite").replace(/\/$/, "")}/`;
+const base = `${(process.env.BASE_PATH || "/").replace(/\/$/, "")}/`;
 const origin = process.env.SITE_URL || "https://osinek280.github.io";
 const dist = resolve(process.env.DIST_DIR || "dist");
 const docs = readdirSync("src/content/docs/features").filter((file) =>

@@ -145,7 +145,8 @@ in the repository before the first deployment. No deployment secret is needed.
 The repository is public and GitHub Pages is enabled with the Actions source.
 The default address is https://osinek280.github.io/VocaKeepWebsite/.
 
-Production builds use `/VocaKeepWebsite` as the base path. To change the domain
+Local development and builds use `/` as the default base path. The GitHub Actions
+workflow sets `BASE_PATH` to `/VocaKeepWebsite` for GitHub Pages. To change the domain
 or publish at the domain root, set repository Actions variables `SITE_URL`
 (the origin, for example `https://vocakeep.com`) and `BASE_PATH` (`/` for the
 root, or `/another-path` for a subdirectory). Use the same environment variables
