@@ -1,0 +1,418 @@
+---
+import { getI18n } from "../i18n";
+import { ArrowRight, Check, Mail } from "@lucide/astro";
+interface Props {
+  kind: "contact" | "waitlist";
+}
+const { kind } = Astro.props;
+const { locale, t, href } = getI18n(Astro.url);
+const waitlist = kind === "waitlist";
+const endpoint =
+  import.meta.env.PUBLIC_FORMS_ENDPOINT || "https://vocakeep.com/api/forms.php";
+---
+
+<submission-form
+  data-kind={kind}
+  data-success={t(
+    waitlist
+      ? "Check your inbox and click the confirmation link to join the iOS waitlist."
+      : "Thank you. Your message has been sent. We can reply to the email address you provided.",
+  )}
+  data-error={t(
+    "We could not confirm submission. Your text is still here. Try again or email contact@vocakeep.com.",
+  )}
+  data-rate-limit={t(
+    "Too many attempts. Please wait a while before trying again.",
+  )}
+  data-uncertain={t(
+    "We could not confirm whether your message was sent. Please wait before trying again, or email contact@vocakeep.com.",
+  )}
+  data-pending={t("Sending…")}
+>
+  <div class="confirmation" tabindex="-1" data-confirmation hidden>
+    <span class="success-icon">
+      <Check size={26} aria-hidden="true" />
+    </span>
+    <h2>{t("You are on the iOS waitlist.")}</h2>
+    <p>
+      {t(
+        "Your email is confirmed. We will email you when VocaKeep is available on iOS.",
+      )}
+    </p>
+  </div>
+  <form action={endpoint} method="post" data-submission-form>
+    <input type="hidden" name="kind" value={kind} />
+    <input type="hidden" name="language" value={locale} />
+    <div class="field">
+      <label for={`${kind}-email`}>{t("Email address")}</label>
+      <input
+        id={`${kind}-email`}
+        name="email"
+        type="email"
+        autocomplete="email"
+        inputmode="email"
+        maxlength="254"
+        required
+        aria-describedby={`${kind}-email-help`}
+      />
+      <p class="hint" id={`${kind}-email-help`}>
+        {t(
+          waitlist
+            ? "We will send a confirmation link to this address."
+            : "So we can reply to you.",
+        )}
+      </p>
+    </div>
+    {!waitlist && (
+      <>
+        <div class="field">
+          <label for="contact-topic">{t("What is your message about?")}</label>
+          <select id="contact-topic" name="topic" required>
+            <option value="" disabled selected>
+              {t("Choose a topic")}
+            </option>
+            <option value="bug">{t("Report a bug")}</option>
+            <option value="feature">{t("Suggest a feature")}</option>
+            <option value="feedback">{t("Other feedback or question")}</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="contact-message">{t("Message")}</label>
+          <textarea
+            id="contact-message"
+            name="message"
+            rows="7"
+            maxlength="5000"
+            required
+            aria-describedby="contact-message-help"
+          ></textarea>
+          <p class="hint" id="contact-message-help">
+            {t(
+              "Up to 5,000 characters. For a bug report, include what happened, your app version and device model. Please do not send passwords or payment details.",
+            )}
+          </p>
+        </div>
+      </>
+    )}
+    <div class="honeypot" aria-hidden="true" inert>
+      <label>
+        {t("Leave this field empty")}
+        <input type="text" name="website" tabindex="-1" autocomplete="off" />
+      </label>
+    </div>
+    {waitlist && (
+      <label class="consent">
+        <input type="checkbox" name="consent" value="yes" required />
+        <span>{t("Email me when VocaKeep is available on iOS.")}</span>
+      </label>
+    )}
+    {waitlist && (
+      <p class="hint">
+        {t("Already confirmed your address? You do not need to sign up again.")}{" "}
+        {t(
+          "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.",
+        )}
+      </p>
+    )}
+    <p class="privacy-note">
+      {t(
+        waitlist
+          ? "We use Brevo to manage the waitlist and send the confirmation email. You can unsubscribe at any time."
+          : "We use your email and message to handle your request. Messages are sent through Brevo. Sending a message does not subscribe you to updates.",
+      )}{" "}
+      <a href={href("/privacy-policy/")}>{t("Privacy Policy")}</a>
+    </p>
+    <button class="submit-button" type="submit" disabled>
+      {waitlist ? (
+        <Mail size={18} aria-hidden="true" />
+      ) : (
+        <ArrowRight size={18} aria-hidden="true" />
+      )}
+      <span data-button-label>
+        {t(waitlist ? "Join the iOS waitlist" : "Send message")}
+      </span>
+    </button>
+    <p
+      class="submission-status"
+      data-status
+      role="status"
+      aria-live="polite"
+      tabindex="-1"
+      hidden
+    ></p>
+    <noscript>
+      <p class="privacy-note">
+        {t(
+          "Please enable JavaScript to use this form, or email us at contact@vocakeep.com.",
+        )}
+      </p>
+    </noscript>
+  </form>
+</submission-form>
+
+<script>
+  class SubmissionForm extends HTMLElement {
+    controller?: AbortController;
+    requestId = crypto.randomUUID();
+    lastPayload = "";
+    completed = false;
+    pending = false;
+    connectedCallback() {
+      this.controller?.abort();
+      this.controller = new AbortController();
+      const form = this.querySelector<HTMLFormElement>("form")!;
+      const button = form.querySelector<HTMLButtonElement>(
+        "button[type=submit]",
+      )!;
+      const label = this.querySelector<HTMLElement>("[data-button-label]")!;
+      const status = this.querySelector<HTMLElement>("[data-status]")!;
+      const originalLabel = label.textContent!;
+      const lifecycle = this.controller;
+      button.disabled = this.completed || this.pending;
+      if (
+        this.dataset.kind === "waitlist" &&
+        new URL(location.href).searchParams.get("confirmed") === "1"
+      ) {
+        form.hidden = true;
+        this.querySelector<HTMLElement>("[data-confirmation]")!.hidden = false;
+      }
+      form.addEventListener(
+        "submit",
+        async (event) => {
+          event.preventDefault();
+          if (this.pending || this.completed || !form.reportValidity()) return;
+          const values = Object.fromEntries(new FormData(form).entries());
+          const payload = JSON.stringify(values);
+          if (this.lastPayload && payload !== this.lastPayload)
+            this.requestId = crypto.randomUUID();
+          this.lastPayload = payload;
+          this.pending = true;
+          // Freeze exactly the values being sent; restore editable fields on failure.
+          const fields = Array.from(
+            form.querySelectorAll<
+              HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+            >("input, textarea, select"),
+          ).filter((field) => !field.disabled);
+          fields.forEach((field) => {
+            field.disabled = true;
+          });
+          button.disabled = true;
+          form.setAttribute("aria-busy", "true");
+          status.hidden = true;
+          label.textContent = this.dataset.pending!;
+          const request = new AbortController();
+          const abort = () => request.abort();
+          lifecycle.signal.addEventListener("abort", abort, { once: true });
+          // Avoid AbortSignal.any/timeout, which are absent from older Safari.
+          const timeout = setTimeout(abort, 40000);
+          try {
+            const response = await fetch(form.action, {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                Accept: "application/json",
+              },
+              body: JSON.stringify({ ...values, requestId: this.requestId }),
+              credentials: "omit",
+              signal: request.signal,
+            });
+            // Hosting-level throttling can return HTML rather than our JSON body.
+            if (response.status === 429)
+              throw new Error(this.dataset.rateLimit!);
+            const result = await response.json();
+            if (!response.ok || result.ok !== true) {
+              const text =
+                response.status === 429
+                  ? this.dataset.rateLimit
+                  : result.code === "uncertain"
+                    ? this.dataset.uncertain
+                    : this.dataset.error;
+              throw new Error(text);
+            }
+            status.textContent = this.dataset.success!;
+            status.dataset.state = "success";
+            this.completed = true;
+            status.hidden = false;
+            status.focus();
+            button.hidden = true;
+          } catch (error) {
+            if (lifecycle.signal.aborted) return;
+            status.textContent =
+              error instanceof Error &&
+              [this.dataset.rateLimit, this.dataset.uncertain].includes(
+                error.message,
+              )
+                ? error.message
+                : this.dataset.error!;
+            status.dataset.state = "error";
+            status.hidden = false;
+            status.focus();
+            button.disabled = false;
+          } finally {
+            clearTimeout(timeout);
+            lifecycle.signal.removeEventListener("abort", abort);
+            this.pending = false;
+            if (!this.completed) {
+              fields.forEach((field) => {
+                field.disabled = false;
+              });
+              button.disabled = false;
+            }
+            form.removeAttribute("aria-busy");
+            label.textContent = originalLabel;
+          }
+        },
+        { signal: this.controller.signal },
+      );
+    }
+    disconnectedCallback() {
+      this.controller?.abort();
+    }
+  }
+  if (!customElements.get("submission-form"))
+    customElements.define("submission-form", SubmissionForm);
+</script>
+
+<style>
+  submission-form {
+    display: block;
+  }
+  form {
+    display: grid;
+    gap: 1.5rem;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .field {
+    display: grid;
+    gap: 0.6rem;
+  }
+  label {
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+  input:not([type="checkbox"]),
+  select,
+  textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    border: 1px solid var(--color-line);
+    border-radius: 0.75rem;
+    background: white;
+    padding: 0.875rem 1rem;
+    color: var(--color-ink);
+    font: inherit;
+    line-height: 1.5;
+  }
+  textarea {
+    resize: vertical;
+    min-height: 10rem;
+  }
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  input:disabled,
+  select:disabled,
+  textarea:disabled {
+    background: #f7f5fa;
+    opacity: 0.8;
+  }
+  .hint,
+  .privacy-note {
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    color: var(--color-muted);
+    margin: 0;
+  }
+  .privacy-note a {
+    color: var(--color-brand);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-weight: 500;
+    line-height: 1.6;
+    cursor: pointer;
+  }
+  .consent input {
+    flex-shrink: 0;
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0.2rem;
+    accent-color: var(--color-brand);
+  }
+  .submit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.65rem;
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0.875rem 1.25rem;
+    border: none;
+    border-radius: 0.875rem;
+    background: var(--color-brand);
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .submit-button:hover {
+    background: var(--color-brand-hover);
+  }
+  .submit-button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+  }
+  .submission-status {
+    margin: 0;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    line-height: 1.6;
+    font-size: 0.9375rem;
+  }
+  .submission-status[data-state="success"] {
+    background: var(--color-brand-soft);
+  }
+  .submission-status[data-state="error"] {
+    background: #fff1f0;
+    color: #8c2525;
+  }
+  .honeypot {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .confirmation {
+    text-align: center;
+    padding-block: 1rem;
+  }
+  .confirmation h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-block: 1.25rem 0.75rem;
+  }
+  .confirmation p {
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+  .success-icon {
+    display: inline-grid;
+    place-items: center;
+    background: var(--color-brand-soft);
+    color: var(--color-brand);
+    border-radius: 50%;
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+</style>

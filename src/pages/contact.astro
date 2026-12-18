@@ -2,6 +2,8 @@
 import { getI18n } from "../i18n";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { externalLinks, site } from "../site";
+import SubmissionForm from "../components/SubmissionForm.astro";
+import { MessageSquare } from "@lucide/astro";
 const { t } = getI18n(Astro.url);
 const description = t(
   "Report a bug, suggest a feature or share any feedback about VocaKeep.",
@@ -9,21 +11,29 @@ const description = t(
 ---
 
 <BaseLayout title={t("Contact")} description={description}>
-  <section class="mx-auto w-full max-w-[800px] px-6 py-16 sm:py-20">
-    <h1 class="text-3xl font-bold tracking-tight sm:text-5xl">
-      {t("Contact")}
-    </h1>
-    <p class="mt-6 text-lg leading-relaxed text-muted">{description}</p>
-    <p class="mt-4 leading-relaxed text-muted">
-      {t(
-        "If you are reporting a bug, describe what happened and what you expected. Include your app version and device model if possible.",
-      )}
-    </p>
-    <a
-      href={externalLinks.contact}
-      class="mt-8 inline-flex max-w-full items-center justify-center rounded-xl bg-brand px-6 py-4 font-semibold text-white transition-colors hover:bg-brand-hover"
-    >
-      <span class="break-all">{site.email}</span>
-    </a>
+  <section class="mx-auto grid w-full max-w-[1120px] gap-10 px-6 py-12 md:gap-16 md:py-20 lg:grid-cols-[0.9fr_1.1fr]">
+    <div>
+      <span class="mb-6 inline-flex rounded-2xl bg-brand-soft p-3 text-brand">
+        <MessageSquare size={26} aria-hidden="true" />
+      </span>
+      <h1 class="text-3xl font-bold tracking-tight sm:text-5xl">
+        {t("Contact")}
+      </h1>
+      <p class="mt-6 text-lg leading-relaxed text-muted">{description}</p>
+      <p class="mt-4 leading-relaxed text-muted">
+        {t(
+          "If you are reporting a bug, describe what happened and what you expected. Include your app version and device model if possible.",
+        )}
+      </p>
+      <a
+        href={externalLinks.contact}
+        class="mt-8 inline-flex max-w-full items-center font-semibold text-brand underline underline-offset-4"
+      >
+        <span class="break-all">{site.email}</span>
+      </a>
+    </div>
+    <div class="min-w-0 rounded-[24px] border border-line bg-white p-6 shadow-[0_8px_32px_#2a1a4a08] sm:p-8">
+      <SubmissionForm kind="contact" />
+    </div>
   </section>
 </BaseLayout>

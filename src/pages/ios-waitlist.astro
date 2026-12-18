@@ -2,9 +2,42 @@
 import { getI18n } from "../i18n";
 const { t } = getI18n(Astro.url);
 import BaseLayout from "../layouts/BaseLayout.astro";
-import PagePlaceholder from "../components/PagePlaceholder.astro";
+import SubmissionForm from "../components/SubmissionForm.astro";
+import { Smartphone } from "@lucide/astro";
+import { externalLinks, site } from "../site";
 ---
 
-<BaseLayout title={t("iOS Waitlist")}>
-  <PagePlaceholder title={t("iOS Waitlist")} />
+<BaseLayout
+  title={t("iOS Waitlist")}
+  description={t("Get an email when VocaKeep is available on iOS.")}
+>
+  <section class="mx-auto w-full max-w-[620px] px-6 py-12 sm:py-20">
+    <div class="mb-9 text-center">
+      <span class="mb-6 inline-flex rounded-2xl bg-brand-soft p-3 text-brand">
+        <Smartphone size={28} aria-hidden="true" />
+      </span>
+      <h1 class="text-3xl font-bold tracking-tight sm:text-5xl">
+        {t("VocaKeep for iOS")}
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-muted">
+        {t("Get an email when VocaKeep is available on iOS.")}
+      </p>
+      <p class="mt-3 text-sm leading-relaxed text-muted">
+        {t(
+          "No release date yet. This waitlist is only for the iOS launch, not a newsletter.",
+        )}
+      </p>
+    </div>
+    <div class="rounded-[24px] border border-line bg-white p-6 shadow-[0_8px_32px_#2a1a4a08] sm:p-8">
+      <SubmissionForm kind="waitlist" />
+    </div>
+    <p class="mt-6 text-center text-sm text-muted">
+      <a
+        class="text-brand underline underline-offset-4"
+        href={externalLinks.contact}
+      >
+        {site.email}
+      </a>
+    </p>
+  </section>
 </BaseLayout>

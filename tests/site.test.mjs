@@ -161,7 +161,7 @@ test("legal pages explain the separate analytics choices and link to each other"
   for (const html of [privacy, terms]) {
     assert.doesNotMatch(html, /lorem ipsum/i);
     assert.match(html, /<address\b/);
-    assert.match(html, /mailto:support@vocakeep\.com/);
+    assert.match(html, /mailto:contact@vocakeep\.com/);
   }
   assert.match(privacy, /Google Analytics 4/);
   assert.match(privacy, /PostHog/);

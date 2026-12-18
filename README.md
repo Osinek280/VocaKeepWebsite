@@ -19,10 +19,14 @@ npm run dev
 ```sh
 npm run format:check
 npm test
+npm run test:server
 npm run preview
 ```
 
 The build checks types before generating the static website in `dist/`.
+The form service tests require PHP 8.1+ with mbstring. See
+[form deployment and Brevo configuration](docs/forms.md) for private server
+files, API key maintenance and confirmation template IDs.
 Use `npm run check` to check types independently. `npm test` builds the site
 and checks all 157 generated pages, local links, assets, anchors, language selection
 and active navigation.
@@ -41,8 +45,8 @@ for formatting on save; install the workspace's recommended extensions.
 - `/` — personal dictionary, five exercise previews in three groups, everyday and focused practice, import options and pricing links.
 - `/pricing/` — monthly, yearly and lifetime plans, a 7-day subscription trial and Google Play billing FAQ.
 - `/features/` — searchable guide with 20 articles per language.
-- `/ios-waitlist/` — centered placeholder.
-- `/contact/` — bug reports, feature suggestions and feedback, currently via email.
+- `/ios-waitlist/` — iOS launch waitlist, with email confirmation through Brevo.
+- `/contact/` — bug reports, feature suggestions and feedback, with a contact form.
 - `/privacy-policy/`, `/terms-of-service/` — draft website and Android documents.
 
 Unknown URLs redirect to Home through the generated `404.html`, locally and on
@@ -65,7 +69,7 @@ Header and footer are shared through
 Starlight guide. English retains the existing unprefixed URLs. Other languages
 use `/pl/`, `/de/`, `/es/`, `/fr/` and `/uk/` after the deployment base path.
 The localized page route renders the same page components; it adds no new
-product pages. The iOS page remains a placeholder, without a Brevo integration.
+product pages. Contact and iOS signup forms are available in all six languages.
 
 UI, marketing and legal strings live in `src/i18n/messages/{locale}.json`.
 `getI18n(Astro.url)` supplies the current `locale`, translation function `t`

@@ -3,7 +3,7 @@ export const withBase = (path: string) =>
 
 export const site = {
   name: "VocaKeep",
-  email: "support@vocakeep.com",
+  email: "contact@vocakeep.com",
 };
 
 // Replace sample identity and verify proposed retention settings before publication.
