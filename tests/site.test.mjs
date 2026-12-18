@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
+import { runInNewContext } from "node:vm";
 
 const base = `${(process.env.BASE_PATH || "/").replace(/\/$/, "")}/`;
 const guideRoutes = readdirSync("src/content/docs/features")
@@ -19,6 +20,33 @@ const routes = [
 ];
 const dist = resolve(process.env.DIST_DIR || "dist");
 const origin = process.env.SITE_URL || "https://osinek280.github.io";
+
+test("unknown URLs return to home within the deployment path and language", () => {
+  const html = readFileSync(resolve(dist, "404.html"), "utf8");
+  const script = html.match(/<script\b[^>]*>([\s\S]*?)<\/script>/)[1];
+  for (const [path, target] of [
+    ["missing/", ""],
+    ["missing/nested/page", ""],
+    ["pl/missing/", "pl/"],
+    ["de/features/missing/", "de/"],
+    ["en/missing/", ""],
+    ["unknown/missing/", ""],
+    ["404.html", ""],
+  ]) {
+    let redirected;
+    runInNewContext(script, {
+      window: {
+        location: {
+          pathname: base + path,
+          replace: (value) => (redirected = value),
+        },
+      },
+    });
+    assert.equal(redirected, base + target, path);
+  }
+  assert.ok(html.includes(`content="0;url=${base}"`));
+  assert.ok(html.includes(`href="${base}"`));
+});
 
 test("the guide links every topic and gives each article a working outline", () => {
   const home = readFileSync(resolve(dist, "index.html"), "utf8");

@@ -1,0 +1,31 @@
+---
+import { locales, defaultLocale, localizedPath } from "../i18n";
+const home = localizedPath("/", defaultLocale);
+const homes = Object.fromEntries(
+  locales.map((locale) => [locale, localizedPath("/", locale)]),
+);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, follow" />
+    <title>VocaKeep</title>
+    <script is:inline define:vars={{ home, homes }}>
+      const relative = window.location.pathname.startsWith(home)
+        ? window.location.pathname.slice(home.length)
+        : "";
+      const locale = relative.split("/")[0];
+      window.location.replace(
+        Object.hasOwn(homes, locale) ? homes[locale] : home,
+      );
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content={`0;url=${home}`} />
+    </noscript>
+  </head>
+  <body>
+    <a href={home}>VocaKeep</a>
+  </body>
+</html>

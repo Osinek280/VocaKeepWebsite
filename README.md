@@ -24,7 +24,7 @@ npm run preview
 
 The build checks types before generating the static website in `dist/`.
 Use `npm run check` to check types independently. `npm test` builds the site
-and checks all 156 generated pages, local links, assets, anchors, language selection
+and checks all 157 generated pages, local links, assets, anchors, language selection
 and active navigation.
 
 ## Formatting
@@ -44,6 +44,10 @@ for formatting on save; install the workspace's recommended extensions.
 - `/ios-waitlist/` — centered placeholder.
 - `/contact/` — bug reports, feature suggestions and feedback, currently via email.
 - `/privacy-policy/`, `/terms-of-service/` — draft website and Android documents.
+
+Unknown URLs redirect to Home through the generated `404.html`, locally and on
+GitHub Pages. The redirect preserves a supported language prefix and the deployment
+base path. Without JavaScript, a meta refresh redirects to the default Home page.
 
 The `legal` object in `src/site.ts` holds sample operator details, proposed
 retention periods and the draft flag. Verify these and the purchase terms
