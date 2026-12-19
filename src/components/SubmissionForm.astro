@@ -54,6 +54,7 @@ const endpoint =
         id={`${kind}-email`}
         name="email"
         type="email"
+        placeholder={t("Your email address")}
         autocomplete="email"
         inputmode="email"
         maxlength="254"
@@ -76,6 +77,7 @@ const endpoint =
           <textarea
             id="contact-message"
             name="message"
+            placeholder={t("Write your message…")}
             rows="6"
             maxlength="5000"
             required
