@@ -1,4 +1,4 @@
-name: CI and GitHub Pages
+name: CI and website deployment
 
 on:
   push:
@@ -8,10 +8,15 @@ on:
 permissions:
   contents: read
 
+# Serialize the complete build/deploy cycle per branch; never interrupt an FTPS transfer.
+concurrency:
+  group: website-${{ github.ref }}
+  cancel-in-progress: false
+
 env:
-  SITE_URL: ${{ vars.SITE_URL || 'https://osinek280.github.io' }}
-  BASE_PATH: ${{ vars.BASE_PATH || '/VocaKeepWebsite' }}
-  INDEX_HOME: ${{ vars.INDEX_HOME || 'false' }}
+  SITE_URL: ${{ (github.ref == 'refs/heads/main' || github.base_ref == 'main') && 'https://vocakeep.com' || 'https://osinek280.github.io' }}
+  BASE_PATH: ${{ (github.ref == 'refs/heads/main' || github.base_ref == 'main') && '/' || '/VocaKeepWebsite' }}
+  INDEX_HOME: ${{ github.ref == 'refs/heads/main' && vars.PRODUCTION_INDEX_HOME || 'false' }}
 
 jobs:
   check:
@@ -27,16 +32,25 @@ jobs:
       - run: npm ci
       - run: npm run format:check
       - run: npm test
+      - run: python -m unittest discover -s tests -p "test_*.py"
       - run: npm run test:server
-      - name: Upload tested website
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+      - name: Upload tested preview
+        if: github.ref == 'refs/heads/dev' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Upload tested production website
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-website
+          path: dist
+          include-hidden-files: true
+          retention-days: 7
 
-  deploy:
-    name: Deploy GitHub Pages
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+  deploy-preview:
+    name: Deploy dev to GitHub Pages
+    if: github.ref == 'refs/heads/dev' && github.event_name != 'pull_request'
     needs: check
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -54,3 +68,28 @@ jobs:
       - name: Publish tested website
         id: deployment
         uses: actions/deploy-pages@v5
+
+  deploy-production:
+    name: Deploy main to vocakeep.com
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: vocakeep-production
+      cancel-in-progress: false
+    environment:
+      name: production
+      url: https://vocakeep.com
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: production-website
+          path: dist
+      - name: Publish tested website and packages over FTPS
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: python scripts/deploy-hosting.py

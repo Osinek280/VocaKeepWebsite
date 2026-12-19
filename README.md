@@ -139,28 +139,56 @@ battery icons. Notifications are hidden. The `exercises/` subfolder contains
 Astro generates responsive WebP images
 at quality 100. Only the hero loads eagerly.
 
-## GitHub Pages and CI
+## Deployment: dev preview and main production
 
-`.github/workflows/ci-pages.yml` checks formatting, types, the production build
-and static page tests on every push (all branches) and pull request. GitHub
-runs these checks after a commit is pushed, not after a local-only commit.
-You can also run the workflow manually from the Actions tab.
+`.github/workflows/ci-pages.yml` checks formatting, types, the build, static page
+checks, the FTPS publisher tests and PHP form tests on every push and pull request.
+A local commit runs on GitHub Actions only after it is pushed to GitHub.
 
-After checks pass on `main`, the workflow publishes the exact tested `dist/`
-artifact to GitHub Pages. Other branches and pull requests only run checks.
+| Branch                         | Deployment after passing checks              | Build configuration                                                  |
+| ------------------------------ | -------------------------------------------- | -------------------------------------------------------------------- |
+| `dev`                          | https://osinek280.github.io/VocaKeepWebsite/ | `SITE_URL=https://osinek280.github.io`, `BASE_PATH=/VocaKeepWebsite` |
+| `main`                         | https://vocakeep.com/                        | `SITE_URL=https://vocakeep.com`, `BASE_PATH=/`                       |
+| Other branches / pull requests | Checks only                                  | Production URLs for PRs targeting `main`; preview URLs otherwise     |
 
-Enable **Settings > Pages > Build and deployment > Source > GitHub Actions**
-in the repository before the first deployment. No deployment secret is needed.
+Work on `dev`, push changes, test the GitHub Pages preview, then merge `dev` into
+`main` and push. The merge triggers production publication. A failing check prevents
+deployment. Manual workflow dispatch follows the same branch rules.
 
-The repository is public and GitHub Pages is enabled with the Actions source.
-The default address is https://osinek280.github.io/VocaKeepWebsite/.
+The deployment jobs publish the exact `dist/` produced by the check job, including
+`packages/`; they do not rebuild. Production artifacts include hidden `.htaccess`
+files. Separate deployment queues prevent overlapping uploads to either target.
 
-Local development and builds use `/` as the default base path. The GitHub Actions
-workflow sets `BASE_PATH` to `/VocaKeepWebsite` for GitHub Pages. To change the domain
-or publish at the domain root, set repository Actions variables `SITE_URL`
-(the origin, for example `https://vocakeep.com`) and `BASE_PATH` (`/` for the
-root, or `/another-path` for a subdirectory). Use the same environment variables
-for local builds. Internal navigation, logo and favicon follow the base path.
+GitHub Pages must use **Settings > Pages > Build and deployment > Source > GitHub
+Actions**. Its `github-pages` environment allows the `dev` branch. The `production`
+environment allows only `main` and holds three environment secrets:
 
-To require passing checks before merging, add `Format, types and tests` as a
-required status check in the branch rules for `main`.
+- `FTP_HOST`: the FTPS hostname from the hosting configuration.
+- `FTP_USERNAME`: the FTP account restricted to the domain directory.
+- `FTP_PASSWORD`: its password.
+
+The production publisher uses explicit FTPS on port 21, validates the TLS certificate,
+and encrypts data transfers. It uploads `dist/` into `/public_html/`, replacing each
+file only after its transfer completes. Assets and package content are uploaded
+before HTML, and the package catalog is published last. It never deletes remote
+files, so the existing `api/`, private hosting configuration and older package
+versions remain intact. Removed static pages/assets also remain on the host until
+explicitly cleaned up. A deployment is atomic per file, not for the whole site.
+
+The website stays `noindex` by default. Set the repository variable
+`PRODUCTION_INDEX_HOME=true` only when ready to index production Home. The preview
+always stays `noindex`. The preview's forms still use the existing production API;
+submitting them has the same effects as submitting on `vocakeep.com`.
+
+Production PHP files and the private Brevo configuration are managed separately;
+this static deployment does not overwrite them. See [form deployment](docs/forms.md).
+The Android app currently fetches packages from `vocakeep.com`; packages published
+on GitHub Pages are preview copies and do not change the app's production catalog.
+
+Local builds continue to default to the domain root. To reproduce either environment,
+set the matching `SITE_URL` and `BASE_PATH` before running `npm test`.
+To validate the publisher locally, run
+`python -m unittest discover -s tests -p "test_*.py"` (no network access or secrets).
+
+To require passing checks before merging, add `Format, types and tests` as a required
+status check in the branch rules for `main`.

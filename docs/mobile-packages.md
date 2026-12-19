@@ -10,7 +10,7 @@
 
 Budowanie strony kopiuje te pliki do `dist/packages/v1/`. Publikacja zawartości `dist/` w `public_html/` udostępnia je aplikacji pod adresem `https://vocakeep.com/packages/v1/`. Samo budowanie nie wysyła niczego na hosting. Pakiety publikujemy razem ze stroną, bez dodatkowego przesyłania ich osobno lub edytowania JSON bezpośrednio na serwerze.
 
-Obecny workflow GitHub Actions publikuje stronę na GitHub Pages. Nie wdraża jej na hosting SEOhost obsługujący `vocakeep.com`; publikację `dist/` na tym hostingu trzeba wykonać w ramach wdrożenia strony.
+Workflow GitHub Actions publikuje `dev` na GitHub Pages, a `main` na hosting SEOhost obsługujący `vocakeep.com`. Każde wdrożenie obejmuje pakiety z dokładnie tego samego `dist/`, który przeszedł kontrole. Najpierw testujemy zmiany na `dev`, następnie scalamy je do `main`. Działanie rozpoczyna push do GitHub, nie sam lokalny commit. Szczegóły konfiguracji są w [README](../README.md#deployment-dev-preview-and-main-production).
 
 ## Aktualizacja istniejącego pakietu
 
@@ -24,10 +24,10 @@ Obecny workflow GitHub Actions publikuje stronę na GitHub Pages. Nie wdraża je
    npm test
    ```
 
-5. Opublikuj stronę z wygenerowanego `dist/` na hostingu `vocakeep.com`. Zachowaj wszystkie wersje pakietów zawarte w `dist/packages/`. W procesie wdrożenia najpierw udostępnij nowe pliki treści, a następnie katalog, aby nie wskazywał jeszcze niedostępnych plików. Jest to część publikacji strony.
-6. Sprawdź odpowiedzi HTTP 200 dla `https://vocakeep.com/packages/v1/catalog.json` i pliku nowej wersji. Wyjdź z ekranu gotowych pakietów w aplikacji, wejdź ponownie i otwórz zmieniony pakiet.
+5. Zapisz zmiany na `dev` i wykonaj push. Po przejściu kontroli GitHub Actions opublikuje stronę i pakiety na GitHub Pages. Sprawdź podgląd, następnie scal `dev` do `main` i wykonaj push. Workflow produkcyjny automatycznie prześle stronę i pakiety na `vocakeep.com`; nowe pliki treści wysyła przed katalogiem. Osobny upload pakietów przez FTP nie jest potrzebny.
+6. Po zakończeniu produkcyjnego workflow sprawdź odpowiedzi HTTP 200 dla `https://vocakeep.com/packages/v1/catalog.json` i pliku nowej wersji. Wyjdź z ekranu gotowych pakietów w aplikacji, wejdź ponownie i otwórz zmieniony pakiet.
 
-Starsze pliki mogą być potrzebne urządzeniom z zapisanym wcześniejszym katalogiem. Przy publikacji całej strony nie usuwaj katalogów `api/` ani innych plików serwera, które nie pochodzą z `dist/`.
+Starsze pliki mogą być potrzebne urządzeniom z zapisanym wcześniejszym katalogiem. Publisher nie usuwa plików z hostingu, w tym starych wersji pakietów i katalogu `api/`. Aplikacja Android korzysta z `vocakeep.com`; publikacja pakietów na podglądzie GitHub Pages nie aktualizuje katalogu produkcyjnego aplikacji.
 
 ## Dodanie nowego pakietu
 
