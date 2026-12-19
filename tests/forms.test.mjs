@@ -9,10 +9,7 @@ test("confirmation emails repeat the same consent as the website in every langua
   const copy = JSON.parse(read("server/mail-copy.json"));
   for (const language of locales) {
     const messages = JSON.parse(read(`src/i18n/messages/${language}.json`));
-    assert.equal(
-      copy[language][2],
-      messages["Email me when VocaKeep is available on iOS."],
-    );
+    assert.equal(copy[language][2], messages["Notify me about the iOS launch"]);
   }
 });
 for (const language of locales) {
@@ -30,8 +27,13 @@ for (const language of locales) {
       assert.match(html, /data-status[^>]*role="status"/);
       assert.doesNotMatch(html, /xkeysib-|SET_PRIVATELY|support@vocakeep\.com/);
       if (kind === "waitlist") {
-        assert.match(html, /name="consent"[^>]*required/);
-        assert.doesNotMatch(html, /name="consent"[^>]*checked/);
+        assert.match(
+          html,
+          /type="hidden" name="consent" value="ios-launch-button-v2"/,
+        );
+        assert.doesNotMatch(html, /type="checkbox"/);
+        const messages = JSON.parse(read(`src/i18n/messages/${language}.json`));
+        assert.ok(html.includes(messages["Notify me about the iOS launch"]));
       } else {
         assert.match(html, /name="message"[^>]*maxlength="5000"/);
         assert.doesNotMatch(html, /name="consent"/);

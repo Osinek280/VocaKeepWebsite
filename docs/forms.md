@@ -21,8 +21,14 @@ No API key belongs in Astro environment variables, public assets or Git.
 Provisioned template IDs: en=5, pl=6, de=7, es=8, fr=9, uk=10. Templates use
 `{{ params.DOIurl }}` for the API-generated confirmation link. The contact
 attributes WAITLIST_LANGUAGE, WAITLIST_CONSENT and WAITLIST_REQUESTED_AT record
-the requested locale, consent text version (`ios-launch-v1`) and request time.
+the requested locale, consent flow version (`ios-launch-button-v2`, or
+`ios-launch-v1` for older checkbox clients) and request time.
 Never add contacts straight to the waitlist to work around an API failure.
+
+The form has one purpose and uses a clearly labelled launch-notification submit
+button rather than a separate checkbox. Its hidden consent field identifies the
+flow version; it is not proof of consent on its own. Brevo still requires the
+recipient to confirm by email before joining list 3 and logs that confirmation.
 
 The signup sequence now has two messages:
 

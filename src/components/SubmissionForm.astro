@@ -94,10 +94,7 @@ const endpoint =
       </label>
     </div>
     {waitlist && (
-      <label class="consent">
-        <input type="checkbox" name="consent" value="yes" required />
-        <span>{t("Email me when VocaKeep is available on iOS.")}</span>
-      </label>
+      <input type="hidden" name="consent" value="ios-launch-button-v2" />
     )}
     <p class="privacy-note">
       {t(
@@ -114,7 +111,7 @@ const endpoint =
         <ArrowRight size={18} aria-hidden="true" />
       )}
       <span data-button-label>
-        {t(waitlist ? "Join the iOS waitlist" : "Send message")}
+        {t(waitlist ? "Notify me about the iOS launch" : "Send message")}
       </span>
     </button>
     <p
@@ -277,7 +274,7 @@ const endpoint =
     font-size: 0.9375rem;
     font-weight: 600;
   }
-  input:not([type="checkbox"]),
+  input,
   select,
   textarea {
     width: 100%;
@@ -319,21 +316,6 @@ const endpoint =
     text-decoration: underline;
     text-underline-offset: 3px;
   }
-  .consent {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.75rem;
-    font-weight: 500;
-    line-height: 1.6;
-    cursor: pointer;
-  }
-  .consent input {
-    flex-shrink: 0;
-    width: 1.15rem;
-    height: 1.15rem;
-    margin-top: 0.2rem;
-    accent-color: var(--color-brand);
-  }
   .submit-button {
     display: inline-flex;
     align-items: center;
@@ -352,6 +334,12 @@ const endpoint =
   }
   .submit-button:hover {
     background: var(--color-brand-hover);
+  }
+  .submit-button :global(svg) {
+    flex-shrink: 0;
+  }
+  .submit-button [data-button-label] {
+    min-width: 0;
   }
   .submit-button:disabled {
     opacity: 0.65;

@@ -25,10 +25,18 @@ final class VocaKeepForms
             || preg_match('/[\r\n]/', $email)) return $this->result(422, 'invalid');
         if ($kind === 'contact' && (!in_array($topic, ['bug', 'feature', 'feedback'], true)
             || $message === '' || !mb_check_encoding($message, 'UTF-8') || mb_strlen($message, 'UTF-8') > 5000)) return $this->result(422, 'invalid');
-        if ($kind === 'waitlist' && ($input['consent'] ?? '') !== 'yes') return $this->result(422, 'consent_required');
+        $consentVersion = match ($input['consent'] ?? null) {
+            'yes' => 'ios-launch-v1', // Older checkbox-based clients remain compatible.
+            'ios-launch-button-v2' => 'ios-launch-button-v2',
+            default => null,
+        };
+        if ($kind === 'waitlist' && $consentVersion === null) return $this->result(422, 'consent_required');
         if (!empty($input['website'])) return $this->result(202, 'accepted');
 
-        $fingerprint = hash_hmac('sha256', json_encode([$kind, strtolower($email), $language, $topic, $message], JSON_THROW_ON_ERROR), $this->config['state_secret']);
+        $fingerprintData = [$kind, strtolower($email), $language, $topic, $message];
+        // Keep legacy retry fingerprints stable while distinguishing the new consent flow.
+        if ($kind === 'waitlist' && $consentVersion === 'ios-launch-button-v2') $fingerprintData[] = $consentVersion;
+        $fingerprint = hash_hmac('sha256', json_encode($fingerprintData, JSON_THROW_ON_ERROR), $this->config['state_secret']);
         $id = hash_hmac('sha256', $requestId, $this->config['state_secret']);
         $ipKey = hash_hmac('sha256', $ip, $this->config['state_secret']);
         $recipient = $kind === 'waitlist' ? hash_hmac('sha256', strtolower($email), $this->config['state_secret']) : null;
@@ -82,7 +90,7 @@ final class VocaKeepForms
                         'email' => $email, 'includeListIds' => [$this->config['list_id']],
                         'templateId' => $this->config['templates'][$language],
                         'redirectionUrl' => $this->config['site_url'] . '/' . $prefix . 'ios-waitlist/?confirmed=1',
-                        'attributes' => ['WAITLIST_LANGUAGE' => $language, 'WAITLIST_CONSENT' => 'ios-launch-v1', 'WAITLIST_REQUESTED_AT' => gmdate('c', $now), 'WAITLIST_WELCOME_SUBJECT' => $welcome[$language]['subject']],
+                        'attributes' => ['WAITLIST_LANGUAGE' => $language, 'WAITLIST_CONSENT' => $consentVersion, 'WAITLIST_REQUESTED_AT' => gmdate('c', $now), 'WAITLIST_WELCOME_SUBJECT' => $welcome[$language]['subject']],
                     ]);
                     $response = $this->providerResult($sent);
                 }

@@ -17,7 +17,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
     <Wordmark href={localizedHref("/")} />
     <nav
       aria-label={t("Main navigation")}
-      class="hidden items-center gap-4 lg:flex"
+      class="hidden items-center gap-5 lg:flex xl:gap-6"
     >
       {headerLinks.map(({ href, label }) => (
         <a
