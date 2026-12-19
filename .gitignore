@@ -24,3 +24,6 @@ vocakeep-private/
 
 # jetbrains setting folder
 .idea/
+
+# private infrastructure documentation and credentials
+/vocakeep.com
