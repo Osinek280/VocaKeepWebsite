@@ -168,7 +168,8 @@ environment allows only `main` and holds three environment secrets:
 - `FTP_PASSWORD`: its password.
 
 The production publisher uses explicit FTPS on port 21, validates the TLS certificate,
-and encrypts data transfers. It uploads `dist/` into `/public_html/`, replacing each
+and encrypts data transfers. Up to three connections upload each phase in parallel.
+It uploads `dist/` into `/public_html/`, replacing each
 file only after its transfer completes. Assets and package content are uploaded
 before HTML, and the package catalog is published last. It never deletes remote
 files, so the existing `api/`, private hosting configuration and older package

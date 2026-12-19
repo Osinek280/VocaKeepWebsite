@@ -1,6 +1,7 @@
 """Publish the tested static build over verified FTPS without deleting server files."""
 
 import ftplib
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
@@ -61,6 +62,7 @@ def build_plan(source):
 def publish(ftp, source, files):
     source = Path(source)
     ftp.cwd(REMOTE_ROOT)
+    current_parent = REMOTE_ROOT
     created = {Path(".")}
     upload_id = uuid.uuid4().hex
     for path in files:
@@ -77,11 +79,14 @@ def publish(ftp, source, files):
                     if not str(error).startswith("550"):
                         raise
                 ftp.cwd(remote)
+                current_parent = remote
                 created.add(parent)
         remote_parent = REMOTE_ROOT if relative.parent == Path(".") else (
             f"{REMOTE_ROOT}/{relative.parent.as_posix()}"
         )
-        ftp.cwd(remote_parent)
+        if current_parent != remote_parent:
+            ftp.cwd(remote_parent)
+            current_parent = remote_parent
         temporary = f".{relative.name}.upload-{upload_id}"
         with path.open("rb") as stream:
             ftp.storbinary("STOR " + temporary, stream)
@@ -90,17 +95,45 @@ def publish(ftp, source, files):
     # Intentionally no delete/mirror operation: keep api/, private config and older package revisions.
 
 
+def publish_phases(connect, source, files):
+    source = Path(source)
+    phases = [
+        ("assets and package content", [p for p in files if p.suffix != ".html" and p.relative_to(source) != CATALOG]),
+        ("HTML", [p for p in files if p.suffix == ".html"]),
+        ("package catalog", [p for p in files if p.relative_to(source) == CATALOG]),
+    ]
+
+    def batch(paths):
+        with connect() as ftp:
+            publish(ftp, source, paths)
+
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        for label, paths in phases:
+            batches = [paths[offset::3] for offset in range(min(3, len(paths)))]
+            print(f"Publishing {label}: {len(paths)} files over {len(batches)} FTPS connections", flush=True)
+            # Finish the entire phase before starting HTML or exposing the new catalog.
+            list(executor.map(batch, batches))
+            print(f"Published {label}", flush=True)
+
+
 def main():
     config = {name: os.environ.get(name) for name in ("FTP_HOST", "FTP_USERNAME", "FTP_PASSWORD")}
     if not all(config.values()):
         raise ValueError("Set FTP_HOST, FTP_USERNAME and FTP_PASSWORD in the production environment secrets")
     source = Path("dist")
     files = build_plan(source)
-    with ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=60) as ftp:
-        ftp.connect(config["FTP_HOST"], 21)
-        ftp.login(config["FTP_USERNAME"], config["FTP_PASSWORD"])
-        ftp.prot_p()
-        publish(ftp, source, files)
+    def connect():
+        ftp = ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=60)
+        try:
+            ftp.connect(config["FTP_HOST"], 21)
+            ftp.login(config["FTP_USERNAME"], config["FTP_PASSWORD"])
+            ftp.prot_p()
+            return ftp
+        except Exception:
+            ftp.close()
+            raise
+
+    publish_phases(connect, source, files)
     print(f"Published {len(files)} files, including packages, to vocakeep.com")
 
 

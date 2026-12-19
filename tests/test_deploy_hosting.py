@@ -1,4 +1,5 @@
 import ftplib
+from contextlib import contextmanager
 import importlib.util
 import json
 from pathlib import Path, PurePosixPath
@@ -115,6 +116,38 @@ class DeployHostingTest(unittest.TestCase):
             deploy.publish(ftp, self.source, [self.source / "index.html"])
         self.assertEqual(b"previous home", ftp.files["/public_html/index.html"])
         self.assertEqual([], ftp.renamed)
+
+    def test_parallel_transfers_finish_assets_before_html_and_catalog(self):
+        shared_files = {}
+        renamed = []
+
+        @contextmanager
+        def connect():
+            ftp = FakeFTP()
+            ftp.files = shared_files
+            ftp.renamed = renamed
+            yield ftp
+
+        deploy.publish_phases(connect, self.source, deploy.build_plan(self.source))
+        html = renamed.index("/public_html/index.html")
+        self.assertLess(renamed.index("/public_html/_astro/site.css"), html)
+        self.assertLess(renamed.index(f"/public_html/packages/v1/{PACKAGE_ID}/2.json"), html)
+        self.assertEqual("/public_html/packages/v1/catalog.json", renamed[-1])
+
+    def test_failed_asset_transfer_prevents_html_and_catalog_publication(self):
+        renamed = []
+
+        @contextmanager
+        def connect():
+            ftp = FakeFTP()
+            ftp.renamed = renamed
+            ftp.fail_upload = True
+            yield ftp
+
+        with self.assertRaises(OSError):
+            deploy.publish_phases(connect, self.source, deploy.build_plan(self.source))
+        self.assertNotIn("/public_html/index.html", renamed)
+        self.assertNotIn("/public_html/packages/v1/catalog.json", renamed)
 
 
 if __name__ == "__main__":
