@@ -1,0 +1,95 @@
+{
+  "packages": [
+    {
+      "id": "4f16f4f2-db56-48d5-a131-4a984c2d9864",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A2",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Miary i opakowania",
+          "description": "Słownictwo A2: opakowania, masa, pojemność, ilości, długość, powierzchnia, prędkość i produkty spożywcze. Słowa i wyrażenia z tłumaczeniami oraz przykładami opartymi na transkrypcie „Medidas y envases”.",
+          "suggestedTag": "Miary i opakowania",
+          "tags": [
+            "Opakowania",
+            "Masa",
+            "Pojemność",
+            "Ilości",
+            "Długość, powierzchnia i prędkość",
+            "Produkty spożywcze"
+          ]
+        },
+        "en": {
+          "title": "Spanish – Measurements and containers",
+          "description": "A2 vocabulary: containers, weight, capacity, quantities, length, area, speed and food. Words and expressions with translations and examples based on the transcript “Medidas y envases”.",
+          "suggestedTag": "Measurements and containers",
+          "tags": [
+            "Containers",
+            "Weight",
+            "Capacity",
+            "Quantities",
+            "Length, area and speed",
+            "Food"
+          ]
+        },
+        "es": {
+          "title": "Español – Medidas y envases",
+          "description": "Vocabulario A2: envases, peso, capacidad, cantidades, longitud, superficie, velocidad y alimentos. Palabras y expresiones con traducciones y ejemplos basados en la transcripción «Medidas y envases».",
+          "suggestedTag": "Medidas y envases",
+          "tags": [
+            "Envases",
+            "Peso",
+            "Capacidad",
+            "Cantidades",
+            "Longitud, superficie y velocidad",
+            "Alimentos"
+          ]
+        },
+        "de": {
+          "title": "Spanisch – Maße und Verpackungen",
+          "description": "A2-Wortschatz: Verpackungen, Gewicht, Fassungsvermögen, Mengen, Länge, Fläche, Geschwindigkeit und Lebensmittel. Wörter und Ausdrücke mit Übersetzungen und Beispielen auf Grundlage des Transkripts „Medidas y envases“.",
+          "suggestedTag": "Maße und Verpackungen",
+          "tags": [
+            "Verpackungen",
+            "Gewicht",
+            "Fassungsvermögen",
+            "Mengen",
+            "Länge, Fläche und Geschwindigkeit",
+            "Lebensmittel"
+          ]
+        },
+        "fr": {
+          "title": "Espagnol – Mesures et emballages",
+          "description": "Vocabulaire A2 : emballages, poids, capacité, quantités, longueur, superficie, vitesse et aliments. Mots et expressions avec traductions et exemples adaptés de la transcription « Medidas y envases ».",
+          "suggestedTag": "Mesures et emballages",
+          "tags": [
+            "Emballages",
+            "Poids",
+            "Capacité",
+            "Quantités",
+            "Longueur, superficie et vitesse",
+            "Aliments"
+          ]
+        },
+        "uk": {
+          "title": "Іспанська – Міри та упаковки",
+          "description": "Лексика рівня A2: упаковки, маса, місткість, кількості, довжина, площа, швидкість і харчові продукти. Слова та вирази з перекладами й прикладами на основі транскрипту «Medidas y envases».",
+          "suggestedTag": "Міри та упаковки",
+          "tags": [
+            "Упаковки",
+            "Маса",
+            "Місткість",
+            "Кількості",
+            "Довжина, площа та швидкість",
+            "Харчові продукти"
+          ]
+        }
+      },
+      "entriesCount": 58,
+      "previewTerms": ["medio kilo", "una lata de atún", "metro cuadrado"],
+      "title": "Medidas y envases",
+      "revision": 1
+    }
+  ],
+  "schemaVersion": 1
+}

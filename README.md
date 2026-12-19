@@ -27,6 +27,8 @@ The build checks types before generating the static website in `dist/`.
 The form service tests require PHP 8.1+ with mbstring. See
 [form deployment and Brevo configuration](docs/forms.md) for private server
 files, API key maintenance and confirmation template IDs.
+See [mobile package publication](docs/mobile-packages.md) for versioned vocabulary
+packages distributed with the website.
 Use `npm run check` to check types independently. `npm test` builds the site
 and checks all 157 generated pages, local links, assets, anchors, language selection
 and active navigation.

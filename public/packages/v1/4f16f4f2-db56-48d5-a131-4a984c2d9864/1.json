@@ -1,0 +1,2018 @@
+{
+  "packageId": "4f16f4f2-db56-48d5-a131-4a984c2d9864",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "envase",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Medidas y envases.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 17
+            }
+          ],
+          "id": "c7f3dd04-dd68-5831-91a2-0d8ded11d0f9",
+          "translations": {
+            "pl": "Miary i opakowania.",
+            "en": "Measurements and containers.",
+            "de": "Maße und Verpackungen.",
+            "fr": "Mesures et emballages.",
+            "uk": "Міри та упаковки."
+          }
+        }
+      ],
+      "id": "bf7669bd-fa7a-514e-8f75-f820cdd0209c",
+      "translations": {
+        "pl": "opakowanie; pojemnik",
+        "en": "container; packaging",
+        "de": "Verpackung; Behälter",
+        "fr": "emballage; récipient",
+        "uk": "упаковка; тара"
+      }
+    },
+    {
+      "term": "vaso",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He desayunado un vaso de leche.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "faaec4d5-edb1-5c71-b474-73a7f9771186",
+          "translations": {
+            "pl": "Na śniadanie wypiłem szklankę mleka.",
+            "en": "I had a glass of milk for breakfast.",
+            "de": "Ich habe zum Frühstück ein Glas Milch getrunken.",
+            "fr": "J’ai bu un verre de lait au petit-déjeuner.",
+            "uk": "На сніданок я випив склянку молока."
+          }
+        }
+      ],
+      "id": "fb22f0af-980d-5a82-bb87-c05ea9b1a18d",
+      "translations": {
+        "pl": "szklanka",
+        "en": "glass",
+        "de": "Glas",
+        "fr": "verre",
+        "uk": "склянка"
+      }
+    },
+    {
+      "term": "caja",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta caja era de quinientos gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 9
+            }
+          ],
+          "id": "e3f8aa72-6a9e-5591-8591-ae72ff51fcac",
+          "translations": {
+            "pl": "To pudełko zawierało pięćset gramów produktu.",
+            "en": "This box contained five hundred grams of the product.",
+            "de": "Diese Schachtel enthielt fünfhundert Gramm des Produkts.",
+            "fr": "Cette boîte contenait cinq cents grammes de produit.",
+            "uk": "У цій коробці було п’ятсот грамів продукту."
+          }
+        }
+      ],
+      "id": "53bf4751-ba71-5fd7-8ae3-54f8a10574b3",
+      "translations": {
+        "pl": "pudełko; karton",
+        "en": "box; carton",
+        "de": "Schachtel; Karton",
+        "fr": "boîte; carton",
+        "uk": "коробка"
+      }
+    },
+    {
+      "term": "bolsa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ahora sólo tiene una bolsa de galletas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "2b29a72b-22de-5073-93b9-573bcd6d741d",
+          "translations": {
+            "pl": "Teraz została w nim tylko jedna torebka ciastek.",
+            "en": "Now it only contains one bag of biscuits.",
+            "de": "Jetzt ist nur noch eine Tüte Kekse darin.",
+            "fr": "Il ne reste plus qu’un sachet de biscuits dedans.",
+            "uk": "Тепер у ній залишився лише один пакет печива."
+          }
+        }
+      ],
+      "id": "a8c422d8-4623-5bed-a494-6b5c77061de2",
+      "translations": {
+        "pl": "torba; torebka",
+        "en": "bag",
+        "de": "Tüte; Beutel",
+        "fr": "sac; sachet",
+        "uk": "пакет; торбинка"
+      }
+    },
+    {
+      "term": "paquete",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de arroz de un kilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 22
+            }
+          ],
+          "id": "9b0cbce9-764a-5e20-90a8-106fa5cc18c0",
+          "translations": {
+            "pl": "Kupiłem kilogramowe opakowanie ryżu.",
+            "en": "I bought a one-kilo packet of rice.",
+            "de": "Ich habe eine Ein-Kilo-Packung Reis gekauft.",
+            "fr": "J’ai acheté un paquet d’un kilo de riz.",
+            "uk": "Я купив кілограмову пачку рису."
+          }
+        }
+      ],
+      "id": "92c9a053-e47c-507f-9bee-aa68e4baba31",
+      "translations": {
+        "pl": "paczka; opakowanie",
+        "en": "packet; package",
+        "de": "Packung",
+        "fr": "paquet",
+        "uk": "пачка; упаковка"
+      }
+    },
+    {
+      "term": "lata",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una lata de atún de ochenta gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "4a43e033-2551-57dd-972c-8a1f92599c2e",
+          "translations": {
+            "pl": "Kupiłem puszkę tuńczyka o wadze osiemdziesięciu gramów.",
+            "en": "I bought an eighty-gram can of tuna.",
+            "de": "Ich habe eine Dose Thunfisch mit achtzig Gramm Inhalt gekauft.",
+            "fr": "J’ai acheté une boîte de quatre-vingts grammes de thon.",
+            "uk": "Я купив банку тунця вагою вісімдесят грамів."
+          }
+        }
+      ],
+      "id": "f312b3d6-7da8-5118-9adf-af657e499ec1",
+      "translations": {
+        "pl": "puszka",
+        "en": "can; tin",
+        "de": "Dose",
+        "fr": "boîte de conserve; canette",
+        "uk": "бляшанка"
+      }
+    },
+    {
+      "term": "botella",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de zumo de un litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "7b5dad7a-7fcf-5953-bd0e-94b88d71c6d8",
+          "translations": {
+            "pl": "Kupiłem litrową butelkę soku.",
+            "en": "I bought a one-litre bottle of juice.",
+            "de": "Ich habe eine Ein-Liter-Flasche Saft gekauft.",
+            "fr": "J’ai acheté une bouteille d’un litre de jus.",
+            "uk": "Я купив літрову пляшку соку."
+          }
+        }
+      ],
+      "id": "5476d82c-03c8-5aac-8b27-3f464641ccd5",
+      "translations": {
+        "pl": "butelka",
+        "en": "bottle",
+        "de": "Flasche",
+        "fr": "bouteille",
+        "uk": "пляшка"
+      }
+    },
+    {
+      "term": "bote",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un bote de mayonesa de medio litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 19
+            }
+          ],
+          "id": "c5a98018-5650-585b-ba7f-692ba824ac37",
+          "translations": {
+            "pl": "Kupiłem półlitrowy słoik majonezu.",
+            "en": "I bought a half-litre jar of mayonnaise.",
+            "de": "Ich habe ein Glas Mayonnaise mit einem halben Liter Inhalt gekauft.",
+            "fr": "J’ai acheté un pot d’un demi-litre de mayonnaise.",
+            "uk": "Я купив півлітрову банку майонезу."
+          }
+        }
+      ],
+      "id": "db3a6f3a-eb80-5c3a-a141-f1ad360dceae",
+      "translations": {
+        "pl": "słoik; pojemnik",
+        "en": "jar; container",
+        "de": "Glas; Behälter",
+        "fr": "pot; bocal",
+        "uk": "банка; контейнер"
+      }
+    },
+    {
+      "term": "taza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Después de comer he tomado una taza de café.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 35
+            }
+          ],
+          "id": "16d78ec0-db13-5c29-89bd-f0240a0945ae",
+          "translations": {
+            "pl": "Po obiedzie wypiłem filiżankę kawy.",
+            "en": "After lunch I had a cup of coffee.",
+            "de": "Nach dem Mittagessen habe ich eine Tasse Kaffee getrunken.",
+            "fr": "Après le déjeuner, j’ai pris une tasse de café.",
+            "uk": "Після обіду я випив чашку кави."
+          }
+        }
+      ],
+      "id": "7481809f-51be-51e7-b01a-c91731f6037d",
+      "translations": {
+        "pl": "filiżanka; kubek",
+        "en": "cup; mug",
+        "de": "Tasse; Becher",
+        "fr": "tasse",
+        "uk": "чашка; кухоль"
+      }
+    },
+    {
+      "term": "un vaso de leche",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He desayunado un vaso de leche y galletas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 30
+            }
+          ],
+          "id": "e1a1a1cd-e9cb-59dc-8946-c7535a9a0177",
+          "translations": {
+            "pl": "Na śniadanie wypiłem szklankę mleka i zjadłem ciastka.",
+            "en": "I had a glass of milk and biscuits for breakfast.",
+            "de": "Ich habe zum Frühstück ein Glas Milch getrunken und Kekse gegessen.",
+            "fr": "J’ai bu un verre de lait et mangé des biscuits au petit-déjeuner.",
+            "uk": "На сніданок я випив склянку молока та з’їв печиво."
+          }
+        }
+      ],
+      "id": "0c7023a1-bf34-5318-8280-145d750cea3f",
+      "translations": {
+        "pl": "szklanka mleka",
+        "en": "a glass of milk",
+        "de": "ein Glas Milch",
+        "fr": "un verre de lait",
+        "uk": "склянка молока"
+      }
+    },
+    {
+      "term": "una bolsa de galletas",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ahora sólo tiene una bolsa de galletas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 38
+            }
+          ],
+          "id": "bf265a45-1d5c-581a-a16e-1ae18ef364fa",
+          "translations": {
+            "pl": "Teraz została w nim tylko jedna torebka ciastek.",
+            "en": "Now it only contains one bag of biscuits.",
+            "de": "Jetzt ist nur noch eine Tüte Kekse darin.",
+            "fr": "Il ne reste plus qu’un sachet de biscuits dedans.",
+            "uk": "Тепер у ній залишився лише один пакет печива."
+          }
+        }
+      ],
+      "id": "0399b17d-d4ec-5541-b7b0-9708fdb26593",
+      "translations": {
+        "pl": "torebka ciastek",
+        "en": "a bag of biscuits",
+        "de": "eine Tüte Kekse",
+        "fr": "un sachet de biscuits",
+        "uk": "пакет печива"
+      }
+    },
+    {
+      "term": "un paquete de arroz",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de arroz de un kilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 31
+            }
+          ],
+          "id": "7acb8955-6900-537e-9e60-a5442883025d",
+          "translations": {
+            "pl": "Kupiłem kilogramowe opakowanie ryżu.",
+            "en": "I bought a one-kilo packet of rice.",
+            "de": "Ich habe eine Ein-Kilo-Packung Reis gekauft.",
+            "fr": "J’ai acheté un paquet d’un kilo de riz.",
+            "uk": "Я купив кілограмову пачку рису."
+          }
+        }
+      ],
+      "id": "9a660ec8-3d6d-529e-9ce0-c3a6625804df",
+      "translations": {
+        "pl": "opakowanie ryżu",
+        "en": "a packet of rice",
+        "de": "eine Packung Reis",
+        "fr": "un paquet de riz",
+        "uk": "пачка рису"
+      }
+    },
+    {
+      "term": "una lata de atún",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una lata de atún de ochenta gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 28
+            }
+          ],
+          "id": "d67af1d7-0712-5b09-9002-0693d4ba23d2",
+          "translations": {
+            "pl": "Kupiłem puszkę tuńczyka o wadze osiemdziesięciu gramów.",
+            "en": "I bought an eighty-gram can of tuna.",
+            "de": "Ich habe eine Dose Thunfisch mit achtzig Gramm Inhalt gekauft.",
+            "fr": "J’ai acheté une boîte de quatre-vingts grammes de thon.",
+            "uk": "Я купив банку тунця вагою вісімдесят грамів."
+          }
+        }
+      ],
+      "id": "307390ef-fb21-5787-a37e-cc547e85250d",
+      "translations": {
+        "pl": "puszka tuńczyka",
+        "en": "a can of tuna",
+        "de": "eine Dose Thunfisch",
+        "fr": "une boîte de thon",
+        "uk": "банка тунця"
+      }
+    },
+    {
+      "term": "una botella de zumo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de zumo de melocotón y uva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 31
+            }
+          ],
+          "id": "80a15d2d-5acb-5844-88f6-b68499368b95",
+          "translations": {
+            "pl": "Kupiłem butelkę soku brzoskwiniowo-winogronowego.",
+            "en": "I bought a bottle of peach and grape juice.",
+            "de": "Ich habe eine Flasche Pfirsich-Trauben-Saft gekauft.",
+            "fr": "J’ai acheté une bouteille de jus de pêche et de raisin.",
+            "uk": "Я купив пляшку персиково-виноградного соку."
+          }
+        }
+      ],
+      "id": "09986304-cb4f-5a8f-8236-cc9a67d7652f",
+      "translations": {
+        "pl": "butelka soku",
+        "en": "a bottle of juice",
+        "de": "eine Flasche Saft",
+        "fr": "une bouteille de jus",
+        "uk": "пляшка соку"
+      }
+    },
+    {
+      "term": "un bote de mayonesa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un bote de mayonesa de medio litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 31
+            }
+          ],
+          "id": "60b06f87-b448-5718-95d0-19a9b0fb7462",
+          "translations": {
+            "pl": "Kupiłem półlitrowy słoik majonezu.",
+            "en": "I bought a half-litre jar of mayonnaise.",
+            "de": "Ich habe ein Glas Mayonnaise mit einem halben Liter Inhalt gekauft.",
+            "fr": "J’ai acheté un pot d’un demi-litre de mayonnaise.",
+            "uk": "Я купив півлітрову банку майонезу."
+          }
+        }
+      ],
+      "id": "49aca668-8c40-5a52-97af-ab4e7617a629",
+      "translations": {
+        "pl": "słoik majonezu",
+        "en": "a jar of mayonnaise",
+        "de": "ein Glas Mayonnaise",
+        "fr": "un pot de mayonnaise",
+        "uk": "банка майонезу"
+      }
+    },
+    {
+      "term": "una taza de café",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Después de comer he tomado una taza de café.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 43
+            }
+          ],
+          "id": "388a71c9-be17-549a-b588-6df25241fd53",
+          "translations": {
+            "pl": "Po obiedzie wypiłem filiżankę kawy.",
+            "en": "After lunch I had a cup of coffee.",
+            "de": "Nach dem Mittagessen habe ich eine Tasse Kaffee getrunken.",
+            "fr": "Après le déjeuner, j’ai pris une tasse de café.",
+            "uk": "Після обіду я випив чашку кави."
+          }
+        }
+      ],
+      "id": "57c33d5b-3bb3-594e-84c1-7774dad0b4d8",
+      "translations": {
+        "pl": "filiżanka kawy",
+        "en": "a cup of coffee",
+        "de": "eine Tasse Kaffee",
+        "fr": "une tasse de café",
+        "uk": "чашка кави"
+      }
+    },
+    {
+      "term": "gramo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta caja era de quinientos gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 34
+            }
+          ],
+          "id": "9d698e72-dea6-542f-8ef9-aef712c9ee64",
+          "translations": {
+            "pl": "To pudełko zawierało pięćset gramów produktu.",
+            "en": "This box contained five hundred grams of the product.",
+            "de": "Diese Schachtel enthielt fünfhundert Gramm des Produkts.",
+            "fr": "Cette boîte contenait cinq cents grammes de produit.",
+            "uk": "У цій коробці було п’ятсот грамів продукту."
+          }
+        }
+      ],
+      "id": "4246b7cf-fb4c-5207-b6fb-731c54fbd30a",
+      "translations": {
+        "pl": "gram",
+        "en": "gram",
+        "de": "Gramm",
+        "fr": "gramme",
+        "uk": "грам"
+      }
+    },
+    {
+      "term": "kilo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de azúcar de un kilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 43
+            }
+          ],
+          "id": "af2067ce-0edb-57ae-b283-1665c6d77ba1",
+          "translations": {
+            "pl": "Kupiłem kilogramowe opakowanie cukru.",
+            "en": "I bought a one-kilo packet of sugar.",
+            "de": "Ich habe eine Ein-Kilo-Packung Zucker gekauft.",
+            "fr": "J’ai acheté un paquet d’un kilo de sucre.",
+            "uk": "Я купив кілограмову пачку цукру."
+          }
+        }
+      ],
+      "id": "60e02ff1-38e6-536f-9e19-5992fec7a93f",
+      "translations": {
+        "pl": "kilogram; kilo",
+        "en": "kilogram; kilo",
+        "de": "Kilogramm; Kilo",
+        "fr": "kilogramme; kilo",
+        "uk": "кілограм; кіло"
+      }
+    },
+    {
+      "term": "medio kilo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de café de medio kilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 44
+            }
+          ],
+          "id": "27116de1-12ff-5343-9836-1359e81c7eee",
+          "translations": {
+            "pl": "Kupiłem półkilogramowe opakowanie kawy.",
+            "en": "I bought a half-kilo packet of coffee.",
+            "de": "Ich habe eine Packung Kaffee mit einem halben Kilo Inhalt gekauft.",
+            "fr": "J’ai acheté un paquet d’un demi-kilo de café.",
+            "uk": "Я купив півкілограмову пачку кави."
+          }
+        }
+      ],
+      "id": "c9a88270-e7ba-5b65-9d59-af9527435f10",
+      "translations": {
+        "pl": "pół kilograma",
+        "en": "half a kilo",
+        "de": "ein halbes Kilo",
+        "fr": "un demi-kilo",
+        "uk": "пів кілограма"
+      }
+    },
+    {
+      "term": "quinientos gramos",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de café de quinientos gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 51
+            }
+          ],
+          "id": "e116c2d5-3b9b-5c97-aa67-964b78bfe4dd",
+          "translations": {
+            "pl": "Kupiłem opakowanie kawy o wadze pięciuset gramów.",
+            "en": "I bought a five-hundred-gram packet of coffee.",
+            "de": "Ich habe eine Packung Kaffee mit fünfhundert Gramm Inhalt gekauft.",
+            "fr": "J’ai acheté un paquet de cinq cents grammes de café.",
+            "uk": "Я купив пачку кави вагою п’ятсот грамів."
+          }
+        }
+      ],
+      "id": "e92890c5-04ef-5904-a44d-97a337b4a323",
+      "translations": {
+        "pl": "pięćset gramów",
+        "en": "five hundred grams",
+        "de": "fünfhundert Gramm",
+        "fr": "cinq cents grammes",
+        "uk": "п’ятсот грамів"
+      }
+    },
+    {
+      "term": "litro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de zumo de un litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 43
+            }
+          ],
+          "id": "466a585b-8342-591e-b264-69de4adc33db",
+          "translations": {
+            "pl": "Kupiłem litrową butelkę soku.",
+            "en": "I bought a one-litre bottle of juice.",
+            "de": "Ich habe eine Ein-Liter-Flasche Saft gekauft.",
+            "fr": "J’ai acheté une bouteille d’un litre de jus.",
+            "uk": "Я купив літрову пляшку соку."
+          }
+        }
+      ],
+      "id": "c2ac9fa8-364d-5068-ac70-c91bdf3b5a7f",
+      "translations": {
+        "pl": "litr",
+        "en": "litre",
+        "de": "Liter",
+        "fr": "litre",
+        "uk": "літр"
+      }
+    },
+    {
+      "term": "medio litro",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un bote de mayonesa de medio litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 46
+            }
+          ],
+          "id": "fb797ac1-c98a-5077-9dff-cb686dc2e5d0",
+          "translations": {
+            "pl": "Kupiłem półlitrowy słoik majonezu.",
+            "en": "I bought a half-litre jar of mayonnaise.",
+            "de": "Ich habe ein Glas Mayonnaise mit einem halben Liter Inhalt gekauft.",
+            "fr": "J’ai acheté un pot d’un demi-litre de mayonnaise.",
+            "uk": "Я купив півлітрову банку майонезу."
+          }
+        }
+      ],
+      "id": "e48a82f7-3b4e-5de8-b2bb-ad7d454625ed",
+      "translations": {
+        "pl": "pół litra",
+        "en": "half a litre",
+        "de": "ein halber Liter",
+        "fr": "un demi-litre",
+        "uk": "пів літра"
+      }
+    },
+    {
+      "term": "menos de un litro",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de vino de menos de un litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 52
+            }
+          ],
+          "id": "d3a33b7d-7209-528a-97ec-2afbc0ff577a",
+          "translations": {
+            "pl": "Kupiłem butelkę wina o pojemności mniejszej niż litr.",
+            "en": "I bought a bottle of wine containing less than a litre.",
+            "de": "Ich habe eine Flasche Wein mit weniger als einem Liter Inhalt gekauft.",
+            "fr": "J’ai acheté une bouteille de vin de moins d’un litre.",
+            "uk": "Я купив пляшку вина об’ємом менше літра."
+          }
+        }
+      ],
+      "id": "66fdfb96-718a-5f1e-9f90-df92c74e09c3",
+      "translations": {
+        "pl": "mniej niż litr",
+        "en": "less than a litre",
+        "de": "weniger als ein Liter",
+        "fr": "moins d’un litre",
+        "uk": "менше літра"
+      }
+    },
+    {
+      "term": "docena",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una docena de huevos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 22
+            }
+          ],
+          "id": "2c7cafcc-a8ec-5eac-8ac7-3a4bbcf5db1f",
+          "translations": {
+            "pl": "Kupiłem tuzin jajek.",
+            "en": "I bought a dozen eggs.",
+            "de": "Ich habe ein Dutzend Eier gekauft.",
+            "fr": "J’ai acheté une douzaine d’œufs.",
+            "uk": "Я купив дюжину яєць."
+          }
+        }
+      ],
+      "id": "400c43bc-2eaf-5381-adb1-e2775b052e15",
+      "translations": {
+        "pl": "tuzin",
+        "en": "dozen",
+        "de": "Dutzend",
+        "fr": "douzaine",
+        "uk": "дюжина"
+      }
+    },
+    {
+      "term": "media docena",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esto es media docena de huevos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 20
+            }
+          ],
+          "id": "28dbf8be-1579-5bd2-a2a8-a48d9b4f1524",
+          "translations": {
+            "pl": "To jest pół tuzina jajek.",
+            "en": "This is half a dozen eggs.",
+            "de": "Das ist ein halbes Dutzend Eier.",
+            "fr": "C’est une demi-douzaine d’œufs.",
+            "uk": "Це пів дюжини яєць."
+          }
+        }
+      ],
+      "id": "ca35b4e6-3e9c-5059-a78b-4a3fad1b647f",
+      "translations": {
+        "pl": "pół tuzina",
+        "en": "half a dozen",
+        "de": "ein halbes Dutzend",
+        "fr": "une demi-douzaine",
+        "uk": "пів дюжини"
+      }
+    },
+    {
+      "term": "mitad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He partido la barra de pan por la mitad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 39
+            }
+          ],
+          "id": "ad08a979-271f-5b4c-a891-b165d6c99a97",
+          "translations": {
+            "pl": "Przekroiłem bagietkę na pół.",
+            "en": "I cut the baguette in half.",
+            "de": "Ich habe das Baguette halbiert.",
+            "fr": "J’ai coupé la baguette en deux.",
+            "uk": "Я розрізав багет навпіл."
+          }
+        }
+      ],
+      "id": "1391ab9b-0b50-5283-8723-04ae530f67ac",
+      "translations": {
+        "pl": "połowa",
+        "en": "half",
+        "de": "Hälfte",
+        "fr": "moitié",
+        "uk": "половина"
+      }
+    },
+    {
+      "term": "por la mitad",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He partido la barra de pan por la mitad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 39
+            }
+          ],
+          "id": "9eb6a7ea-bf0f-5812-a146-5a24e25b21c9",
+          "translations": {
+            "pl": "Przekroiłem bagietkę na pół.",
+            "en": "I cut the baguette in half.",
+            "de": "Ich habe das Baguette halbiert.",
+            "fr": "J’ai coupé la baguette en deux.",
+            "uk": "Я розрізав багет навпіл."
+          }
+        }
+      ],
+      "id": "0dd9ead9-e908-59c2-8605-137b481691bf",
+      "translations": {
+        "pl": "na pół",
+        "en": "in half",
+        "de": "in zwei Hälften",
+        "fr": "en deux",
+        "uk": "навпіл"
+      }
+    },
+    {
+      "term": "partir por la mitad",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He partido la barra de pan por la mitad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 39
+            }
+          ],
+          "id": "a8065424-4171-58a8-9c2e-26530208c9e0",
+          "translations": {
+            "pl": "Przekroiłem bagietkę na pół.",
+            "en": "I cut the baguette in half.",
+            "de": "Ich habe das Baguette halbiert.",
+            "fr": "J’ai coupé la baguette en deux.",
+            "uk": "Я розрізав багет навпіл."
+          }
+        }
+      ],
+      "id": "845d1147-774a-519b-9a7b-c7298964c449",
+      "translations": {
+        "pl": "przekroić na pół; podzielić na pół",
+        "en": "to cut in half; to divide in half",
+        "de": "halbieren; in zwei Hälften teilen",
+        "fr": "couper en deux; partager en deux",
+        "uk": "розрізати навпіл; поділити навпіл"
+      }
+    },
+    {
+      "term": "una barra de pan",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "También he comprado una barra de pan.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 36
+            }
+          ],
+          "id": "b4ee3334-7cf5-5b5d-ba15-fd2f40a1e127",
+          "translations": {
+            "pl": "Kupiłem też bagietkę.",
+            "en": "I also bought a baguette.",
+            "de": "Ich habe auch ein Baguette gekauft.",
+            "fr": "J’ai aussi acheté une baguette.",
+            "uk": "Я також купив багет."
+          }
+        }
+      ],
+      "id": "20682c34-30ef-5640-a6e7-26e1f5dfdb4a",
+      "translations": {
+        "pl": "bagietka; podłużny bochenek chleba",
+        "en": "a baguette; a long loaf of bread",
+        "de": "ein Baguette; ein längliches Brot",
+        "fr": "une baguette; un pain long",
+        "uk": "багет; довга хлібина"
+      }
+    },
+    {
+      "term": "media barra de pan",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aquí hay media barra de pan.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 27
+            }
+          ],
+          "id": "613b2b1f-a1ac-5783-bbee-d0a98a9d2c72",
+          "translations": {
+            "pl": "Tutaj jest pół bagietki.",
+            "en": "Here is half a baguette.",
+            "de": "Hier ist ein halbes Baguette.",
+            "fr": "Voici une demi-baguette.",
+            "uk": "Ось половина багета."
+          }
+        }
+      ],
+      "id": "db33fce8-fdfc-5f78-a32d-c7effd78f199",
+      "translations": {
+        "pl": "pół bagietki; połowa podłużnego bochenka chleba",
+        "en": "half a baguette; half a long loaf",
+        "de": "ein halbes Baguette; ein halbes längliches Brot",
+        "fr": "une demi-baguette; la moitié d’un pain long",
+        "uk": "половина багета; половина довгої хлібини"
+      }
+    },
+    {
+      "term": "medida",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Medidas y envases.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 7
+            }
+          ],
+          "id": "26305c38-7b97-5b96-9bd2-e7d2c977e7e4",
+          "translations": {
+            "pl": "Miary i opakowania.",
+            "en": "Measurements and containers.",
+            "de": "Maße und Verpackungen.",
+            "fr": "Mesures et emballages.",
+            "uk": "Міри та упаковки."
+          }
+        }
+      ],
+      "id": "8a645c2b-44c0-5830-b385-91e2439e0219",
+      "translations": {
+        "pl": "miara; wymiar",
+        "en": "measure; measurement",
+        "de": "Maß; Abmessung",
+        "fr": "mesure; dimension",
+        "uk": "міра; розмір"
+      }
+    },
+    {
+      "term": "metro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La distancia desde allí hasta aquí es de 100 metros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 45,
+              "endExclusive": 51
+            }
+          ],
+          "id": "d23291a3-0cd0-5eb7-ae4b-a643f5de8537",
+          "translations": {
+            "pl": "Odległość stamtąd dotąd wynosi 100 metrów.",
+            "en": "The distance from there to here is 100 metres.",
+            "de": "Die Entfernung von dort bis hier beträgt 100 Meter.",
+            "fr": "La distance de là-bas jusqu’ici est de 100 mètres.",
+            "uk": "Відстань звідти сюди становить 100 метрів."
+          }
+        }
+      ],
+      "id": "dfd7f862-a737-564c-9331-b01b5a2b8924",
+      "translations": {
+        "pl": "metr",
+        "en": "metre",
+        "de": "Meter",
+        "fr": "mètre",
+        "uk": "метр"
+      }
+    },
+    {
+      "term": "kilómetro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La distancia entre Madrid y Sevilla es de quinientos treinta y tres kilómetros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 68,
+              "endExclusive": 78
+            }
+          ],
+          "id": "c5d54b00-83c6-565c-ab3c-faa71dd593cc",
+          "translations": {
+            "pl": "Odległość między Madrytem a Sewillą wynosi pięćset trzydzieści trzy kilometry.",
+            "en": "The distance between Madrid and Seville is five hundred and thirty-three kilometres.",
+            "de": "Die Entfernung zwischen Madrid und Sevilla beträgt fünfhundertdreiunddreißig Kilometer.",
+            "fr": "La distance entre Madrid et Séville est de cinq cent trente-trois kilomètres.",
+            "uk": "Відстань між Мадридом і Севільєю становить п’ятсот тридцять три кілометри."
+          }
+        }
+      ],
+      "id": "c7b9a10c-f8db-5b4a-94a9-238345a1ac78",
+      "translations": {
+        "pl": "kilometr",
+        "en": "kilometre",
+        "de": "Kilometer",
+        "fr": "kilomètre",
+        "uk": "кілометр"
+      }
+    },
+    {
+      "term": "centímetro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El lápiz mide catorce centímetros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 33
+            }
+          ],
+          "id": "a2a86e63-d5c0-508d-8fd8-b040f260ee5d",
+          "translations": {
+            "pl": "Ołówek ma czternaście centymetrów długości.",
+            "en": "The pencil is fourteen centimetres long.",
+            "de": "Der Bleistift ist vierzehn Zentimeter lang.",
+            "fr": "Le crayon mesure quatorze centimètres.",
+            "uk": "Довжина олівця становить чотирнадцять сантиметрів."
+          }
+        }
+      ],
+      "id": "4f703691-2d42-54b4-a421-7b53b1ac1fe9",
+      "translations": {
+        "pl": "centymetr",
+        "en": "centimetre",
+        "de": "Zentimeter",
+        "fr": "centimètre",
+        "uk": "сантиметр"
+      }
+    },
+    {
+      "term": "metro cuadrado",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He encontrado un piso de 75 metros cuadrados.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 44
+            }
+          ],
+          "id": "509a53d2-52d6-53de-a4de-41ad9199d09b",
+          "translations": {
+            "pl": "Znalazłem mieszkanie o powierzchni 75 metrów kwadratowych.",
+            "en": "I found a flat with an area of 75 square metres.",
+            "de": "Ich habe eine Wohnung mit 75 Quadratmetern gefunden.",
+            "fr": "J’ai trouvé un appartement de 75 mètres carrés.",
+            "uk": "Я знайшов квартиру площею 75 квадратних метрів."
+          }
+        }
+      ],
+      "id": "da6bcd04-f548-5bdb-89af-2e06f2fa9380",
+      "translations": {
+        "pl": "metr kwadratowy",
+        "en": "square metre",
+        "de": "Quadratmeter",
+        "fr": "mètre carré",
+        "uk": "квадратний метр"
+      }
+    },
+    {
+      "term": "kilómetros por hora",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He ido a 50 kilómetros por hora.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 31
+            }
+          ],
+          "id": "1fbe6dfa-8e9a-53d1-96a7-631a1fba1845",
+          "translations": {
+            "pl": "Jechałem z prędkością 50 kilometrów na godzinę.",
+            "en": "I drove at 50 kilometres per hour.",
+            "de": "Ich bin mit 50 Kilometern pro Stunde gefahren.",
+            "fr": "J’ai roulé à 50 kilomètres à l’heure.",
+            "uk": "Я їхав зі швидкістю 50 кілометрів на годину."
+          }
+        }
+      ],
+      "id": "4a9ce79a-d8bd-557c-9377-a2d143ba9919",
+      "translations": {
+        "pl": "kilometry na godzinę",
+        "en": "kilometres per hour",
+        "de": "Kilometer pro Stunde",
+        "fr": "kilomètres par heure",
+        "uk": "кілометри на годину"
+      }
+    },
+    {
+      "term": "distancia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La distancia desde allí hasta aquí es de 100 metros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "90f2d770-0c21-564e-8eac-2ddc7e55db7e",
+          "translations": {
+            "pl": "Odległość stamtąd dotąd wynosi 100 metrów.",
+            "en": "The distance from there to here is 100 metres.",
+            "de": "Die Entfernung von dort bis hier beträgt 100 Meter.",
+            "fr": "La distance de là-bas jusqu’ici est de 100 mètres.",
+            "uk": "Відстань звідти сюди становить 100 метрів."
+          }
+        }
+      ],
+      "id": "b239a854-6cbf-5d2d-bfc7-c0a7537ea46d",
+      "translations": {
+        "pl": "odległość",
+        "en": "distance",
+        "de": "Entfernung; Strecke",
+        "fr": "distance",
+        "uk": "відстань"
+      }
+    },
+    {
+      "term": "medir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Cuánto mide?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 12
+            }
+          ],
+          "id": "c7379725-aae4-5329-95a8-b7b3d045b07a",
+          "translations": {
+            "pl": "Ile mierzy?; Jaką ma długość?",
+            "en": "How long is it?",
+            "de": "Wie lang ist das?",
+            "fr": "Combien mesure-t-il ?",
+            "uk": "Яка довжина?"
+          }
+        }
+      ],
+      "id": "99db6525-4dec-5a92-88f0-0386b2a1266c",
+      "translations": {
+        "pl": "mierzyć; mieć określony wymiar",
+        "en": "to measure; to be a certain size",
+        "de": "messen; ein bestimmtes Maß haben",
+        "fr": "mesurer; avoir une certaine dimension",
+        "uk": "вимірювати; мати певний розмір"
+      }
+    },
+    {
+      "term": "¿Cuánto mide?",
+      "kind": "SENTENCE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [],
+      "id": "4a4e909f-a660-5a34-b4cf-3fc5f610ada4",
+      "translations": {
+        "pl": "Ile mierzy?; Jaką ma długość?",
+        "en": "How long is it?; How big is it?",
+        "de": "Wie lang ist das?; Wie groß ist das?",
+        "fr": "Combien mesure-t-il ?",
+        "uk": "Яка довжина?; Якого розміру?"
+      }
+    },
+    {
+      "term": "del número 41",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado unos zapatos negros del número 41.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 45
+            }
+          ],
+          "id": "efd593af-780f-5e17-8f6f-c6d3facc2a38",
+          "translations": {
+            "pl": "Kupiłem czarne buty w rozmiarze 41.",
+            "en": "I bought black shoes in size 41.",
+            "de": "Ich habe schwarze Schuhe in Größe 41 gekauft.",
+            "fr": "J’ai acheté des chaussures noires de pointure 41.",
+            "uk": "Я купив чорні туфлі 41-го розміру."
+          }
+        }
+      ],
+      "id": "c5aa9384-f1dd-5740-ae8e-4aa2eab19d5b",
+      "translations": {
+        "pl": "w rozmiarze 41",
+        "en": "in size 41",
+        "de": "in Größe 41",
+        "fr": "de pointure 41",
+        "uk": "41-го розміру"
+      }
+    },
+    {
+      "term": "leche",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He desayunado un vaso de leche y galletas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 30
+            }
+          ],
+          "id": "9cfd348d-d15c-5440-bab1-f14bed6ef711",
+          "translations": {
+            "pl": "Na śniadanie wypiłem szklankę mleka i zjadłem ciastka.",
+            "en": "I had a glass of milk and biscuits for breakfast.",
+            "de": "Ich habe zum Frühstück ein Glas Milch getrunken und Kekse gegessen.",
+            "fr": "J’ai bu un verre de lait et mangé des biscuits au petit-déjeuner.",
+            "uk": "На сніданок я випив склянку молока та з’їв печиво."
+          }
+        }
+      ],
+      "id": "6b527c3d-aa2e-59e4-8867-807e3db79157",
+      "translations": {
+        "pl": "mleko",
+        "en": "milk",
+        "de": "Milch",
+        "fr": "lait",
+        "uk": "молоко"
+      }
+    },
+    {
+      "term": "galleta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ahora sólo tiene una bolsa de galletas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 38
+            }
+          ],
+          "id": "2dc3f188-246d-5bbb-a604-66398eaf174f",
+          "translations": {
+            "pl": "Teraz została w nim tylko jedna torebka ciastek.",
+            "en": "Now it only contains one bag of biscuits.",
+            "de": "Jetzt ist nur noch eine Tüte Kekse darin.",
+            "fr": "Il ne reste plus qu’un sachet de biscuits dedans.",
+            "uk": "Тепер у ній залишився лише один пакет печива."
+          }
+        }
+      ],
+      "id": "39b1eeca-b0b4-5ff1-a5dd-9e8cbb6864b2",
+      "translations": {
+        "pl": "ciastko; herbatnik",
+        "en": "biscuit; cookie",
+        "de": "Keks",
+        "fr": "biscuit",
+        "uk": "печиво"
+      }
+    },
+    {
+      "term": "arroz",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de arroz de un kilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 31
+            }
+          ],
+          "id": "0b9afbfb-721c-567d-bf91-664708e364ff",
+          "translations": {
+            "pl": "Kupiłem kilogramowe opakowanie ryżu.",
+            "en": "I bought a one-kilo packet of rice.",
+            "de": "Ich habe eine Ein-Kilo-Packung Reis gekauft.",
+            "fr": "J’ai acheté un paquet d’un kilo de riz.",
+            "uk": "Я купив кілограмову пачку рису."
+          }
+        }
+      ],
+      "id": "ee93b41b-515d-5d72-86a3-bf9ae6b5c69f",
+      "translations": {
+        "pl": "ryż",
+        "en": "rice",
+        "de": "Reis",
+        "fr": "riz",
+        "uk": "рис"
+      }
+    },
+    {
+      "term": "café",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Después de comer he tomado una taza de café.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 43
+            }
+          ],
+          "id": "58ebe8bd-d6d4-52b0-bcc4-12432880e643",
+          "translations": {
+            "pl": "Po obiedzie wypiłem filiżankę kawy.",
+            "en": "After lunch I had a cup of coffee.",
+            "de": "Nach dem Mittagessen habe ich eine Tasse Kaffee getrunken.",
+            "fr": "Après le déjeuner, j’ai pris une tasse de café.",
+            "uk": "Після обіду я випив чашку кави."
+          }
+        }
+      ],
+      "id": "fd661ab1-cddd-5adc-abce-3dd57b5e3379",
+      "translations": {
+        "pl": "kawa",
+        "en": "coffee",
+        "de": "Kaffee",
+        "fr": "café",
+        "uk": "кава"
+      }
+    },
+    {
+      "term": "azúcar",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de azúcar de un kilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "f9844484-e14a-5e9b-ba10-3c834c9ca307",
+          "translations": {
+            "pl": "Kupiłem kilogramowe opakowanie cukru.",
+            "en": "I bought a one-kilo packet of sugar.",
+            "de": "Ich habe eine Ein-Kilo-Packung Zucker gekauft.",
+            "fr": "J’ai acheté un paquet d’un kilo de sucre.",
+            "uk": "Я купив кілограмову пачку цукру."
+          }
+        }
+      ],
+      "id": "d4da55d1-2f29-5abb-bf97-413561509129",
+      "translations": {
+        "pl": "cukier",
+        "en": "sugar",
+        "de": "Zucker",
+        "fr": "sucre",
+        "uk": "цукор"
+      }
+    },
+    {
+      "term": "sal",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un paquete de sal de un kilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 29
+            }
+          ],
+          "id": "a1010e09-e33b-5275-bab6-c540733bdf74",
+          "translations": {
+            "pl": "Kupiłem kilogramowe opakowanie soli.",
+            "en": "I bought a one-kilo packet of salt.",
+            "de": "Ich habe eine Ein-Kilo-Packung Salz gekauft.",
+            "fr": "J’ai acheté un paquet d’un kilo de sel.",
+            "uk": "Я купив кілограмову пачку солі."
+          }
+        }
+      ],
+      "id": "8b865db4-7468-54ec-9626-db514ef5f4ef",
+      "translations": {
+        "pl": "sól",
+        "en": "salt",
+        "de": "Salz",
+        "fr": "sel",
+        "uk": "сіль"
+      }
+    },
+    {
+      "term": "atún",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una lata de atún de ochenta gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 28
+            }
+          ],
+          "id": "726d10f5-6c01-58bf-ac63-abc71c082121",
+          "translations": {
+            "pl": "Kupiłem puszkę tuńczyka o wadze osiemdziesięciu gramów.",
+            "en": "I bought an eighty-gram can of tuna.",
+            "de": "Ich habe eine Dose Thunfisch mit achtzig Gramm Inhalt gekauft.",
+            "fr": "J’ai acheté une boîte de quatre-vingts grammes de thon.",
+            "uk": "Я купив банку тунця вагою вісімдесят грамів."
+          }
+        }
+      ],
+      "id": "4389570c-2359-57c6-aac1-2950b53a4dfc",
+      "translations": {
+        "pl": "tuńczyk",
+        "en": "tuna",
+        "de": "Thunfisch",
+        "fr": "thon",
+        "uk": "тунець"
+      }
+    },
+    {
+      "term": "zumo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de zumo de melocotón y uva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 31
+            }
+          ],
+          "id": "e4c63d2d-1804-5da8-82db-3f63332558b4",
+          "translations": {
+            "pl": "Kupiłem butelkę soku brzoskwiniowo-winogronowego.",
+            "en": "I bought a bottle of peach and grape juice.",
+            "de": "Ich habe eine Flasche Pfirsich-Trauben-Saft gekauft.",
+            "fr": "J’ai acheté une bouteille de jus de pêche et de raisin.",
+            "uk": "Я купив пляшку персиково-виноградного соку."
+          }
+        }
+      ],
+      "id": "7361c0a6-9040-5f9a-b197-40ff1e7aabff",
+      "translations": {
+        "pl": "sok",
+        "en": "juice",
+        "de": "Saft",
+        "fr": "jus",
+        "uk": "сік"
+      }
+    },
+    {
+      "term": "melocotón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de zumo de melocotón y uva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 44
+            }
+          ],
+          "id": "942a9789-c2ce-533b-affb-9e4de11bb362",
+          "translations": {
+            "pl": "Kupiłem butelkę soku brzoskwiniowo-winogronowego.",
+            "en": "I bought a bottle of peach and grape juice.",
+            "de": "Ich habe eine Flasche Pfirsich-Trauben-Saft gekauft.",
+            "fr": "J’ai acheté une bouteille de jus de pêche et de raisin.",
+            "uk": "Я купив пляшку персиково-виноградного соку."
+          }
+        }
+      ],
+      "id": "7f33cd8b-d238-5265-a9ea-1a6052f32367",
+      "translations": {
+        "pl": "brzoskwinia",
+        "en": "peach",
+        "de": "Pfirsich",
+        "fr": "pêche",
+        "uk": "персик"
+      }
+    },
+    {
+      "term": "uva",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de zumo de melocotón y uva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 47,
+              "endExclusive": 50
+            }
+          ],
+          "id": "1c9473cb-df4e-5655-94ae-25be8bec1612",
+          "translations": {
+            "pl": "Kupiłem butelkę soku brzoskwiniowo-winogronowego.",
+            "en": "I bought a bottle of peach and grape juice.",
+            "de": "Ich habe eine Flasche Pfirsich-Trauben-Saft gekauft.",
+            "fr": "J’ai acheté une bouteille de jus de pêche et de raisin.",
+            "uk": "Я купив пляшку персиково-виноградного соку."
+          }
+        }
+      ],
+      "id": "b0ad181f-88fc-5a07-a661-1a4f597a2658",
+      "translations": {
+        "pl": "winogrono",
+        "en": "grape",
+        "de": "Weintraube",
+        "fr": "raisin",
+        "uk": "виноградина"
+      }
+    },
+    {
+      "term": "mayonesa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado un bote de mayonesa de medio litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "6234e7eb-25c5-5c4b-a283-2a821ae31217",
+          "translations": {
+            "pl": "Kupiłem półlitrowy słoik majonezu.",
+            "en": "I bought a half-litre jar of mayonnaise.",
+            "de": "Ich habe ein Glas Mayonnaise mit einem halben Liter Inhalt gekauft.",
+            "fr": "J’ai acheté un pot d’un demi-litre de mayonnaise.",
+            "uk": "Я купив півлітрову банку майонезу."
+          }
+        }
+      ],
+      "id": "6b25b248-45b9-5caa-998f-ee60e22b2733",
+      "translations": {
+        "pl": "majonez",
+        "en": "mayonnaise",
+        "de": "Mayonnaise",
+        "fr": "mayonnaise",
+        "uk": "майонез"
+      }
+    },
+    {
+      "term": "vino",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una botella de vino de menos de un litro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 31
+            }
+          ],
+          "id": "0ab8a1a0-fc8b-5549-8288-03e9fcf2cb7f",
+          "translations": {
+            "pl": "Kupiłem butelkę wina o pojemności mniejszej niż litr.",
+            "en": "I bought a bottle of wine containing less than a litre.",
+            "de": "Ich habe eine Flasche Wein mit weniger als einem Liter Inhalt gekauft.",
+            "fr": "J’ai acheté une bouteille de vin de moins d’un litre.",
+            "uk": "Я купив пляшку вина об’ємом менше літра."
+          }
+        }
+      ],
+      "id": "767041ed-1ed8-55b7-a66a-49bf1a092364",
+      "translations": {
+        "pl": "wino",
+        "en": "wine",
+        "de": "Wein",
+        "fr": "vin",
+        "uk": "вино"
+      }
+    },
+    {
+      "term": "tomate",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una lata de tomate de 390 gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "9b3d789c-7381-5faf-a7d4-964e5e349104",
+          "translations": {
+            "pl": "Kupiłem puszkę pomidorów o wadze 390 gramów.",
+            "en": "I bought a 390-gram can of tomatoes.",
+            "de": "Ich habe eine Dose Tomaten mit 390 Gramm Inhalt gekauft.",
+            "fr": "J’ai acheté une boîte de 390 grammes de tomates.",
+            "uk": "Я купив банку помідорів вагою 390 грамів."
+          }
+        }
+      ],
+      "id": "7a5469d2-7178-5a6b-a927-b82b995cec6f",
+      "translations": {
+        "pl": "pomidor",
+        "en": "tomato",
+        "de": "Tomate",
+        "fr": "tomate",
+        "uk": "помідор"
+      }
+    },
+    {
+      "term": "cerveza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una lata de cerveza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "6ee03447-16f4-5e82-aead-286dfb250700",
+          "translations": {
+            "pl": "Kupiłem puszkę piwa.",
+            "en": "I bought a can of beer.",
+            "de": "Ich habe eine Dose Bier gekauft.",
+            "fr": "J’ai acheté une canette de bière.",
+            "uk": "Я купив бляшанку пива."
+          }
+        }
+      ],
+      "id": "180073f4-94a7-5eee-8907-398ec6dea635",
+      "translations": {
+        "pl": "piwo",
+        "en": "beer",
+        "de": "Bier",
+        "fr": "bière",
+        "uk": "пиво"
+      }
+    },
+    {
+      "term": "frijol",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una lata de frijoles de 560 gramos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 32
+            }
+          ],
+          "id": "ef5d133f-938b-5cb3-8046-09505d3c6237",
+          "translations": {
+            "pl": "Kupiłem puszkę fasoli o wadze 560 gramów.",
+            "en": "I bought a 560-gram can of beans.",
+            "de": "Ich habe eine Dose Bohnen mit 560 Gramm Inhalt gekauft.",
+            "fr": "J’ai acheté une boîte de 560 grammes de haricots.",
+            "uk": "Я купив банку квасолі вагою 560 грамів."
+          }
+        }
+      ],
+      "id": "d57a26eb-74a6-5690-bc2b-e86dff435b30",
+      "translations": {
+        "pl": "fasola; ziarno fasoli",
+        "en": "bean",
+        "de": "Bohne",
+        "fr": "haricot",
+        "uk": "квасоля; квасолина"
+      }
+    },
+    {
+      "term": "huevo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado una docena de huevos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "0251b0dc-f4c1-55b2-84af-e53304e121a0",
+          "translations": {
+            "pl": "Kupiłem tuzin jajek.",
+            "en": "I bought a dozen eggs.",
+            "de": "Ich habe ein Dutzend Eier gekauft.",
+            "fr": "J’ai acheté une douzaine d’œufs.",
+            "uk": "Я купив дюжину яєць."
+          }
+        }
+      ],
+      "id": "b6aa8b59-f417-5f22-a78d-0ab5c0f51ce1",
+      "translations": {
+        "pl": "jajko",
+        "en": "egg",
+        "de": "Ei",
+        "fr": "œuf",
+        "uk": "яйце"
+      }
+    },
+    {
+      "term": "pan",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "También he comprado una barra de pan.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 36
+            }
+          ],
+          "id": "05acc0e1-825a-5d28-98f2-17d182484db7",
+          "translations": {
+            "pl": "Kupiłem też bagietkę.",
+            "en": "I also bought a baguette.",
+            "de": "Ich habe auch ein Baguette gekauft.",
+            "fr": "J’ai aussi acheté une baguette.",
+            "uk": "Я також купив багет."
+          }
+        }
+      ],
+      "id": "51ae17b7-e7c7-52a7-a02f-d691e68760eb",
+      "translations": {
+        "pl": "chleb; pieczywo",
+        "en": "bread",
+        "de": "Brot",
+        "fr": "pain",
+        "uk": "хліб"
+      }
+    },
+    {
+      "term": "comida",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He comprado dos bolsas de comida.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "c75eb1e9-71f2-5891-9bcc-e3b97e5799ab",
+          "translations": {
+            "pl": "Kupiłem dwie torby jedzenia.",
+            "en": "I bought two bags of food.",
+            "de": "Ich habe zwei Tüten Lebensmittel gekauft.",
+            "fr": "J’ai acheté deux sacs de nourriture.",
+            "uk": "Я купив два пакети їжі."
+          }
+        }
+      ],
+      "id": "6b96e077-4f84-518f-a200-93d7dcb4c3a3",
+      "translations": {
+        "pl": "jedzenie; żywność",
+        "en": "food",
+        "de": "Essen; Lebensmittel",
+        "fr": "nourriture; aliments",
+        "uk": "їжа; харчові продукти"
+      }
+    }
+  ]
+}
