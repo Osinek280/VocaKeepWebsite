@@ -1,6 +1,7 @@
 // Maintenance tool: inject BREVO_API_KEY securely in the process environment.
-// It updates only the six named confirmation templates and missing attributes.
+// Maintains the six DOI templates, localized final confirmation and missing attributes.
 import { readFileSync } from "node:fs";
+import { welcomeTemplate } from "./email-design.mjs";
 const key = process.env.BREVO_API_KEY;
 if (!key)
   throw new Error(
@@ -8,6 +9,9 @@ if (!key)
   );
 const copy = JSON.parse(
   readFileSync(new URL("../server/mail-copy.json", import.meta.url), "utf8"),
+);
+const welcomeCopy = JSON.parse(
+  readFileSync(new URL("../server/welcome-copy.json", import.meta.url), "utf8"),
 );
 const escape = (text) =>
   text
@@ -36,6 +40,7 @@ for (const name of [
   "WAITLIST_LANGUAGE",
   "WAITLIST_CONSENT",
   "WAITLIST_REQUESTED_AT",
+  "WAITLIST_WELCOME_SUBJECT",
 ]) {
   if (!attributes.has(name))
     await api("POST", `contacts/attributes/normal/${name}`, { type: "text" });
@@ -72,4 +77,21 @@ for (const [
     throw new Error(`Invalid DOI template for ${language}`);
   result[language] = id;
 }
-console.log(JSON.stringify({ templates: result }, null, 2));
+const welcomeBody = {
+  templateName: "VocaKeep iOS — signup confirmed",
+  subject:
+    '{{ contact.WAITLIST_WELCOME_SUBJECT | default:"VocaKeep — iOS waitlist" }}',
+  sender: { name: "VocaKeep", email: "updates@vocakeep.com" },
+  replyTo: "contact@vocakeep.com",
+  isActive: true,
+  tag: "website-waitlist-welcome",
+  htmlContent: welcomeTemplate(welcomeCopy),
+};
+let welcomeId = templates.find(
+  (template) => template.name === welcomeBody.templateName,
+)?.id;
+if (welcomeId) await api("PUT", `smtp/templates/${welcomeId}`, welcomeBody);
+else welcomeId = (await api("POST", "smtp/templates", welcomeBody)).id;
+console.log(
+  JSON.stringify({ templates: result, welcomeTemplate: welcomeId }, null, 2),
+);

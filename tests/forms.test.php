@@ -39,12 +39,15 @@ try {
     $doiCalls=[];
     $doi=fixture(function ($method,$path,$body) use (&$doiCalls) { $doiCalls[]=[$method,$path,$body]; return ['status'=>$method==='GET'?404:201,'body'=>[]]; });
     expect($doi->submit(submission(['kind'=>'waitlist']),'192.0.2.2')['status']===422,'waitlist requires explicit consent');
+    $welcomeCopy=json_decode(file_get_contents(__DIR__.'/../server/welcome-copy.json'),true,512,JSON_THROW_ON_ERROR);
     foreach (['en'=>5,'pl'=>6,'de'=>7,'es'=>8,'fr'=>9,'uk'=>10] as $language=>$template) {
         expect($doi->submit(submission(['kind'=>'waitlist','consent'=>'yes','language'=>$language,'email'=>$language.'@example.org']),'192.0.2.2')['status']===202,'DOI accepted for '.$language);
         $request=end($doiCalls);
         expect($request[1]==='/contacts/doubleOptinConfirmation' && $request[2]['templateId']===$template && $request[2]['attributes']['WAITLIST_LANGUAGE']===$language,'correct template and language for '.$language);
         expect($request[2]['includeListIds']===[3] && str_ends_with($request[2]['redirectionUrl'],'/ios-waitlist/?confirmed=1'),'confirmation adds only to iOS list and uses fixed redirect');
+        expect($request[2]['attributes']['WAITLIST_WELCOME_SUBJECT']===$welcomeCopy[$language]['subject'],'localized welcome subject is recorded for '.$language);
     }
+    expect(count(array_filter($doiCalls,fn($call)=>$call[1]==='/smtp/email'))===0,'form never sends the final confirmation before DOI completion');
     foreach ([['listIds'=>[3]],['emailBlacklisted'=>true,'listIds'=>[]]] as $existing) {
         $writes=0;
         $service=fixture(function($method,$path,$body) use($existing,&$writes) { if($method!=='GET')$writes++; return ['status'=>200,'body'=>$existing]; });
@@ -90,6 +93,9 @@ try {
     $global=fixture(fn()=>['status'=>201,'body'=>[]],['daily_limit'=>1]);
     $global->submit(submission(),'192.0.2.6',10000);
     expect($global->submit(submission(),'192.0.2.7',10001)['status']===429,'global quota limits multi-IP abuse');
+    $budget=fixture(fn($method)=>['status'=>$method==='GET'?404:201,'body'=>[]],['daily_limit'=>2]);
+    expect($budget->submit(submission(['kind'=>'waitlist','consent'=>'yes']),'192.0.2.13')['status']===202,'daily budget reserves both waitlist emails');
+    expect($budget->submit(submission(),'192.0.2.14')['status']===429,'post-confirmation email cost cannot exceed daily email budget');
     $corrupt=tempnam(sys_get_temp_dir(),'vkforms-'); $files[]=$corrupt;
     file_put_contents($corrupt,'{"requests":');
     $writes=0;

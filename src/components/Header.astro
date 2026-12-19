@@ -3,7 +3,11 @@ import { getI18n, routeInfo } from "../i18n";
 const { t, href: localizedHref } = getI18n(Astro.url);
 import Wordmark from "./Wordmark.astro";
 import LanguageSwitcher from "./LanguageSwitcher.astro";
-import { navigationLinks, externalLinks } from "../site";
+import { navigationLinks, externalLinks, withBase } from "../site";
+const headerLinks = [
+  ...navigationLinks,
+  { href: withBase("/contact/"), label: "Contact" },
+];
 const routePath = (href: string) => routeInfo(href).path;
 const currentPath = Astro.url.pathname.replace(/\/$/, "");
 ---
@@ -13,9 +17,9 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
     <Wordmark href={localizedHref("/")} />
     <nav
       aria-label={t("Main navigation")}
-      class="hidden items-center gap-6 lg:flex"
+      class="hidden items-center gap-4 lg:flex"
     >
-      {navigationLinks.map(({ href, label }) => (
+      {headerLinks.map(({ href, label }) => (
         <a
           href={localizedHref(routePath(href))}
           aria-current={
@@ -31,7 +35,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
       <LanguageSwitcher />
       <a
         href={externalLinks.playStore}
-        class="ml-4 inline-flex shrink-0 items-center justify-center rounded-full bg-brand px-[25px] py-[15px] text-sm leading-4 font-semibold text-white transition-colors hover:bg-brand-hover"
+        class="inline-flex shrink-0 items-center justify-center rounded-full bg-brand px-[25px] py-[15px] text-sm leading-4 font-semibold text-white transition-colors hover:bg-brand-hover"
       >
         {t("Download VocaKeep")}
       </a>
@@ -64,7 +68,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
       </summary>
       <nav aria-label={t("Mobile navigation")} class="mobile-navigation">
         <LanguageSwitcher />
-        {navigationLinks.map(({ href, label }) => (
+        {headerLinks.map(({ href, label }) => (
           <a
             href={localizedHref(routePath(href))}
             aria-current={

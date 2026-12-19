@@ -1,0 +1,95 @@
+.vk-dropdown {
+  position: relative;
+  color: inherit;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.vk-dropdown-trigger {
+  display: grid;
+  max-width: 100%;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #9286ab33;
+  border-radius: 0.75rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+  line-height: 20px;
+  list-style: none;
+  text-align: left;
+}
+.vk-dropdown-trigger::-webkit-details-marker {
+  display: none;
+}
+.vk-dropdown-chevron {
+  display: block;
+  transition: transform 140ms ease;
+}
+details[open] > .vk-dropdown-trigger .vk-dropdown-chevron,
+.vk-dropdown-trigger[aria-expanded="true"] .vk-dropdown-chevron {
+  transform: rotate(180deg);
+}
+.vk-dropdown-trigger:hover,
+details[open] > .vk-dropdown-trigger,
+.vk-dropdown-trigger[aria-expanded="true"] {
+  background: #9286ab18;
+}
+.vk-dropdown-panel {
+  position: absolute;
+  z-index: 50;
+  top: calc(100% + 0.4rem);
+  right: 0;
+  min-width: 11rem;
+  width: max-content;
+  max-width: calc(100vw - 48px);
+  box-sizing: border-box;
+  padding: 0.4rem;
+  border: 1px solid #9286ab40;
+  border-radius: 0.875rem;
+  background: var(--sl-color-bg, white);
+  box-shadow: 0 8px 30px #2a1a4a20;
+}
+.vk-dropdown-option {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) 16px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 44px;
+  padding: 0.6rem 0.8rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.vk-dropdown-option:hover,
+.vk-dropdown-option[aria-current],
+.vk-dropdown-option[aria-selected="true"] {
+  background: #9286ab18;
+}
+.vk-dropdown-option:focus-visible,
+.vk-dropdown-trigger:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.vk-dropdown-trigger:disabled {
+  cursor: default;
+  opacity: 0.8;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vk-dropdown-chevron {
+    transition: none;
+  }
+}

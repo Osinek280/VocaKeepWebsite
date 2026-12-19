@@ -24,14 +24,51 @@ attributes WAITLIST_LANGUAGE, WAITLIST_CONSENT and WAITLIST_REQUESTED_AT record
 the requested locale, consent text version (`ios-launch-v1`) and request time.
 Never add contacts straight to the waitlist to work around an API failure.
 
-`scripts/provision-brevo.mjs` maintains the six named templates from
-`server/mail-copy.json` and creates missing attributes. Pass the key using
-`BREVO_API_KEY` in the process environment. Its output contains only template
-IDs, which must be copied into the private server configuration.
+The signup sequence now has two messages:
+
+1. One of the six DOI templates asks the recipient to confirm. It contains only
+   the confirmation action, with no unsubscribe form link.
+2. After confirmation, Brevo adds the contact to list 3 and automation #1
+   (`VocaKeep — iOS signup confirmed`) sends template #11
+   (`VocaKeep iOS — signup confirmed`). Re-entry is disabled to avoid duplicate
+   final confirmations. The template renders the confirmed WAITLIST_LANGUAGE
+   with an English fallback. The subject comes from WAITLIST_WELCOME_SUBJECT.
+
+The second email uses Brevo's personalized `{{ unsubscribe }}` link. The
+recipient does not enter an address again. Brevo currently opens a confirmation
+page with an Unsubscribe button, so opening the link alone changes nothing.
+The delivered email also has List-Unsubscribe and List-Unsubscribe-Post headers
+for mail clients that support RFC 8058 one-click unsubscribe.
+
+Automation #2 (`VocaKeep — iOS unsubscribe sync`) listens for transactional
+unsubscribe events tagged `website-waitlist-welcome`, blocklists the contact
+from marketing campaigns, then removes them from list 3. Re-entry is enabled
+because every later verified withdrawal must be honored. This is necessary:
+transactional sender blocklisting alone does not stop email campaigns.
+The suppression record is retained, preventing an unauthenticated repeat
+signup from silently clearing the withdrawal. Do not disable this automation
+while welcome emails are in use. Future launch messages should be campaigns
+sent to active subscribers of list 3.
+
+Both automations use Brevo's plan allowance. Monitor its automation contact
+quota alongside the email sending quota. No unsubscribe link is added to the
+website. The older hosted unsubscribe forms remain unused in the Brevo account.
+
+`scripts/provision-brevo.mjs` maintains the six DOI templates and the linked
+final-confirmation template from `server/mail-copy.json`,
+`server/welcome-copy.json` and `scripts/email-design.mjs`, and creates missing
+attributes. Pass the key using `BREVO_API_KEY` in the process environment.
+Its output contains only template IDs. It does not create, change or activate
+the two automation workflows; these are configured in the Brevo editor above.
+
+Deploy `server/welcome-copy.json` alongside the private FormService.php.
+The service records its localized subject as a contact attribute, but never
+sends the final confirmation itself or adds unconfirmed contacts to list 3.
 
 The API accepts only configured browser origins and JSON POSTs, validates all
 fields, uses a honeypot and limits each source IP to 10 attempts/hour and all
-requests to 180/day. REMOTE_ADDR is used directly; forwarded headers are not
+requests to a budget of 180 emails/day. A contact message reserves one email;
+a waitlist request reserves two (DOI plus final confirmation). REMOTE_ADDR is used directly; forwarded headers are not
 trusted. The daily cap leaves room in Brevo Free's email allowance. This is
 basic abuse protection, not a CAPTCHA; review limits as traffic grows.
 Waitlist confirmations also have a 60-second cooldown and a limit of three

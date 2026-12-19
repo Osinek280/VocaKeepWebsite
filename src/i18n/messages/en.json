@@ -237,12 +237,10 @@
   "Up to 5,000 characters. For a bug report, include what happened, your app version and device model. Please do not send passwords or payment details.": "Up to 5,000 characters. For a bug report, include what happened, your app version and device model. Please do not send passwords or payment details.",
   "Leave this field empty": "Leave this field empty",
   "Email me when VocaKeep is available on iOS.": "Email me when VocaKeep is available on iOS.",
-  "We use Brevo to manage the waitlist and send the confirmation email. You can unsubscribe at any time.": "We use Brevo to manage the waitlist and send the confirmation email. You can unsubscribe at any time.",
   "We use your email and message to handle your request. Messages are sent through Brevo. Sending a message does not subscribe you to updates.": "We use your email and message to handle your request. Messages are sent through Brevo. Sending a message does not subscribe you to updates.",
   "Join the iOS waitlist": "Join the iOS waitlist",
   "Send message": "Send message",
   "Sending…": "Sending…",
-  "Check your inbox and click the confirmation link to join the iOS waitlist.": "If this address is not already confirmed, check your inbox and click the confirmation link to join the iOS waitlist.",
   "Thank you. Your message has been sent. We can reply to the email address you provided.": "Thank you. Your message has been sent. We can reply to the email address you provided.",
   "We could not confirm submission. Your text is still here. Try again or email contact@vocakeep.com.": "We could not confirm submission. Your entries are still in the form. Try again or email contact@vocakeep.com.",
   "Too many attempts. Please wait a while before trying again.": "Too many attempts. Please wait a while before trying again.",
@@ -259,5 +257,9 @@
   "If you join the iOS waitlist, we send your email address, page language and record of your request to Brevo. You join the list only after confirming your address by email. We use your consent to notify you about iOS availability; you can withdraw it using the unsubscribe link or by emailing privacy@vocakeep.com. We retain the waitlist until you unsubscribe or the waitlist closes.": "If you join the iOS waitlist, we send your email address, page language and record of your request to Brevo. You join the list only after confirming your address by email. We use your consent to notify you about iOS availability; you can withdraw it using the unsubscribe link or by emailing privacy@vocakeep.com. We retain the waitlist until you unsubscribe or the waitlist closes.",
   "To limit spam and duplicate messages, the form service keeps hashed request identifiers and content fingerprints for up to 24 hours, and hashed IP address counters for up to one hour. The limit file does not store message text or email addresses.": "To limit spam and duplicates, keyed hashes of request IDs and content are used for 24 hours, and hashed IP address and recipient email counters for one hour. Expired entries are removed when the next form request is processed. The limit file does not store message text or email addresses.",
   "Brevo privacy policy": "Brevo privacy policy",
-  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com."
+  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.",
+  "Up to 5,000 characters.": "Up to 5,000 characters.",
+  "We use your email and message only to respond to your request.": "We use your email and message only to respond to your request.",
+  "Check your inbox and click the link to confirm your signup. If you are already on the waitlist, you do not need to do anything else.": "Check your inbox and click the link to confirm your signup. If you are already on the waitlist, you do not need to do anything else.",
+  "No newsletter. Unsubscribe at any time.": "No newsletter. Unsubscribe at any time."
 }

@@ -237,12 +237,10 @@
   "Up to 5,000 characters. For a bug report, include what happened, your app version and device model. Please do not send passwords or payment details.": "Jusqu’à 5 000 caractères. Pour un bug, précisez ce qui s’est passé, la version de l’application et le modèle de l’appareil. N’envoyez ni mots de passe ni données de paiement.",
   "Leave this field empty": "Laissez ce champ vide",
   "Email me when VocaKeep is available on iOS.": "Je souhaite recevoir un e-mail lorsque VocaKeep sera disponible sur iOS.",
-  "We use Brevo to manage the waitlist and send the confirmation email. You can unsubscribe at any time.": "Nous utilisons Brevo pour gérer la liste d’attente et envoyer l’e-mail de confirmation. Vous pouvez vous désinscrire à tout moment.",
   "We use your email and message to handle your request. Messages are sent through Brevo. Sending a message does not subscribe you to updates.": "Nous utilisons votre e-mail et votre message pour traiter votre demande. Les messages sont envoyés via Brevo. L’envoi d’un message ne vous abonne pas aux actualités.",
   "Join the iOS waitlist": "Rejoindre la liste d’attente iOS",
   "Send message": "Envoyer le message",
   "Sending…": "Envoi…",
-  "Check your inbox and click the confirmation link to join the iOS waitlist.": "Si cette adresse n’est pas déjà confirmée, consultez votre messagerie et cliquez sur le lien pour rejoindre la liste d’attente iOS.",
   "Thank you. Your message has been sent. We can reply to the email address you provided.": "Merci. Votre message a été envoyé. Nous pouvons répondre à l’adresse indiquée.",
   "We could not confirm submission. Your text is still here. Try again or email contact@vocakeep.com.": "Nous n’avons pas pu confirmer l’envoi. Vos saisies restent dans le formulaire. Réessayez ou écrivez à contact@vocakeep.com.",
   "Too many attempts. Please wait a while before trying again.": "Trop de tentatives. Veuillez patienter avant de réessayer.",
@@ -259,5 +257,9 @@
   "If you join the iOS waitlist, we send your email address, page language and record of your request to Brevo. You join the list only after confirming your address by email. We use your consent to notify you about iOS availability; you can withdraw it using the unsubscribe link or by emailing privacy@vocakeep.com. We retain the waitlist until you unsubscribe or the waitlist closes.": "Si vous rejoignez la liste d’attente iOS, nous transmettons votre adresse e-mail, la langue de la page et la trace de votre demande à Brevo. Vous êtes inscrit uniquement après confirmation par e-mail. Avec votre consentement, nous vous informerons de la disponibilité sur iOS. Vous pouvez le retirer via le lien de désinscription ou en écrivant à privacy@vocakeep.com. Nous conservons votre inscription jusqu’à votre désinscription ou la fermeture de la liste.",
   "To limit spam and duplicate messages, the form service keeps hashed request identifiers and content fingerprints for up to 24 hours, and hashed IP address counters for up to one hour. The limit file does not store message text or email addresses.": "Pour limiter le spam et les doublons, le service utilise des identifiants et empreintes de contenu hachés pendant 24 heures, et des compteurs d’adresses IP et d’adresses e-mail des destinataires hachées pendant une heure. Les entrées expirées sont supprimées lors de la demande suivante. Le fichier de limites ne contient ni messages ni adresses e-mail en clair.",
   "Brevo privacy policy": "Politique de confidentialité de Brevo",
-  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "Pas d’e-mail de confirmation ? Vérifiez vos spams ou écrivez à contact@vocakeep.com."
+  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "Pas d’e-mail de confirmation ? Vérifiez vos spams ou écrivez à contact@vocakeep.com.",
+  "Up to 5,000 characters.": "5 000 caractères maximum.",
+  "We use your email and message only to respond to your request.": "Nous utilisons votre adresse e-mail et votre message uniquement pour répondre à votre demande.",
+  "Check your inbox and click the link to confirm your signup. If you are already on the waitlist, you do not need to do anything else.": "Consultez votre boîte mail et cliquez sur le lien pour confirmer votre inscription. Si vous êtes déjà sur la liste d’attente, vous n’avez rien d’autre à faire.",
+  "No newsletter. Unsubscribe at any time.": "Pas de newsletter. Vous pouvez vous désinscrire à tout moment."
 }

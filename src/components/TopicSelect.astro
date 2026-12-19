@@ -1,0 +1,288 @@
+---
+import "../styles/dropdown.css";
+import { Check, ChevronDown } from "@lucide/astro";
+import { getI18n } from "../i18n";
+const { t } = getI18n(Astro.url);
+const options = [
+  ["bug", t("Report a bug")],
+  ["feature", t("Suggest a feature")],
+  ["feedback", t("Other feedback or question")],
+];
+---
+
+<topic-select class="vk-dropdown">
+  <label id="contact-topic-label" for="contact-topic">
+    {t("What is your message about?")}
+  </label>
+  <select id="contact-topic" name="topic" required>
+    <option value="" disabled selected>
+      {t("Choose a topic")}
+    </option>
+    {options.map(([value, title]) => (
+      <option value={value}>{title}</option>
+    ))}
+  </select>
+  <div class="topic-control" hidden>
+    <button
+      class="vk-dropdown-trigger"
+      type="button"
+      aria-haspopup="listbox"
+      aria-expanded="false"
+      aria-controls="contact-topics"
+      aria-labelledby="contact-topic-label contact-topic-value"
+    >
+      <span id="contact-topic-value">{t("Choose a topic")}</span>
+      <ChevronDown
+        class="vk-dropdown-chevron"
+        size={14}
+        stroke-width={2}
+        aria-hidden="true"
+      />
+    </button>
+    <div
+      id="contact-topics"
+      class="vk-dropdown-panel"
+      role="listbox"
+      aria-labelledby="contact-topic-label"
+      hidden
+    >
+      {options.map(([value, title]) => (
+        <button
+          class="vk-dropdown-option"
+          type="button"
+          role="option"
+          aria-selected="false"
+          data-value={value}
+          tabindex="-1"
+        >
+          <span>{title}</span>
+          <Check size={16} stroke-width={2} aria-hidden="true" />
+        </button>
+      ))}
+    </div>
+  </div>
+  <p class="topic-error" role="alert" id="contact-topic-error" hidden></p>
+</topic-select>
+
+<script>
+  class TopicSelect extends HTMLElement {
+    controller?: AbortController;
+    observer?: MutationObserver;
+    connectedCallback() {
+      this.controller?.abort();
+      this.observer?.disconnect();
+      this.controller = new AbortController();
+      const { signal } = this.controller;
+      const select = this.querySelector("select")!;
+      const control = this.querySelector<HTMLElement>(".topic-control")!;
+      const trigger = this.querySelector<HTMLButtonElement>(
+        ".vk-dropdown-trigger",
+      )!;
+      const menu = this.querySelector<HTMLElement>("[role=listbox]")!;
+      const value = this.querySelector<HTMLElement>("#contact-topic-value")!;
+      const error = this.querySelector<HTMLElement>(".topic-error")!;
+      const options = Array.from(
+        menu.querySelectorAll<HTMLButtonElement>("[role=option]"),
+      );
+      const close = (focus = false) => {
+        menu.hidden = true;
+        trigger.setAttribute("aria-expanded", "false");
+        if (focus) trigger.focus();
+      };
+      const sync = () => {
+        value.textContent = select.selectedOptions[0]?.textContent || "";
+        trigger.disabled = select.disabled;
+        options.forEach((option) =>
+          option.setAttribute(
+            "aria-selected",
+            String(option.dataset.value === select.value),
+          ),
+        );
+        if (select.disabled) close();
+        if (select.validity.valid) {
+          error.hidden = true;
+          trigger.removeAttribute("aria-invalid");
+          trigger.removeAttribute("aria-describedby");
+        }
+      };
+      const open = (last = false) => {
+        if (select.disabled) return;
+        menu.hidden = false;
+        trigger.setAttribute("aria-expanded", "true");
+        (
+          options.find((option) => option.dataset.value === select.value) ||
+          options[last ? options.length - 1 : 0]
+        )?.focus();
+      };
+      select.hidden = true;
+      control.hidden = false;
+      sync();
+      trigger.addEventListener(
+        "click",
+        () => (menu.hidden ? open() : close()),
+        { signal },
+      );
+      trigger.addEventListener(
+        "keydown",
+        (event) => {
+          if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+            event.preventDefault();
+            event.stopPropagation();
+            open(event.key === "ArrowUp");
+          }
+        },
+        { signal },
+      );
+      menu.addEventListener(
+        "click",
+        (event) => {
+          const option =
+            event.target instanceof Element
+              ? event.target.closest<HTMLButtonElement>("[data-value]")
+              : null;
+          if (!option || select.disabled) return;
+          select.value = option.dataset.value!;
+          select.dispatchEvent(new Event("change", { bubbles: true }));
+          close(true);
+        },
+        { signal },
+      );
+      this.addEventListener(
+        "keydown",
+        (event) => {
+          if (event.key === "Escape" && !menu.hidden) {
+            event.preventDefault();
+            event.stopPropagation();
+            close(true);
+          }
+          if (
+            menu.hidden ||
+            !["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)
+          )
+            return;
+          event.preventDefault();
+          const index = options.indexOf(
+            document.activeElement as HTMLButtonElement,
+          );
+          const next =
+            event.key === "Home"
+              ? 0
+              : event.key === "End"
+                ? options.length - 1
+                : (index +
+                    (event.key === "ArrowUp" ? -1 : 1) +
+                    options.length) %
+                  options.length;
+          options[next].focus();
+        },
+        { signal },
+      );
+      document.addEventListener(
+        "click",
+        (event) => {
+          if (!this.contains(event.target as Node)) close();
+        },
+        { signal },
+      );
+      this.addEventListener(
+        "focusout",
+        (event) => {
+          if (!this.contains(event.relatedTarget as Node | null)) close();
+        },
+        { signal },
+      );
+      this.querySelector("label")!.addEventListener(
+        "click",
+        (event) => {
+          event.preventDefault();
+          trigger.focus();
+        },
+        { signal },
+      );
+      select.addEventListener("change", sync, { signal });
+      select.addEventListener(
+        "invalid",
+        (event) => {
+          event.preventDefault();
+          close();
+          error.textContent = select.validationMessage;
+          error.hidden = false;
+          trigger.setAttribute("aria-invalid", "true");
+          trigger.setAttribute("aria-describedby", error.id);
+          if (select.form?.querySelector(":invalid") === select)
+            trigger.focus();
+        },
+        { signal },
+      );
+      select.form?.addEventListener(
+        "reset",
+        () =>
+          queueMicrotask(() => {
+            close();
+            sync();
+          }),
+        { signal },
+      );
+      this.observer = new MutationObserver(sync);
+      this.observer.observe(select, {
+        attributes: true,
+        attributeFilter: ["disabled"],
+      });
+    }
+    disconnectedCallback() {
+      this.controller?.abort();
+      this.observer?.disconnect();
+    }
+  }
+  if (!customElements.get("topic-select"))
+    customElements.define("topic-select", TopicSelect);
+</script>
+
+<style>
+  topic-select {
+    display: grid;
+    gap: 0.5rem;
+  }
+  label {
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+  .topic-control {
+    position: relative;
+  }
+  .topic-control[hidden],
+  [hidden] {
+    display: none !important;
+  }
+  .vk-dropdown-trigger {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) 14px;
+  }
+  .vk-dropdown-panel {
+    width: 100%;
+    min-width: 0;
+  }
+  .vk-dropdown-option {
+    white-space: normal;
+  }
+  .vk-dropdown-option :global(svg) {
+    opacity: 0;
+  }
+  .vk-dropdown-option[aria-selected="true"] :global(svg) {
+    opacity: 1;
+  }
+  select {
+    min-height: 44px;
+    width: 100%;
+    border: 1px solid #9286ab33;
+    border-radius: 0.75rem;
+    padding: 10px 12px;
+    background: white;
+    font: inherit;
+  }
+  .topic-error {
+    margin: 0;
+    font-size: 0.8125rem;
+    color: #8c2525;
+  }
+</style>

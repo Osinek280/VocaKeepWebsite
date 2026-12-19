@@ -237,12 +237,10 @@
   "Up to 5,000 characters. For a bug report, include what happened, your app version and device model. Please do not send passwords or payment details.": "До 5000 символів. Повідомляючи про помилку, опишіть, що сталося, вкажіть версію застосунку й модель пристрою. Не надсилайте паролі або платіжні дані.",
   "Leave this field empty": "Залиште це поле порожнім",
   "Email me when VocaKeep is available on iOS.": "Хочу отримати лист, коли VocaKeep стане доступним на iOS.",
-  "We use Brevo to manage the waitlist and send the confirmation email. You can unsubscribe at any time.": "Ми використовуємо Brevo для списку очікування та листа з підтвердженням. Ви можете відписатися будь-коли.",
   "We use your email and message to handle your request. Messages are sent through Brevo. Sending a message does not subscribe you to updates.": "Ми використовуємо вашу адресу й повідомлення для опрацювання звернення. Листи надсилаються через Brevo. Звернення не підписує вас на новини.",
   "Join the iOS waitlist": "Приєднатися до списку iOS",
   "Send message": "Надіслати повідомлення",
   "Sending…": "Надсилання…",
-  "Check your inbox and click the confirmation link to join the iOS waitlist.": "Якщо цю адресу ще не підтверджено, перевірте пошту й натисніть посилання, щоб приєднатися до списку очікування iOS.",
   "Thank you. Your message has been sent. We can reply to the email address you provided.": "Дякуємо. Повідомлення надіслано. Ми можемо відповісти на вказану адресу.",
   "We could not confirm submission. Your text is still here. Try again or email contact@vocakeep.com.": "Не вдалося підтвердити надсилання. Введені дані збережено у формі. Спробуйте ще раз або напишіть на contact@vocakeep.com.",
   "Too many attempts. Please wait a while before trying again.": "Забагато спроб. Зачекайте перед наступною спробою.",
@@ -259,5 +257,9 @@
   "If you join the iOS waitlist, we send your email address, page language and record of your request to Brevo. You join the list only after confirming your address by email. We use your consent to notify you about iOS availability; you can withdraw it using the unsubscribe link or by emailing privacy@vocakeep.com. We retain the waitlist until you unsubscribe or the waitlist closes.": "Під час запису до списку очікування iOS ми передаємо Brevo вашу адресу, мову сторінки та запис запиту. Ви приєднуєтеся лише після підтвердження адреси листом. За вашою згодою ми повідомимо про доступність на iOS. Згоду можна відкликати посиланням для відписки або листом на privacy@vocakeep.com. Ми зберігаємо запис до відписки або закриття списку.",
   "To limit spam and duplicate messages, the form service keeps hashed request identifiers and content fingerprints for up to 24 hours, and hashed IP address counters for up to one hour. The limit file does not store message text or email addresses.": "Для захисту від спаму й дублікатів сервіс використовує хешовані ідентифікатори й відбитки вмісту протягом 24 годин та лічильники хешованих IP-адрес і електронних адрес одержувачів протягом однієї години. Прострочені записи видаляються під час наступного звернення. Файл лімітів не містить текстів повідомлень чи відкритих електронних адрес.",
   "Brevo privacy policy": "Політика конфіденційності Brevo",
-  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "Немає листа з підтвердженням? Перевірте спам або напишіть на contact@vocakeep.com."
+  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "Немає листа з підтвердженням? Перевірте спам або напишіть на contact@vocakeep.com.",
+  "Up to 5,000 characters.": "До 5000 символів.",
+  "We use your email and message only to respond to your request.": "Ми використовуємо вашу електронну адресу й повідомлення лише для відповіді на ваше звернення.",
+  "Check your inbox and click the link to confirm your signup. If you are already on the waitlist, you do not need to do anything else.": "Перевірте пошту й натисніть посилання, щоб підтвердити запис. Якщо ви вже у списку очікування, більше нічого робити не потрібно.",
+  "No newsletter. Unsubscribe at any time.": "Без розсилки новин. Ви можете відписатися будь-коли."
 }

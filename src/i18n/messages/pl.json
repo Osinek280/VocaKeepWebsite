@@ -237,12 +237,10 @@
   "Up to 5,000 characters. For a bug report, include what happened, your app version and device model. Please do not send passwords or payment details.": "Do 5000 znaków. Zgłaszając błąd, opisz, co się stało, podaj wersję aplikacji i model urządzenia. Nie przesyłaj haseł ani danych płatniczych.",
   "Leave this field empty": "Pozostaw to pole puste",
   "Email me when VocaKeep is available on iOS.": "Chcę otrzymać wiadomość, gdy VocaKeep będzie dostępne na iOS.",
-  "We use Brevo to manage the waitlist and send the confirmation email. You can unsubscribe at any time.": "Korzystamy z Brevo do obsługi waitlisty i wysyłania potwierdzenia. W każdej chwili możesz zrezygnować.",
   "We use your email and message to handle your request. Messages are sent through Brevo. Sending a message does not subscribe you to updates.": "Twój e-mail i treść wiadomości służą do obsługi zgłoszenia. Wiadomości wysyłamy przez Brevo. Wysłanie zgłoszenia nie zapisuje Cię na powiadomienia.",
   "Join the iOS waitlist": "Dołącz do waitlisty iOS",
   "Send message": "Wyślij wiadomość",
   "Sending…": "Wysyłanie…",
-  "Check your inbox and click the confirmation link to join the iOS waitlist.": "Jeśli ten adres nie jest jeszcze potwierdzony, sprawdź skrzynkę i kliknij link, aby dołączyć do waitlisty iOS.",
   "Thank you. Your message has been sent. We can reply to the email address you provided.": "Dziękujemy. Wiadomość została wysłana. Możemy odpowiedzieć na podany adres e-mail.",
   "We could not confirm submission. Your text is still here. Try again or email contact@vocakeep.com.": "Nie udało się potwierdzić wysłania. Wpisane dane nadal są w formularzu. Spróbuj ponownie lub napisz na contact@vocakeep.com.",
   "Too many attempts. Please wait a while before trying again.": "Zbyt wiele prób. Odczekaj chwilę przed kolejną próbą.",
@@ -259,5 +257,9 @@
   "If you join the iOS waitlist, we send your email address, page language and record of your request to Brevo. You join the list only after confirming your address by email. We use your consent to notify you about iOS availability; you can withdraw it using the unsubscribe link or by emailing privacy@vocakeep.com. We retain the waitlist until you unsubscribe or the waitlist closes.": "Zapisując się na waitlistę iOS, przekazujesz do Brevo adres e-mail, język strony i informację o zgłoszeniu. Dołączasz do listy dopiero po potwierdzeniu adresu w mailu. Na podstawie Twojej zgody powiadomimy Cię o dostępności iOS. Możesz ją wycofać linkiem rezygnacji lub pisząc na privacy@vocakeep.com. Przechowujemy listę do Twojej rezygnacji lub zamknięcia waitlisty.",
   "To limit spam and duplicate messages, the form service keeps hashed request identifiers and content fingerprints for up to 24 hours, and hashed IP address counters for up to one hour. The limit file does not store message text or email addresses.": "Aby ograniczać spam i duplikaty, usługa wykorzystuje skróty identyfikatorów i treści zgłoszeń przez 24 godziny oraz liczniki skrótów adresów IP i adresów e-mail odbiorców przez jedną godzinę. Wygasłe wpisy są usuwane podczas obsługi kolejnego zgłoszenia. Plik limitów nie zawiera treści wiadomości ani adresów e-mail.",
   "Brevo privacy policy": "Polityka prywatności Brevo",
-  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "Brak maila z potwierdzeniem? Sprawdź spam lub napisz na contact@vocakeep.com."
+  "No confirmation email? Check your spam folder or contact us at contact@vocakeep.com.": "Brak maila z potwierdzeniem? Sprawdź spam lub napisz na contact@vocakeep.com.",
+  "Up to 5,000 characters.": "Do 5000 znaków.",
+  "We use your email and message only to respond to your request.": "Twój e-mail i treść wiadomości wykorzystujemy wyłącznie do obsługi zgłoszenia.",
+  "Check your inbox and click the link to confirm your signup. If you are already on the waitlist, you do not need to do anything else.": "Sprawdź skrzynkę i kliknij link potwierdzający zapis. Jeśli jesteś już na waitliście, nie musisz robić nic więcej.",
+  "No newsletter. Unsubscribe at any time.": "Bez newslettera. W każdej chwili możesz zrezygnować."
 }

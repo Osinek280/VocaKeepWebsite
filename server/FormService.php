@@ -33,7 +33,9 @@ final class VocaKeepForms
         $ipKey = hash_hmac('sha256', $ip, $this->config['state_secret']);
         $recipient = $kind === 'waitlist' ? hash_hmac('sha256', strtolower($email), $this->config['state_secret']) : null;
         $previousRecipient = null;
-        $reservation = $this->state(function (array &$state) use ($id, $fingerprint, $ipKey, $recipient, $now, &$previousRecipient): ?array {
+        // Reserve both the DOI and the post-confirmation automation email.
+        $emailCost = $kind === 'waitlist' ? 2 : 1;
+        $reservation = $this->state(function (array &$state) use ($id, $fingerprint, $ipKey, $recipient, $emailCost, $now, &$previousRecipient): ?array {
             foreach ($state['requests'] ?? [] as $key => $request) if ($request['time'] < $now - 86400) unset($state['requests'][$key]);
             foreach ($state['ips'] ?? [] as $key => $entry) if ($entry['time'] < $now - 3600) unset($state['ips'][$key]);
             foreach ($state['recipients'] ?? [] as $key => $entry) if ($entry['time'] <= $now - 3600) unset($state['recipients'][$key]);
@@ -50,10 +52,10 @@ final class VocaKeepForms
             $day = gmdate('Y-m-d', $now);
             if (($state['day'] ?? '') !== $day) { $state['day'] = $day; $state['count'] = 0; }
             if (($state['ips'][$ipKey]['count'] ?? 0) >= ($this->config['hourly_limit'] ?? 10)
-                || ($state['count'] ?? 0) >= ($this->config['daily_limit'] ?? 180)) return $this->result(429, 'rate_limited');
+                || ($state['count'] ?? 0) + $emailCost > ($this->config['daily_limit'] ?? 180)) return $this->result(429, 'rate_limited');
             $state['ips'][$ipKey] ??= ['time' => $now, 'count' => 0];
             $state['ips'][$ipKey]['count']++;
-            $state['count'] = ($state['count'] ?? 0) + 1;
+            $state['count'] = ($state['count'] ?? 0) + $emailCost;
             if ($recipient !== null) {
                 $previousRecipient = $state['recipients'][$recipient] ?? null;
                 $state['recipients'][$recipient] ??= ['time' => $now, 'count' => 0];
@@ -74,12 +76,13 @@ final class VocaKeepForms
                 } elseif ($contact['status'] !== 404) throw new RuntimeException('provider_unavailable');
                 if (!isset($response)) {
                     $prefix = $language === 'en' ? '' : $language . '/';
+                    $welcome = json_decode(file_get_contents(__DIR__ . '/welcome-copy.json'), true, 512, JSON_THROW_ON_ERROR);
                     $sending = true;
                     $sent = ($this->transport)('POST', '/contacts/doubleOptinConfirmation', [
                         'email' => $email, 'includeListIds' => [$this->config['list_id']],
                         'templateId' => $this->config['templates'][$language],
                         'redirectionUrl' => $this->config['site_url'] . '/' . $prefix . 'ios-waitlist/?confirmed=1',
-                        'attributes' => ['WAITLIST_LANGUAGE' => $language, 'WAITLIST_CONSENT' => 'ios-launch-v1', 'WAITLIST_REQUESTED_AT' => gmdate('c', $now)],
+                        'attributes' => ['WAITLIST_LANGUAGE' => $language, 'WAITLIST_CONSENT' => 'ios-launch-v1', 'WAITLIST_REQUESTED_AT' => gmdate('c', $now), 'WAITLIST_WELCOME_SUBJECT' => $welcome[$language]['subject']],
                     ]);
                     $response = $this->providerResult($sent);
                 }

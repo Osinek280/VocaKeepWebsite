@@ -1,4 +1,5 @@
 ---
+import "../styles/dropdown.css";
 import { getI18n, languages, locales, localizedPath } from "../i18n";
 import { Check, ChevronDown, Globe } from "@lucide/astro";
 interface Props {
@@ -9,9 +10,9 @@ const { locale, path, t } = getI18n(Astro.url);
 ---
 
 <language-menu class:list={{ compact }}>
-  <details class="language-switcher">
+  <details class="language-switcher vk-dropdown">
     <summary
-      class="language-trigger"
+      class="language-trigger vk-dropdown-trigger"
       aria-label={`${t("Change language")}: ${languages[locale]}`}
     >
       <Globe
@@ -22,15 +23,16 @@ const { locale, path, t } = getI18n(Astro.url);
       />
       <span class="language-name">{languages[locale]}</span>
       <ChevronDown
-        class="language-chevron"
+        class="language-chevron vk-dropdown-chevron"
         size={14}
         stroke-width={2}
         aria-hidden="true"
       />
     </summary>
-    <nav aria-label={t("Change language")}>
+    <nav class="vk-dropdown-panel" aria-label={t("Change language")}>
       {locales.map((language) => (
         <a
+          class="vk-dropdown-option"
           href={localizedPath(path, language)}
           lang={language}
           aria-label={languages[language]}
@@ -122,24 +124,8 @@ const { locale, path, t } = getI18n(Astro.url);
     vertical-align: middle;
   }
   .language-trigger {
-    display: grid;
     width: max-content;
-    max-width: 100%;
     grid-template-columns: 18px minmax(0, 1fr) 14px;
-    min-height: 44px;
-    align-items: center;
-    gap: 8px;
-    box-sizing: border-box;
-    padding: 10px 12px;
-    border: 1px solid #9286ab33;
-    border-radius: 0.75rem;
-    color: inherit;
-    cursor: pointer;
-    font: inherit;
-    font-weight: 500;
-    line-height: 20px;
-    list-style: none;
-    white-space: nowrap;
   }
   .language-trigger::-webkit-details-marker {
     display: none;
@@ -154,59 +140,11 @@ const { locale, path, t } = getI18n(Astro.url);
     flex-shrink: 0;
     margin: 0;
   }
-  .language-trigger :global(.language-chevron) {
-    transition: transform 140ms ease;
-  }
-  details[open] .language-trigger :global(.language-chevron) {
-    transform: rotate(180deg);
-  }
-  .language-trigger:hover,
-  details[open] .language-trigger {
-    background: #9286ab18;
-  }
-  nav {
-    position: absolute;
-    z-index: 50;
-    top: calc(100% + 0.4rem);
-    right: 0;
-    min-width: 11rem;
-    width: max-content;
-    max-width: calc(100vw - 48px);
-    box-sizing: border-box;
-    padding: 0.4rem;
-    border: 1px solid #9286ab40;
-    border-radius: 0.875rem;
-    background: var(--sl-color-bg, white);
-    box-shadow: 0 8px 30px #2a1a4a20;
-  }
-  a {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 16px;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    min-height: 44px;
-    padding: 0.6rem 0.8rem;
-    border-radius: 0.5rem;
-    color: inherit;
-    text-decoration: none;
-    line-height: 20px;
-    white-space: nowrap;
-  }
   .language-selection {
     display: grid;
     width: 16px;
     height: 20px;
     place-items: center;
-  }
-  a:hover,
-  a[aria-current] {
-    background: #9286ab18;
-  }
-  a:focus-visible,
-  summary:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 2px;
   }
   @media (max-width: 1023px) {
     :global(.mobile-navigation) language-menu,
@@ -233,11 +171,6 @@ const { locale, path, t } = getI18n(Astro.url);
     .compact .language-trigger :global(.language-chevron) {
       width: 10px;
       height: 10px;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .language-trigger :global(.language-chevron) {
-      transition: none;
     }
   }
 </style>

@@ -1,0 +1,68 @@
+{
+  "en": {
+    "subject": "You’re on the VocaKeep iOS waitlist",
+    "title": "You’re on the list.",
+    "lead": "Your email is confirmed. Thank you for your interest in VocaKeep for iOS.",
+    "detail": "We’ll email you when the iOS app is available. This signup is only for the iOS launch, not a newsletter.",
+    "note": "Changed your mind? You can leave the waitlist below, without entering your email again.",
+    "unsubscribe": "Leave the iOS waitlist",
+    "privacy": "Privacy Policy",
+    "contact": "Contact us",
+    "reason": "You received this email because you confirmed your VocaKeep iOS waitlist signup."
+  },
+  "pl": {
+    "subject": "Jesteś na waitliście VocaKeep na iOS",
+    "title": "Jesteś na liście.",
+    "lead": "Twój adres e-mail jest potwierdzony. Dziękujemy za zainteresowanie VocaKeep na iOS.",
+    "detail": "Damy Ci znać, gdy aplikacja na iOS będzie dostępna. Zapis dotyczy wyłącznie premiery iOS — bez newslettera.",
+    "note": "Zmiana planów? Poniżej możesz zrezygnować z waitlisty bez ponownego wpisywania adresu e-mail.",
+    "unsubscribe": "Zrezygnuj z waitlisty iOS",
+    "privacy": "Polityka prywatności",
+    "contact": "Napisz do nas",
+    "reason": "Otrzymujesz ten mail, ponieważ potwierdzono zapis na waitlistę VocaKeep na iOS."
+  },
+  "de": {
+    "subject": "Du bist auf der VocaKeep iOS-Warteliste",
+    "title": "Du stehst auf der Liste.",
+    "lead": "Deine E-Mail-Adresse ist bestätigt. Danke für dein Interesse an VocaKeep für iOS.",
+    "detail": "Wir melden uns, sobald die iOS-App verfügbar ist. Diese Anmeldung gilt nur für den iOS-Start, nicht für einen Newsletter.",
+    "note": "Pläne geändert? Unten kannst du die Warteliste verlassen, ohne deine E-Mail-Adresse erneut einzugeben.",
+    "unsubscribe": "iOS-Warteliste verlassen",
+    "privacy": "Datenschutzerklärung",
+    "contact": "Schreib uns",
+    "reason": "Du erhältst diese E-Mail, weil du deine Anmeldung zur VocaKeep iOS-Warteliste bestätigt hast."
+  },
+  "es": {
+    "subject": "Ya estás en la lista de espera de VocaKeep para iOS",
+    "title": "Ya estás en la lista.",
+    "lead": "Tu correo está confirmado. Gracias por tu interés en VocaKeep para iOS.",
+    "detail": "Te avisaremos cuando la app para iOS esté disponible. Este registro es solo para el lanzamiento en iOS, no para un boletín.",
+    "note": "¿Cambiaste de idea? Puedes darte de baja abajo sin volver a introducir tu correo.",
+    "unsubscribe": "Salir de la lista de espera de iOS",
+    "privacy": "Política de privacidad",
+    "contact": "Escríbenos",
+    "reason": "Recibes este correo porque confirmaste tu registro en la lista de espera de VocaKeep para iOS."
+  },
+  "fr": {
+    "subject": "Vous êtes sur la liste d’attente VocaKeep pour iOS",
+    "title": "Vous êtes sur la liste.",
+    "lead": "Votre adresse e-mail est confirmée. Merci de votre intérêt pour VocaKeep sur iOS.",
+    "detail": "Nous vous écrirons lorsque l’application iOS sera disponible. Cette inscription concerne uniquement le lancement iOS, pas une newsletter.",
+    "note": "Vous avez changé d’avis ? Désinscrivez-vous ci-dessous sans saisir à nouveau votre adresse e-mail.",
+    "unsubscribe": "Quitter la liste d’attente iOS",
+    "privacy": "Politique de confidentialité",
+    "contact": "Écrivez-nous",
+    "reason": "Vous recevez cet e-mail car vous avez confirmé votre inscription à la liste d’attente VocaKeep pour iOS."
+  },
+  "uk": {
+    "subject": "Ви у списку очікування VocaKeep для iOS",
+    "title": "Ви у списку.",
+    "lead": "Вашу електронну адресу підтверджено. Дякуємо за інтерес до VocaKeep для iOS.",
+    "detail": "Ми напишемо, коли застосунок для iOS стане доступним. Цей запис стосується лише запуску iOS, а не розсилки новин.",
+    "note": "Плани змінилися? Нижче можна вийти зі списку очікування без повторного введення електронної адреси.",
+    "unsubscribe": "Вийти зі списку очікування iOS",
+    "privacy": "Політика конфіденційності",
+    "contact": "Напишіть нам",
+    "reason": "Ви отримали цей лист, тому що підтвердили запис до списку очікування VocaKeep для iOS."
+  }
+}
