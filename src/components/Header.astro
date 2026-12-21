@@ -35,6 +35,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
       <LanguageSwitcher />
       <a
         href={externalLinks.playStore}
+        data-analytics-position="header"
         class="inline-flex shrink-0 items-center justify-center rounded-full bg-brand px-[25px] py-[15px] text-sm leading-4 font-semibold text-white transition-colors hover:bg-brand-hover"
       >
         {t("Download VocaKeep")}
@@ -83,6 +84,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, "");
         ))}
         <a
           href={externalLinks.playStore}
+          data-analytics-position="mobile_menu"
           class="mobile-navigation-download rounded-xl bg-brand px-5 py-4 text-center text-sm leading-4 font-semibold text-white transition-colors hover:bg-brand-hover"
         >
           {t("Download VocaKeep")}

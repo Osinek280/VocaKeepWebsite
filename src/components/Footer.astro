@@ -1,5 +1,6 @@
 ---
 import { getI18n, routeInfo } from "../i18n";
+import CookieSettings from "./CookieSettings.astro";
 const { t, href: localizedHref } = getI18n(Astro.url);
 import { documentLinks, navigationLinks, externalLinks, site } from "../site";
 const year = new Date().getFullYear();
@@ -41,7 +42,11 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
           </li>
         ))}
         <li>
-          <a href={externalLinks.playStore} class="footer-link">
+          <a
+            href={externalLinks.playStore}
+            class="footer-link"
+            data-analytics-position="footer"
+          >
             {t("Android App")}
           </a>
         </li>
@@ -79,6 +84,9 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
             </a>
           </li>
         ))}
+        <li>
+          <CookieSettings />
+        </li>
       </ul>
     </nav>
     <div class="min-w-0 min-[340px]:col-span-2 lg:col-span-1">

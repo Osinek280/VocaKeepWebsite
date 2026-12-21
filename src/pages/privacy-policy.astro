@@ -6,7 +6,7 @@ import { externalLinks, legal } from "../site";
 const { retention } = legal;
 ---
 
-<DocumentLayout title={t("Privacy Policy")}>
+<DocumentLayout title={t("Privacy Policy")} updated="2026-12-21">
   <p slot="intro">
     {t(
       "This policy covers the VocaKeep website and Android app. The operator below is responsible for how we use your personal data and is the data controller. Contact us here with any privacy request.",
@@ -16,20 +16,19 @@ const { retention } = legal;
   <h2>{t("Visiting the website")}</h2>
   <p>
     {t(
-      "GitHub Pages hosts this site. Your browser sends your IP address, the requested page and technical request information so the site can load. GitHub logs visitor IP addresses for security. We rely on our legitimate interest in running a reliable site and preventing abuse. GitHub controls its security log retention under its",
-    )}{" "}
-    <a href={externalLinks.githubPrivacy}>{t("privacy statement")}</a>.
+      "Our hosting provider receives your IP address, the requested page and technical request information to deliver the website and protect it against abuse. The GitHub Pages preview is hosted by GitHub. This processing is separate from optional Google Analytics.",
+    )}
   </p>
 
   <h2 id="analytics">{t("Google Analytics on the website")}</h2>
   <p>
     {t(
-      "Google Analytics 4 (GA4) is planned. This version of the site does not load it or set analytics cookies. When we introduce it, we will ask for your consent before loading the Google tag. You will be able to decline and still use the whole site.",
+      "On vocakeep.com, we use Google Analytics 4 (GA4) only with your consent. Until you accept analytics cookies in the banner, we do not load the Google tag, send analytics data to Google or set analytics cookies. Rejecting leaves the whole site available. Analytics is disabled on local and GitHub Pages previews.",
     )}
   </p>
   <p>
     {t(
-      "With permission, we will use Google Analytics to see which pages people visit and how often they follow links to Google Play. A click tells us that someone opened a link. It cannot confirm an installation or purchase.",
+      "With permission, we measure page visits, clicks to Google Play and successful contact or iOS waitlist form submissions. A waitlist submission requests a confirmation email; it does not confirm signup. A store click cannot confirm an installation or purchase. We do not send form contents, email addresses, URL query parameters, fragments or guide search terms to Analytics.",
     )}
   </p>
   <ul>
@@ -41,15 +40,15 @@ const { retention } = legal;
     <li>
       {t("The")} <code>_ga</code> {t("cookie distinguishes browsers and")}{" "}
       <code>_ga_*</code>{" "}
-      {t("maintains session information. Their planned lifetime is up to")}{" "}
+      {t("maintains session information. Their lifetime is up to")}{" "}
       {t(retention.gaCookies)}{" "}
       {t("from the last update. Browser settings may shorten it. See")}{" "}
       <a href={externalLinks.analyticsCookies}>{t("Google’s cookie guide")}</a>.
     </li>
     <li>
-      {t("We plan to retain user and event data for")} {t(retention.gaEvents)}
+      {t("We retain user and event data for")} {t(retention.gaEvents)}
       {t(
-        ". Aggregated reports may remain available longer. We do not plan to use this data for personalised ads or combine it with your app activity.",
+        ". Aggregated reports may remain available longer. We disable advertising storage and personalisation signals and do not combine this data with your app activity.",
       )}
     </li>
   </ul>
@@ -57,7 +56,7 @@ const { retention } = legal;
     {t("We will remember your choice in this browser for")}{" "}
     {t(retention.cookieChoice)}{" "}
     {t(
-      "to honour your preference. You will be able to change it at any time through Cookie settings in the footer. Clearing site data removes the saved choice. Each browser has its own settings.",
+      "(180 days) in localStorage to honour your preference, using sessionStorage or temporary memory if needed. You can change your choice through Cookie settings in the footer. Withdrawal stops future collection and removes Analytics cookies from this site; it cannot recall requests already sent or automatically erase data already received by Google. Clearing site data removes the saved choice. Each browser has its own settings.",
     )}
   </p>
 

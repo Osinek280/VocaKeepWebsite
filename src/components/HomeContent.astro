@@ -111,7 +111,11 @@ const sources = [
   <div class="wrap squircle">
     <h2 id="start">{t("Start practising with VocaKeep.")}</h2>
     <div class="actions">
-      <a class="download squircle" href={externalLinks.playStore}>
+      <a
+        class="download squircle"
+        href={externalLinks.playStore}
+        data-analytics-position="home"
+      >
         {t("Download on Android")}
       </a>
       <a href={localizedHref("/pricing/")}>

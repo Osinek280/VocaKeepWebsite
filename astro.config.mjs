@@ -38,7 +38,7 @@ export default defineConfig({
         Sidebar: "./src/components/GuideSidebar.astro",
         PageSidebar: "./src/components/GuideOutline.astro",
         PageTitle: "./src/components/GuideTitle.astro",
-        Footer: "@astrojs/starlight/components/Pagination.astro",
+        Footer: "./src/components/GuideFooter.astro",
       },
       sidebar: [
         {

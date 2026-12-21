@@ -216,6 +216,11 @@ const endpoint =
             status.textContent = this.dataset.success!;
             status.dataset.state = "success";
             this.completed = true;
+            document.dispatchEvent(
+              new CustomEvent("vocakeep:form-success", {
+                detail: { kind: this.dataset.kind },
+              }),
+            );
             status.hidden = false;
             status.focus();
             button.hidden = true;

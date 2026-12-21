@@ -57,7 +57,7 @@ base path. Without JavaScript, a meta refresh redirects to the default Home page
 
 The `legal` object in `src/site.ts` holds sample operator details, proposed
 retention periods and the draft flag. Verify these and the purchase terms
-before publication. GA4 is described as planned and is disabled.
+before publication. GA4 is consent-gated on production; see the Analytics section below.
 See the [Home and Features proposal](docs/home-and-features.md) for copy,
 screen references and the launch checklist (in Polish).
 
@@ -122,6 +122,40 @@ production origin, `BASE_PATH` to `/` for a root deployment and `INDEX_HOME`
 to `true` in the build environment. Only Home will be indexable. GitHub's
 `*.github.io` test host always keeps noindex. Check the real Google Play URL
 before launch.
+
+## Analytics and cookie consent
+
+Production uses GA4 stream `G-RV156TVVHL`. The Google tag loads only after an
+explicit acceptance of analytics cookies, and only when both the build's
+`SITE_URL` and the browser origin are `https://vocakeep.com`. Development and
+GitHub Pages previews display the banner for review but never load Analytics.
+Marketing pages and the Starlight guide share the banner and Cookie settings.
+
+Accept and Reject have equal prominence. The versioned choice lasts 180 days in
+localStorage, with sessionStorage and document memory as fallbacks. Cookie settings
+in the footer reopens the banner. Rejection or withdrawal stops collection and
+clears `_ga` cookies; after withdrawal a reload removes the Google tag's listeners.
+Storage changes synchronize consent across tabs. JavaScript disabled means no
+Analytics and no banner or settings button.
+
+Only `page_view`, `play_store_click` (button position) and `form_success`
+(`contact` or `waitlist`) are sent by the site. Astro navigation records one page
+view per path change. A successful waitlist request is not a confirmed signup.
+URLs omit queries and fragments; external referrers retain only their origin.
+Form values and guide search terms are never passed to Analytics. Advertising
+storage, advertising user data, Google signals and ad personalisation are disabled.
+
+In GA4, enhanced measurement is off to prevent duplicate history page views and
+automatic form/search/link collection. Keep it off when changing stream settings.
+User and event retention are both 2 months; reset on new activity is off. Google
+changes to retention take effect after 24 hours. Aggregated reports can remain
+longer. The `_ga` cookies have a maximum lifetime of 2 years from their last update.
+
+Validate with `npm test`. After production deployment, verify a fresh browser
+sends no Google requests before consent or after rejection, receives one page view
+after acceptance and each navigation, and stops after withdrawal. Check GA4 Realtime
+using an accepted production visit. A blocked tag or lack of consent means that
+visit is absent from reports.
 
 ## Branding
 

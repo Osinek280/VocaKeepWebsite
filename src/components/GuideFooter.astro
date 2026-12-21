@@ -1,0 +1,18 @@
+---
+import Pagination from "@astrojs/starlight/components/Pagination.astro";
+import Analytics from "./Analytics.astro";
+import CookieSettings from "./CookieSettings.astro";
+---
+
+<Pagination />
+<div class="guide-cookie-settings">
+  <CookieSettings />
+</div>
+<Analytics />
+
+<style>
+  .guide-cookie-settings {
+    margin-top: 24px;
+    font-size: 0.875rem;
+  }
+</style>
