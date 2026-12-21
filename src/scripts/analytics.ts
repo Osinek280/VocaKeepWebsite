@@ -141,8 +141,16 @@ function pageView() {
       ad_user_data: "denied",
       ad_personalization: "denied",
     });
+    // An upgraded Google tag can initialize its destination before processing
+    // our stream config. Suppress its automatic view globally before `js`,
+    // including when a browser still has the previous container version cached.
+    analyticsWindow.gtag!("set", {
+      ...pageFields(),
+      send_page_view: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
     if (firstStart) analyticsWindow.gtag!("js", new Date());
-    analyticsWindow.gtag!("set", pageFields());
     analyticsWindow.gtag!("config", measurementId, {
       send_page_view: false,
       allow_google_signals: false,
