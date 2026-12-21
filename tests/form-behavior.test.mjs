@@ -16,6 +16,7 @@ function fixture(fetch, kind = "contact", search = "") {
   const label = { textContent: "Send" };
   const status = { hidden: true, dataset: {}, focus() {} };
   const confirmation = { hidden: true };
+  const events = [];
   let handler;
   const form = {
     action: "https://vocakeep.com/api/forms.php",
@@ -61,6 +62,17 @@ function fixture(fetch, kind = "contact", search = "") {
       },
     },
     crypto,
+    document: {
+      dispatchEvent(event) {
+        events.push(event);
+      },
+    },
+    CustomEvent: class {
+      constructor(type, options) {
+        this.type = type;
+        this.detail = options.detail;
+      }
+    },
     AbortController,
     setTimeout,
     clearTimeout,
@@ -81,6 +93,7 @@ function fixture(fetch, kind = "contact", search = "") {
     button,
     status,
     confirmation,
+    events,
     submit: () => handler({ preventDefault() {} }),
   };
 }
@@ -104,6 +117,7 @@ test("pending submission freezes inputs and double clicks send only once", async
   assert.equal(ui.button.disabled, true);
   await ui.submit();
   assert.equal(calls.length, 1);
+  assert.equal(ui.events.length, 0);
   assert.equal(calls[0].language, "pl");
   resolve(response(202, { ok: true }));
   await pending;
@@ -111,6 +125,9 @@ test("pending submission freezes inputs and double clicks send only once", async
   assert.equal(ui.button.hidden, true);
   await ui.submit();
   assert.equal(calls.length, 1);
+  assert.equal(ui.events.length, 1);
+  assert.equal(ui.events[0].type, "vocakeep:form-success");
+  assert.equal(JSON.stringify(ui.events[0].detail), '{"kind":"contact"}');
 });
 
 test("network retry preserves fields and request ID; changed content gets a new ID", async () => {
@@ -128,6 +145,7 @@ test("network retry preserves fields and request ID; changed content gets a new 
   ui.form.values.message = "Corrected message";
   await ui.submit();
   assert.notEqual(ids[1], ids[2]);
+  assert.equal(ui.events.length, 0);
 });
 
 test("HTML throttling and uncertain provider outcomes display useful errors", async () => {
@@ -145,6 +163,8 @@ test("HTML throttling and uncertain provider outcomes display useful errors", as
   await unknown.submit();
   assert.equal(unknown.status.textContent, "uncertain");
   assert.ok(unknown.fields.every((field) => !field.disabled));
+  assert.equal(limited.events.length, 0);
+  assert.equal(unknown.events.length, 0);
 });
 
 test("confirmation return displays confirmation without submitting another request", () => {
@@ -157,4 +177,5 @@ test("confirmation return displays confirmation without submitting another reque
   );
   assert.equal(ui.form.hidden, true);
   assert.equal(ui.confirmation.hidden, false);
+  assert.equal(ui.events.length, 0);
 });
