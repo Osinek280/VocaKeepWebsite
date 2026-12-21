@@ -233,6 +233,14 @@ test("acceptance loads one GA4 tag with advertising denied and sanitized page da
   assert.equal(commands[0][2].ad_storage, "denied");
   assert.equal(commands[0][2].ad_user_data, "denied");
   assert.equal(commands[0][2].ad_personalization, "denied");
+  const globalSettings = commands.find(([type]) => type === "set");
+  assert.equal(globalSettings[1].send_page_view, false);
+  assert.equal(globalSettings[1].allow_google_signals, false);
+  assert.equal(globalSettings[1].allow_ad_personalization_signals, false);
+  assert.ok(
+    commands.indexOf(globalSettings) <
+      commands.findIndex(([type]) => type === "js"),
+  );
   const config = commands.find(([type]) => type === "config")[2];
   assert.equal(config.send_page_view, false);
   assert.equal(config.allow_google_signals, false);

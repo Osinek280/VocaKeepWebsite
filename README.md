@@ -147,6 +147,13 @@ storage, advertising user data, Google signals and ad personalisation are disabl
 
 In GA4, enhanced measurement is off to prevent duplicate history page views and
 automatic form/search/link collection. Keep it off when changing stream settings.
+Google upgraded this stream's tag to container `GTM-NWJX4JGG`. Its published
+version 2 also disables every automatic event detector and user-provided data
+capabilities. The GA4 destination has `send_page_view=false`, and **Ignore duplicate
+instances of on-page configuration** is unchecked so website settings are applied.
+Keep these container settings when publishing future versions. The website also
+sets `send_page_view=false` globally before `gtag('js', ...)` to suppress the
+initial automatic view even with an older cached container.
 User and event retention are both 2 months; reset on new activity is off. Google
 changes to retention take effect after 24 hours. Aggregated reports can remain
 longer. The `_ga` cookies have a maximum lifetime of 2 years from their last update.
