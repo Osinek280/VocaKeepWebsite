@@ -2,13 +2,28 @@
 import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 import starlight from "@astrojs/starlight";
+import sitemap from "@astrojs/sitemap";
 import { languages, defaultLocale } from "./src/i18n/locales.ts";
+import { isIndexablePage } from "./src/seo.ts";
+
+const site = process.env.SITE_URL || "https://osinek280.github.io";
+const base = process.env.BASE_PATH || "/";
+const indexingEnabled = process.env.INDEX_SITE === "true";
 
 export default defineConfig({
-  site: process.env.SITE_URL || "https://osinek280.github.io",
-  base: process.env.BASE_PATH || "/",
+  site,
+  base,
   trailingSlash: "always",
   integrations: [
+    sitemap({
+      filter: (page) => isIndexablePage(new URL(page), indexingEnabled, base),
+      i18n: {
+        defaultLocale,
+        locales: Object.fromEntries(
+          Object.keys(languages).map((lang) => [lang, lang]),
+        ),
+      },
+    }),
     starlight({
       title: {
         en: "VocaKeep Guide",
@@ -27,9 +42,6 @@ export default defineConfig({
       ),
       favicon: "/favicon.svg",
       disable404Route: true,
-      head: [
-        { tag: "meta", attrs: { name: "robots", content: "noindex, follow" } },
-      ],
       customCss: ["./src/styles/guide.css"],
       components: {
         Head: "./src/components/GuideHead.astro",
