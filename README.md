@@ -117,11 +117,18 @@ Transition animations are disabled. Direct URLs and navigation without
 JavaScript still serve complete static HTML. The browser displays its vertical scrollbar only when the page content
 requires scrolling. The footer background spans the entire available width.
 
-All pages default to `noindex, follow`. For launch set `SITE_URL` to the
-production origin, `BASE_PATH` to `/` for a root deployment and `INDEX_HOME`
-to `true` in the build environment. Only Home will be indexable. GitHub's
-`*.github.io` test host always keeps noindex. Check the real Google Play URL
-before launch.
+Local and staging builds default to `noindex, follow`. Production builds use
+`SITE_URL=https://vocakeep.com`, `BASE_PATH=/` and `INDEX_SITE=true`. This enables
+indexing for Home, the guide, Pricing, Contact and the iOS waitlist in all six
+languages. Draft legal documents and error pages remain `noindex` and are excluded
+from the sitemap. The shared policy is in `src/seo.ts`; add new ready routes there.
+Only the exact production origin can opt in, even if a preview sets `INDEX_SITE=true`.
+
+`@astrojs/sitemap` generates `sitemap-index.xml` and `sitemap-0.xml` with language
+alternates for indexable pages. Preview builds do not generate a sitemap.
+The generated `robots.txt` allows crawling so crawlers can read `noindex` tags;
+only production advertises its sitemap. Submit `https://vocakeep.com/sitemap-index.xml`
+in Search Console once, then future builds update the map automatically.
 
 ## Analytics and cookie consent
 
@@ -217,9 +224,9 @@ files, so the existing `api/`, private hosting configuration and older package
 versions remain intact. Removed static pages/assets also remain on the host until
 explicitly cleaned up. A deployment is atomic per file, not for the whole site.
 
-The website stays `noindex` by default. Set the repository variable
-`PRODUCTION_INDEX_HOME=true` only when ready to index production Home. The preview
-always stays `noindex`. The preview's forms still use the existing production API;
+The workflow enables `INDEX_SITE` for `main` and pull requests targeting `main`.
+The `dev` preview always stays `noindex`. The old `PRODUCTION_INDEX_HOME` repository
+variable is no longer used. The preview's forms still use the existing production API;
 submitting them has the same effects as submitting on `vocakeep.com`.
 
 Production PHP files and the private Brevo configuration are managed separately;

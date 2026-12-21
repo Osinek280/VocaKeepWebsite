@@ -3,6 +3,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
 import { runInNewContext } from "node:vm";
+import { isIndexablePage } from "../src/seo.ts";
 
 const base = `${(process.env.BASE_PATH || "/").replace(/\/$/, "")}/`;
 const guideRoutes = readdirSync("src/content/docs/features")
@@ -93,8 +94,16 @@ for (const route of routes) {
     const canonical = new URL(base + route, origin);
     assert.ok(html.includes(`rel="canonical" href="${canonical.href}"`));
     assert.ok(html.includes(`property="og:url" content="${canonical.href}"`));
-    if (route)
-      assert.ok(html.includes('name="robots" content="noindex, follow"'));
+    const indexed = isIndexablePage(
+      canonical,
+      process.env.INDEX_SITE === "true",
+      base,
+    );
+    assert.ok(
+      html.includes(
+        `name="robots" content="${indexed ? "index" : "noindex"}, follow"`,
+      ),
+    );
 
     const references = Array.from(
       html.matchAll(/\b(?:href|src)="([^"]+)"/g),
@@ -174,9 +183,11 @@ test("legal pages explain the separate analytics choices and link to each other"
 test("home presents the Android app, screenshots and production SEO", () => {
   const html = readFileSync(resolve(dist, "index.html"), "utf8");
   const canonical = new URL(base, origin);
-  const indexed =
-    process.env.INDEX_HOME === "true" &&
-    !canonical.hostname.endsWith(".github.io");
+  const indexed = isIndexablePage(
+    canonical,
+    process.env.INDEX_SITE === "true",
+    base,
+  );
   assert.ok(
     html.includes(
       'name="robots" content="' + (indexed ? "index" : "noindex") + ', follow"',

@@ -16,7 +16,7 @@ concurrency:
 env:
   SITE_URL: ${{ (github.ref == 'refs/heads/main' || github.base_ref == 'main') && 'https://vocakeep.com' || 'https://osinek280.github.io' }}
   BASE_PATH: ${{ (github.ref == 'refs/heads/main' || github.base_ref == 'main') && '/' || '/VocaKeepWebsite' }}
-  INDEX_HOME: ${{ github.ref == 'refs/heads/main' && vars.PRODUCTION_INDEX_HOME || 'false' }}
+  INDEX_SITE: ${{ (github.ref == 'refs/heads/main' || github.base_ref == 'main') && 'true' || 'false' }}
 
 jobs:
   check:
@@ -32,6 +32,13 @@ jobs:
       - run: npm ci
       - run: npm run format:check
       - run: npm test
+      - name: Verify staging remains excluded from search
+        env:
+          SITE_URL: https://osinek280.github.io
+          BASE_PATH: /VocaKeepWebsite
+          INDEX_SITE: "false"
+          DIST_DIR: dist-staging
+        run: npx astro build --outDir dist-staging && node --test tests/seo.test.mjs tests/site.test.mjs tests/i18n.test.mjs
       - run: python -m unittest discover -s tests -p "test_*.py"
       - run: npm run test:server
       - name: Upload tested preview
