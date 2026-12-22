@@ -40,7 +40,7 @@ export default defineConfig({
           { label, lang },
         ]),
       ),
-      favicon: "/favicon.svg",
+      favicon: "/favicon.png",
       disable404Route: true,
       customCss: ["./src/styles/guide.css"],
       components: {

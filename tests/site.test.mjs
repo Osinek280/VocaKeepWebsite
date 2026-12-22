@@ -155,7 +155,7 @@ for (const route of routes) {
         `Wrong active link: ${link}`,
       );
     }
-    assert.ok(html.includes(`href="${base}favicon.svg"`));
+    assert.ok(html.includes(`href="${base}favicon.png"`));
     assert.ok(html.includes(`src="${base}brand/logo-horizontal.svg"`));
   });
 }
