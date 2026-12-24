@@ -12,6 +12,7 @@ export const legal = {
   operator: "Example Vocabulary Studio sp. z o.o.",
   address: "ul. Przykładowa 00, 00-000 Warsaw, Poland",
   registration: "KRS 0000000000 · NIP 0000000000",
+  phone: "+48 575 642 010",
   retention: {
     support: "12 months",
     posthog: "12 months",
