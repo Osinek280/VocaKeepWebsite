@@ -49,15 +49,16 @@ for formatting on save; install the workspace's recommended extensions.
 - `/features/` — searchable guide with 20 articles per language.
 - `/ios-waitlist/` — iOS launch waitlist, with email confirmation through Brevo.
 - `/contact/` — bug reports, feature suggestions and feedback, with a contact form.
-- `/privacy-policy/`, `/terms-of-service/` — draft website and Android documents.
+- `/privacy-policy/`, `/terms-of-service/` — privacy policy and terms for the Android app and website.
 
 Unknown URLs redirect to Home through the generated `404.html`, locally and on
 GitHub Pages. The redirect preserves a supported language prefix and the deployment
 base path. Without JavaScript, a meta refresh redirects to the default Home page.
 
-The `legal` object in `src/site.ts` holds sample operator details, proposed
-retention periods and the draft flag. Verify these and the purchase terms
-before publication. GA4 is consent-gated on production; see the Analytics section below.
+The `legal` object in `src/site.ts` holds the operator's identity, contact phone
+and retention periods. The legal documents cover the Android app and website;
+see [legal review](docs/legal-review.md) for verified facts, sources and the
+hosting log retention limitation. GA4 is consent-gated on production; see the Analytics section below.
 See the [Home and Features proposal](docs/home-and-features.md) for copy,
 screen references and the launch checklist (in Polish).
 
@@ -80,10 +81,10 @@ Guide articles live in `src/content/docs/{locale}/features/`; the English
 originals remain in `src/content/docs/features/`.
 
 Translations were prepared from automatic drafts, with corrections to shared
-navigation, marketing copy and app terminology. The longer guide and legal
-translations still need editorial review; translation completeness tests do
-not establish linguistic or legal accuracy. Legal documents retain their
-existing draft status and sample operator information.
+navigation, marketing copy and app terminology. Legal documents were updated
+in all six languages on 2026-12-22, including corrections to the Polish legal
+text. Translation completeness tests do not establish linguistic or legal
+accuracy. Longer guide translations still need editorial review.
 
 The language switcher uses native links and works without JavaScript. It
 preserves the current page; translated guide headings can have different
@@ -120,7 +121,7 @@ requires scrolling. The footer background spans the entire available width.
 Local and staging builds default to `noindex, follow`. Production builds use
 `SITE_URL=https://vocakeep.com`, `BASE_PATH=/` and `INDEX_SITE=true`. This enables
 indexing for Home, the guide, Pricing, Contact and the iOS waitlist in all six
-languages. Draft legal documents and error pages remain `noindex` and are excluded
+languages. Legal documents and error pages remain `noindex` and are excluded
 from the sitemap. The shared policy is in `src/seo.ts`; add new ready routes there.
 Only the exact production origin can opt in, even if a preview sets `INDEX_SITE=true`.
 
