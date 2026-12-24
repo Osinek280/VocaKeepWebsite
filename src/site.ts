@@ -35,7 +35,8 @@ export const externalLinks = {
   mlKitData: "https://developers.google.com/ml-kit/android-data-disclosure",
   playRefunds: "https://support.google.com/googleplay/answer/2479637?hl=en",
   dataAuthority: "https://uodo.gov.pl/en",
-  playStore: "https://play.google.com/store",
+  playStore:
+    "https://play.google.com/store/apps/details?id=com.ontech.vocakeep",
   subscriptions: "https://play.google.com/store/account/subscriptions",
   contact: `mailto:${site.email}`,
 } as const;

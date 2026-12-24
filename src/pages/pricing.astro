@@ -1,6 +1,6 @@
 ---
 import { getI18n } from "../i18n";
-const { t } = getI18n(Astro.url);
+const { t, locale } = getI18n(Astro.url);
 import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
@@ -18,19 +18,23 @@ const features = [
 const plans = [
   {
     name: t("Monthly"),
-    price: "$4.99",
+    usd: "$4.99",
+    pln: "24,99 zł",
     period: t("/month"),
     note: t("Billed monthly."),
   },
   {
     name: t("Yearly"),
-    price: "$49.99",
+    usd: "$49.99",
+    pln: "249,99 zł",
     period: t("/year"),
-    note: t("Save $9.89 a year compared with paying monthly."),
+    note: t("Save {amount} a year compared with paying monthly."),
+    savings: { usd: "$9.89", pln: "49,89 zł" },
   },
   {
     name: t("Lifetime"),
-    price: "$149.99",
+    usd: "$149.99",
+    pln: "749,99 zł",
     period: t("once"),
     note: t("One purchase. No recurring payments."),
   },
@@ -76,17 +80,39 @@ const questions = [
 <BaseLayout
   title={t("Pricing")}
   description={t(
-    "Try VocaKeep free for 7 days. Choose monthly at $4.99, yearly at $49.99, or lifetime at $149.99. Purchases through Google Play.",
+    "Try VocaKeep free for 7 days. Choose a monthly or yearly subscription, or lifetime access. See prices for Poland and the United States. Purchases through Google Play.",
   )}
 >
   <div class="pricing-page">
     <section class="pricing-heading" aria-labelledby="pricing-title">
       <h1 id="pricing-title">{t("Pricing")}</h1>
       <p>
-        {t("Start a subscription with a 7-day free trial.")}
-        <br />
+        {t("Start a subscription with a 7-day free trial.")}{" "}
         {t("Full access to every VocaKeep feature.")}
       </p>
+      <fieldset class="pricing-market">
+        <legend>{t("Prices for")}</legend>
+        <div class="pricing-market-options">
+          <label>
+            <input
+              type="radio"
+              name="pricing-market"
+              value="pln"
+              checked={locale === "pl"}
+            />
+            <span>{t("Poland (PLN)")}</span>
+          </label>
+          <label>
+            <input
+              type="radio"
+              name="pricing-market"
+              value="usd"
+              checked={locale !== "pl"}
+            />
+            <span>{t("United States (USD)")}</span>
+          </label>
+        </div>
+      </fieldset>
     </section>
 
     <section class="pricing-plans" aria-label={t("VocaKeep plans")}>
@@ -94,7 +120,10 @@ const questions = [
         <article class="pricing-card">
           <h2>{plan.name}</h2>
           <p class="pricing-amount">
-            <span>{plan.price}</span>
+            <span class="pricing-value">
+              <span data-market="pln">{plan.pln}</span>
+              <span data-market="usd">{plan.usd}</span>
+            </span>
             <span class="pricing-period">{plan.period}</span>
           </p>
           <ul>
@@ -115,7 +144,20 @@ const questions = [
               </li>
             ))}
           </ul>
-          <p class="pricing-note">{plan.note}</p>
+          <p class="pricing-note">
+            {plan.savings ? (
+              <>
+                <span data-market="pln">
+                  {plan.note.replace("{amount}", plan.savings.pln)}
+                </span>
+                <span data-market="usd">
+                  {plan.note.replace("{amount}", plan.savings.usd)}
+                </span>
+              </>
+            ) : (
+              plan.note
+            )}
+          </p>
         </article>
       ))}
     </section>
@@ -135,7 +177,7 @@ const questions = [
       </p>
       <p>
         {t(
-          "Displayed prices apply to Google Play accounts billed in USD. For other currencies, the price shown in Google Play applies. Review the price and purchase terms before confirming. Subscriptions renew after the trial unless cancelled before it ends.",
+          "Displayed prices are for Poland (PLN) or the United States (USD), depending on your selection. Your price depends on your Google Play country. Google Play shows your final local price and purchase terms before you confirm. After the trial, subscriptions renew automatically unless cancelled before the trial ends.",
         )}
       </p>
     </div>
@@ -173,23 +215,23 @@ const questions = [
   .pricing-page {
     width: min(1120px, calc(100% - 80px));
     margin-inline: auto;
-    padding-block: 10px 0;
+    padding-block: 0;
   }
   .pricing-heading {
-    padding-block: 20px;
+    padding-block: 4px 0;
     text-align: center;
   }
   h1 {
-    font-size: 65px;
+    font-size: 40px;
     font-weight: 900;
     line-height: 1.1;
     letter-spacing: -1.5px;
   }
   .pricing-heading p {
-    max-width: 500px;
-    margin: 5px auto 0;
+    max-width: 760px;
+    margin: 8px auto 0;
     color: var(--color-muted);
-    font-size: 20px;
+    font-size: 15px;
     font-weight: 500;
     line-height: 1.4;
     letter-spacing: -0.5px;
@@ -198,9 +240,60 @@ const questions = [
   .pricing-plans {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-    max-width: 1000px;
-    margin: 40px auto;
+    gap: 16px;
+    margin: 20px auto;
+  }
+  .pricing-market {
+    border: 0;
+    padding: 0;
+    margin: 12px auto 0;
+  }
+  .pricing-market legend {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .pricing-market-options {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    border: 1px solid var(--color-line);
+    border-radius: 24px;
+    padding: 3px;
+  }
+  .pricing-market label {
+    position: relative;
+    cursor: pointer;
+  }
+  .pricing-market input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+  .pricing-market label span {
+    display: block;
+    border-radius: 20px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .pricing-market input:checked + span {
+    background: var(--color-brand);
+    color: white;
+  }
+  .pricing-market input:focus-visible + span {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  .pricing-page:has(input[value="pln"]:checked) [data-market="usd"],
+  .pricing-page:has(input[value="usd"]:checked) [data-market="pln"] {
+    display: none;
   }
   .pricing-card {
     display: flex;
@@ -208,27 +301,30 @@ const questions = [
     flex-direction: column;
     border: 1px solid var(--color-line);
     border-radius: 20px;
-    padding: 30px;
-    gap: 20px;
+    padding: 22px;
+    gap: 12px;
     box-shadow: 0 3px 6px #2a1a4a0f;
   }
   .pricing-card h2 {
-    font-size: 31px;
+    font-size: 24px;
     font-weight: 600;
     letter-spacing: normal;
-    line-height: 1.5;
+    line-height: 1.25;
   }
   .pricing-amount {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
     gap: 8px;
+    min-height: 68px;
+    align-content: start;
   }
-  .pricing-amount > span:first-child {
-    font-size: 54px;
+  .pricing-value {
+    font-size: clamp(34px, 3.5vw, 44px);
     font-weight: 700;
     line-height: 1;
-    letter-spacing: -3px;
+    letter-spacing: -2px;
+    white-space: nowrap;
   }
   .pricing-period {
     color: var(--color-muted);
@@ -238,30 +334,31 @@ const questions = [
   }
   .pricing-card ul {
     display: grid;
-    gap: 10px;
-    padding-top: 10px;
+    gap: 8px;
+    padding-top: 4px;
   }
   .pricing-card li {
     display: flex;
     align-items: flex-start;
-    gap: 10px;
+    gap: 8px;
     color: var(--color-muted);
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 1.5;
-    min-height: 24px;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.45;
+    min-height: 20px;
   }
   .pricing-card svg {
-    width: 20px;
-    height: 20px;
+    width: 16px;
+    height: 16px;
     flex-shrink: 0;
-    margin: 2px;
+    margin-top: 2px;
     color: var(--color-brand);
   }
   .pricing-note {
     margin-top: auto;
+    padding-top: 8px;
     color: var(--color-muted);
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.5;
   }
   .pricing-purchase {
@@ -372,13 +469,21 @@ const questions = [
   }
   @media (max-width: 900px) {
     .pricing-plans {
-      max-width: 420px;
+      max-width: 480px;
       grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .pricing-card {
+      padding: 20px;
+      gap: 10px;
+    }
+    .pricing-amount {
+      min-height: 0;
     }
   }
   @media (max-width: 680px) {
     .pricing-heading {
-      padding: 20px 10px;
+      padding: 8px 0 0;
     }
     h1 {
       font-size: 33px;
@@ -386,7 +491,19 @@ const questions = [
       letter-spacing: -0.5px;
     }
     .pricing-heading p {
-      font-size: 13px;
+      font-size: 14px;
+      letter-spacing: normal;
+    }
+    .pricing-plans {
+      margin-block: 18px;
+    }
+    .pricing-market {
+      margin-top: 12px;
+    }
+    .pricing-faq h2 {
+      font-size: 32px;
+      letter-spacing: -0.5px;
+      margin-bottom: 24px;
     }
     .pricing-faq {
       padding: 40px 10px;
@@ -394,7 +511,7 @@ const questions = [
   }
   @media (max-width: 360px) {
     .pricing-faq h2 {
-      font-size: 44px;
+      font-size: 28px;
     }
   }
   @media (prefers-reduced-motion: reduce) {
