@@ -5,108 +5,81 @@ import DocumentLayout from "../layouts/DocumentLayout.astro";
 import { externalLinks } from "../site";
 ---
 
-<DocumentLayout title={t("Terms of Service")}>
+<DocumentLayout title={t("Terms of Service")} updated="2026-12-22">
   <p slot="intro">
     {t(
       "These terms cover the VocaKeep website and Android app. The following operator provides VocaKeep and handles support and complaints.",
     )}
   </p>
-
   <h2>{t("Using VocaKeep")}</h2>
   <p>
     {t(
-      "VocaKeep helps you collect vocabulary, practise with examples and schedule reviews. You can browse the website without paying. The app requires a compatible Android device. Check Google Play for compatibility and availability in your region. Downloads, purchases and some speech services require internet access and may use mobile data.",
+      "VocaKeep is a vocabulary-learning app for personal use. It requires Android 7.0 or later and Google Play for purchases. The website requires a current browser; forms require JavaScript. Internet is needed for downloads, purchases and access verification at least every 24 hours, including Lifetime. Obtain a guardian’s consent where legally required.",
     )}
   </p>
   <p>
     {t(
-      "You may use the app for personal study under a limited, non-exclusive licence for the duration of your access. If local law requires a parent or guardian’s permission to use the service or make a purchase, obtain it first.",
-    )}
-  </p>
-
-  <h2>{t("Your materials and our software")}</h2>
-  <p>
-    {t(
-      "You retain your rights to your own entries and examples. Only import or share materials you have permission to use. Respect other people’s privacy and copyright. Do not interfere with the service, bypass payment controls or redistribute our software, branding or starter sets without permission, except where the law allows it.",
+      "Website services are free and end when you leave or your enquiry is completed. Waitlist membership starts with email confirmation and ends on unsubscribe or closure. App use starts on installation and acceptance of these terms; paid access starts when Google Play confirms payment. You may stop using the app at any time. Save or print these terms from your browser.",
     )}
   </p>
   <p>
     {t(
-      "Your dictionary is stored locally. Before changing phones, clearing storage or uninstalling, export the entries you want to keep. Choose JSON with learning progress to include review history. Check your saved file before deleting the original.",
+      "Your entries remain yours and are stored locally; export a backup before uninstalling or changing devices. Respect copyright and privacy. Unlawful content and interference with the service are prohibited. The software is licensed for personal use; statutory exceptions remain unaffected.",
     )}
   </p>
-
-  <h2>{t("Study suggestions")}</h2>
-  <p>
-    {t(
-      "Review dates are estimates. Practice results cannot guarantee a particular exam score. Machine translations and pronunciation can vary by language, context and speech engine. Check suggested meanings before saving them.",
-    )}
-  </p>
-
   <h2>{t("Plans and payment")}</h2>
   <p>
-    {t("Our")} <a href={localizedHref("/pricing/")}>{t("pricing page")}</a>{" "}
     {t(
-      "describes the plans. Purchases take place in the Android app through Google Play. Review the local price, taxes, renewal dates, eligibility and payment terms shown by Google Play before confirming.",
+      "Purchases take place through Google Play, which displays the final price and terms before confirmation. Monthly and yearly subscriptions renew automatically until cancelled. An eligible 7-day trial becomes paid unless cancelled before it ends.",
     )}
   </p>
-  <ul>
-    <li>
-      <strong>{t("Monthly and yearly subscriptions.")}</strong>{" "}
-      {t(
-        "Eligible subscribers can try all features free for 7 days. Unless you cancel before the trial ends, Google Play charges the price shown for your selected plan. The subscription then renews each month or year until cancelled.",
-      )}
-    </li>
-    <li>
-      <strong>{t("Lifetime.")}</strong>{" "}
-      {t(
-        "A single payment gives lifetime access to VocaKeep features. There is no trial or recurring charge for this purchase.",
-      )}
-    </li>
-  </ul>
-
+  <p>
+    <strong>{t("Indefinite access (Lifetime).")}</strong>{" "}
+    {t(
+      "A one-time purchase provides indefinite access to all paid VocaKeep features included in this plan, without recurring fees or automatic renewal. Access includes updates to these features made available within the plan. New, separate services or optional add-ons may require a separate purchase. Access is provided under these terms, with applicable consumer rights preserved.",
+    )}
+  </p>
+  <p>
+    <a href={localizedHref("/pricing/")}>{t("Pricing")}</a>
+  </p>
   <h2>{t("Cancellation and refunds")}</h2>
   <p>
-    {t("Use the Google account you purchased with to")}{" "}
+    {t(
+      "Cancel subscriptions in Google Play before renewal; access lasts until the paid period ends. Uninstalling does not cancel a subscription. For refunds, use Google Play or contact us. Statutory withdrawal and complaint rights remain unaffected.",
+    )}
+  </p>
+  <p>
     <a href={externalLinks.subscriptions}>
       {t("manage subscriptions in Google Play")}
-    </a>
+    </a>{" "}
+    ·{" "}
+    <a href={externalLinks.playRefunds}>{t("Google Play’s refund process")}</a>
+  </p>
+  <h2>{t("Right of withdrawal")}</h2>
+  <p>
     {t(
-      ". Select VocaKeep and follow the cancellation steps before your next renewal. You keep access through the paid period. Uninstalling the app does not cancel a subscription.",
+      "A consumer generally has 14 days from a distance contract to withdraw by emailing or writing to us. For paid digital content without a physical medium, this right is lost only when delivery begins with prior express consent, acknowledgement of the loss and the required confirmation. Installation alone is not consent. Valid withdrawals are refunded within 14 days without fees, using the original payment method unless you agree otherwise. A proportionate service charge may apply after an expressly requested early start, where lawful.",
     )}
   </p>
   <p>
     {t(
-      "Cancellation stops future renewals. To request a refund for an existing charge, follow",
-    )}{" "}
-    <a href={externalLinks.playRefunds}>{t("Google Play’s refund process")}</a>{" "}
-    {t(
-      "or contact us. Your statutory rights, including any right of withdrawal and remedies for faulty digital content or services, remain in effect.",
+      "Optional withdrawal form — To the operator above: I withdraw from the contract for […], concluded on […]. Consumer name and address: […]. Date: […]. Signature (paper only): […]. Send before the deadline; you may use your own wording.",
     )}
   </p>
-
   <h2>{t("Support and complaints")}</h2>
   <p>
-    <a href={externalLinks.contact}>{t("Email support")}</a>{" "}
     {t(
-      "or write to the address above. Describe what happened, when it occurred and how we can reach you. For purchase issues, include the Google Play order reference if available. Never send passwords or full card details. We will investigate and reply within the time required by applicable law.",
+      "Report problems to our email or postal address with a description and, for purchases, the order number if available. We answer consumer complaints within 14 days on a durable medium. We provide legally required conformity and security updates. Consumers may request free remediation and, in statutory cases, a price reduction or termination. Consumer ombudsmen and the Trade Inspection offer out-of-court assistance.",
     )}
   </p>
   <p>
-    {t("Our")}{" "}
-    <a href={localizedHref("/privacy-policy/")}>{t("Privacy Policy")}</a>{" "}
-    {t("explains how we handle messages, study data and optional analytics.")}
+    <a href={externalLinks.contact}>{t("Email support")}</a> ·{" "}
+    <a href={localizedHref("/privacy-policy/")}>{t("Privacy Policy")}</a>
   </p>
-
   <h2>{t("Updates and consumer rights")}</h2>
   <p>
     {t(
-      "We may update these terms to reflect changes to features, billing or legal requirements. We will publish the revised terms here, update the date and give advance notice of material changes affecting existing customers where required. We will seek agreement where the law requires it.",
-    )}
-  </p>
-  <p>
-    {t(
-      "Nothing in these terms limits liability that cannot legally be excluded or restricts the mandatory protections available to you under the laws of your country of residence.",
+      "Updated terms apply to new contracts; existing terms change only as required by law or with your express agreement. Mandatory consumer rights remain protected, including for eligible sole traders under Polish law. We update the date when these terms change.",
     )}
   </p>
 </DocumentLayout>

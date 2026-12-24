@@ -3,174 +3,93 @@ import { getI18n } from "../i18n";
 const { t, href: localizedHref } = getI18n(Astro.url);
 import DocumentLayout from "../layouts/DocumentLayout.astro";
 import { externalLinks, legal } from "../site";
-const { retention } = legal;
+const text = (key: string) =>
+  Object.entries(legal.retention).reduce(
+    (copy, [name, value]) => copy.replaceAll(`{${name}}`, t(value)),
+    t(key),
+  );
 ---
 
-<DocumentLayout title={t("Privacy Policy")} updated="2026-12-21">
+<DocumentLayout title={t("Privacy Policy")} updated="2026-12-22">
   <p slot="intro">
     {t(
       "This policy covers the VocaKeep website and Android app. The operator below is responsible for how we use your personal data and is the data controller. Contact us here with any privacy request.",
     )}
   </p>
-
-  <h2>{t("Visiting the website")}</h2>
-  <p>
-    {t(
-      "Our hosting provider receives your IP address, the requested page and technical request information to deliver the website and protect it against abuse. The GitHub Pages preview is hosted by GitHub. This processing is separate from optional Google Analytics.",
-    )}
-  </p>
-
-  <h2 id="analytics">{t("Google Analytics on the website")}</h2>
-  <p>
-    {t(
-      "On vocakeep.com, we use Google Analytics 4 (GA4) only with your consent. Until you accept analytics cookies in the banner, we do not load the Google tag, send analytics data to Google or set analytics cookies. Rejecting leaves the whole site available. Analytics is disabled on local and GitHub Pages previews.",
-    )}
-  </p>
-  <p>
-    {t(
-      "With permission, we measure page visits, clicks to Google Play and successful contact or iOS waitlist form submissions. A waitlist submission requests a confirmation email; it does not confirm signup. A store click cannot confirm an installation or purchase. We do not send form contents, email addresses, URL query parameters, fragments or guide search terms to Analytics.",
-    )}
-  </p>
-  <ul>
-    <li>
-      {t(
-        "Google will process a browser identifier, page paths, referral information, visit times, interactions, browser and device details, language and approximate location derived from your IP address.",
-      )}
-    </li>
-    <li>
-      {t("The")} <code>_ga</code> {t("cookie distinguishes browsers and")}{" "}
-      <code>_ga_*</code>{" "}
-      {t("maintains session information. Their lifetime is up to")}{" "}
-      {t(retention.gaCookies)}{" "}
-      {t("from the last update. Browser settings may shorten it. See")}{" "}
-      <a href={externalLinks.analyticsCookies}>{t("Google’s cookie guide")}</a>.
-    </li>
-    <li>
-      {t("We retain user and event data for")} {t(retention.gaEvents)}
-      {t(
-        ". Aggregated reports may remain available longer. We disable advertising storage and personalisation signals and do not combine this data with your app activity.",
-      )}
-    </li>
-  </ul>
-  <p>
-    {t("We will remember your choice in this browser for")}{" "}
-    {t(retention.cookieChoice)}{" "}
-    {t(
-      "(180 days) in localStorage to honour your preference, using sessionStorage or temporary memory if needed. You can change your choice through Cookie settings in the footer. Withdrawal stops future collection and removes Analytics cookies from this site; it cannot recall requests already sent or automatically erase data already received by Google. Clearing site data removes the saved choice. Each browser has its own settings.",
-    )}
-  </p>
-
   <h2>{t("Your dictionary on Android")}</h2>
   <p>
-    {t(
-      "You can build a dictionary without a VocaKeep account. Entries, examples, tags, study history, goals and preferences are stored on your device to provide the features you request. Text you share from another app opens in the editor. You decide what to save.",
+    {text(
+      "Your dictionary, profile and study history are stored on your device, without a VocaKeep account. We do not receive their contents. You can delete them in the app or Android settings. Android backups and exported files depend on your settings and remain under your control.",
     )}
   </p>
   <p>
-    {t(
-      "You can delete entries or clear the app’s storage in Android settings. Android backup and device transfer may copy your data according to your device settings. Exported CSV or JSON files can remain after you uninstall the app. A JSON export can include review history. Delete unwanted copies wherever you saved or shared them.",
+    {text(
+      "Google ML Kit translates on the device after downloading language models and may collect technical diagnostics. Your Android speech provider receives text selected for playback and may process it online. These services operate separately from optional analytics. Google Play handles payments; we use purchase status and order references to provide access and support, without receiving card details.",
     )}
   </p>
-
-  <h2>{t("Translation, audio and reminders")}</h2>
   <p>
-    {t(
-      "Google ML Kit translates supported terms on the device after downloading language models. Google may collect technical information such as device and app details, identifiers, model downloads, performance and errors. See",
-    )}{" "}
     <a href={externalLinks.mlKitData}>{t("ML Kit data disclosures")}</a>
-    {t(
-      ". Your selected Android speech engine receives text you choose to hear and may use online services. These services operate separately from optional app analytics.",
-    )}
   </p>
-  <p>
-    {t(
-      "If you enable study reminders or add a widget, information about your study plan may be visible on your lock or home screen. You can change notification settings or remove the widget on your device.",
-    )}
-  </p>
-
   <h2>{t("Optional Android analytics")}</h2>
   <p>
-    {t(
-      "Only if you agree in the app, we send usage events to our PostHog project in the EU to understand which features help learners and where errors occur. A random installation ID lets us recognise repeat visits. Events include screens, study modes, languages, counts, results, durations, settings, error categories, app version and device information.",
+    {text(
+      "With your consent, PostHog (EU) collects a random installation ID, feature usage, study statistics and technical device data to improve the app. It excludes vocabulary text, answers, searches and file names; we do not record your screen. Events are retained for up to {posthog}. Change consent in Settings → App usage data. Refusal does not restrict features; withdrawal stops future collection.",
+    )}
+  </p>
+  <h2 id="analytics">{t("Google Analytics on the website")}</h2>
+  <p>
+    {text(
+      "Google Analytics 4 runs on vocakeep.com only after you accept analytics cookies. It measures page visits, store clicks and form submissions using a browser identifier, interactions, referral, device and approximate location data. We do not send form contents or search terms. Event data is kept for {gaEvents}; aggregated reports may remain longer. The _ga and _ga_* cookies last up to {gaCookies} from their last update.",
     )}
   </p>
   <p>
-    {t(
-      "These events exclude your vocabulary text, translations, examples, answers, search terms, tag names, profile name and file names. We do not record your screen. We plan to keep events for up to",
-    )}{" "}
-    {t(retention.posthog)}.
-  </p>
-  <p>
-    {t("Change your choice in")}{" "}
-    <strong>{t("Settings → App usage data")}</strong>
-    {t(
-      ". Declining leaves all features available. Withdrawal stops collection and clears queued events on your device. It cannot recall requests in transit or automatically erase events already received. Your website choice is separate.",
+    {text(
+      "Change website consent through Cookie settings in the footer. Refusal leaves the site available; withdrawal stops collection and removes analytics cookies, but does not automatically erase earlier data. Your choice is saved for 180 days; the language preference remains until changed or cleared. Website and app consent are separate.",
     )}
   </p>
-
   <h2>{t("Support and purchases")}</h2>
   <p>
-    {t(
-      "When you email us, our email provider processes your address, message and any attachments. We use them to handle your request or fulfil our contract with you. For general enquiries, we rely on our legitimate interest in answering questions. Without a reply address we cannot respond. We keep correspondence for up to",
-    )}{" "}
-    {t(retention.support)}{" "}
-    {t(
-      "after closing the enquiry, or longer if required by law or needed to resolve a dispute.",
+    {text(
+      "Hosting receives IP addresses and technical requests when you visit the website or download app vocabulary packages, for delivery and security. Logs are kept as needed to operate the service and investigate incidents; dispute records remain until resolution and expiry of the relevant claim period. Necessary browser storage remembers language and cookie choices.",
     )}
   </p>
   <p>
-    {t(
-      "For purchases through Google Play, Google handles payment details. We may use order references, plan and purchase status to provide access and resolve billing issues under our contract. We keep necessary records for the duration of your entitlement and any legally required accounting period. See the",
-    )}{" "}
-    <a href={localizedHref("/terms-of-service/")}>{t("Terms of Service")}</a>.
-  </p>
-
-  <h2>{t("Contact form and iOS waitlist")}</h2>
-  <p>
-    {t(
-      "The contact form sends your email address, topic, message and page language through Brevo to contact@vocakeep.com so we can respond. It does not subscribe you to marketing emails.",
+    {text(
+      "Email and contact forms provide your address, message, attachments and page language so we can respond. Forms use Brevo. Correspondence is kept for up to {support} after closure, longer only for legal duties or claims. Purchase records remain for your entitlement and statutory accounting periods. Anti-spam identifiers have one-hour or 24-hour validity and are removed on the next request after expiry.",
     )}
   </p>
   <p>
-    {t(
-      "If you join the iOS waitlist, we send your email address, page language and record of your request to Brevo. You join the list only after confirming your address by email. We use your consent to notify you about iOS availability; you can withdraw it using the unsubscribe link or by emailing privacy@vocakeep.com. We retain the waitlist until you unsubscribe or the waitlist closes.",
+    {text(
+      "The iOS waitlist uses your email, page language and consent record in Brevo. Signup requires email confirmation. We send iOS availability news with your consent until you unsubscribe or the list closes. Withdraw through the unsubscribe link or our privacy email; contact forms do not subscribe you.",
     )}
   </p>
+  <h2>{t("Purposes and legal bases")}</h2>
   <p>
-    {t(
-      "To limit spam and duplicate messages, the form service keeps hashed request identifiers and content fingerprints for up to 24 hours, and hashed IP address counters for up to one hour. The limit file does not store message text or email addresses.",
+    {text(
+      "We process data to provide requested services and purchases (Article 6(1)(b) GDPR), with consent for analytics and iOS notifications (a), to meet legal obligations (c), and for our legitimate interests in security, correspondence and claims (f). Providing data is voluntary, but contact and purchase data are necessary to handle your request or purchase.",
     )}
   </p>
-  <p>
-    <a href="https://www.brevo.com/legal/privacypolicy/">
-      {t("Brevo privacy policy")}
-    </a>
-  </p>
-
   <h2>{t("International processing")}</h2>
   <p>
-    {t(
-      "Our hosting, email and technology providers may process information outside the European Economic Area. Where required, we use an applicable adequacy decision or safeguards such as the European Commission’s standard contractual clauses. Contact us for details or a copy of the applicable safeguards. See also",
-    )}{" "}
-    <a href={externalLinks.googlePrivacy}>{t("Google’s privacy policy")}</a>.
+    {text(
+      "Recipients are SEOHOST (hosting and email), Brevo / Sendinblue SAS (forms and waitlist), Google Ireland Limited / Google LLC (Google services), PostHog, Inc. (EU analytics) and Cloudflare, Inc. (DNS). Some providers may process data outside the EEA, including the US, under applicable adequacy decisions such as the EU–US Data Privacy Framework or standard contractual clauses. Ask us for details or copies of safeguards. Google Play, Android backup and speech providers also apply their own privacy policies. We do not sell your data.",
+    )}
   </p>
-
+  <p>
+    <a href={externalLinks.googlePrivacy}>Google</a> ·{" "}
+    <a href={externalLinks.posthogPrivacy}>PostHog</a> ·{" "}
+    <a href={externalLinks.brevoPrivacy}>Brevo</a> ·{" "}
+    <a href={externalLinks.seohostPrivacy}>SEOhost</a>
+  </p>
   <h2>{t("Your rights")}</h2>
   <p>
-    {t(
-      "Under the GDPR, where applicable, you can request access, correction, erasure, restriction or a portable copy of your data. You can object to processing based on legitimate interests and withdraw consent at any time. Withdrawal leaves earlier lawful processing unaffected. We do not make automated decisions with legal or similarly significant effects about you.",
+    {text(
+      "Under the GDPR, you may request access, correction, erasure, restriction and portability, object to legitimate-interest processing, and withdraw consent without affecting earlier lawful processing. We normally respond within one month. We make no automated decisions with legal or similarly significant effects. Contact privacy@vocakeep.com. You may complain to Poland’s UODO or your local supervisory authority.",
     )}
   </p>
   <p>
-    <a href={externalLinks.contact}>{t("Email us")}</a>{" "}
-    {t(
-      "and tell us which service your request concerns. We may need information to locate the relevant records or verify your identity. You can also complain to your local data protection authority or",
-    )}{" "}
-    <a href={externalLinks.dataAuthority}>{t("Poland’s UODO")}</a>.
-  </p>
-  <p>
-    {t(
-      "We will update the date above when this policy changes and request fresh consent when required.",
-    )}
+    <a href={externalLinks.privacyContact}>privacy@vocakeep.com</a> ·{" "}
+    <a href={externalLinks.dataAuthority}>{t("Poland’s UODO")}</a> ·{" "}
+    <a href={localizedHref("/terms-of-service/")}>{t("Terms of Service")}</a>
   </p>
 </DocumentLayout>

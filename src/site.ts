@@ -6,12 +6,11 @@ export const site = {
   email: "contact@vocakeep.com",
 };
 
-// Replace sample identity and verify proposed retention settings before publication.
+// Shared identity and retention commitments for the website and Android app.
 export const legal = {
-  draft: true,
-  operator: "Example Vocabulary Studio sp. z o.o.",
-  address: "ul. Przykładowa 00, 00-000 Warsaw, Poland",
-  registration: "KRS 0000000000 · NIP 0000000000",
+  operator: "Norbert Osiński On-Tech",
+  address: "ul. Wypoczynkowa 14, 42-480 Poręba, Polska",
+  registration: "NIP 8781715599 · CEIDG",
   phone: "+48 575 642 010",
   retention: {
     support: "12 months",
@@ -27,6 +26,10 @@ export const externalLinks = {
   githubPrivacy:
     "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
   googlePrivacy: "https://policies.google.com/privacy",
+  posthogPrivacy: "https://posthog.com/privacy",
+  seohostPrivacy: "https://seohost.pl/polityka-prywatnosci",
+  brevoPrivacy: "https://www.brevo.com/legal/privacypolicy/",
+  privacyContact: "mailto:privacy@vocakeep.com",
   analyticsCookies:
     "https://support.google.com/analytics/answer/11397207?hl=en",
   mlKitData: "https://developers.google.com/ml-kit/android-data-disclosure",

@@ -7,7 +7,7 @@ interface Props {
   title: string;
   updated?: string;
 }
-const { title, updated = "2026-12-15" } = Astro.props;
+const { title, updated = "2026-12-22" } = Astro.props;
 ---
 
 <BaseLayout title={title} description={`${title} — VocaKeep`}>
@@ -29,14 +29,6 @@ const { title, updated = "2026-12-15" } = Astro.props;
       class="mx-auto max-w-[800px] rounded-[20px] border border-line bg-white px-6 py-10 shadow-[0_3px_6px_0_#2a1a4a0f] sm:p-10"
     >
       <div class="document-copy">
-        {legal.draft && (
-          <p class="rounded-xl bg-brand-soft p-4 text-sm">
-            <strong>{t("Draft for review.")}</strong>{" "}
-            {t(
-              "The operator details are fictional. Retention periods and commercial terms are proposed.",
-            )}
-          </p>
-        )}
         <slot name="intro" />
         <address class="not-italic">
           <strong>{legal.operator}</strong>
@@ -46,6 +38,8 @@ const { title, updated = "2026-12-15" } = Astro.props;
           {legal.registration}
           <br />
           <a href={externalLinks.contact}>{site.email}</a>
+          <br />
+          <a href={`tel:${legal.phone.replace(/\s/g, "")}`}>{legal.phone}</a>
         </address>
         <slot />
       </div>
