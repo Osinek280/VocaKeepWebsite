@@ -23,7 +23,7 @@ dopisek o cenach rozróżnia konta Google Play rozliczane w USD i pozostałe wal
   i potwierdzony przez właściciela. Telefon potwierdzony przez właściciela:
   +48 790 255 155. Kontakt: contact@vocakeep.com; prywatność: privacy@vocakeep.com.
 - Właściciel potwierdził hosting i pocztę SEOhost, aktywny adres privacy@,
-  miesięczne i roczne subskrypcje, siedmiodniowy okres próbny, zakup dożywotni
+  miesięczne i roczne subskrypcje, czternastodniowy okres próbny, zakup dożywotni
   oraz dwunastomiesięczną retencję zdarzeń PostHog.
 - Kod Androida: dane słownika na urządzeniu, kopia Android, eksport,
   tłumaczenie ML Kit, systemowa synteza mowy, pobieranie pakietów z vocakeep.com,

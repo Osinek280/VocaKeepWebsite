@@ -8,6 +8,7 @@ import { externalLinks } from "../site";
 
 <section class="hero" aria-labelledby="hero-heading">
   <div class="hero-copy">
+    <p class="hero-trial-badge">{t("14 days free")}</p>
     <h1 id="hero-heading">{t("Practise your own vocabulary.")}</h1>
     <p class="hero-intro">
       {t(
@@ -26,7 +27,7 @@ import { externalLinks } from "../site";
         {t("Download on Android")}
       </a>
       <p class="hero-trial">
-        {t("7 days free, then $4.99/month.")}
+        {t("On monthly and yearly subscriptions for eligible new subscribers.")}
         <br />
         {t("Cancel in Google Play.")}
       </p>
@@ -117,6 +118,16 @@ import { externalLinks } from "../site";
     font-size: 0.8rem;
     line-height: 1.5;
     text-align: center;
+  }
+  .hero-trial-badge {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 9px 16px;
+    border-radius: 12px;
+    background: #ede6fa;
+    color: var(--color-brand);
+    font-size: 18px;
+    font-weight: 700;
   }
 
   .hero-art {

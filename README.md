@@ -45,7 +45,7 @@ for formatting on save; install the workspace's recommended extensions.
 ## Pages and shared layout
 
 - `/` — personal dictionary, five exercise previews in three groups, everyday and focused practice, import options and pricing links.
-- `/pricing/` — monthly, yearly and lifetime plans, a 7-day subscription trial and Google Play billing FAQ.
+- `/pricing/` — monthly, yearly and lifetime plans, a 14-day subscription trial and Google Play billing FAQ.
 - `/features/` — searchable guide with 20 articles per language.
 - `/ios-waitlist/` — iOS launch waitlist, with email confirmation through Brevo.
 - `/contact/` — bug reports, feature suggestions and feedback, with a contact form.

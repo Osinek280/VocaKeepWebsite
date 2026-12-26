@@ -22,6 +22,7 @@ const plans = [
     pln: "24,99 zł",
     period: t("/month"),
     note: t("Billed monthly."),
+    trial: true,
   },
   {
     name: t("Yearly"),
@@ -30,6 +31,7 @@ const plans = [
     period: t("/year"),
     note: t("Save {amount} a year compared with paying monthly."),
     savings: { usd: "$9.89", pln: "49,89 zł" },
+    trial: true,
   },
   {
     name: t("Lifetime"),
@@ -43,13 +45,13 @@ const questions = [
   [
     t("Is there a free plan?"),
     t(
-      "You can try every feature free for 7 days with a monthly or yearly subscription. Continued access requires a subscription or a lifetime purchase.",
+      "You can try every feature free for 14 days with a monthly or yearly subscription. Continued access requires a subscription or a lifetime purchase.",
     ),
   ],
   [
     t("How does the free trial work?"),
     t(
-      "The 7-day free trial gives you access to all VocaKeep features. Choose a monthly or yearly subscription in the app and start your trial through Google Play. After the trial, your chosen subscription automatically renews as a paid subscription unless you cancel before the trial ends. Google Play shows your first payment date and amount before you confirm. The trial applies to subscriptions, not the lifetime purchase.",
+      "The 14-day free trial gives you access to all VocaKeep features. Choose a monthly or yearly subscription in the app and start your trial through Google Play. After the trial, your chosen subscription automatically renews as a paid subscription unless you cancel before the trial ends. Google Play shows your first payment date and amount before you confirm. The trial applies to subscriptions, not the lifetime purchase.",
     ),
   ],
   [
@@ -80,15 +82,16 @@ const questions = [
 <BaseLayout
   title={t("Pricing")}
   description={t(
-    "Try VocaKeep free for 7 days. Choose a monthly or yearly subscription, or lifetime access. See prices for Poland and the United States. Purchases through Google Play.",
+    "Try VocaKeep free for 14 days. Choose a monthly or yearly subscription, or lifetime access. See prices for Poland and the United States. Purchases through Google Play.",
   )}
 >
   <div class="pricing-page">
     <section class="pricing-heading" aria-labelledby="pricing-title">
-      <h1 id="pricing-title">{t("Pricing")}</h1>
-      <p>
-        {t("Start a subscription with a 7-day free trial.")}{" "}
-        {t("Full access to every VocaKeep feature.")}
+      <p class="pricing-eyebrow">{t("Pricing")}</p>
+      <h1 id="pricing-title">{t("14 days free")}</h1>
+      <p>{t("Full access to every VocaKeep feature.")}</p>
+      <p class="pricing-eligibility">
+        {t("On monthly and yearly subscriptions for eligible new subscribers.")}
       </p>
       <fieldset class="pricing-market">
         <legend>{t("Prices for")}</legend>
@@ -119,7 +122,13 @@ const questions = [
       {plans.map((plan) => (
         <article class="pricing-card">
           <h2>{plan.name}</h2>
+          <p class:list={["pricing-trial", { "pricing-once": !plan.trial }]}>
+            {plan.trial
+              ? t("14 days free")
+              : t("One purchase. No recurring payments.")}
+          </p>
           <p class="pricing-amount">
+            {plan.trial && <span class="pricing-after">{t("Then")}</span>}
             <span class="pricing-value">
               <span data-market="pln">{plan.pln}</span>
               <span data-market="usd">{plan.usd}</span>
@@ -168,7 +177,7 @@ const questions = [
         href={externalLinks.playStore}
         data-analytics-position="pricing"
       >
-        {t("Download VocaKeep")}
+        {t("Try free for 14 days")}
       </a>
       <p>
         {t(
@@ -222,7 +231,8 @@ const questions = [
     text-align: center;
   }
   h1 {
-    font-size: 40px;
+    color: var(--color-brand);
+    font-size: clamp(40px, 5vw, 56px);
     font-weight: 900;
     line-height: 1.1;
     letter-spacing: -1.5px;
@@ -236,6 +246,36 @@ const questions = [
     line-height: 1.4;
     letter-spacing: -0.5px;
     text-wrap: balance;
+  }
+  .pricing-heading .pricing-eyebrow {
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .pricing-heading .pricing-eligibility {
+    font-size: 13px;
+    font-weight: 400;
+  }
+  .pricing-trial {
+    align-self: flex-start;
+    padding: 7px 12px;
+    border-radius: 10px;
+    background: #ede6fa;
+    color: var(--color-brand);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+  .pricing-once {
+    background: #f5f4f7;
+    color: var(--color-muted);
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .pricing-after {
+    flex-basis: 100%;
+    color: var(--color-muted);
+    font-size: 13px;
   }
   .pricing-plans {
     display: grid;
