@@ -122,11 +122,6 @@ const questions = [
       {plans.map((plan) => (
         <article class="pricing-card">
           <h2>{plan.name}</h2>
-          <p class:list={["pricing-trial", { "pricing-once": !plan.trial }]}>
-            {plan.trial
-              ? t("14 days free")
-              : t("One purchase. No recurring payments.")}
-          </p>
           <p class="pricing-amount">
             {plan.trial && <span class="pricing-after">{t("Then")}</span>}
             <span class="pricing-value">
@@ -255,22 +250,6 @@ const questions = [
   .pricing-heading .pricing-eligibility {
     font-size: 13px;
     font-weight: 400;
-  }
-  .pricing-trial {
-    align-self: flex-start;
-    padding: 7px 12px;
-    border-radius: 10px;
-    background: #ede6fa;
-    color: var(--color-brand);
-    font-size: 15px;
-    font-weight: 700;
-    line-height: 1.4;
-  }
-  .pricing-once {
-    background: #f5f4f7;
-    color: var(--color-muted);
-    font-size: 13px;
-    font-weight: 500;
   }
   .pricing-after {
     flex-basis: 100%;
