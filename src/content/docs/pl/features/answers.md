@@ -1,28 +1,28 @@
 ---
 title: "✅ Odpowiedzi i poprawki"
-description: "Zobacz, co liczy się jako odpowiedź, jak poprawić błąd i co rejestruje podsumowanie sesji."
+description: "Sprawdź, jak VocaKeep ocenia odpowiedzi, pokazuje rozwiązania i pozwala poprawiać błędy bez zmiany pierwszego wyniku."
 ---
 
 ## Sprawdź wpisaną odpowiedź
 
-Wpisz swoją odpowiedź i dotknij **Sprawdź** lub naciśnij Enter. Nie można przesłać pustych odpowiedzi. Wielkie litery, powtarzające się spacje i typowe znaki interpunkcyjne na krawędziach są ignorowane. Akcenty i ortografia nadal mają znaczenie.
+Wpisz odpowiedź i dotknij **Sprawdź** lub naciśnij Enter. Pustego pola nie można zatwierdzić. Aplikacja pomija wielkość liter, nadmiarowe spacje oraz typowe znaki interpunkcyjne na początku i końcu odpowiedzi. Znaki diakrytyczne i pisownia nadal mają znaczenie.
 
-Na przykład **In ritardo!** odpowiada **in ritardo**. W przypadku luki wpisz tylko brakujące słowa. W przypadku nieprawidłowej odpowiedzi porównaj swoją odpowiedź z rozwiązaniem przed dotknięciem **Kontynuuj**.
+Na przykład **In ritardo!** pasuje do **in ritardo**. W ćwiczeniu z luką wpisz tylko brakujący fragment. Po błędzie porównaj swoją odpowiedź z rozwiązaniem, zanim dotkniesz **Kontynuuj**.
 
-## Ujawnij odpowiedź
+## Odsłoń odpowiedź
 
-Podczas zwykłego pisania lub pytania o wybór **Nie znasz odpowiedzi?** ujawnia rozwiązanie. Następnie wpiszesz go z pamięci. Ujawnienie tego w ten sposób nie zapisuje ocen ze zwykłej powtórek ani nie kończy tej powtórek.
+W regularnej nauce przycisk **Nie znasz odpowiedzi?** pokazuje rozwiązanie zadania z wpisywaniem lub wyborem odpowiedzi. Następnie wpisujesz je z pamięci. Samo odsłonięcie odpowiedzi nie zapisuje oceny FSRS ani nie zalicza powtórki.
 
-Na fiszce **Nie wiem** to ocena. Podczas dodatkowej praktyki słownictwa i skupionej nauki nieznane odpowiedzi można zapisać w historii tego trybu.
+Na fiszce **Nie wiem** jest oceną. W treningu swobodnym i skondensowanej nauce nieznana odpowiedź może zostać zapisana w historii danego trybu.
 
-## Wpisz ponownie błąd
+## Przepisz odpowiedź po błędzie
 
-Włącz **Przepisuj po błędzie** w **Ustawienia sesji**, aby przećwiczyć poprawną odpowiedź po chybieniu. Otrzymasz puste pole. Jeśli ponownie przegapisz, sprawdź rozwiązanie i spróbuj ponownie.
+Włącz **Przepisuj po błędzie** w **Ustawieniach sesji**, aby po pomyłce przećwiczyć poprawną odpowiedź. Otrzymasz puste pole. Jeśli ponownie popełnisz błąd, sprawdź rozwiązanie i spróbuj jeszcze raz.
 
-> Korekta nie zastępuje pierwszego wyniku ani nie planuje drugiej powtórek. Jeśli zatrzymasz się w połowie, już zapisana ocena nadal będzie aktualna.
+> Poprawka nie zastępuje pierwszego wyniku ani nie planuje kolejnej powtórki. Jeśli przerwiesz ćwiczenie, zapisana wcześniej ocena pozostaje ważna.
 
-## Przeczytaj podsumowanie
+## Sprawdź podsumowanie
 
-Przełączanie między postępem a czasem w trakcie nauki. Timer mierzy aktywny czas nauki i zatrzymuje się w tle. Na koniec sprawdź liczbę wykonanych ćwiczeń, poprawne i błędne odpowiedzi, nieznane odpowiedzi oraz poświęcony czas.
+Podczas nauki możesz przełączać widok między postępem a czasem. Licznik mierzy aktywny czas nauki i zatrzymuje się, gdy aplikacja działa w tle. Na koniec sprawdź liczbę ćwiczeń, odpowiedzi poprawnych, błędnych i nieznanych oraz czas nauki.
 
-Tam, gdzie wyniki są podzielone według słownictwa, wyświetlana jest pierwsza odpowiedź. [Sesja skupiona](../focused-learning/) również śledzi postęp w całym zestawie. Jeśli opuścisz zwykłą rundę, zapisane odpowiedzi pozostaną, ale dokładna kolejka pytań może ulec zmianie, gdy wrócisz.
+W wynikach pogrupowanych według wpisów liczy się pierwsza odpowiedź. [Skondensowana nauka](../focused-learning/) dodatkowo śledzi postęp całego zestawu. Po opuszczeniu regularnej sesji zapisane odpowiedzi pozostają, ale kolejność pytań po powrocie może się zmienić.

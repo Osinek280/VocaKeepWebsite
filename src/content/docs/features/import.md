@@ -1,5 +1,6 @@
 ---
 title: 📥 Importing entries
+seoTitle: "Import vocabulary from CSV and JSON | VocaKeep"
 description: >-
   Add a spreadsheet or restore a VocaKeep export. Review individual entries and decide how to handle duplicates before saving.
 ---

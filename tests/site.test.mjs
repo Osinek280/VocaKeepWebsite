@@ -87,7 +87,7 @@ for (const route of routes) {
     assert.match(
       html,
       guide
-        ? /<title>[^<]+ \| VocaKeep Guide<\/title>/
+        ? /<title>[^<]*VocaKeep[^<]*<\/title>/
         : /<title>VocaKeep \| [^<]+<\/title>/,
     );
 
@@ -197,13 +197,20 @@ test("home presents the Android app, screenshots and production SEO", () => {
   const main = html.match(/<main\b.*?<\/main>/s)[0];
   assert.ok(main.match(/<h2\b/g)?.length >= 4);
   assert.match(html, /spaced repetition/i);
-  const app = JSON.parse(
+  const graph = JSON.parse(
     html.match(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)[1],
+  );
+  const app = graph["@graph"].find(
+    (item) => item["@type"] === "MobileApplication",
   );
   assert.equal(app.url, canonical.href);
   assert.equal(app.operatingSystem, "Android");
   assert.ok(app.screenshot.startsWith(canonical.href));
-  assert.ok(html.includes(`property="og:image" content="${app.screenshot}"`));
+  assert.ok(
+    html.includes(
+      `property="og:image" content="${new URL(base + "brand/social-card.png", origin).href}"`,
+    ),
+  );
   const images = main.match(/<img\b[^>]*>/g);
   assert.ok(images[0].includes(new URL(app.screenshot).pathname));
   assert.equal(images.length, 8);

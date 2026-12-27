@@ -1,8 +1,41 @@
 ---
 import "../styles/utilities.css";
 import Head from "@astrojs/starlight/components/Head.astro";
-import LanguagePreference from "./LanguagePreference.astro";
 import { isIndexablePage } from "../seo";
+import { getI18n } from "../i18n";
+import SocialMetadata from "./SocialMetadata.astro";
+const { href, t } = getI18n(Astro.url);
+const {
+  title,
+  description = "",
+  seoTitle,
+} = Astro.locals.starlightRoute.entry.data;
+const searchTitle =
+  seoTitle || `${title.replace(/^[^\p{L}\p{N}]+/u, "")} | VocaKeep`;
+const crumbs = [
+  { name: "VocaKeep", item: new URL(href("/"), Astro.site).href },
+  ...(Astro.url.pathname.endsWith("/features/")
+    ? []
+    : [
+        {
+          name: t("Features"),
+          item: new URL(href("/features/"), Astro.site).href,
+        },
+      ]),
+  {
+    name: title.replace(/^[^\p{L}\p{N}]+/u, ""),
+    item: new URL(Astro.url.pathname, Astro.site).href,
+  },
+];
+const breadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: crumbs.map((crumb, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    ...crumb,
+  })),
+};
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const indexable =
   import.meta.env.PROD &&
@@ -14,11 +47,26 @@ const indexable =
 // Set the final Starlight metadata, including any frontmatter overrides.
 Astro.locals.starlightRoute.head = Astro.locals.starlightRoute.head.filter(
   ({ tag, attrs }) =>
+    tag !== "title" &&
+    !(tag === "meta" && attrs?.property === "og:title") &&
+    !(tag === "meta" && attrs?.property === "og:locale") &&
     !(tag === "meta" && attrs?.name === "robots") &&
     !(!indexable && tag === "link" && attrs?.rel === "sitemap"),
 );
 ---
 
-<LanguagePreference />
 <Head />
+<title>{searchTitle}</title>
+<meta property="og:title" content={searchTitle} />
 <meta name="robots" content={indexable ? "index, follow" : "noindex, follow"} />
+
+<SocialMetadata
+  title={searchTitle}
+  description={description}
+  twitterCard={false}
+/>
+<script
+  type="application/ld+json"
+  is:inline
+  set:html={JSON.stringify(breadcrumb).replace(/</g, "\\u003c")}
+/>

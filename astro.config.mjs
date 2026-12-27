@@ -3,6 +3,8 @@ import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 import starlight from "@astrojs/starlight";
 import sitemap from "@astrojs/sitemap";
+import guideImages from "./scripts/rehype-guide-images.mjs";
+import { unified } from "@astrojs/markdown-remark";
 import { languages, defaultLocale } from "./src/i18n/locales.ts";
 import { isIndexablePage } from "./src/seo.ts";
 
@@ -14,6 +16,7 @@ export default defineConfig({
   site,
   base,
   trailingSlash: "always",
+  markdown: { processor: unified({ rehypePlugins: [guideImages] }) },
   integrations: [
     sitemap({
       filter: (page) => isIndexablePage(new URL(page), indexingEnabled, base),

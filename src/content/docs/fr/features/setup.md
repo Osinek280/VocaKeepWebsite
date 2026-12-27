@@ -3,11 +3,21 @@ title: "🌍 Langues et profil"
 description: "Configurez VocaKeep sur Android, choisissez la langue de l'application et étudiez plusieurs langues dans un seul dictionnaire."
 ---
 
+## Activer l’accès
+
+Sur une nouvelle installation sans accès actif, l’écran d’accès complet précède l’accueil. Choisissez un abonnement mensuel ou annuel, ou un achat unique pour un accès à vie. Google Play affiche le prix et les conditions avant confirmation. L’essai gratuit est proposé uniquement si vous êtes éligible ; l’installation ne le démarre pas automatiquement.
+
+Restaurez un achat existant avec le même compte Google Play. Vous pouvez aussi saisir un code d’accès si vous en possédez un. Une fois l’accès actif, un nouvel utilisateur poursuit la configuration ; un profil déjà configuré retourne dans l’application.
+
 ## Configurez votre profil
 
-Appuyez sur **Commencer à apprendre**. Entrez le nom que vous souhaitez voir dans le message d'accueil et choisissez votre langue maternelle. Cela définit la langue de l'interface et aide VocaKeep à suggérer une langue de traduction.
+1. Sur l’écran d’accueil, appuyez sur le bouton pour commencer à apprendre.
+2. Saisissez le nom à afficher dans le message d’accueil.
+3. Choisissez votre langue maternelle. Elle définit la langue de l’interface et aide à suggérer une langue de traduction.
+4. Lisez la présentation de l’ajout de mots depuis d’autres applications. Elle montre le menu de sélection et le partage Android ; leur disponibilité dépend de l’application source. Passez à la suite.
+5. Choisissez d’importer pour [ouvrir un fichier CSV ou JSON](../import/), ou commencez avec un dictionnaire vide.
 
-Choisissez **Oui, importer mes entrées** pour [ouvrir un fichier CSV ou JSON](../import/). Choisissez **Non, je pars de zéro** pour démarrer avec un dictionnaire vide. Vous pouvez importer ultérieurement à partir de **Profil**. Terminez la configuration avant de partager du texte depuis une autre application.
+L’import reste disponible plus tard dans **Profil**. Terminez la configuration avant de partager du texte depuis une autre application.
 
 ## Changer la langue de l'application
 

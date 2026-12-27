@@ -18,6 +18,117 @@ const guides = readdirSync("src/content/docs/features")
 const ready = ["", "pricing/", "contact/", "ios-waitlist/", ...guides];
 const drafts = ["privacy-policy/", "terms-of-service/"];
 
+const structuredData = (html) =>
+  [
+    ...html.matchAll(
+      /<script\b[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs,
+    ),
+  ].map(([, json]) => JSON.parse(json));
+
+test("localized URLs stay in their requested language and have complete share previews", () => {
+  for (const locale of locales) {
+    for (const route of [...ready, ...drafts]) {
+      const location = `${locale === "en" ? "" : `${locale}/`}${route}`;
+      const html = readFileSync(resolve(dist, location, "index.html"), "utf8");
+      assert.doesNotMatch(
+        html,
+        /navigator\.languages|data-language-preference|window\.location\.replace/,
+        location,
+      );
+      assert.equal((html.match(/<title>/g) || []).length, 1, location);
+      for (const property of ["og:image", "og:image:alt", "og:title"]) {
+        assert.equal(
+          (html.match(new RegExp(`property="${property}"`, "g")) || []).length,
+          1,
+          location,
+        );
+      }
+      assert.ok(
+        html.includes(
+          `property="og:image" content="${new URL(base + "brand/social-card.png", origin).href}"`,
+        ),
+        location,
+      );
+      assert.match(
+        html,
+        /name="twitter:card" content="summary_large_image"/,
+        location,
+      );
+      assert.match(html, /name="twitter:image"/, location);
+      if (route.startsWith("features/")) {
+        const breadcrumb = structuredData(html).find(
+          (item) => item["@type"] === "BreadcrumbList",
+        );
+        const last = breadcrumb.itemListElement.at(-1);
+        assert.equal(
+          last.item,
+          new URL(base + location, origin).href,
+          location,
+        );
+        assert.equal(
+          breadcrumb.itemListElement.length,
+          route === "features/" ? 2 : 3,
+        );
+      }
+    }
+  }
+});
+
+test("guide screenshots offer small responsive sources with readable descriptions", () => {
+  for (const locale of locales) {
+    for (const route of guides) {
+      const location = `${locale === "en" ? "" : `${locale}/`}${route}`;
+      const html = readFileSync(resolve(dist, location, "index.html"), "utf8");
+      for (const [image] of html.matchAll(/<img\b[^>]*>/g)) {
+        if (image.includes("logo-horizontal")) continue;
+        assert.match(image, /alt="[^"]+"/, location);
+        assert.match(image, /width="\d+"/, location);
+        assert.match(image, /height="\d+"/, location);
+        assert.match(image, /300w/, location);
+        assert.match(image, /600w/, location);
+        assert.match(image, /sizes="[^"]+"/, location);
+        assert.match(image, /loading="lazy"/, location);
+      }
+      assert.doesNotMatch(html, /class="sample"/, location);
+    }
+  }
+});
+
+test("application metadata describes published paid plans without invented ratings", () => {
+  for (const locale of locales) {
+    const prefix = locale === "en" ? "" : `${locale}/`;
+    const html = readFileSync(resolve(dist, prefix, "index.html"), "utf8");
+    const graph = structuredData(html).find((item) => item["@graph"])["@graph"];
+    const app = graph.find((item) => item["@type"] === "MobileApplication");
+    assert.ok(graph.some((item) => item["@type"] === "WebSite"));
+    assert.ok(graph.some((item) => item["@id"] === app.publisher["@id"]));
+    assert.equal(
+      app.downloadUrl,
+      "https://play.google.com/store/apps/details?id=com.ontech.vocakeep",
+    );
+    assert.equal(app.aggregateRating, undefined);
+    assert.equal(app.review, undefined);
+    assert.equal(app.offers.length, 6);
+    for (const currency of ["USD", "PLN"]) {
+      const offers = app.offers.filter(
+        (offer) => offer.priceCurrency === currency,
+      );
+      assert.deepEqual(
+        offers.map((offer) => offer.price),
+        currency === "USD" ? [4.99, 49.99, 149.99] : [24.99, 249.99, 749.99],
+      );
+      assert.equal(offers[0].priceSpecification.billingDuration, "P1M");
+      assert.equal(offers[1].priceSpecification.billingDuration, "P1Y");
+      assert.equal(offers[2].priceSpecification, undefined);
+      for (const offer of offers)
+        assert.equal(
+          offer.url,
+          new URL(base + prefix + "pricing/", origin).href,
+        );
+    }
+  }
+});
+
 test("indexing cannot be enabled on previews or for draft and unknown routes", () => {
   for (const host of [
     "https://osinek280.github.io",

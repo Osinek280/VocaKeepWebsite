@@ -1,23 +1,23 @@
 ---
 title: "📦 Gotowe pakiety"
-description: "Zacznij od zbioru przetłumaczonych haseł i przykładów. Wybierz, które chcesz zachować i edytuj je jak własne słowa."
+description: "Wybierz gotowy pakiet słówek z tłumaczeniami i przykładami. Dodaj wybrane wpisy do własnego słownika i edytuj je w VocaKeep."
 ---
 
-## Znajdź paczkę
+## Znajdź pakiet
 
-Otwórz **Gotowe pakiety** na stronie głównej. Szukaj według nazwy lub filtruj według języka. Na przykład hiszpańskie opakowanie A2 _Measurements and containers_ obejmuje ilości, wymiary i codzienne opakowanie.
+Otwórz **Gotowe pakiety** na ekranie Start. Szukaj według nazwy lub filtruj według języka. Na przykład hiszpański pakiet A2 _Measurements and containers_ zawiera słownictwo dotyczące ilości, miar i opakowań.
 
-Katalog zależy od Twojego języka ojczystego. VocaKeep ukrywa dla Ciebie pakiety do nauki Twojego własnego języka i pakiety bez tłumaczeń. Pusta lista może oznaczać, że nie ma jeszcze pasującego pakietu.
+Katalog zależy od języka ojczystego. VocaKeep ukrywa pakiety do nauki Twojego języka oraz pakiety bez odpowiednich tłumaczeń. Pusta lista może oznaczać, że pasujący pakiet nie jest jeszcze dostępny.
 
 ## Wybierz wpisy
 
-1. Otwórz paczkę, aby przeczytać opis, sprawdzić język tłumaczenia i zapoznać się z przykładami.
-2. Wyszukaj w pakiecie lub filtruj według typu wpisanego słownictwa. Zaznacz wszystko lub wyczyść zaznaczenie i wybierz pojedyncze wpisy. Istniejące wpisy słownikowe zostaną zaznaczone.
-3. Zachowaj sugerowany tag lub zmień go. Ten sam znacznik dotyczy wszystkich wpisów dodanych z tego pakietu.
-4. Zdecyduj, czy nowe wpisy mają być uwzględniane w regularnych sesjach powtórek. Potwierdź wybór i sprawdź wynik.
+1. Otwórz pakiet, przeczytaj opis i sprawdź język tłumaczenia oraz przykłady.
+2. Wyszukaj hasła lub filtruj według typu wpisu. Zaznacz wszystko albo wyczyść zaznaczenie i wybierz pojedyncze wpisy. Te, które masz już w słowniku, są oznaczone.
+3. Zachowaj sugerowany tag lub go zmień. Będzie przypisany do wszystkich wpisów dodanych z tego pakietu.
+4. Wybierz, czy nowe wpisy mają trafić do regularnych powtórek. Potwierdź i sprawdź wynik.
 
-## Przestudiuj stado
+## Zacznij naukę
 
-Wybierz **Przejdź do nauki** lub wróć do katalogu. Możesz edytować każdy zaimportowany wpis w **Słownik**. Użyj znacznika pakietu, aby znaleźć je razem, lub wybierz je podczas [tworzenia sesji skupionej](../focused-learning/).
+Wybierz **Przejdź do nauki** lub wróć do katalogu. Każdy dodany wpis możesz edytować w **Słowniku**. Tag pakietu pozwala znaleźć je razem lub wybrać podczas [tworzenia sesji skondensowanej nauki](../focused-learning/).
 
-Jeśli masz już listę słownictwa, możesz [zaimportować ją jako plik CSV](../import/).
+Własną listę słówek możesz też [zaimportować jako plik CSV](../import/).

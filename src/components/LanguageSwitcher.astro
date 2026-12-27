@@ -75,7 +75,6 @@ const { locale, path, t } = getI18n(Astro.url);
 </language-menu>
 
 <script>
-  import { saveLanguagePreference } from "../i18n/preferences";
   class LanguageMenu extends HTMLElement {
     controller?: AbortController;
     connectedCallback() {
@@ -91,18 +90,9 @@ const { locale, path, t } = getI18n(Astro.url);
               ? event.target.closest<HTMLAnchorElement>("a[data-language]")
               : null;
           if (!target) return;
-          const stored = saveLanguagePreference(target.dataset.language!, [
-            () => window.localStorage,
-            () => window.sessionStorage,
-          ]);
           const destination = new URL(target.href);
           destination.search = window.location.search;
           destination.searchParams.delete("vk-language");
-          if (!stored)
-            destination.searchParams.set(
-              "vk-language",
-              target.dataset.language!,
-            );
           target.href = destination.href;
         },
         { signal },

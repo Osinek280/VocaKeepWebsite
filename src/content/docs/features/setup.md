@@ -4,11 +4,21 @@ description: >-
   Set up VocaKeep on Android, choose the language of the app and study several languages in one dictionary.
 ---
 
+## Unlock access
+
+On a fresh installation without active access, **Full access** appears before the welcome screen. Choose a monthly or yearly subscription, or a one-time lifetime purchase. Google Play shows the current price and terms before you confirm. A free trial is shown only when you are eligible; installing the app does not start it automatically.
+
+If you have already purchased access, restore it using the same Google Play account. You can also enter an access code if you have one. Once access is active, a new user continues to setup; a completed profile returns to the app.
+
 ## Set up your profile
 
-Tap **Start learning**. Enter the name you’d like to see in the greeting and choose your native language. This sets the interface language and helps VocaKeep suggest a translation language.
+1. On the welcome screen, tap **Start learning**.
+2. Enter the name you want to see in the greeting.
+3. Choose your native language. This sets the interface language and helps suggest a translation language.
+4. Read the introduction to adding words from other apps. It shows the text-selection menu and Android sharing; availability depends on the source app. Continue to the next screen.
+5. Choose **Yes, import my entries** to [open a CSV or JSON file](../import/), or **No, I am starting fresh** to open the app with an empty dictionary.
 
-Choose **Yes, import my entries** to [open a CSV or JSON file](../import/). Choose **No, I am starting fresh** to start with an empty dictionary. You can import later from **Profile**. Finish setup before sharing text from another app.
+Import remains available later in **Profile**. Finish setup before sharing text from another app.
 
 ## Change the app language
 

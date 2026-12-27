@@ -1,5 +1,6 @@
 ---
 title: "🧠 Répétition espacée"
+seoTitle: "Révision du vocabulaire avec la répétition espacée FSRS | VocaKeep"
 description: "VocaKeep planifie chaque révision régulière à partir de vos réponses. Vous pouvez ajuster la charge de travail sans reconstruire votre dictionnaire."
 ---
 

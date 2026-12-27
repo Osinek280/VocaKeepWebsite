@@ -1,5 +1,6 @@
 ---
 title: "🧠 Verteiltes Wiederholen"
+seoTitle: "Vokabeln mit FSRS und verteilten Wiederholungen lernen | VocaKeep"
 description: "VocaKeep plant jede reguläre Wiederholungssitzung anhand Ihrer Antworten. Sie können den Arbeitsaufwand anpassen, ohne Ihr Wörterbuch neu erstellen zu müssen."
 ---
 

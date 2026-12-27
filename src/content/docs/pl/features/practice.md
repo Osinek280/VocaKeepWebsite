@@ -1,26 +1,26 @@
 ---
 title: "🔁 Trening swobodny i ćwiczenie jednego wpisu"
-description: "Pozwól VocaKeep wybrać znajomy materiał lub samodzielnie wybrać jedno trudne hasło. Te dwie opcje inaczej traktują terminy powtórek."
+description: "Ćwicz poznane słówka w treningu swobodnym lub wybierz jeden wpis. Sprawdź, kiedy ćwiczenie wpływa na powtórki i zaliczenie dnia."
 ---
 
 ## Trening swobodny
 
-W przypadku **Start → Pozostałe opcje nauki** wybierz **Trening swobodny**. Każda runda zawiera maksymalnie siedem wcześniej wprowadzonych haseł słownictwa. Jeśli zaczynasz z pustym słownikiem, najpierw naucz się nowego hasła podczas regularnej nauki.
+Na ekranie **Start → Pozostałe opcje nauki** wybierz **Trening swobodny**. Runda obejmuje maksymalnie siedem wcześniej poznanych wpisów. Przy pustym słowniku najpierw przećwicz nowy wpis w regularnej nauce.
 
-Aplikacja bierze pod uwagę czas od ostatniego treningu i wcześniejsze błędy. Format, z którym się zmagałeś, może powrócić. trening swobodny zapamiętuje swoje własne wyniki i pozostawia daty FSRS niezmienione, nawet w przypadku wpisów, które mają być zaliczone.
+Aplikacja uwzględnia czas od ostatniego treningu i wcześniejsze błędy. Może wrócić do formatu, który sprawiał trudność. Trening zapisuje własne wyniki i nie zmienia terminów FSRS, także dla wpisów z zaległą powtórką.
 
 ## Filtruj rundę
 
-Włącz **Profil → Ustawienia → Pokazuj filtry treningu swobodnego**. Przed rundą wybierz języki i typy wpisów, a następnie wyklucz wszystkie tagi, które chcesz pominąć.
+Włącz **Profil → Ustawienia → Pokazuj filtry treningu swobodnego**. Przed rundą wybierz języki, typy wpisów i tagi do pominięcia.
 
-Na przykład wybierz **Włoski** i **Wyrażenie**, a następnie wyklucz **Jednostkę 4**, jeśli właśnie poprawiłeś ten rozdział. Usuń ograniczenia, jeśli nic nie pasuje. Po wyłączeniu sesje rozpoczynają się we wszystkich językach i typach, bez wyjątków. Wybór języka [zwykłej sesji](../modes/) jest osobny.
+Na przykład wybierz **Włoski** i **Wyrażenie**, a następnie wyklucz tag **Rozdział 4**, jeśli właśnie powtórzyłeś ten materiał. Gdy nic nie pasuje, usuń ograniczenia. Po wyłączeniu filtrów rundy obejmują wszystkie języki i typy, bez wykluczeń. Wybór języka [regularnej sesji](../modes/) jest niezależny.
 
-## Przećwicz jedno hasło słownictwa
+## Przećwicz jeden wpis
 
-Otwórz **Słownik**, wybierz wpis i dotknij **Ćwicz ten wpis**. Wybierz typy ćwiczeń dla tej rundy. Niedostępne opcje są wyłączone. Dodaj tłumaczenie lub [podświetlony przykład](../contexts/), jeśli potrzebujesz więcej opcji.
+Otwórz wpis w **Słowniku** i dotknij **Ćwicz ten wpis**. Wybierz formaty na tę rundę. Niedostępne opcje są wyłączone. Dodaj tłumaczenie lub [przykład z zaznaczonym fragmentem](../contexts/), aby udostępnić więcej formatów.
 
-Po włączeniu regularnych sesji powtórek pierwsze ćwiczenie pierwszej rundy może zapisać ocenę FSRS. Dodatkowe wzmocnienia i poprawki pozostawiają tę ocenę w spokoju. Po wyłączeniu regularnych powtórek ćwiczenie wprowadzania słownictwa nie spowoduje zmiany harmonogramu.
+Przy włączonych regularnych powtórkach pierwsze ćwiczenie pierwszej rundy może zapisać ocenę FSRS. Dodatkowe ćwiczenia i poprawki jej nie zmieniają. Jeśli regularne powtórki są wyłączone, ćwiczenie wpisu nie zmieni harmonogramu.
 
-## Czy to wlicza się do mojej passy?
+## Czy to wlicza się do passy?
 
-Sama trening swobodny nie wystarczy na cały dzień. Jeśli nie ma wymaganych powtórek, zapisanie odpowiedzi we wpisie niewyuczonego słownictwa za pomocą **Ćwicz ten wpis** może je zakończyć, nawet przy wyłączonych sesjach powtórek w odstępach czasu. Zobacz [wszystkie sposoby na zakończenie dnia](../streaks/).
+Sam trening swobodny nie zalicza dnia. Jeśli nie ma wymaganych powtórek, zapisanie odpowiedzi dla nieprzerobionego wpisu przez **Ćwicz ten wpis** może zaliczyć dzień, również przy wyłączonych regularnych powtórkach. Zobacz [wszystkie sposoby zaliczenia dnia](../streaks/).

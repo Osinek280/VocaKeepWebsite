@@ -1,5 +1,6 @@
 ---
 title: "🃏 Übungsarten"
+seoTitle: "Vokabelübungen — Karteikarten, Übersetzungen und Lücken | VocaKeep"
 description: "Üben Sie Erkennung, Erinnerung und Rechtschreibung mit fünf Formaten. Sehen Sie, wie sich dieselbe Eingabeaufforderung ändert, wenn Sie von der Auswahl zur Eingabe wechseln."
 ---
 
@@ -7,7 +8,7 @@ description: "Üben Sie Erkennung, Erinnerung und Rechtschreibung mit fünf Form
 
 Lesen Sie eine Seite und versuchen Sie, sich an die andere zu erinnern. Tippen Sie zum Umblättern, vergleichen Sie Ihre Antwort und bewerten Sie, wie sie ausgefallen ist. Der Lautsprecher spielt die aktuelle Seite ab, sofern diese unterstützt wird.
 
-![Eine enthüllte Karteikarte für „Bis bald“ mit vier Klassenstufen und ihren Abständen zwischen Wiederholungssitzungen](../../../../assets/screens/exercises/card.png)
+![Karteikarte mit „see you soon“, Beispiel und vier Bewertungen](../../../../assets/screens/exercises/card.png)
 
 Wenn Sie neben den Noten Intervalle sehen, wird eine Vorschau angezeigt, wann diese Antwort die Karte zurückbringen würde. [Erfahren Sie, wie Noten funktionieren](../spaced-repetition/).
 
@@ -16,8 +17,8 @@ Wenn Sie neben den Noten Intervalle sehen, wird eine Vorschau angezeigt, wann di
 - **Wählen Sie die Antwort.** Wählen Sie _train station_ aus zwei bis vier Optionen für _der Bahnhof_. VocaKeep sucht nach anderen Vokabeleinträgen desselben Typs und Sprachpaars mit unterschiedlichen Antworten.
 - **Eingabe.** Geben Sie bei gegebenem _der Bahnhof_ _train station_ aus dem Speicher ein. Tippen Sie auf **Prüfen** oder verwenden Sie zum Absenden die Eingabetaste.
 
-![Auswahl von „Bahnhof“ aus drei Antworten](../../../../assets/screens/exercises/choice.png)
-![Die getippte Übersetzung wurde als korrekt markiert](../../../../assets/screens/exercises/translation-typed.png)
+![„train station“ als Übersetzung von „der Bahnhof“ ausgewählt](../../../../assets/screens/exercises/choice.png)
+![Die Eingabe „train station“ ist als richtig markiert](../../../../assets/screens/exercises/translation-typed.png)
 
 ## Fehlende Fragmente
 
@@ -26,8 +27,8 @@ Wenn Sie neben den Noten Intervalle sehen, wird eine Vorschau angezeigt, wann di
 
 Lücken verwenden immer den Begriff Sprache. Eine hervorgehobene Phrase kann mehr als ein Wort enthalten.
 
-![Auswahl von „Pause“ aus vier fehlenden Wörtern](../../../../assets/screens/exercises/context.png)
-![Die ersten beiden Buchstaben des fehlenden Wortes eingeben](../../../../assets/screens/exercises/gap.png)
+![„break“ im Satz „We played a game to ___ the ice“ ausgewählt](../../../../assets/screens/exercises/context.png)
+![„br“ im Antwortfeld für das fehlende Wort eingegeben](../../../../assets/screens/exercises/gap.png)
 
 ## Ändere den Übungsmix
 

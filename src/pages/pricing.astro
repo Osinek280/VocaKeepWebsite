@@ -4,7 +4,7 @@ const { t, locale } = getI18n(Astro.url);
 import "@fontsource/inter/800.css";
 import "@fontsource/inter/900.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { externalLinks } from "../site";
+import { externalLinks, planPrices } from "../site";
 
 const features = [
   t("Personal dictionary and examples"),
@@ -18,16 +18,16 @@ const features = [
 const plans = [
   {
     name: t("Monthly"),
-    usd: "$4.99",
-    pln: "24,99 zł",
+    usd: `$${planPrices.monthly.USD.toFixed(2)}`,
+    pln: `${planPrices.monthly.PLN.toFixed(2).replace(".", ",")} zł`,
     period: t("/month"),
     note: t("Billed monthly."),
     trial: true,
   },
   {
     name: t("Yearly"),
-    usd: "$49.99",
-    pln: "249,99 zł",
+    usd: `$${planPrices.yearly.USD.toFixed(2)}`,
+    pln: `${planPrices.yearly.PLN.toFixed(2).replace(".", ",")} zł`,
     period: t("/year"),
     note: t("Save {amount} a year compared with paying monthly."),
     savings: { usd: "$9.89", pln: "49,89 zł" },
@@ -35,8 +35,8 @@ const plans = [
   },
   {
     name: t("Lifetime"),
-    usd: "$149.99",
-    pln: "749,99 zł",
+    usd: `$${planPrices.lifetime.USD.toFixed(2)}`,
+    pln: `${planPrices.lifetime.PLN.toFixed(2).replace(".", ",")} zł`,
     period: t("once"),
     note: t("One purchase. No recurring payments."),
   },

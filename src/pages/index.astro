@@ -5,6 +5,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Hero from "../components/Hero.astro";
 import HomeContent from "../components/HomeContent.astro";
 import { getImage } from "astro:assets";
+import { externalLinks, legal, planPrices } from "../site";
 import homeScreen from "../assets/screens/daily-plan.png";
 const description = t(
   "Build your own dictionary on Android. Practise words, phrases and idioms with multiple choice, typing exercises and spaced repetition in VocaKeep.",
@@ -13,7 +14,7 @@ const screenshot = await getImage({
   src: homeScreen,
   format: "webp",
   width: 900,
-  quality: 100,
+  quality: 90,
 });
 const image = new URL(screenshot.src, Astro.site);
 const app = {
@@ -25,6 +26,34 @@ const app = {
   applicationCategory: "EducationalApplication",
   description,
   screenshot: image,
+  downloadUrl: externalLinks.playStore,
+  installUrl: externalLinks.playStore,
+  publisher: { "@id": new URL("/#publisher", Astro.site).href },
+  offers: Object.entries(planPrices).flatMap(([plan, prices]) =>
+    Object.entries(prices).map(([priceCurrency, price]) => ({
+      "@type": "Offer",
+      name: t(
+        plan === "monthly"
+          ? "Monthly"
+          : plan === "yearly"
+            ? "Yearly"
+            : "Lifetime",
+      ),
+      price,
+      priceCurrency,
+      url: new URL(localizedHref("/pricing/"), Astro.site).href,
+      ...(plan === "lifetime"
+        ? {}
+        : {
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              price,
+              priceCurrency,
+              billingDuration: plan === "monthly" ? "P1M" : "P1Y",
+            },
+          }),
+    })),
+  ),
   featureList: [
     t("Personal dictionary across languages"),
     t("Multiple-choice translations"),
@@ -44,15 +73,30 @@ const app = {
   description={description}
 >
   <Fragment slot="head">
-    <meta property="og:image" content={image} />
-    <meta
-      property="og:image:alt"
-      content={t("Daily vocabulary plan in VocaKeep for Android")}
-    />
     <script
       type="application/ld+json"
       is:inline
-      set:html={JSON.stringify(app)}
+      set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@graph": [
+          app,
+          {
+            "@type": "WebSite",
+            "@id": new URL("/#website", Astro.site).href,
+            name: "VocaKeep",
+            url: new URL("/", Astro.site).href,
+            inLanguage: ["en", "pl", "de", "es", "fr", "uk"],
+            publisher: { "@id": new URL("/#publisher", Astro.site).href },
+          },
+          {
+            "@type": "Organization",
+            "@id": new URL("/#publisher", Astro.site).href,
+            name: "VocaKeep",
+            legalName: legal.operator,
+            url: new URL("/", Astro.site).href,
+          },
+        ],
+      }).replace(/</g, "\\u003c")}
     />
   </Fragment>
   <Hero />

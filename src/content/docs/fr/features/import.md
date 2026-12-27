@@ -1,5 +1,6 @@
 ---
 title: "📥 Importation d'entrées"
+seoTitle: "Importer du vocabulaire depuis CSV et JSON | VocaKeep"
 description: "Ajoutez une feuille de calcul ou restaurez une exportation VocaKeep. révision des entrées individuelles et décidez comment gérer les doublons avant de les enregistrer."
 ---
 

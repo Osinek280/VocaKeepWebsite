@@ -1,8 +1,13 @@
 ---
 title: 👋 Welcome to VocaKeep
+seoTitle: "VocaKeep features — dictionary, flashcards and spaced repetition"
 description: >-
   Learn how to turn a phrase you’ve just heard into a dictionary entry, a practice question and a review you can come back to.
 ---
+
+## Before your first entry
+
+Without active access, VocaKeep first shows **Full access**. Choose a plan or restore a purchase, then continue through the welcome screen, your name, native language, an introduction to sharing text from other apps and the choice to import or start fresh. [Follow the setup steps](./setup/).
 
 ## Save your first phrase
 
@@ -13,20 +18,19 @@ Imagine you’re at a station in Italy. You hear _Il treno è in ritardo_ and lo
 3. Tap **Add context**, enter the sentence and select **in ritardo**. Add “The train is late” as the sentence translation and save the context.
 4. Leave **Include in regular reviews** on and tap **Save entry**.
 
-<div class="sample">
-<span class="sample-label">Try a gap exercise</span>
-<p lang="it">Il treno è <span class="blank" aria-label="blank">_____</span>.</p>
-<p>The train is late.</p>
-<details><summary><span>Show answer</span><span>Hide answer</span></summary>
-<p lang="it">Il treno è <mark>in ritardo</mark>.</p>
-</details>
-</div>
-
 ## Start a session
 
 On **Home**, open **Available now** and start with **Only new**. The first exercise depends on your settings and the entries in your dictionary. A single phrase is enough for typing or a flashcard.
 
-To try the gap above, open the phrase in **Dictionary**, tap **Practice this entry** and select the typed gap exercise. [See how the five exercises work](./exercises/).
+To practise a gap for the phrase you saved, open it in **Dictionary**, tap **Practice this entry** and select the typed gap exercise. [See how the five exercises work](./exercises/).
+
+<div class="exercise-screen">
+
+![“br” typed in the missing-word answer field](../../../assets/screens/exercises/gap.png)
+
+_Example from the app with an English interface: typing a missing word._
+
+</div>
 
 ## Choose what happens next
 

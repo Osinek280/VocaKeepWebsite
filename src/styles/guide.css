@@ -44,8 +44,7 @@ site-search dialog {
   margin-top: 1.15rem;
 }
 .sidebar-content .group-label .large,
-#starlight__on-this-page,
-.sample-label {
+#starlight__on-this-page {
   font-size: 0.75rem;
   letter-spacing: 0.065em;
   text-transform: uppercase;
@@ -235,94 +234,11 @@ main :is(h1, h2) {
     max-width: 230px;
   }
 }
-.sample {
-  margin: 28px 0;
-  padding: 24px;
-  border-radius: 16px;
+.sl-markdown-content .exercise-screen img {
+  width: min(560px, 100%);
+}
+.sl-markdown-content .exercise-screen > p:last-child {
   text-align: center;
-  background:
-    radial-gradient(ellipse at center, #fbfaff 32%, transparent 100%),
-    radial-gradient(#dfd4ef 0.85px, transparent 1px) 0 0/14px 14px,
-    #f6f2fd;
-  border: 1px solid #e8def6;
-}
-.sample-label {
-  color: #6134a4;
-}
-.sample p {
-  margin: 3px 0;
-  color: #625b72;
-  font-size: 15px;
-}
-.sample p[lang] {
-  font-size: 24px;
-  color: #2a1a4a;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-}
-.sample .blank {
-  display: inline-block;
-  width: 96px;
-  vertical-align: middle;
-  border-bottom: 2px solid #8053ba;
-  color: transparent;
-  line-height: 1.2;
-  background: #ede5fa;
-  border-radius: 5px 5px 0 0;
-}
-.sample details {
-  padding: 0;
-  border: 0;
-  margin: 18px auto 0;
-}
-.sample summary {
-  cursor: pointer;
-  color: #6134a4;
-  font-weight: 600;
-  list-style: none;
-  padding: 6px 15px;
-  border-radius: 8px;
-  background: white;
-  border: 1px solid #d5c6eb;
-  font-size: 14px;
-  width: fit-content;
-  margin: auto;
-}
-.sample summary::before,
-.sample summary::after,
-.sample summary::-webkit-details-marker {
-  display: none;
-}
-.sample summary:hover {
-  background: #ede7fa;
-}
-.sample details:not([open]) span:last-child,
-.sample details[open] span:first-child {
-  display: none;
-}
-.sample details p {
-  margin-top: 16px;
-}
-.sample mark {
-  color: #6134a4;
-  background: #ede5fa;
-  border-radius: 5px;
-  padding: 1px 5px;
-}
-:root[data-theme="dark"] .sample {
-  background: var(--sl-color-gray-6);
-  border-color: var(--sl-color-gray-5);
-}
-:root[data-theme="dark"] .sample p {
+  font-size: 0.875rem;
   color: var(--sl-color-gray-2);
-}
-:root[data-theme="dark"] .sample :is(.sample-label, p[lang]) {
-  color: var(--sl-color-accent-high);
-}
-:root[data-theme="dark"] .sample :is(summary, mark, .blank) {
-  background: var(--sl-color-accent-low);
-  border-color: var(--sl-color-accent);
-}
-:root[data-theme="dark"] .sample :is(summary, mark) {
-  color: var(--sl-color-accent-high);
 }

@@ -1,32 +1,32 @@
 ---
 title: "✍️ Dodawanie wpisów"
-description: "Wybierz odpowiednie pola dla słowa, frazy, idiomu, zdania lub liczebnika. Każdy wpis może mieć własne języki i ustawienia powtórek."
+description: "Dodawaj słowa, wyrażenia, idiomy, zdania i liczebniki. Zapisuj tłumaczenia, przykłady i ustawienia powtórek dla każdego wpisu."
 ---
 
 ## Wybierz typ wpisu
 
-W **Słownik** dotknij **Dodaj wpis**. Wybierz typ przed wypełnieniem szczegółów.
+W **Słowniku** dotknij **Dodaj wpis**. Wybierz typ, zanim uzupełnisz szczegóły.
 
-| Wpisz     | Co wpisać                                                                                                                                               |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Słowo     | Pojedynczy termin i tłumaczenie, np. _il treno_ i _the train_. Możesz dodać część mowy.                                                                 |
-| Wyrażenie | Grupa słów i jej tłumaczenie, np. _in ritardo_ i _late_.                                                                                                |
-| Idiom     | Wyrażenie i jego znaczenie. W przypadku _in bocca al lupo_ wpisz _good luck_. Tłumaczenie dosłowne, takie jak _into the wolf’s mouth_, jest opcjonalne. |
-| Zdanie    | Całe zdanie i jego tłumaczenie. Aby przećwiczyć mniejszą część jako lukę, zapisz ją jako słowo lub frazę z kontekstem.                                  |
-| Liczebnik | Termin pisany, taki jak _cento_, i jego postać liczbowa, **100**. Tłumaczenie słowne jest opcjonalne.                                                   |
+| Typ       | Co wpisać                                                                                                                                   |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Słowo     | Pojedyncze słowo i tłumaczenie, np. _il treno_ i _the train_. Możesz dodać część mowy.                                                      |
+| Wyrażenie | Grupę słów i jej tłumaczenie, np. _in ritardo_ i _late_.                                                                                    |
+| Idiom     | Wyrażenie i jego znaczenie, np. _in bocca al lupo_ i _good luck_. Tłumaczenie dosłowne, takie jak _into the wolf’s mouth_, jest opcjonalne. |
+| Zdanie    | Całe zdanie i tłumaczenie. Aby ćwiczyć jego fragment jako lukę, zapisz słowo lub wyrażenie z kontekstem.                                    |
+| Liczebnik | Zapis słowny, np. _cento_, i wartość liczbową **100**. Tłumaczenie słowne jest opcjonalne.                                                  |
 
 ## Ustaw języki
 
-Wybierz dwa różne języki. **termin** jest tym, czego chcesz się nauczyć. **Tłumaczenie** mówi ci, co to znaczy. Użyj kontrolki zamiany, jeśli wprowadziłeś je w odwrotny sposób. W przypadku obsługiwanych par spróbuj [automatycznego tłumaczenia](../translation/).
+Wybierz dwa różne języki. **Hasło** to materiał, którego chcesz się nauczyć, a **Tłumaczenie** wyjaśnia jego znaczenie. Jeśli języki są ustawione odwrotnie, użyj przycisku zamiany. Dla obsługiwanych par możesz skorzystać z [automatycznego tłumaczenia](../translation/).
 
-Jeśli aplikacja wyświetli komunikat, że dany wpis już istnieje, wyszukaj termin w tej parze językowej. Edytuj istniejący wpis, aby dodać kolejny przykład.
+Jeśli wpis już istnieje, znajdź go w tej samej parze językowej. Otwórz edycję, aby dodać kolejny przykład.
 
-## Przygotuj go do ćwiczeń
+## Przygotuj wpis do ćwiczeń
 
-Dodaj [konteksty](../contexts/), aby utworzyć ćwiczenia zdaniowe. Wyszukaj istniejący tag lub wpisz nowy i wybierz **Utwórz tag**. Oznacz ważnymi hasłami słownictwo gwiazdką, aby można je było znaleźć pod **Ulubione**.
+Dodaj [konteksty](../contexts/), aby tworzyć ćwiczenia ze zdaniami. Wyszukaj tag lub wpisz nowy i wybierz **Utwórz tag**. Ważne wpisy oznacz gwiazdką — znajdziesz je w **Ulubionych**.
 
-Pozostaw **Uwzględniaj w regularnych powtórkach** włączony, aby aplikacja mogła zaplanować sesje powtarzania w odstępach czasu. Wyłącz tę opcję, aby uzyskać materiał referencyjny lub jednorazowy test. Nadal możesz dodać wpis do [nauki skoncentrowanej](../focused-learning/).
+Pozostaw włączone **Uwzględniaj w regularnych powtórkach**, aby aplikacja planowała powtórki. Wyłącz tę opcję dla materiału, który chcesz tylko przechowywać lub ćwiczyć osobno. Nadal możesz dodać go do [skondensowanej nauki](../focused-learning/).
 
 ## Zapisz lub edytuj później
 
-Kliknij **Zapisz wpis**. Otwórz wpis, aby zobaczyć jego szczegóły, odtworzyć jego wymowę, przećwiczyć go lub edytować pola. Jeśli opuścisz edytor przed zapisaniem, możesz wrócić lub odrzucić zmiany.
+Dotknij **Zapisz wpis**. W szczegółach możesz odsłuchać wymowę, rozpocząć ćwiczenie lub edytować dane. Przy wychodzeniu z edytora z niezapisanymi zmianami możesz wrócić do pracy albo odrzucić zmiany.

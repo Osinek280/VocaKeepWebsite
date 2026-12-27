@@ -1,5 +1,6 @@
 ---
 title: "🃏 Types d'exercices"
+seoTitle: "Exercices de vocabulaire — cartes, traductions et textes à trous | VocaKeep"
 description: "Entraînez-vous à la reconnaissance, au rappel et à l'orthographe avec cinq formats. Voyez comment la même invite change lorsque vous passez du choix à la saisie."
 ---
 
@@ -7,7 +8,7 @@ description: "Entraînez-vous à la reconnaissance, au rappel et à l'orthograph
 
 Lisez un côté et essayez de vous souvenir de l’autre. Appuyez pour retourner, comparez votre réponse et évaluez son déroulement. L'enceinte joue la face actuelle là où elle est prise en charge.
 
-![Une flashcard révélée pour « à bientôt » avec quatre notes et leurs intervalles de répétition espacés](../../../../assets/screens/exercises/card.png)
+![Carte avec « see you soon », un exemple et quatre évaluations](../../../../assets/screens/exercises/card.png)
 
 Lorsque vous voyez des intervalles à côté des notes, ils prévisualisent le moment où cette réponse ramènerait la carte. [Découvrez comment fonctionnent les notes](../spaced-repetition/).
 
@@ -16,8 +17,8 @@ Lorsque vous voyez des intervalles à côté des notes, ils prévisualisent le m
 - **Choisissez la réponse.** Choisissez _train station_ parmi deux à quatre options pour _der Bahnhof_. VocaKeep recherche d'autres entrées du même type et de la même paire de langues avec des réponses distinctes.
 - **Saisie.** Étant donné _der Bahnhof_, tapez _train station_ depuis la mémoire. Appuyez sur **Vérifier** ou utilisez Entrée pour soumettre.
 
-![Choisir « gare » parmi trois réponses](../../../../assets/screens/exercises/choice.png)
-![La traduction dactylographiée est marquée comme correcte](../../../../assets/screens/exercises/translation-typed.png)
+![« train station » choisi comme traduction de « der Bahnhof »](../../../../assets/screens/exercises/choice.png)
+![La réponse saisie « train station » est correcte](../../../../assets/screens/exercises/translation-typed.png)
 
 ## Fragments manquants
 
@@ -26,8 +27,8 @@ Lorsque vous voyez des intervalles à côté des notes, ils prévisualisent le m
 
 Les lacunes utilisent toujours le terme langage. Une phrase en surbrillance peut contenir plusieurs mots.
 
-![Sélection de « pause » parmi quatre mots manquants](../../../../assets/screens/exercises/context.png)
-![Saisie des deux premières lettres du mot manquant](../../../../assets/screens/exercises/gap.png)
+![« break » choisi dans « We played a game to ___ the ice »](../../../../assets/screens/exercises/context.png)
+![« br » saisi dans le champ du mot manquant](../../../../assets/screens/exercises/gap.png)
 
 ## Changer la combinaison d'exercices
 

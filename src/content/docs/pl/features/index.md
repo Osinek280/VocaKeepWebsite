@@ -1,8 +1,13 @@
 ---
 title: 👋 Witaj w VocaKeep
+seoTitle: "Funkcje VocaKeep — własny słownik, fiszki i powtórki"
 description: >-
   Dowiedz się, jak zamienić usłyszany zwrot we wpis w słowniku, ćwiczenie i materiał do regularnych powtórek.
 ---
+
+## Zanim dodasz pierwszy wpis
+
+Bez aktywnego dostępu VocaKeep najpierw pokazuje ekran **Pełny dostęp**. Wybierz plan lub przywróć zakup, a następnie przejdź przez powitanie, imię, język ojczysty, wprowadzenie do dodawania tekstu z innych aplikacji oraz wybór importu lub pustego słownika. [Zobacz konfigurację krok po kroku](./setup/).
 
 ## Zapisz pierwszy zwrot
 
@@ -13,20 +18,19 @@ Wyobraź sobie, że jesteś na dworcu we Włoszech. Słyszysz _Il treno è in ri
 3. Dotknij **Dodaj kontekst**, wpisz zdanie i zaznacz **in ritardo**. Dodaj „The train is late” jako tłumaczenie zdania i zapisz kontekst.
 4. Pozostaw włączoną opcję **Uwzględniaj w regularnych powtórkach** i dotknij **Zapisz wpis**.
 
-<div class="sample">
-<span class="sample-label">Wypróbuj ćwiczenie z luką</span>
-<p lang="it">Il treno è <span class="blank" aria-label="blank">_____</span>.</p>
-<p>The train is late.</p>
-<details><summary><span>Pokaż odpowiedź</span><span>Ukryj odpowiedź</span></summary>
-<p lang="it">Il treno è <mark>in ritardo</mark>.</p>
-</details>
-</div>
-
 ## Rozpocznij sesję
 
 Na ekranie **Start** otwórz **Dostępne teraz** i wybierz **Tylko nowe**. Pierwsze ćwiczenie zależy od ustawień i zawartości słownika. Jeden zwrot wystarczy do ćwiczenia z wpisywaniem odpowiedzi lub fiszki.
 
-Aby przećwiczyć powyższą lukę, otwórz zwrot w słowniku, dotknij **Ćwicz ten wpis** i wybierz ćwiczenie z wpisywaniem brakującego fragmentu. [Poznaj pięć rodzajów ćwiczeń](./exercises/).
+Aby przećwiczyć lukę dla zapisanego zwrotu, otwórz go w słowniku, dotknij **Ćwicz ten wpis** i wybierz ćwiczenie z wpisywaniem brakującego fragmentu. [Poznaj pięć rodzajów ćwiczeń](./exercises/).
+
+<div class="exercise-screen">
+
+![Ćwiczenie z luką w VocaKeep: „We played a game to ___ the ice”, z wpisanym „br” w polu odpowiedzi.](../../../../assets/screens/exercises/gap.png)
+
+_Przykład z aplikacji z angielskim interfejsem: wpisywanie brakującego słowa._
+
+</div>
 
 ## Wybierz dalszy sposób nauki
 

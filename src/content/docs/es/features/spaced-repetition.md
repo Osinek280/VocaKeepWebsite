@@ -1,5 +1,6 @@
 ---
 title: "🧠 Repetición espaciada"
+seoTitle: "Repasar vocabulario con repetición espaciada FSRS | VocaKeep"
 description: "VocaKeep programa cada repaso regularmente a partir de sus respuestas. Puede ajustar la carga de trabajo sin reconstruir su diccionario."
 ---
 

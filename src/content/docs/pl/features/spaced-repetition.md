@@ -1,42 +1,43 @@
 ---
 title: "🧠 Powtórki w odstępach"
-description: "VocaKeep planuje każdą regularną sesję powtórek na podstawie Twoich odpowiedzi. Możesz dostosować obciążenie bez konieczności przebudowy słownika."
+seoTitle: "Powtórki interwałowe FSRS w VocaKeep"
+description: "Utrwalaj słówka dzięki powtórkom interwałowym FSRS. Poznaj oceny odpowiedzi, limity dzienne i ustawienia docelowej retencji w VocaKeep."
 ---
 
 ## Jak działa FSRS
 
-FSRS oznacza harmonogram bezpłatnych powtórzeń. VocaKeep wykorzystuje FSRS-6 do oszacowania, kiedy ponownie wyświetlić każdy wpis. Uwzględnia Twoją ocenę, czas od poprzedniej powtórek, trudność we wprowadzaniu słownictwa i prawdopodobny czas trwania pamięci.
+FSRS to skrót od Free Spaced Repetition Scheduler. VocaKeep używa FSRS-6 do planowania powtórek interwałowych: szacuje, kiedy ponownie pokazać wpis na podstawie oceny odpowiedzi, czasu od ostatniej powtórki, trudności materiału i trwałości zapamiętania.
 
-Kiedy rozpoczynasz zwykłą sesję, najważniejsze są odpowiednie kroki w nauce. Wśród sesji powtórek rozmieszczonych w odstępach pierwszeństwo mają wpisy o większym ryzyku zapomnienia. Otwórz wpis w **Słownik**, aby zobaczyć następną powtórkę.
+Na początku regularnej sesji pierwszeństwo mają wymagane kroki nauki. Wśród zaplanowanych powtórek aplikacja preferuje wpisy z większym ryzykiem zapomnienia. Szczegóły wpisu w **Słowniku** pokazują termin następnej powtórki.
 
-## Co zmienia datę?
+## Co zmienia termin?
 
-W przypadku fiszki wybierz ocenę, która najlepiej opisuje Twoje zapamiętanie. **Nie wiem** oznacza, że ​​przegapiłeś. Wybierz **Trudne**, jeśli pamiętasz z wysiłkiem, **Dobrze** do zwykłego przywoływania lub **Łatwo**, gdy odpowiedź nadejdzie natychmiast. Niektóre rundy oferują tylko dwie możliwości.
+Na fiszce wybierz ocenę odpowiadającą temu, jak łatwo przypomniałeś sobie odpowiedź. **Nie wiem** oznacza brak przypomnienia, **Trudne** — przypomnienie z wysiłkiem, **Dobrze** — zwykłe przypomnienie, a **Łatwo** — odpowiedź bez wysiłku. Niektóre rundy oferują tylko dwie oceny.
 
-Poprawna odpowiedź lub odpowiedź wielokrotnego wyboru liczy się jako dobra. Nieprawidłowy liczy się jako chybiony. Czas, który poświęciłeś, nie decyduje o ocenie. [Odsłanianie i poprawianie odpowiedzi](../answers/) działa inaczej.
+Poprawna odpowiedź wpisana lub wybrana z listy otrzymuje ocenę dobrą, a błędna — ocenę braku przypomnienia. Czas odpowiedzi nie wyznacza oceny. [Odsłanianie odpowiedzi i poprawki](../answers/) działają inaczej.
 
 ## Ustaw dzienne limity
 
-Otwórz **Profil → Ustawienia → Regularne powtórki FSRS**. Kliknij wartość, dostosuj ją i zapisz.
+Otwórz **Profil → Ustawienia → Regularne powtórki FSRS**. Dotknij wartości, zmień ją i zapisz.
 
-| Ustawienie                           | Domyślne | Co kontroluje                                                                   |
-| ------------------------------------ | -------- | ------------------------------------------------------------------------------- |
-| Nowe wpisy dziennie                  | 20       | Ile nowych wpisów wprowadza plan dzienny                                        |
-| sesje powtórzeń w odstępach dziennie | 200      | Ile odrębnych, wcześniej wprowadzonych wpisów można rozdzielić w sesji powtórek |
-| Pożądane zatrzymanie                 | 90%      | Docelowa szansa przypomnienia podczas następnej zaplanowanej sesji powtórek     |
+| Ustawienie          | Domyślnie | Co kontroluje                                                     |
+| ------------------- | --------- | ----------------------------------------------------------------- |
+| Nowe wpisy dziennie | 20        | Liczbę nowych wpisów w planie dziennym                            |
+| Powtórki dziennie   | 200       | Liczbę różnych, wcześniej poznanych wpisów w planie powtórek      |
+| Docelowa retencja   | 90%       | Zakładane prawdopodobieństwo przypomnienia przy kolejnej powtórce |
 
-Limity wahają się od 0 do 9 999 i są wspólne dla wszystkich języków. Zero wyłącza tę część regularnej nauki. Dalsze próby wpisania jednego słownictwa nie korzystają z kolejnej sesji powtórek z odstępami. Wprowadzony dzisiaj wpis korzysta z nowego pola wprowadzania słownictwa, nawet jeśli pojawi się później dzisiaj.
+Limity od 0 do 9999 są wspólne dla wszystkich języków. Zero wyłącza daną część regularnej nauki. Kolejne próby tego samego wpisu nie zużywają dodatkowego miejsca w limicie powtórek. Wpis poznany dzisiaj korzysta z limitu nowych wpisów także wtedy, gdy wraca tego samego dnia.
 
-sesje powtórkowe w odstępach przekraczających należny limit pobytu. Użyj **Dodatkowe nowe wpisy**, aby uczyć się dodatkowego nowego materiału po osiągnięciu limitu wpisów nowego słownictwa.
+Powtórki ponad limit nadal pozostają do wykonania. **Dodatkowe nowe wpisy** pozwalają poznawać materiał po wyczerpaniu limitu nowych wpisów.
 
-## Dostosuj przechowywanie
+## Dostosuj retencję
 
-Wybierz wartość od 70% do 99%. Wyższy cel zwykle oznacza krótsze interwały i dłuższe sesje powtórzeń. **90%** jest celem harmonogramu, a nie wynikiem testu.
+Wybierz wartość od 70% do 99%. Wyższy cel zwykle oznacza krótsze odstępy i więcej powtórek. **90%** jest celem harmonogramu, a nie wynikiem sprawdzianu.
 
-Zmiany wpływają na kolejne sesje. Aplikacja zachowuje zapisany plan na dzisiaj i korzysta z nowego celu przechowywania podczas planowania przyszłych odpowiedzi. Istniejące daty nie są natychmiast przeliczane.
+Zmiana wpływa na kolejne planowane powtórki. Aplikacja zachowuje ustalony plan na dziś i stosuje nowy cel podczas planowania następnych odpowiedzi. Istniejące terminy nie są natychmiast przeliczane.
 
-## Wstrzymaj powtórki dla wpisu
+## Wstrzymaj powtórki wpisu
 
-Edytuj wpis i wyłącz **Uwzględniaj w regularnych powtórkach**. Wyklucza to go również z **Dodatkowe nowe wpisy** i **Powtórz z wyprzedzeniem**. Twoja historia pozostaje zapisana. Włącz ponownie sesje powtórzeń w odstępach, aby wznowić je od poprzedniego terminu.
+Edytuj wpis i wyłącz **Uwzględniaj w regularnych powtórkach**. Wykluczy to wpis także z **Dodatkowych nowych wpisów** i **Powtórz z wyprzedzeniem**. Historia pozostaje. Ponowne włączenie przywraca wcześniejszy termin.
 
-Nadal możesz korzystać z [nauki skoncentrowanej](../focused-learning/) i [praktyki indywidualnej](../practice/). Wcześniej wyuczone wpisy mogą również pojawiać się w treningu swobodnym.
+Wpis nadal może trafić do [skondensowanej nauki](../focused-learning/) i [ćwiczenia pojedynczego wpisu](../practice/). Wcześniej poznany materiał może też pojawić się w treningu swobodnym.

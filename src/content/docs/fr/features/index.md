@@ -1,7 +1,12 @@
 ---
 title: "👋 Bienvenue chez VocaKeep"
+seoTitle: "Fonctionnalités VocaKeep — dictionnaire, cartes et révisions"
 description: "Apprenez à transformer une phrase que vous venez d'entendre en une entrée dans le dictionnaire, une question pratique et une révision sur laquelle vous pourrez revenir."
 ---
+
+## Avant votre première entrée
+
+Sans accès actif, VocaKeep affiche d’abord l’écran d’accès complet. Choisissez une formule ou restaurez un achat, puis passez par l’accueil, votre nom, votre langue maternelle, une présentation du partage de texte depuis d’autres applications et le choix entre importer ou commencer avec un dictionnaire vide. [Suivez les étapes de configuration](./setup/).
 
 ## Enregistrez votre première phrase
 
@@ -12,20 +17,19 @@ Imaginez que vous êtes dans une gare en Italie. Vous entendez _Il treno è in r
 3. Appuyez sur **Ajouter un contexte**, saisissez la phrase et sélectionnez **in ritardo**. Ajoutez “The train is late” comme traduction de phrase et enregistrez le contexte.
 4. Laissez **Inclure dans les révisions régulières** activé et appuyez sur **Enregistrer l’entrée**.
 
-<div class="sample">
-<span class="sample-label">Essayez un exercice à trous</span>
-<p lang="it">Il treno è <span class="blank" aria-label="blank">_____</span>.</p>
-<p>Le train est en retard.</p>
-<details><summary><span>Afficher la réponse</span><span>Masquer la réponse</span></summary>
-<p lang="it">Il treno è <mark>in ritardo</mark>.</p>
-</details>
-</div>
-
 ## Démarrer une session
 
 Sur **Accueil**, ouvrez **Disponible maintenant** et commencez par **Nouvelles seules**. Le premier exercice dépend de vos paramètres et des entrées de votre dictionnaire. Une seule phrase suffit pour taper ou une flashcard.
 
-Pour essayer l'espace ci-dessus, ouvrez la phrase dans **Dictionnaire**, appuyez sur **S’entraîner sur cette entrée** et sélectionnez l'exercice à remplir. [Voyez comment fonctionnent les cinq exercices](./exercises/).
+Pour pratiquer un texte à trous avec votre expression enregistrée, ouvrez-la dans **Dictionnaire**, appuyez sur **S’entraîner sur cette entrée** et choisissez l’exercice avec saisie du fragment manquant. [Découvrez les cinq exercices](./exercises/).
+
+<div class="exercise-screen">
+
+![« br » saisi dans le champ du mot manquant](../../../../assets/screens/exercises/gap.png)
+
+_Exemple dans l’application avec l’interface en anglais : saisir le mot manquant._
+
+</div>
 
 ## Choisissez ce qui se passe ensuite
 

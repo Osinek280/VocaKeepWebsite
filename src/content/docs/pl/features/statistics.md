@@ -1,30 +1,30 @@
 ---
 title: "📊 Statystyki"
-description: "Przeczytaj kalendarz, porównaj ostatnie siedem dni i śledź rozmiar swojego słownika w miarę upływu czasu."
+description: "Sprawdzaj czas nauki, liczbę ćwiczonych słówek i rozwój słownika. Odczytuj kalendarz aktywności oraz tygodniowe statystyki VocaKeep."
 ---
 
-## Kalendarz zajęć
+## Kalendarz aktywności
 
-Otwórz **Statystyki** z domu lub wybierz swój czas nauki w **Profil**. Przesuń palcem w bok lub użyj strzałek, aby przeglądać miesiące. **Start** powraca do bieżącego miesiąca.
+Otwórz **Statystyki** z ekranu Start lub dotknij czasu nauki w **Profilu**. Przesuwaj miesiące gestem lub strzałkami. Przycisk powrotu do bieżącego miesiąca ułatwia znalezienie dzisiejszej daty.
 
-Znacznik wyboru oznacza, że [ukończyłeś dzień](../streaks/). Lekkie wypełnienie oznacza, że ​​uczyłeś się bez jego ukończenia. Stuknij datę, aby zobaczyć nowe i powtarzające się wpisy, postęp planu sesji powtarzania w odstępach, sesje tematyczne i czas nauki. W objaśnieniu dowiesz się, w jaki sposób zarobiłeś ten dzień.
+Znacznik oznacza [zaliczony dzień](../streaks/). Delikatne wypełnienie oznacza aktywność bez zaliczenia. Dotknij daty, aby sprawdzić nowe wpisy, powtórki, postęp planu, sesje skondensowanej nauki i czas. Wyjaśnienie pokazuje sposób zaliczenia dnia.
 
-Każda sesja skupiona z zarejestrowaną odpowiedzią liczy się raz dziennie. Usunięcie sesji powoduje usunięcie zarejestrowanej aktywności z tego licznika. Dzień, który już zarobiłeś, pozostaje kompletny.
+Każda sesja skondensowanej nauki z zapisaną odpowiedzią liczy się raz dziennie. Usunięcie sesji usuwa jej aktywność z tego licznika. Zaliczonego dnia to nie cofa.
 
 ## Ostatnie siedem dni
 
-Każdy słupek liczy różne wpisy studiowane w tym dniu. W siedmiodniowym podsumowaniu każdy wpis jest liczony tylko raz w ciągu całego tygodnia. wpisy przestudiowane po raz pierwszy w tym okresie liczą się jako **Nowe**. Wcześniej przestudiowane wpisy liczą się jako **Powtórzone**.
+Każdy słupek pokazuje różne wpisy ćwiczone danego dnia. W sumie tygodniowej wpis liczy się tylko raz. Materiał poznany po raz pierwszy w tym okresie trafia do **Nowych**, a wcześniejszy — do **Powtórzonych**.
 
-> powtarzaj w odstępach to samo słowo przez pięć dni, a zobaczysz je w pięciu taktach. Do sumy tygodniowej dodaje tylko jeden wpis.
+> Ćwicz to samo słowo przez pięć dni: pojawi się na pięciu słupkach, ale do sumy tygodniowej doda jeden wpis.
 
-Czas nauki sumuje czas aktywności i zaokrągla go do minut. Bardzo krótka wizyta może wykazać aktywność nawet wtedy, gdy czas wskazuje zero.
+Czas nauki sumuje aktywność i zaokrągla ją do minut. Krótka sesja może więc pokazać aktywność przy czasie równym zero.
 
 ## Twoje słownictwo
 
-Sprawdź sumę słownikową i porównaj wpisy podczas regularnej nauki z tymi dodanymi podczas sesji tematycznych. Wpis słownictwa może należeć do obu grup, ale w sumie liczy się raz. wpisy poza sesjami regularnych powtórek w odstępach czasu i bez sesji pojawiają się pod **Niedodane do sesji**.
+Porównaj liczbę wpisów w regularnej nauce i w sesjach skondensowanych. Wpis może należeć do obu grup, ale w sumie liczy się raz. Materiał poza regularnymi powtórkami i bez przypisanej sesji trafia do **Niedodanych do sesji**.
 
-## Rozwój słownictwa
+## Rozwój słownika
 
-Wybierz **6 mies.** lub **Rok**. Wybierz punkt, aby na koniec dnia sprawdzić rozmiar słownika i liczbę dodanych lub usuniętych wpisów.
+Wybierz **6 mies.** lub **Rok**. Dotknij punktu wykresu, aby zobaczyć wielkość słownika na koniec dnia oraz liczbę dodanych i usuniętych wpisów.
 
-Jeśli dodasz dziesięć słów i usuniesz trzy, **Dodane** nadal będzie wyświetlać dziesięć. Słownik powiększa się o siedem. Wcześniejsze daty zachowują swoje pierwotne liczniki.
+Jeśli dodasz dziesięć wpisów i usuniesz trzy, licznik **Dodane** nadal pokaże dziesięć, a słownik powiększy się o siedem. Wcześniejsze daty zachowują pierwotne wartości.

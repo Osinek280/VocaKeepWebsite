@@ -1,31 +1,31 @@
 ---
 title: "💬 Konteksty i luki"
-description: "Zapisz zdanie, w którym znalazłeś termin. Zaznaczona część stanie się odpowiedzią w ćwiczeniu z wypełnianiem pustych miejsc."
+description: "Dodawaj przykłady użycia do własnego słownika. Zaznaczaj słowa w zdaniach, aby tworzyć ćwiczenia z lukami w VocaKeep."
 ---
 
 ## Dodaj przykład
 
-1. Otwórz słowo, frazę, idiom lub cyfrę w edytorze. Kliknij **Dodaj kontekst**.
-2. Wpisz zdanie w terminie język składające się z co najmniej dwóch słów. Zapisz to w 50 słowach.
-3. Wybierz słowo lub sąsiednie słowa, które chcesz ukryć. Pozostaw widoczne co najmniej jedno inne słowo lub liczbę.
-4. Dodaj tłumaczenie zdania, jeśli je posiadasz. Zapisz kontekst, a następnie zapisz wpis.
+1. Otwórz słowo, wyrażenie, idiom lub liczebnik w edytorze. Dotknij **Dodaj kontekst**.
+2. Wpisz zdanie w języku hasła, zawierające od 2 do 50 słów.
+3. Zaznacz słowo lub sąsiadujące słowa, które chcesz ukryć. Pozostaw widoczne co najmniej jedno inne słowo lub liczbę.
+4. Dodaj tłumaczenie zdania, jeśli je znasz. Zapisz kontekst, a następnie cały wpis.
 
-Wpis słownictwa **Zdanie** reprezentuje już całe zdanie. Jeśli chcesz załączyć przykłady, użyj wpisu słowa lub frazy.
+Wpis typu **Zdanie** już reprezentuje całe zdanie. Jeśli chcesz dodać przykłady użycia, wybierz słowo lub wyrażenie.
 
-## Podkreśl formę, którą usłyszałeś
+## Zaznacz formę używaną w zdaniu
 
-W przypadku włoskiego czasownika _andare_ („iść”) zapisz przykład „Domani **vado** a Roma”. Wybierz **vado**, mimo że forma słownika to _andare_.
+Dla włoskiego czasownika _andare_ („iść”) zapisz przykład „Domani **vado** a Roma”. Zaznacz **vado**, choć forma słownikowa to _andare_.
 
-> Pytanie będzie brzmieć „Domani _____ Roma”. Odpowiedź to **vado**. Użyj formy pasującej do zdania.
+> Pytanie będzie brzmieć „Domani _____ a Roma”. Odpowiedź to **vado** — forma pasująca do zdania.
 
-Wybierz jeden ciągły fragment. Jeśli odpowiedź pojawi się dwa razy, drugie wystąpienie może ją zdradzić. Spróbuj krótszego przykładu.
+Zaznacz jeden ciągły fragment. Jeśli odpowiedź występuje w zdaniu dwukrotnie, drugie wystąpienie może ją zdradzić. Wybierz wtedy krótszy przykład.
 
 ## Dodaj więcej kontekstów
 
-Dodaj kolejny przykład innego użycia tego samego terminu. Możesz edytować lub usuwać przykłady indywidualnie. Kiedy kilka przykładów pasuje do pytania z luką, VocaKeep faworyzuje te, których ostatnio nie widziałeś.
+Dodaj kolejne zdanie, aby pokazać inne użycie tego samego hasła. Każdy przykład możesz osobno edytować lub usunąć. Jeśli kilka kontekstów pasuje do ćwiczenia, VocaKeep preferuje te, których ostatnio nie widziałeś.
 
-## Gdy przerwa jest niedostępna
+## Gdy ćwiczenie z luką jest niedostępne
 
-Sprawdź, czy wyróżnienie zawiera literę lub cyfrę i pozostawia poza nią znaczący tekst. Tłumaczenie zdań może służyć jako wskazówka. Bez niego VocaKeep może wykorzystać znaczenie wpisu.
+Zaznaczony fragment musi zawierać literę lub cyfrę i pozostawiać poza sobą znaczący tekst. Tłumaczenie zdania może służyć jako wskazówka. Jeśli go brakuje, aplikacja może wykorzystać znaczenie wpisu.
 
-Wybór brakującego fragmentu wymaga trzech innych odpowiednich odpowiedzi. Wpisana luka może działać tylko z twoim przykładem. [Porównaj rodzaje ćwiczeń](../exercises/).
+Wybór brakującego fragmentu wymaga trzech innych pasujących odpowiedzi. Do wpisywania brakującego fragmentu wystarczy własny przykład. [Porównaj rodzaje ćwiczeń](../exercises/).

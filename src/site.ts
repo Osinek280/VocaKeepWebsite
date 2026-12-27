@@ -51,3 +51,10 @@ export const navigationLinks = [
   { href: withBase("/features/"), label: "Features" },
   { href: withBase("/ios-waitlist/"), label: "iOS" },
 ] as const;
+
+// Published website prices. Google Play confirms the user's final local offer.
+export const planPrices = {
+  monthly: { USD: 4.99, PLN: 24.99 },
+  yearly: { USD: 49.99, PLN: 249.99 },
+  lifetime: { USD: 149.99, PLN: 749.99 },
+} as const;

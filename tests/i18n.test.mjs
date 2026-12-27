@@ -2,9 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { test } from "node:test";
-import { runInNewContext } from "node:vm";
 import { locales as languages } from "../src/i18n/locales.ts";
-import { saveLanguagePreference } from "../src/i18n/preferences.ts";
 
 const base = `${(process.env.BASE_PATH || "/").replace(/\/$/, "")}/`;
 const origin = process.env.SITE_URL || "https://osinek280.github.io";
@@ -48,7 +46,10 @@ for (const locale of languages) {
     for (const route of routes) {
       const location = `${prefix(locale)}${route}`;
       const html = read(resolve(dist, location, "index.html"));
-      assert.match(html, /data-language-preference/);
+      assert.doesNotMatch(
+        html,
+        /data-language-preference|navigator\.languages|window\.location\.replace/,
+      );
       assert.doesNotMatch(html, /language-suggestion|data-suggested-language/);
       assert.match(html, new RegExp(`<html[^>]+lang="${locale}"`));
       assert.ok(
@@ -180,150 +181,4 @@ test("translated guide articles retain their links, code examples and foreign-la
       }
     }
   }
-});
-
-test("language selection prefers saved choices, then browser languages, without a prompt or redirect loop", () => {
-  function select({
-    locale = "en",
-    route = "pricing/",
-    saved = null,
-    session = null,
-    browserLanguages = ["pl-PL"],
-    browserLanguage = "en-US",
-    blocked = false,
-    suffix = "?source=test#faq-title",
-  } = {}) {
-    const html = read(resolve(dist, prefix(locale) + route, "index.html"));
-    const script = html.match(
-      /<script\b[^>]*data-language-preference[^>]*>(.*?)<\/script>/s,
-    )?.[1];
-    assert.ok(script, `${locale}/${route}`);
-    const location = {
-      href: new URL(base + prefix(locale) + route + suffix, origin).href,
-      replace: (target) => redirects.push(target),
-    };
-    const redirects = [];
-    const cleaned = [];
-    const storage = (value) => ({
-      getItem() {
-        if (blocked) throw new Error("Storage disabled");
-        return value;
-      },
-    });
-    runInNewContext(script, {
-      URL,
-      navigator: { languages: browserLanguages, language: browserLanguage },
-      window: {
-        location,
-        localStorage: storage(saved),
-        sessionStorage: storage(session),
-        history: {
-          state: null,
-          replaceState: (_state, _title, url) => cleaned.push(url.href),
-        },
-      },
-    });
-    return { redirects, cleaned };
-  }
-  assert.deepEqual(select({ saved: "de" }).redirects, [
-    base + "de/pricing/?source=test#faq-title",
-  ]);
-  assert.deepEqual(select({ saved: "en" }).redirects, []);
-  assert.deepEqual(
-    select({ saved: "invalid", browserLanguages: ["pt-BR", "uk-UA"] })
-      .redirects,
-    [base + "uk/pricing/?source=test#faq-title"],
-  );
-  assert.deepEqual(select({ blocked: true }).redirects, [
-    base + "pl/pricing/?source=test#faq-title",
-  ]);
-  assert.deepEqual(select({ session: "fr" }).redirects, [
-    base + "fr/pricing/?source=test#faq-title",
-  ]);
-  assert.deepEqual(
-    select({ locale: "pl", browserLanguages: ["ja-JP"] }).redirects,
-    [base + "pricing/?source=test#faq-title"],
-  );
-  assert.deepEqual(
-    select({ browserLanguages: [], browserLanguage: "es-MX" }).redirects,
-    [base + "es/pricing/?source=test#faq-title"],
-  );
-  assert.deepEqual(select({ locale: "de", saved: "de" }).redirects, []);
-  assert.deepEqual(
-    select({
-      saved: "de",
-      session: JSON.stringify({ language: "fr", updatedAt: 1 }),
-    }).redirects,
-    [base + "fr/pricing/?source=test#faq-title"],
-  );
-  assert.deepEqual(
-    select({
-      saved: JSON.stringify({ language: "de", updatedAt: 2 }),
-      session: JSON.stringify({ language: "fr", updatedAt: 1 }),
-    }).redirects,
-    [base + "de/pricing/?source=test#faq-title"],
-  );
-  assert.deepEqual(
-    select({ saved: '{"language":"de","updatedAt":"invalid"}' }).redirects,
-    [base + "pl/pricing/?source=test#faq-title"],
-  );
-  assert.deepEqual(
-    select({ route: "features/setup/", saved: "fr" }).redirects,
-    [base + "fr/features/setup/?source=test"],
-  );
-  const manual = select({
-    locale: "de",
-    blocked: true,
-    suffix: "?vk-language=de&source=test",
-  });
-  assert.deepEqual(manual.redirects, []);
-  assert.equal(manual.cleaned.length, 1);
-  assert.ok(manual.cleaned[0].endsWith("de/pricing/?source=test"));
-});
-
-test("manual language choices survive partially blocked storage and synchronize available copies", () => {
-  const memory = (initial, readOnly = false) => ({
-    value: initial,
-    getItem() {
-      return this.value;
-    },
-    setItem(_key, value) {
-      if (readOnly) throw new Error("Read only");
-      this.value = value;
-    },
-  });
-  const local = memory("de", true);
-  const session = memory("en");
-  assert.equal(
-    saveLanguagePreference("pl", [() => local, () => session], 100),
-    true,
-  );
-  assert.deepEqual(JSON.parse(session.value), {
-    language: "pl",
-    updatedAt: 100,
-  });
-  assert.equal(local.value, "de");
-  const writableLocal = memory(session.value);
-  assert.equal(
-    saveLanguagePreference("fr", [() => writableLocal, () => session], 99),
-    true,
-  );
-  assert.equal(writableLocal.value, session.value);
-  assert.deepEqual(JSON.parse(session.value), {
-    language: "fr",
-    updatedAt: 101,
-  });
-  assert.equal(
-    saveLanguagePreference(
-      "uk",
-      [
-        () => {
-          throw new Error("Disabled");
-        },
-        () => memory("en", true),
-      ],
-      102,
-    ),
-    false,
-  );
 });

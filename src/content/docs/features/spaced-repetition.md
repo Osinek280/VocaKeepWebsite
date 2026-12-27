@@ -1,5 +1,6 @@
 ---
 title: 🧠 Spaced repetition
+seoTitle: "FSRS spaced repetition for vocabulary | VocaKeep"
 description: >-
   VocaKeep schedules each regular review from your answers. You can adjust the workload without rebuilding your dictionary.
 ---

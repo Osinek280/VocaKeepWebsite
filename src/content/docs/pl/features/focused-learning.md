@@ -1,40 +1,40 @@
 ---
 title: "🎯 Skondensowana nauka"
-description: "Wybierz zestaw do testu, przepracuj go w krótkich rundach i wróć do niego później. Twoje regularne terminy powtórek czasu pozostają takie same."
+description: "Przygotuj własny zestaw słówek na sprawdzian. Ćwicz w krótkich rundach i wracaj do zapisanej sesji bez zmiany terminów FSRS."
 ---
 
 ## Utwórz zestaw
 
-1. Na **Start** znajdź **Skondensowana nauka** i dotknij **Nowa sesja**.
-2. Nadaj zestawowi unikalną nazwę, np. **piątkowy test z języka włoskiego**.
-3. Wyszukaj lub przefiltruj słownik. Wybierz pojedyncze wpisy lub użyj **Zaznacz widoczne**, aby dodać przefiltrowane wyniki. Sprawdź wybrany licznik.
-4. Dotknij **Utwórz sesję**. Jeśli nie są dostępne żadne ćwiczenia, sprawdź włączone formaty i wybrane wpisy.
+1. Na ekranie **Start** znajdź **Skondensowana nauka** i dotknij **Nowa sesja**.
+2. Nadaj zestawowi unikalną nazwę, np. **Piątkowy test z włoskiego**.
+3. Wyszukaj lub przefiltruj słownik. Wybierz wpisy pojedynczo albo użyj **Zaznacz widoczne**, aby dodać wyniki filtrowania. Sprawdź liczbę zaznaczonych wpisów.
+4. Dotknij **Utwórz sesję**. Jeśli nie ma dostępnych ćwiczeń, sprawdź włączone formaty i dane wybranych wpisów.
 
-Możesz dołączyć wpisy przy wyłączonych regularnych sesjach powtórek. Jest to przydatne w przypadku materiału potrzebnego tylko do jednego testu.
+Możesz dodać wpisy z wyłączonymi regularnymi powtórkami. To przydatne, gdy materiał jest potrzebny tylko do jednego sprawdzianu.
 
-## Pracuj przez rundę
+## Przejdź rundę
 
-W każdej rundzie losowanych jest maksymalnie siedem różnych wpisów. Przy zwykłych ustawieniach najpierw rozpoznajesz odpowiedzi, a następnie wpisujesz je z pamięci. Wymagane etapy zależą od włączonych typów ćwiczeń. Wybór brakującego fragmentu wlicza się do etapu wyboru.
+Każda runda obejmuje maksymalnie siedem różnych wpisów. Przy domyślnych ustawieniach najpierw rozpoznajesz odpowiedź, a potem wpisujesz ją z pamięci. Etapy zależą od włączonych formatów. Wybór brakującego fragmentu zalicza etap wyboru.
 
-Prawidłowa odpowiedź zapewnia uznanie na tym etapie. Jeśli pominiesz późniejsze pytanie, zachowasz zaliczone etapy. Trudne wprowadzenie słownictwa może powrócić w celu dalszej praktyki.
+Poprawna odpowiedź zalicza dany etap. Jeśli później popełnisz błąd, wcześniejsze etapy pozostają zaliczone. Trudniejszy wpis może wrócić do dalszych ćwiczeń.
 
-> Ukończenie **jednej rundy** kończy Twój [dzień nauki](../streaks/). Nie musisz ukończyć całego seta, aby utrzymać dobrą passę.
+> Ukończenie **jednej rundy** zalicza [dzień nauki](../streaks/). Nie musisz kończyć całego zestawu, aby utrzymać passę.
 
 ## Wstrzymaj i wznów
 
-Opuść sesję i wróć do niej w zakładce **W toku**. Kliknij **Wznów sesję**, aby kontynuować. Podsumowanie rundy pokazuje Twoje najnowsze wyniki oddzielnie od postępu w całej serii. Wybierz **Następna runda**, aby kontynuować.
+Opuść sesję i znajdź ją później w zakładce **W toku**. Dotknij **Wznów sesję**, aby kontynuować. Podsumowanie pokazuje wynik ostatniej rundy osobno od postępu całego zestawu. Wybierz **Następna runda**, aby ćwiczyć dalej.
 
 <figure>
 
-![Skoncentrowana nauka z quizem z Części 4 i zwrotami podróżniczymi w toku](../../../../assets/screens/focused-learning.png)
+![Ekran skondensowanej nauki z zestawami „Unit 4 quiz” i „Travel phrases”](../../../../assets/screens/focused-learning.png)
 
-<figcaption><strong>Czytanie paska postępu</strong>W quizie z Części 4 24 wpisy składają się z dwóch etapów. Po ukończeniu 31 z 48 etapów pozostało 17. Użyj ołówka, aby zmienić zestaw lub dotknij <strong class="inline">Review</strong>, aby ponownie wyświetlić ukończony zestaw.</figcaption>
+<figcaption><strong>Jak czytać postęp</strong>Zestaw „Unit 4 quiz” ma 24 wpisy i dwa etapy na wpis. Zaliczone 31 z 48 etapów oznacza, że pozostało 17. Ołówek otwiera edycję, a <strong class="inline">Review</strong> pozwala wrócić do ukończonego zestawu.</figcaption>
 </figure>
 
-Po ukończeniu serii otwórz ją w sekcji **Ukończono**, aby ponownie wykonać powtórkę. Powtarzająca się runda może również zakończyć Twój dzień.
+Po ukończeniu znajdziesz zestaw w zakładce **Ukończono** i możesz powtórzyć rundę. Taka runda również może zaliczyć dzień.
 
 ## Edytuj lub usuń zestaw
 
-Użyj **Edytuj sesję**, aby zmienić jego nazwę lub zmienić wybór. Usunięcie wpisu z zestawu powoduje zachowanie historii jego odpowiedzi. Dodanie go ponownie przywraca jego postęp.
+Użyj **Edytuj sesję**, aby zmienić nazwę lub wybrane wpisy. Usunięcie wpisu z zestawu zachowuje jego historię odpowiedzi. Ponowne dodanie przywraca postęp.
 
-**Usuń sesję** trwale usuwa zestaw i historię jego sesji. Twoje wpisy słownikowe i już zarobione dni pozostają. [Eksport słownika](../export/) nie zawiera zapisanych sesji fokusowych.
+**Usuń sesję** trwale usuwa zestaw i historię jego sesji. Wpisy słownika i zaliczone dni pozostają. [Eksport słownika](../export/) nie obejmuje zapisanych sesji skondensowanej nauki.

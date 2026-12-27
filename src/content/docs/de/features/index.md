@@ -1,7 +1,12 @@
 ---
 title: "👋 Willkommen bei VocaKeep"
+seoTitle: "VocaKeep-Funktionen — Wörterbuch, Karteikarten und Wiederholungen"
 description: "Erfahren Sie, wie Sie einen Satz, den Sie gerade gehört haben, in einen Vokabeleintrag im Wörterbuch, eine Übungsfrage und eine Wiederholungssitzung umwandeln, zu der Sie später zurückkehren können."
 ---
+
+## Vor Ihrem ersten Eintrag
+
+Ohne aktiven Zugang zeigt VocaKeep zuerst den Bildschirm für den vollen Zugang. Wählen Sie einen Plan oder stellen Sie einen Kauf wieder her. Danach folgen Begrüßung, Name, Muttersprache, eine Einführung zum Teilen von Text aus anderen Apps und die Wahl zwischen Import und leerem Wörterbuch. [Zur Einrichtung Schritt für Schritt](./setup/).
 
 ## Speichern Sie Ihren ersten Satz
 
@@ -12,20 +17,19 @@ Stellen Sie sich vor, Sie stehen an einem Bahnhof in Italien. Sie hören _Il tre
 3. Tippen Sie auf **Kontext hinzufügen**, geben Sie den Satz ein und wählen Sie **in ritardo**. Fügen Sie “The train is late” als Satzübersetzung hinzu und speichern Sie den Kontext.
 4. Lassen Sie **In regelmäßige Wiederholungen einbeziehen** eingeschaltet und tippen Sie auf **Eintrag speichern**.
 
-<div class="sample">
-<span class="sample-label">Versuchen Sie es mit einer Lückenübung</span>
-<p lang="it">Il treno è <span class="blank" aria-label="blank">_____</span>.</p>
-<p>Der Zug hat Verspätung.</p>
-<details><summary><span>Antwort anzeigen</span><span>Antwort ausblenden</span></summary>
-<p lang="it">Il treno è <mark>in ritardo</mark>.</p>
-</details>
-</div>
-
 ## Starten Sie eine Sitzung
 
 Öffnen Sie auf **Start** **Jetzt verfügbar** und beginnen Sie mit **Nur neue**. Die erste Übung hängt von Ihren Einstellungen und den Vokabeleinträgen in Ihrem Wörterbuch ab. Ein einzelner Satz reicht zum Tippen oder für eine Karteikarte.
 
-Um die obige Lücke auszuprobieren, öffnen Sie die Phrase in **Wörterbuch**, tippen Sie auf **Diesen Eintrag üben** und wählen Sie die getippte Lückenfüllübung aus. [Sehen Sie, wie die fünf Übungen funktionieren](./exercises/).
+Um eine Lücke für Ihren gespeicherten Ausdruck zu üben, öffnen Sie ihn im **Wörterbuch**, tippen Sie auf **Diesen Eintrag üben** und wählen Sie die Lückenübung mit Texteingabe. [So funktionieren die fünf Übungen](./exercises/).
+
+<div class="exercise-screen">
+
+![„br“ im Antwortfeld für das fehlende Wort eingegeben](../../../../assets/screens/exercises/gap.png)
+
+_Beispiel aus der App mit englischer Oberfläche: ein fehlendes Wort eingeben._
+
+</div>
 
 ## Wählen Sie, was als nächstes passiert
 

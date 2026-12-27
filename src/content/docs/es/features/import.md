@@ -1,5 +1,6 @@
 ---
 title: "📥 Importar entradas"
+seoTitle: "Importar vocabulario desde CSV y JSON | VocaKeep"
 description: "Agregue una hoja de cálculo o restaure una exportación VocaKeep. repaso de entradas individuales y decida cómo manejar los duplicados antes de guardarlos."
 ---
 

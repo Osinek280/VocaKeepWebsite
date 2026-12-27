@@ -1,5 +1,6 @@
 ---
 title: 🃏 Exercise types
+seoTitle: "Vocabulary exercises — flashcards, translations and gaps | VocaKeep"
 description: >-
   Practise recognition, recall and spelling with five formats. See how the same prompt changes when you switch from choosing to typing.
 ---
@@ -8,7 +9,7 @@ description: >-
 
 Read one side and try to remember the other. Tap to flip, compare your answer and rate how it went. The speaker plays the current side where supported.
 
-![A revealed flashcard for “see you soon” with four grades and their review intervals](../../../assets/screens/exercises/card.png)
+![Flashcard with “see you soon”, an example and four review ratings](../../../assets/screens/exercises/card.png)
 
 When you see intervals beside the grades, they preview when that answer would bring the card back. [Learn how grades work](../spaced-repetition/).
 
@@ -17,8 +18,8 @@ When you see intervals beside the grades, they preview when that answer would br
 - **Choose the answer.** Pick _train station_ from two to four options for _der Bahnhof_. VocaKeep looks for other entries of the same type and language pair with distinct answers.
 - **Typing.** Given _der Bahnhof_, type _train station_ from memory. Tap **Check** or use Enter to submit.
 
-![Choosing “train station” from three answers](../../../assets/screens/exercises/choice.png)
-![The typed translation marked correct](../../../assets/screens/exercises/translation-typed.png)
+![“train station” selected as the translation of “der Bahnhof”](../../../assets/screens/exercises/choice.png)
+![Typed “train station” marked correct](../../../assets/screens/exercises/translation-typed.png)
 
 ## Missing fragments
 
@@ -27,8 +28,8 @@ When you see intervals beside the grades, they preview when that answer would br
 
 Gaps always use the term language. A highlighted phrase can contain more than one word.
 
-![Selecting “break” from four missing words](../../../assets/screens/exercises/context.png)
-![Typing the first two letters of the missing word](../../../assets/screens/exercises/gap.png)
+![“break” selected in “We played a game to ___ the ice”](../../../assets/screens/exercises/context.png)
+![“br” typed in the missing-word answer field](../../../assets/screens/exercises/gap.png)
 
 ## Change the exercise mix
 

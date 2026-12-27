@@ -3,11 +3,21 @@ title: "🌍 Sprachen & Profil"
 description: "Richten Sie VocaKeep auf Android ein, wählen Sie die Sprache der App und lernen Sie mehrere Sprachen in einem Wörterbuch."
 ---
 
+## Zugang freischalten
+
+Bei einer neuen Installation ohne aktiven Zugang erscheint der Bildschirm für den vollen Zugang vor der Begrüßung. Wählen Sie ein Monats- oder Jahresabonnement oder einen einmaligen Kauf für dauerhaften Zugang. Google Play zeigt vor der Bestätigung den aktuellen Preis und die Bedingungen. Eine kostenlose Testphase wird nur bei Berechtigung angeboten; die Installation allein startet sie nicht.
+
+Stellen Sie einen vorhandenen Kauf mit demselben Google-Play-Konto wieder her. Wenn Sie einen Zugangscode haben, können Sie ihn ebenfalls eingeben. Nach der Freischaltung richten neue Nutzer ihr Profil ein; mit bereits abgeschlossenem Profil geht es zurück in die App.
+
 ## Richten Sie Ihr Profil ein
 
-Tippen Sie auf **Lernen starten**. Geben Sie den Namen ein, den Sie in der Begrüßung sehen möchten, und wählen Sie Ihre Muttersprache. Dadurch wird die Sprache der Benutzeroberfläche festgelegt und VocaKeep hilft, eine Übersetzungssprache vorzuschlagen.
+1. Tippen Sie auf der Begrüßungsseite auf die Schaltfläche zum Starten.
+2. Geben Sie Ihren Namen für die Begrüßung ein.
+3. Wählen Sie Ihre Muttersprache. Sie bestimmt die Sprache der Oberfläche und hilft bei Vorschlägen für die Übersetzungssprache.
+4. Lesen Sie die Einführung zum Hinzufügen von Wörtern aus anderen Apps. Sie zeigt das Textauswahlmenü und die Android-Teilen-Funktion; die Verfügbarkeit hängt von der Quell-App ab. Gehen Sie weiter.
+5. Wählen Sie den Import, um [eine CSV- oder JSON-Datei zu öffnen](../import/), oder starten Sie mit einem leeren Wörterbuch.
 
-Wählen Sie **Ja, meine Einträge importieren**, um [eine CSV- oder JSON-Datei zu öffnen](../import/). Wählen Sie **Nein, ich fange neu an**, um mit einem leeren Wörterbuch zu beginnen. Sie können später aus **Profil** importieren. Schließen Sie die Einrichtung ab, bevor Sie Text aus einer anderen App teilen.
+Der Import bleibt später unter **Profil** verfügbar. Schließen Sie die Einrichtung ab, bevor Sie Text aus anderen Apps teilen.
 
 ## Ändern Sie die App-Sprache
 

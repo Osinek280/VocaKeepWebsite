@@ -1,44 +1,45 @@
 ---
 title: "📥 Importowanie wpisów"
-description: "Dodaj arkusz kalkulacyjny lub przywróć eksport VocaKeep. powtórkę poszczególnych wpisów i zdecyduj, jak postępować z duplikatami przed zapisaniem."
+seoTitle: "Import słówek z CSV i kopii JSON | VocaKeep"
+description: "Importuj słówka z CSV lub przywróć kopię JSON VocaKeep. Dopasuj kolumny, sprawdź duplikaty i wybierz, czy przywrócić postęp nauki."
 ---
 
 ## Wybierz plik
 
-Przejdź do **Profil → Importuj wpisy** lub wybierz opcję importu podczas konfiguracji. Wybierz arkusz kalkulacyjny CSV lub eksport JSON z VocaKeep. Jeśli pliku nie można odczytać, sprawdź, czy zawiera dane i czy ma obsługiwany format.
+Otwórz **Profil → Importuj wpisy** lub wybierz import podczas konfiguracji. Wskaż arkusz CSV albo eksport JSON z VocaKeep. Jeśli pliku nie można odczytać, sprawdź jego format i zawartość.
 
-W przypadku JSON sprawdź wersję pliku, datę eksportu i czy uwzględnia postęp. Przejdź bezpośrednio do podglądu. W przypadku pliku CSV sprawdź separator, kodowanie i czy pierwszy wiersz zawiera nagłówki.
+Dla JSON sprawdź wersję pliku, datę eksportu i obecność postępu nauki, a następnie przejdź do podglądu. Dla CSV wybierz separator, kodowanie i ustawienie nagłówka w pierwszym wierszu.
 
-## Mapuj kolumny CSV
+## Dopasuj kolumny CSV
 
-Oto minimalny przykład zwrotów włoskich. Zapisz dwie linie poniżej jako plik CSV w formacie UTF-8.
+Minimalny przykład dla włoskich wyrażeń wygląda tak. Zapisz te wiersze jako plik CSV w kodowaniu UTF-8.
 
 ```text
 term,translation
 in ritardo,late
 ```
 
-Wybierz **Przecinek** i włącz **Pierwszy wiersz to nagłówek**. Dopasuj pierwszą kolumnę do **Hasło**, a drugą do **Tłumaczenie**. Ustaw włoski i angielski jako języki domyślne oraz **Wyrażenie** jako domyślny typ wpisu.
+Wybierz **Przecinek** i włącz **Pierwszy wiersz to nagłówek**. Przypisz pierwszą kolumnę do **Hasło**, a drugą do **Tłumaczenie**. Ustaw włoski i angielski jako języki domyślne oraz **Wyrażenie** jako domyślny typ wpisu.
 
-- Jako separatora możesz także użyć średnika, tabulatora lub pionowej kreski.
-- W przypadku list mieszanych zmapuj termin język, język tłumaczenia i typ wpisu z kolumn. Użyj pola znaczenia dla idiomów i wartości liczbowej dla cyfr.
-- Pola opcjonalne obejmują część mowy, status ulubionych, tagi, konteksty i tłumaczenia kontekstowe. Oddziel poszczególne tagi przecinkami w komórce w cudzysłowie.
-- W przypadku ponumerowanych przykładów i wyróżnionych fragmentów [wyeksportuj plik CSV](../export/) z przykładowym hasłem słownictwa i postępuj zgodnie z jego układem.
+- Separatorem może być też średnik, tabulator lub pionowa kreska.
+- Przy listach mieszanych przypisz język hasła, język tłumaczenia i typ wpisu do kolumn. Dla idiomów użyj pola znaczenia, a dla liczebników — wartości liczbowej.
+- Opcjonalne pola obejmują część mowy, ulubione, tagi, konteksty i ich tłumaczenia. Kilka tagów w jednej komórce oddziel przecinkami i ujmij komórkę w cudzysłów.
+- Aby sprawdzić układ numerowanych przykładów i zaznaczeń, [wyeksportuj CSV](../export/) z przykładowym wpisem i użyj go jako wzoru.
 
 ## Sprawdź podgląd
 
-Najpierw otwórz **Wymaga uwagi**. Rozwiń wiersz, aby sprawdzić jego szczegóły i ostrzeżenia. Usuń zaznaczenie wpisów, których nie chcesz. Nieprawidłowe wiersze są pomijane. Ostrzeżenie może oznaczać, że tylko część wpisu, na przykład kontekst lub nieprawidłowa historia uczenia się, zostanie pominięta.
+Zacznij od **Wymaga uwagi**. Rozwiń wiersz, aby zobaczyć szczegóły i ostrzeżenia. Odznacz wpisy, których nie chcesz dodawać. Nieprawidłowe wiersze są pomijane. Ostrzeżenie może dotyczyć tylko części wpisu, np. kontekstu lub nieprawidłowej historii nauki.
 
-Wybierz, czy chcesz włączyć regularne powtórki dla nowych wpisów. Dzięki JSON możesz zachować ustawienia wpisów dla poszczególnych słowników w pliku. Sprawdź wyświetlane ustawienia domyślne pod kątem brakujących ustawień. Istniejące wpisy zachowują swoje lokalne przełączniki sesji powtórzeń.
+Wybierz ustawienia regularnych powtórek dla nowych wpisów. W JSON możesz zachować indywidualne ustawienia z pliku. Sprawdź też wartości domyślne używane wtedy, gdy danych brakuje. Istniejące wpisy zachowują lokalne ustawienie włączenia powtórek.
 
-## Obsługa duplikatów
+## Obsłuż duplikaty
 
-VocaKeep porównuje termin i oba języki, ignorując różnice w wielkości liter. Pasujący identyfikator JSON może również zawierać link do istniejącego wpisu. Wewnątrz pliku pierwszeństwo ma pierwsze prawidłowe dopasowanie. Odznaczenie go nie spowoduje wypromowania późniejszego duplikatu.
+VocaKeep porównuje hasło i oba języki bez rozróżniania wielkości liter. Zgodny identyfikator JSON może również wskazać istniejący wpis. W pliku liczy się pierwsze prawidłowe dopasowanie; jego odznaczenie nie wybiera automatycznie późniejszego duplikatu.
 
-**Pomiń istniejące** powoduje, że wpisy lokalnego słownictwa i postępy pozostają niezmienione. **Nadpisz istniejące** aktualizuje pola wprowadzania słownictwa i zachowuje istniejące znaczniki. Jeśli termin i tłumaczenie pozostaną takie same, dodane zostaną nowe, ważne przykłady, bez powtarzania identycznych. Zmiana terminu lub tłumaczenia może zastąpić przykłady.
+**Pomiń istniejące** zachowuje lokalne wpisy i postęp. **Nadpisz istniejące** aktualizuje pola, zachowując istniejące tagi. Jeśli hasło i tłumaczenie się nie zmieniają, nowe poprawne przykłady są dodawane bez powielania identycznych. Zmiana hasła lub tłumaczenia może zastąpić przykłady.
 
-> Wybierz **Importuj postęp nauki** tylko jeśli chcesz przywrócić historię JSON. W połączeniu z nadpisywaniem może zastąpić lokalne daty powtórzeń i historię. [Eksportuj kopię](../export/) przed połączeniem dwóch słowników.
+> Włącz **Importuj postęp nauki**, tylko jeśli chcesz przywrócić historię z JSON. Nadpisanie może zastąpić lokalne terminy i historię powtórek. [Wyeksportuj kopię](../export/) przed łączeniem słowników.
 
 ## Potwierdź import
 
-Naciśnij **Importuj wpisy** i sprawdź sumy dodane, nadpisane, pominięte wiersze i przywrócony postęp. Możesz zaimportować kolejny plik lub wrócić do swojego profilu. Jeśli słownik zmienił się podczas podglądu, sprawdź plik ponownie przed importem.
+Dotknij **Importuj wpisy** i sprawdź liczbę dodanych, nadpisanych i pominiętych wierszy oraz przywrócony postęp. Możesz wskazać kolejny plik lub wrócić do Profilu. Jeśli słownik zmienił się podczas podglądu, ponownie sprawdź plik przed importem.

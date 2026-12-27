@@ -1,5 +1,6 @@
 ---
 title: "📥 Vokabeleinträge importieren"
+seoTitle: "Vokabeln aus CSV und JSON importieren | VocaKeep"
 description: "Fügen Sie eine Tabelle hinzu oder stellen Sie einen VocaKeep-Export wieder her. Machen Sie in einer räumlichen Wiederholungssitzung einzelne Vokabeleinträge und entscheiden Sie vor dem Speichern, wie mit Duplikaten umgegangen werden soll."
 ---
 

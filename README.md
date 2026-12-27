@@ -96,19 +96,11 @@ accuracy. Longer guide translations still need editorial review.
 
 The language switcher uses native links and works without JavaScript. It
 preserves the current page; translated guide headings can have different
-anchors, so it does not carry a fragment into another language. With JavaScript,
-it also remembers explicit choices in `vocakeep-language` in localStorage.
-Every page automatically opens in the saved language, or otherwise the first
-supported language in the browser preferences, with English as the fallback.
-There is no confirmation banner. A small inline head script runs before the
-content and after Astro navigations, preserving the current page and query.
-Manual switching updates both storage copies with a timestamp. The newest
-valid choice wins, even when one storage is readable but not writable; existing
-plain language codes remain supported. If localStorage is unavailable,
-sessionStorage is used; when both are blocked, a temporary `vk-language` query
-parameter lets the manual selection take precedence on the destination page.
-It is then removed from the address. Without storage, that choice cannot persist
-across future visits. Translated guide heading fragments are not carried over.
+anchors, so it does not carry a fragment into another language. The URL always
+determines the language, including direct links and search-result visits.
+Browser language and old saved preferences never trigger a redirect. Manual
+switching preserves the query while discarding the obsolete `vk-language`
+parameter. Language preferences are no longer written to browser storage.
 
 All translated HTML is produced at build time. There is no runtime translation
 service, backend or client-side message-catalog download. Marketing and legal
