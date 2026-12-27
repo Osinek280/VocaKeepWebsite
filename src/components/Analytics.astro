@@ -1,4 +1,5 @@
 ---
+import { analyticsButton } from "../styles/ui";
 import { getI18n } from "../i18n";
 const { t, href } = getI18n(Astro.url);
 const enabled =
@@ -6,6 +7,7 @@ const enabled =
 ---
 
 <section
+  class="fixed top-auto right-4 bottom-4 left-4 z-100 mx-auto flex max-h-[calc(100dvh_-_32px)] max-w-[760px] items-center gap-5 overflow-auto rounded-2xl border border-solid border-line bg-white px-5 py-[18px] text-ink shadow-[0_6px_30px_#2a1a4a24] [font:14px/1.5_Inter,_Arial,_sans-serif] at-most-600:flex-col at-most-600:items-stretch at-most-600:gap-3 [&[hidden]]:hidden"
   data-analytics-banner
   data-pagefind-ignore
   data-enabled={String(enabled)}
@@ -15,21 +17,37 @@ const enabled =
   hidden
 >
   <div>
-    <p id="analytics-heading" class="analytics-heading">
+    <p
+      id="analytics-heading"
+      class="analytics-heading mx-0 mt-0 mb-1 text-[length:15px] font-bold"
+    >
       <strong>{t("Analytics cookies")}</strong>
     </p>
-    <p>
+    <p class="mx-0 my-0">
       {t(
         "We use Google Analytics to understand visits. Do you agree to analytics cookies?",
       )}{" "}
-      <a href={href("/privacy-policy/#analytics")}>{t("Privacy Policy")}</a>
+      <a
+        class="text-brand underline underline-offset-[3px] focus-visible:[outline:2px_solid_#4c2a85] focus-visible:outline-offset-[3px]"
+        href={href("/privacy-policy/#analytics")}
+      >
+        {t("Privacy Policy")}
+      </a>
     </p>
   </div>
-  <div class="analytics-actions">
-    <button type="button" data-analytics-choice="granted">
+  <div class="analytics-actions mx-0 my-0 flex shrink-0 gap-2">
+    <button
+      class={analyticsButton}
+      type="button"
+      data-analytics-choice="granted"
+    >
       {t("Accept")}
     </button>
-    <button type="button" data-analytics-choice="denied">
+    <button
+      class={analyticsButton}
+      type="button"
+      data-analytics-choice="denied"
+    >
       {t("Reject")}
     </button>
   </div>
@@ -38,80 +56,3 @@ const enabled =
 <script>
   import "../scripts/analytics";
 </script>
-
-<style>
-  [data-analytics-banner][hidden] {
-    display: none;
-  }
-  [data-analytics-banner] {
-    position: fixed;
-    inset: auto 16px 16px;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    max-width: 760px;
-    max-height: calc(100dvh - 32px);
-    overflow: auto;
-    margin-inline: auto;
-    padding: 18px 20px;
-    border: 1px solid #e6e1f0;
-    border-radius: 16px;
-    background: #fff;
-    color: #2a1a4a;
-    box-shadow: 0 6px 30px #2a1a4a24;
-    font:
-      14px/1.5 Inter,
-      Arial,
-      sans-serif;
-  }
-  .analytics-heading {
-    margin: 0 0 4px;
-    font-size: 15px;
-    font-weight: 700;
-  }
-  p {
-    margin: 0;
-  }
-  a {
-    color: #4c2a85;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .analytics-actions {
-    display: flex;
-    flex-shrink: 0;
-    gap: 8px;
-    margin: 0;
-  }
-  button {
-    min-height: 44px;
-    margin: 0;
-    padding: 9px 16px;
-    border: 1px solid #4c2a85;
-    border-radius: 10px;
-    background: #fff;
-    color: #4c2a85;
-    font: inherit;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  button:hover {
-    background: #ede7fa;
-  }
-  a:focus-visible,
-  button:focus-visible {
-    outline: 2px solid #4c2a85;
-    outline-offset: 3px;
-  }
-  @media (max-width: 600px) {
-    [data-analytics-banner] {
-      flex-direction: column;
-      align-items: stretch;
-      gap: 12px;
-    }
-    .analytics-actions > button {
-      flex: 1;
-    }
-  }
-</style>

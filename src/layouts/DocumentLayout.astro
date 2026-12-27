@@ -28,7 +28,7 @@ const { title, updated = "2026-12-22" } = Astro.props;
       aria-label={title}
       class="mx-auto max-w-[800px] rounded-[20px] border border-line bg-white px-6 py-10 shadow-[0_3px_6px_0_#2a1a4a0f] sm:p-10"
     >
-      <div class="document-copy">
+      <div class="document-copy leading-[1.65] wrap-anywhere [&_>_*_+_*]:mt-5 [&_a]:text-brand [&_a]:underline [&_a]:underline-offset-[3px] [&_h2]:mt-8 [&_h2]:text-[length:18px] [&_h2]:leading-[1.4] [&_h2]:font-semibold [&_h3]:mt-6 [&_h3]:text-[length:16px] [&_h3]:font-semibold [&_li_+_li]:mt-[6px] [&_ul]:list-disc [&_ul]:pl-[22px]">
         <slot name="intro" />
         <address class="not-italic">
           <strong>{legal.operator}</strong>

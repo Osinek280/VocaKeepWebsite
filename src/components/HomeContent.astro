@@ -56,19 +56,34 @@ const sources = [
 ---
 
 <ExercisePreview />
-<section class="wrap study" aria-labelledby="study">
-  <h2 id="study">{t("What are you studying for?")}</h2>
-  <div class="modes">
+<section
+  class="wrap study mx-auto w-[min(1000px,_calc(100%_-_88px))] py-[clamp(3rem,_6vw,_5rem)] text-center at-most-850:w-[calc(100%_-_48px)] at-most-740:max-w-[445px]"
+  aria-labelledby="study"
+>
+  <h2
+    class="max-w-[16ch] text-left text-[length:clamp(2rem,_4vw,_3rem)] leading-[1.13] font-bold tracking-[-0.05em] text-balance wrap-anywhere"
+    id="study"
+  >
+    {t("What are you studying for?")}
+  </h2>
+  <div class="modes mt-12 grid gap-[clamp(3rem,_7vw,_5rem)] text-left [&_article:nth-child(even)]:grid-cols-[1fr_1.1fr] at-most-740:[&_article:nth-child(even)]:grid-cols-1 at-most-740:[&_article:nth-child(even)]:gap-5 [&_article:nth-child(even)_.art]:order-1 [&_article:nth-child(even)_.art]:bg-[#fae7da] at-most-740:[&_article:nth-child(even)_.art]:order-0">
     {modes.map((mode) => (
-      <article>
-        <div class="art squircle">
+      <article class="grid grid-cols-[1.1fr_1fr] items-center gap-[8%] at-most-740:grid-cols-1 at-most-740:gap-5">
+        <div class="art grid h-[clamp(385px,_40vw,_440px)] items-start justify-items-center overflow-hidden squircle bg-brand-soft pt-10 [--squircle-radius:5rem] at-most-740:h-88 at-most-740:pt-6 at-most-740:[--squircle-radius:3.5rem] min-[631px]:at-most-740:h-[410px]">
           <AppScreen src={mode.image} alt={mode.alt} />
         </div>
         <div>
-          <span class="label">{mode.label}</span>
-          <h3>{mode.title}</h3>
-          <p>{mode.text}</p>
-          <a href={localizedHref(`/features/${mode.topic}/`)}>
+          <span class="label text-[length:0.8rem] font-bold tracking-[0.07em] text-brand uppercase">
+            {mode.label}
+          </span>
+          <h3 class="mt-4 text-[length:clamp(2rem,_3.8vw,_3rem)] leading-[1.13] font-bold tracking-[-0.05em] text-balance wrap-anywhere">
+            {mode.title}
+          </h3>
+          <p class="mt-3 leading-[1.6] text-pretty text-muted">{mode.text}</p>
+          <a
+            class="mt-5 inline-block font-semibold text-brand underline-offset-[5px] hover:underline"
+            href={localizedHref(`/features/${mode.topic}/`)}
+          >
             {mode.link} <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -76,18 +91,32 @@ const sources = [
     ))}
   </div>
 </section>
-<section class="return" aria-labelledby="return">
-  <div class="wrap">
-    <h2 id="return">{t("Make it easier to get back to studying.")}</h2>
+<section class="return bg-[#f7f4fc]" aria-labelledby="return">
+  <div class="wrap mx-auto w-[min(1000px,_calc(100%_-_48px))] px-0 py-[clamp(3rem,_6vw,_5rem)] text-left at-most-850:w-[calc(100%_-_48px)] at-most-740:max-w-[445px]">
+    <h2
+      class="max-w-[20ch] text-[length:clamp(2rem,_4vw,_3rem)] leading-[1.13] font-bold tracking-[-0.05em] text-balance wrap-anywhere"
+      id="return"
+    >
+      {t("Make it easier to get back to studying.")}
+    </h2>
     <StudyPreviews />
   </div>
 </section>
-<section class="wrap lists" aria-labelledby="lists">
-  <h2 id="lists">{t("More ways to add vocabulary")}</h2>
-  <ul class="three">
+<section
+  class="wrap lists mx-auto w-[min(1000px,_calc(100%_-_88px))] py-[clamp(3rem,_6vw,_5rem)] text-center at-most-850:w-[calc(100%_-_48px)] at-most-740:max-w-[445px] [&_li:nth-child(2)]:[transform:translateY(1.25rem)] [&_li:nth-child(2)]:bg-[#fdf2e9] at-most-740:[&_li:nth-child(2)]:[transform:none] [&_li:nth-child(3)]:bg-[#eef6f1]"
+  aria-labelledby="lists"
+>
+  <h2
+    class="text-[length:clamp(2rem,_4vw,_3rem)] leading-[1.13] font-bold tracking-[-0.05em] text-balance wrap-anywhere"
+    id="lists"
+  >
+    {t("More ways to add vocabulary")}
+  </h2>
+  <ul class="three mt-12 grid grid-cols-3 gap-[clamp(1rem,_3vw,_2.5rem)] at-most-740:mx-auto at-most-740:mt-8 at-most-740:w-[min(100%,_19rem)] at-most-740:grid-cols-1 at-most-740:gap-9">
     {sources.map(([title, text, path]) => (
-      <li class="squircle">
+      <li class="squircle bg-[#f8f6fc] px-6 py-8 text-left [--squircle-radius:2.5rem] at-most-740:grid at-most-740:grid-cols-[30px_minmax(0,_1fr)] at-most-740:gap-x-3 at-most-740:px-4 at-most-740:py-6 at-most-740:text-left">
         <svg
+          class="mb-6 h-[30px] w-[30px] text-brand at-most-740:[grid-row:span_2] at-most-740:mb-0"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -98,260 +127,52 @@ const sources = [
         >
           <path d={path} />
         </svg>
-        <h3>{title}</h3>
-        <p>{text}</p>
+        <h3 class="text-[length:clamp(1.35rem,_2.4vw,_1.7rem)] leading-[1.13] font-bold tracking-[-0.035em] text-balance wrap-anywhere">
+          {title}
+        </h3>
+        <p class="mt-3 leading-[1.6] text-pretty text-muted at-most-740:mt-[0.4rem]">
+          {text}
+        </p>
       </li>
     ))}
   </ul>
-  <a href={localizedHref("/features/")}>
+  <a
+    class="mt-10 inline-block font-semibold text-brand underline-offset-[5px] hover:underline"
+    href={localizedHref("/features/")}
+  >
     {t("Explore all features")} <span aria-hidden="true">→</span>
   </a>
 </section>
-<section class="closing" aria-labelledby="start">
-  <div class="wrap squircle">
-    <h2 id="start">{t("Start practising with VocaKeep.")}</h2>
-    <div class="actions">
+<section
+  class="closing text-white [background:linear-gradient(white_50%,_var(--color-footer)_50%)]"
+  aria-labelledby="start"
+>
+  <div class="wrap mx-auto w-[min(1000px,_calc(100%_-_88px))] squircle bg-ink px-[clamp(1.25rem,_4vw,_3rem)] py-[clamp(2.5rem,_5vw,_4rem)] text-center [--squircle-radius:4rem] at-most-850:w-[calc(100%_-_48px)] at-most-740:max-w-[445px] at-most-740:[--squircle-radius:2.5rem]">
+    <h2
+      class="text-[length:clamp(2rem,_4vw,_3rem)] leading-[1.13] font-bold tracking-[-0.05em] text-balance wrap-anywhere at-most-740:text-[length:clamp(1.65rem,_7.5vw,_2rem)]"
+      id="start"
+    >
+      {t("Start practising with VocaKeep.")}
+    </h2>
+    <div class="actions mt-8 flex items-center justify-center gap-8 at-most-740:flex-col at-most-740:gap-5">
       <a
-        class="download squircle"
+        class="download mx-0 my-0 inline-block squircle bg-white px-6 py-4 font-semibold text-brand underline-offset-[5px] [--squircle-radius:1.5rem] hover:bg-brand-soft hover:no-underline at-most-740:px-4"
         href={externalLinks.playStore}
         data-analytics-position="home"
       >
         {t("Download on Android")}
       </a>
-      <a href={localizedHref("/pricing/")}>
+      <a
+        class="mx-0 my-0 inline-block font-semibold text-white underline-offset-[5px] hover:underline"
+        href={localizedHref("/pricing/")}
+      >
         {t("Compare plans")} <span aria-hidden="true">→</span>
       </a>
     </div>
-    <p>
+    <p class="mx-auto mt-5 mb-0 text-[length:0.875rem] leading-[1.6] text-balance text-[#e6dff3]">
       {t(
         "14-day free trial on eligible subscriptions. Renews automatically unless cancelled.",
       )}
     </p>
   </div>
 </section>
-<style>
-  .wrap {
-    width: min(1000px, calc(100% - 88px));
-    margin-inline: auto;
-    padding-block: clamp(3rem, 6vw, 5rem);
-    text-align: center;
-  }
-  h2,
-  h3 {
-    overflow-wrap: anywhere;
-    font-weight: 700;
-    line-height: 1.13;
-    text-wrap: balance;
-  }
-  h2 {
-    font-size: clamp(2rem, 4vw, 3rem);
-    letter-spacing: -0.05em;
-  }
-  h3 {
-    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
-    letter-spacing: -0.035em;
-  }
-  p {
-    color: var(--color-muted);
-    line-height: 1.6;
-    margin-top: 0.75rem;
-    text-wrap: pretty;
-  }
-  a {
-    display: inline-block;
-    margin-top: 1.25rem;
-    font-weight: 600;
-    color: var(--color-brand);
-    text-underline-offset: 5px;
-  }
-  a:hover {
-    text-decoration: underline;
-  }
-  .three {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(1rem, 3vw, 2.5rem);
-    margin-top: 3rem;
-  }
-
-  .modes {
-    display: grid;
-    gap: clamp(3rem, 7vw, 5rem);
-    margin-top: 3rem;
-    text-align: left;
-  }
-  .modes article {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    align-items: center;
-    gap: 8%;
-  }
-  .modes article:nth-child(even) {
-    grid-template-columns: 1fr 1.1fr;
-  }
-  .study > h2 {
-    max-width: 16ch;
-    text-align: left;
-  }
-  .label {
-    color: var(--color-brand);
-    font-size: 0.8rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-  }
-  .modes h3 {
-    margin-top: 1rem;
-    font-size: clamp(2rem, 3.8vw, 3rem);
-    letter-spacing: -0.05em;
-  }
-  .art {
-    background: var(--color-brand-soft);
-    overflow: hidden;
-    --squircle-radius: 5rem;
-    display: grid;
-    place-items: start center;
-    height: clamp(385px, 40vw, 440px);
-    padding-top: 2.5rem;
-  }
-  .modes article:nth-child(even) .art {
-    order: 1;
-    background: #fae7da;
-  }
-  .return {
-    background: #f7f4fc;
-  }
-  .return .wrap {
-    width: min(1000px, calc(100% - 48px));
-    padding: clamp(3rem, 6vw, 5rem) 0;
-    text-align: left;
-  }
-  .return h2 {
-    max-width: 20ch;
-  }
-  .lists li {
-    --squircle-radius: 2.5rem;
-    background: #f8f6fc;
-    padding: 2rem 1.5rem;
-    text-align: left;
-  }
-  .lists li:nth-child(2) {
-    background: #fdf2e9;
-    transform: translateY(1.25rem);
-  }
-  .lists li:nth-child(3) {
-    background: #eef6f1;
-  }
-  .lists svg {
-    height: 30px;
-    width: 30px;
-    color: var(--color-brand);
-    margin-bottom: 1.5rem;
-  }
-  .lists a {
-    margin-top: 2.5rem;
-  }
-  .closing {
-    background: linear-gradient(white 50%, var(--color-footer) 50%);
-    color: white;
-  }
-  .closing .wrap {
-    background: var(--color-ink);
-    --squircle-radius: 4rem;
-    padding: clamp(2.5rem, 5vw, 4rem) clamp(1.25rem, 4vw, 3rem);
-  }
-  .closing p {
-    color: #e6dff3;
-    font-size: 0.875rem;
-    margin: 1.25rem auto 0;
-    text-wrap: balance;
-  }
-  .actions {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 2rem;
-    margin-top: 2rem;
-  }
-  .actions a {
-    color: white;
-    margin: 0;
-  }
-  .actions .download {
-    background: white;
-    color: var(--color-brand);
-    padding: 1rem 1.5rem;
-    --squircle-radius: 1.5rem;
-  }
-  .download:hover {
-    background: var(--color-brand-soft);
-    text-decoration: none;
-  }
-  @media (max-width: 850px) {
-    .wrap {
-      width: calc(100% - 48px);
-    }
-  }
-  @media (max-width: 740px) {
-    .three {
-      grid-template-columns: 1fr;
-      gap: 2.25rem;
-      margin-top: 2rem;
-    }
-    .lists .three {
-      width: min(100%, 19rem);
-      margin-inline: auto;
-    }
-    .modes article,
-    .modes article:nth-child(even) {
-      grid-template-columns: 1fr;
-      gap: 1.25rem;
-    }
-    .modes article:nth-child(even) .art {
-      order: 0;
-    }
-    .wrap {
-      max-width: 445px;
-    }
-    .art {
-      --squircle-radius: 3.5rem;
-      height: 352px;
-      padding-top: 1.5rem;
-    }
-    .lists li {
-      display: grid;
-      grid-template-columns: 30px minmax(0, 1fr);
-      column-gap: 0.75rem;
-      text-align: left;
-      padding: 1.5rem 1rem;
-    }
-    .lists li:nth-child(2) {
-      transform: none;
-    }
-    .lists svg {
-      grid-row: span 2;
-      margin-bottom: 0;
-    }
-    .lists p {
-      margin-top: 0.4rem;
-    }
-    .actions {
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-    .closing .wrap {
-      --squircle-radius: 2.5rem;
-    }
-    .closing h2 {
-      font-size: clamp(1.65rem, 7.5vw, 2rem);
-    }
-    .actions .download {
-      padding-inline: 1rem;
-    }
-  }
-  @media (min-width: 631px) and (max-width: 740px) {
-    .art {
-      height: 410px;
-    }
-  }
-</style>

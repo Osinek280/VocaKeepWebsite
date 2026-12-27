@@ -8,7 +8,12 @@ const { t } = getI18n(Astro.url);
 ---
 
 <button
-  class={className}
+  class:list={[
+    "cursor-pointer border-0 border-current bg-transparent p-0 [font-family:inherit] text-[length:inherit] underline-offset-[3px] [&[hidden]]:hidden",
+    !className &&
+      "leading-[inherit] [font-weight:inherit] text-inherit underline",
+    className,
+  ]}
   type="button"
   data-cookie-settings
   data-pagefind-ignore
@@ -16,21 +21,3 @@ const { t } = getI18n(Astro.url);
 >
   {t("Cookie settings")}
 </button>
-
-<style>
-  @layer base {
-    button {
-      padding: 0;
-      border: 0;
-      background: none;
-      color: inherit;
-      font: inherit;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      cursor: pointer;
-    }
-  }
-  button[hidden] {
-    display: none;
-  }
-</style>

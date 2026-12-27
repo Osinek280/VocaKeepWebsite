@@ -1,0 +1,35 @@
+@import "tailwindcss/theme" layer(theme);
+/* Utilities also style shared guide controls; Preflight is imported only by global.css. */
+@import "tailwindcss/utilities";
+
+@theme {
+  --font-sans: "Inter", Arial, sans-serif;
+  --color-brand: #4c2a85;
+  --color-brand-hover: #2a1a4a;
+  --color-brand-soft: #ede7fa;
+  --color-ink: #2a1a4a;
+  --color-muted: #6b6480;
+  --color-footer: #fdfbf7;
+  --color-line: #e6e1f0;
+}
+
+/* Inclusive breakpoints preserve the existing layouts at their exact thresholds.
+   Register larger limits first so narrower layouts override them. */
+@custom-variant guide-tablet (@media (max-width: 70rem));
+@custom-variant at-most-1023 (@media (max-width: 1023px));
+@custom-variant at-most-900 (@media (max-width: 900px));
+@custom-variant at-most-850 (@media (max-width: 850px));
+@custom-variant guide-mobile (@media (max-width: 49.999rem));
+@custom-variant at-most-740 (@media (max-width: 740px));
+@custom-variant at-most-680 (@media (max-width: 680px));
+@custom-variant at-most-630 (@media (max-width: 630px));
+@custom-variant at-most-600 (@media (max-width: 600px));
+@custom-variant guide-narrow (@media (max-width: 26rem));
+@custom-variant at-most-360 (@media (max-width: 360px));
+@custom-variant guide-tiny (@media (max-width: 22rem));
+
+/* Continuous corners need a rounded fallback on older browsers. */
+@utility squircle {
+  border-radius: var(--squircle-radius, 3rem);
+  corner-shape: squircle;
+}

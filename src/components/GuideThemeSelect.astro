@@ -9,17 +9,25 @@ const themes = [
 ];
 ---
 
-<guide-theme-toggle role="radiogroup" aria-label={t("Color theme")}>
+<guide-theme-toggle
+  class="flex items-center gap-2"
+  role="radiogroup"
+  aria-label={t("Color theme")}
+>
   {themes.map(({ value, label }) => (
-    <label title={label}>
+    <label
+      class="relative block cursor-pointer [&:hover_span]:text-[var(--sl-color-white)] [&:hover_span]:[background:var(--sl-color-gray-6)]"
+      title={label}
+    >
       <input
+        class="absolute h-[1px] w-[1px] opacity-0 [&:checked_+_span]:text-[var(--sl-color-white)] [&:checked_+_span]:[background:var(--sl-color-gray-5)] [&:focus-visible_+_span]:[outline:2px_solid_var(--sl-color-accent)] [&:focus-visible_+_span]:outline-offset-[3px] [@media(forced-colors:_active)]:[&:checked_+_span]:[outline:2px_solid_Highlight]"
         type="radio"
         name={name}
         value={value}
         aria-label={label}
         checked={value === "auto"}
       />
-      <span>
+      <span class="grid h-[33px] w-[33px] place-items-center rounded-[12px] bg-transparent text-[var(--sl-color-gray-3)]">
         <svg
           width="16"
           height="16"
@@ -109,48 +117,3 @@ const themes = [
     applyTheme(theme === "light" || theme === "dark" ? theme : "auto");
   });
 </script>
-
-<style>
-  guide-theme-toggle {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  label {
-    position: relative;
-    display: block;
-    cursor: pointer;
-  }
-  input {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    opacity: 0;
-  }
-  span {
-    display: grid;
-    place-items: center;
-    width: 33px;
-    height: 33px;
-    border-radius: 12px;
-    color: var(--sl-color-gray-3);
-    background: transparent;
-  }
-  label:hover span {
-    background: var(--sl-color-gray-6);
-    color: var(--sl-color-white);
-  }
-  input:checked + span {
-    background: var(--sl-color-gray-5);
-    color: var(--sl-color-white);
-  }
-  input:focus-visible + span {
-    outline: 2px solid var(--sl-color-accent);
-    outline-offset: 3px;
-  }
-  @media (forced-colors: active) {
-    input:checked + span {
-      outline: 2px solid Highlight;
-    }
-  }
-</style>

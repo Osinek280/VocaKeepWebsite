@@ -72,35 +72,61 @@ const groups = [
 ];
 ---
 
-<section id="how-it-works" aria-labelledby="exercise-heading">
-  <div class="content">
-    <h2 id="exercise-heading">{t("Explore the exercises")}</h2>
+<section
+  id="how-it-works"
+  aria-labelledby="exercise-heading"
+  class="w-full bg-[#f5f2fc]"
+>
+  <div class="@container mx-auto w-[calc(100%_-_96px)] max-w-[1000px] py-[clamp(3rem,6vw,5rem)] at-most-1023:w-[calc(100%_-_48px)] at-most-740:max-w-[422px]">
+    <h2
+      id="exercise-heading"
+      class="mb-[clamp(2rem,4vw,3rem)] text-left text-[clamp(2rem,4vw,3rem)] leading-[1.13] font-bold tracking-[-0.05em] text-balance at-most-740:text-center"
+    >
+      {t("Explore the exercises")}
+    </h2>
     <fieldset>
       <legend class="sr-only">{t("Choose an exercise to preview")}</legend>
-      <div class="picker">
+      <div class="relative grid grid-cols-2 items-center gap-x-[clamp(2rem,6vw,5rem)] gap-y-3 [@container(max-width:16rem)]:grid-cols-1 at-most-740:grid-cols-3 at-most-740:gap-x-[3px] at-most-740:gap-y-5">
         {groups.map(({ id, name, text, examples }, i) => (
           <>
             <input
               id={id}
               type="radio"
               name="exercise-preview"
-              class="sr-only"
+              class="sr-only at-most-740:top-[22px]"
               checked={i === 0}
               aria-controls={id + "-example"}
               aria-describedby={id + "-description"}
             />
-            <label class="group-label squircle" for={id}>
+            <label
+              for={id}
+              class="col-start-1 grid cursor-pointer grid-cols-[1fr_auto] content-center gap-x-3 gap-y-[6px] self-stretch squircle border border-transparent px-6 py-5 text-[clamp(1.2rem,2vw,1.4rem)] leading-[1.25] font-bold tracking-[-0.035em] text-ink [--squircle-radius:2rem] after:col-start-2 after:row-[1/3] after:size-[10px] after:rotate-45 after:self-center after:border-t-2 after:border-r-2 after:text-[#9286ab] after:content-[''] hover:bg-[#ffffff80] [@container(max-width:16rem)]:col-start-1 [@container(max-width:16rem)]:row-auto at-most-850:p-4 at-most-740:col-auto at-most-740:row-start-1 at-most-740:min-h-11 at-most-740:grid-cols-1 at-most-740:place-items-center at-most-740:px-0 at-most-740:py-3 at-most-740:text-center at-most-740:text-[clamp(0.8rem,3.8vw,0.95rem)] at-most-740:leading-[1.15] at-most-740:font-semibold at-most-740:tracking-[-0.025em] at-most-740:[--squircle-radius:1.25rem] at-most-740:after:hidden [input:checked+&]:border-line [input:checked+&]:bg-white [input:checked+&]:shadow-[0_6px_20px_#2a1a4a0a] [input:checked+&]:after:text-brand at-most-740:[input:checked+&]:border-transparent at-most-740:[input:checked+&]:bg-brand at-most-740:[input:checked+&]:text-white [input:focus-visible+&]:outline-2 [input:focus-visible+&]:outline-offset-[3px] [input:focus-visible+&]:outline-brand"
+            >
               <span>{name}</span>
-              <span class="description" aria-hidden="true">
+              <span
+                aria-hidden="true"
+                class="text-base leading-normal font-normal tracking-normal text-pretty text-muted at-most-740:hidden"
+              >
                 {text}
               </span>
             </label>
-            <div class="panel" id={id + "-example"}>
-              <p id={id + "-description"}>{text}</p>
+            <div
+              id={id + "-example"}
+              class="col-start-2 row-[1/4] grid min-w-0 items-center justify-items-center self-stretch [@container(max-width:16rem)]:row-[4/6] at-most-740:col-span-full at-most-740:row-[2/4] at-most-740:grid-rows-subgrid at-most-740:gap-4 [input:not(:checked)+label+&]:invisible"
+            >
+              <p
+                id={id + "-description"}
+                class="hidden text-base leading-normal font-normal tracking-normal text-pretty text-muted at-most-740:block at-most-740:text-center at-most-740:text-balance"
+              >
+                {text}
+              </p>
               <div
-                class="variants"
                 role="group"
                 aria-label={name + " · " + t("Preview")}
+                class:list={[
+                  "relative isolate grid w-[min(100%,380px)] grid-cols-2 grid-rows-[auto_1fr] items-start gap-y-8 self-stretch",
+                  id !== "translation" && "max-w-[344px]",
+                ]}
               >
                 {examples.map(({ mode, image, alt }, j) => {
                   const key = mode ? id + "-" + mode.toLowerCase() : id;
@@ -109,23 +135,43 @@ const groups = [
                       {mode && (
                         <>
                           <input
-                            class="sr-only"
+                            class="sr-only at-most-740:top-[22px]"
                             id={key}
                             type="radio"
                             name={id + "-mode"}
                             checked={j === 0}
                             aria-controls={key + "-screen"}
                           />
-                          <label class="mode" for={key}>
-                            {mode ? t(mode) : ""}
+                          <label
+                            for={key}
+                            class:list={[
+                              "row-start-1 w-[min(100%,6.5625rem)] cursor-pointer rounded-[999px] bg-brand-soft px-1 py-3 text-center text-[0.925rem] leading-5 font-semibold text-brand hover:bg-[#ffffff80] at-most-740:bg-white [input:checked+&]:bg-brand [input:checked+&]:text-white at-most-740:[input:checked+&]:bg-[#e5dbf8] at-most-740:[input:checked+&]:text-brand at-most-740:[input:checked+&]:shadow-[inset_0_0_0_1.5px_var(--color-brand)] [input:focus-visible+&]:outline-2 [input:focus-visible+&]:outline-offset-[3px] [input:focus-visible+&]:outline-brand",
+                              j === 0
+                                ? "mr-[2px] justify-self-end"
+                                : "ml-[2px]",
+                            ]}
+                          >
+                            {t(mode)}
                           </label>
                         </>
                       )}
                       <figure
                         id={key + "-screen"}
-                        class:list={{ single: !mode }}
+                        class:list={[
+                          "relative col-span-full rounded-3xl shadow-[0_14px_36px_#2a1a4a14,0_2px_6px_#2a1a4a0a] before:absolute before:inset-x-[1%] before:-inset-y-[2%] before:-z-1 before:rounded-[inherit] before:content-['']",
+                          mode
+                            ? "row-start-2 [input:not(:checked)+label+&]:invisible"
+                            : "row-[1/3] self-center",
+                          id === "translation" && "mt-[6%]",
+                          id === "flashcards" || key === "translation-type"
+                            ? "before:rotate-5 before:bg-[#bce9d6]"
+                            : id === "context"
+                              ? "before:-rotate-5 before:bg-[#d6c6fa]"
+                              : "before:-rotate-5 before:bg-[#ffd6b3]",
+                        ]}
                       >
                         <Image
+                          class="block h-auto w-full rounded-[inherit]"
                           src={image}
                           alt={alt}
                           format="webp"
@@ -146,261 +192,3 @@ const groups = [
     </fieldset>
   </div>
 </section>
-<style>
-  section {
-    background: #f5f2fc;
-    width: 100%;
-  }
-  .content {
-    container-type: inline-size;
-    max-width: 1000px;
-    width: calc(100% - 96px);
-    margin-inline: auto;
-    padding-block: clamp(3rem, 6vw, 5rem);
-  }
-  h2 {
-    text-align: left;
-    font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 700;
-    letter-spacing: -0.05em;
-    line-height: 1.13;
-    text-wrap: balance;
-    margin-bottom: clamp(2rem, 4vw, 3rem);
-  }
-  .picker {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px clamp(2rem, 6vw, 5rem);
-    position: relative;
-    align-items: center;
-  }
-  label {
-    cursor: pointer;
-    color: var(--color-ink);
-    font-weight: 600;
-  }
-  label:hover {
-    background: #ffffff80;
-  }
-  input:focus-visible + label {
-    outline: 2px solid var(--color-brand);
-    outline-offset: 3px;
-  }
-  .group-label {
-    grid-column: 1;
-    padding: 1.25rem 1.5rem;
-    --squircle-radius: 2rem;
-    border: 1px solid transparent;
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-content: center;
-    align-self: stretch;
-    gap: 6px 12px;
-    font-size: clamp(1.2rem, 2vw, 1.4rem);
-    font-weight: 700;
-    letter-spacing: -0.035em;
-    line-height: 1.25;
-  }
-  input:checked + .group-label {
-    background: white;
-    border-color: var(--color-line);
-    box-shadow: 0 6px 20px #2a1a4a0a;
-  }
-  .group-label::after {
-    content: "";
-    grid-column: 2;
-    grid-row: 1/3;
-    align-self: center;
-    width: 10px;
-    height: 10px;
-    border-top: 2px solid;
-    border-right: 2px solid;
-    transform: rotate(45deg);
-    color: #9286ab;
-  }
-  input:checked + .group-label::after {
-    color: var(--color-brand);
-  }
-  .description,
-  p {
-    color: var(--color-muted);
-    font-size: 1rem;
-    font-weight: 400;
-    line-height: 1.5;
-    text-wrap: pretty;
-    letter-spacing: normal;
-  }
-  p {
-    display: none;
-  }
-  /* Stack the previews in the same grid cells to reserve space for the tallest image. */
-  input:not(:checked) + label + .panel,
-  input:not(:checked) + label + figure {
-    visibility: hidden;
-  }
-  .panel {
-    grid-column: 2;
-    grid-row: 1/4;
-    display: grid;
-    min-width: 0;
-    align-self: stretch;
-    align-items: center;
-    justify-items: center;
-  }
-  .variants {
-    position: relative;
-    display: grid;
-    width: min(100%, 380px);
-    align-self: stretch;
-    grid-template-rows: auto 1fr;
-    grid-template-columns: 1fr 1fr;
-    align-items: start;
-    isolation: isolate;
-    row-gap: 2rem;
-  }
-  .mode {
-    grid-row: 1;
-    width: min(100%, 6.5625rem);
-    padding: 0.75rem 0.25rem;
-    font-size: 0.925rem;
-    line-height: 1.25rem;
-    text-align: center;
-    border-radius: 999px;
-    background: var(--color-brand-soft);
-    color: var(--color-brand);
-  }
-  input:first-of-type + .mode {
-    justify-self: end;
-    margin-right: 2px;
-  }
-  input:last-of-type + .mode {
-    margin-left: 2px;
-  }
-  input:checked + .mode {
-    background: var(--color-brand);
-    color: white;
-  }
-  figure {
-    position: relative;
-    grid-column: 1/-1;
-    grid-row: 2;
-    border-radius: 24px;
-    box-shadow:
-      0 14px 36px #2a1a4a14,
-      0 2px 6px #2a1a4a0a;
-  }
-  figure.single {
-    grid-row: 1/3;
-    align-self: center;
-  }
-  #translation-example figure {
-    margin-top: 6%;
-  }
-  #context-example .variants,
-  #flashcards-example .variants {
-    max-width: 344px;
-  }
-  figure::before {
-    content: "";
-    position: absolute;
-    inset: -2% 1%;
-    transform: rotate(-5deg);
-    background: #ffd6b3;
-    border-radius: inherit;
-    z-index: -1;
-  }
-  #context-example figure::before {
-    background: #d6c6fa;
-  }
-  #flashcards-example figure::before,
-  #translation-type-screen::before {
-    background: #bce9d6;
-    transform: rotate(5deg);
-  }
-  img {
-    border-radius: inherit;
-    width: 100%;
-    height: auto;
-    display: block;
-  }
-  @media (max-width: 1023px) {
-    .content {
-      width: calc(100% - 48px);
-    }
-  }
-  @media (max-width: 850px) {
-    .group-label {
-      padding: 1rem;
-    }
-  }
-  @media (max-width: 740px) {
-    h2 {
-      text-align: center;
-    }
-    .content {
-      max-width: 422px;
-    }
-    .picker {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.25rem 3px;
-    }
-    input {
-      top: 22px;
-    }
-    .group-label {
-      grid-column: auto;
-      grid-row: 1;
-      display: grid;
-      place-items: center;
-      grid-template-columns: 1fr;
-      --squircle-radius: 1.25rem;
-      font-size: clamp(0.8rem, 3.8vw, 0.95rem);
-      font-weight: 600;
-      letter-spacing: -0.025em;
-      line-height: 1.15;
-      padding: 0.75rem 0;
-      text-align: center;
-      min-height: 44px;
-    }
-    input:checked + .group-label {
-      background: var(--color-brand);
-      color: white;
-      border-color: transparent;
-    }
-    .group-label::after,
-    .description {
-      display: none;
-    }
-    .panel {
-      grid-column: 1/-1;
-      gap: 1rem;
-      grid-template-rows: subgrid;
-      grid-row: 2/4;
-    }
-    p {
-      display: block;
-      text-align: center;
-      text-wrap: balance;
-    }
-    .mode {
-      background: white;
-    }
-    input:checked + .mode {
-      color: var(--color-brand);
-      background: #e5dbf8;
-      box-shadow: inset 0 0 0 1.5px var(--color-brand);
-    }
-  }
-  @container (max-width: 16rem) {
-    .picker {
-      grid-template-columns: 1fr;
-    }
-    .group-label {
-      grid-column: 1;
-      grid-row: auto;
-    }
-    .panel {
-      grid-row: 4/6;
-    }
-  }
-</style>

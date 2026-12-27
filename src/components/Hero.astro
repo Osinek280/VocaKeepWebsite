@@ -6,33 +6,46 @@ import homeScreen from "../assets/screens/daily-plan.png";
 import { externalLinks } from "../site";
 ---
 
-<section class="hero" aria-labelledby="hero-heading">
-  <div class="hero-copy">
-    <h1 id="hero-heading">{t("Practise your own vocabulary.")}</h1>
-    <p class="hero-intro">
+<section
+  class="hero mx-auto grid w-[min(1000px,_calc(100%_-_88px))] flex-none grid-cols-[1.15fr_1fr] items-center gap-[clamp(2rem,_5vw,_5rem)] pt-16 pb-24 at-most-850:w-[calc(100%_-_48px)] at-most-850:gap-7 at-most-630:w-[calc(100%_-_48px)] at-most-630:grid-cols-1 at-most-630:gap-6 at-most-630:pt-8 at-most-630:pb-12 at-most-630:[--hero-phone-width:clamp(100px,_calc((100svh_-_425px)_/_2.2),_172px)]"
+  aria-labelledby="hero-heading"
+>
+  <div class="hero-copy min-w-0 at-most-630:text-center">
+    <h1
+      class="max-w-[12ch] text-[length:clamp(2.75rem,_5vw,_4rem)] leading-[1.08] font-bold tracking-[-0.055em] text-balance wrap-anywhere at-most-630:mx-auto at-most-630:max-w-[14ch] at-most-630:text-[length:clamp(1.875rem,_8.2vw,_2.25rem)] at-most-630:leading-[1.12]"
+      id="hero-heading"
+    >
+      {t("Practise your own vocabulary.")}
+    </h1>
+    <p class="hero-intro mt-6 max-w-[36ch] text-[length:1.2rem] leading-[1.5] text-pretty text-muted at-most-630:mx-auto at-most-630:mt-4 at-most-630:mb-0 at-most-630:text-[length:0.9375rem] at-most-630:leading-[1.45]">
       {t(
         "Save words and phrases in your own dictionary. Practise them with exercises made for you.",
       )}
     </p>
-    <div class="hero-action">
+    <div class="hero-action mt-8 w-fit max-w-full at-most-630:mx-auto at-most-630:mt-6 at-most-630:mb-0">
       <a
-        class="hero-download squircle"
+        class="hero-download inline-flex min-h-[54px] items-center justify-center gap-[0.6rem] squircle bg-brand px-6 py-[0.9rem] text-[length:1.05rem] leading-[1.3] font-semibold text-white no-underline transition-colors duration-[140ms] ease-[ease] [--squircle-radius:1.5rem] hover:bg-brand-hover motion-reduce:transition-none at-most-630:min-h-12 at-most-630:px-5 at-most-630:py-3 at-most-630:text-[length:0.9375rem]"
         href={externalLinks.playStore}
         data-analytics-position="hero"
       >
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <svg
+          class="h-[23px] w-[23px] shrink-0"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
           <path d="M4 3.5a1 1 0 0 0-.3.7v15.6a1 1 0 0 0 .3.7L13 12 4 3.5Zm1.5-.8L16 8.6l-2 2L5.5 2.7Zm0 18.6 8.5-7.9 2 2-10.5 5.9ZM17.8 9.6l3 1.7a.8.8 0 0 1 0 1.4l-3 1.7-2.5-2.4 2.5-2.4Z" />
         </svg>
         {t("Download on Android")}
       </a>
-      <p class="hero-trial">
+      <p class="hero-trial mt-[0.65rem] text-center text-[length:0.8rem] leading-[1.5] text-muted at-most-630:mt-2 at-most-630:text-[length:0.75rem]">
         {t("14 days free, then $4.99/month.")}
         <br />
         {t("Cancel in Google Play.")}
       </p>
     </div>
   </div>
-  <div class="hero-art">
+  <div class="hero-art relative isolate grid min-w-0 place-items-center px-0 py-4 before:absolute before:top-[13%] before:right-[5%] before:-z-1 before:aspect-square before:w-[90%] before:[transform:rotate(-12deg)] before:rounded-[38%] before:bg-[#fae3cf] before:content-[''] before:[corner-shape:squircle] after:absolute after:bottom-[3%] after:left-[-5%] after:-z-1 after:aspect-square after:w-[36%] after:[transform:rotate(12deg)] after:rounded-[38%] after:bg-brand-soft after:content-[''] after:[corner-shape:squircle] at-most-630:w-[min(100%,_calc(var(--hero-phone-width)_*_1.5))] at-most-630:place-items-center at-most-630:justify-self-center at-most-630:px-4 at-most-630:py-2">
     <AppScreen
       hero
       src={homeScreen}
@@ -42,180 +55,3 @@ import { externalLinks } from "../site";
     />
   </div>
 </section>
-
-<style>
-  .hero {
-    display: grid;
-    width: min(1000px, calc(100% - 88px));
-    flex: none;
-    grid-template-columns: 1.15fr 1fr;
-    align-items: center;
-    gap: clamp(2rem, 5vw, 5rem);
-    margin-inline: auto;
-    padding-block: 4rem 6rem;
-  }
-
-  h1 {
-    overflow-wrap: anywhere;
-    max-width: 12ch;
-    font-size: clamp(2.75rem, 5vw, 4rem);
-    font-weight: 700;
-    line-height: 1.08;
-    letter-spacing: -0.055em;
-    text-wrap: balance;
-  }
-
-  .hero-intro {
-    text-wrap: pretty;
-    max-width: 36ch;
-    margin-top: 1.5rem;
-    color: var(--color-muted);
-    font-size: 1.2rem;
-    line-height: 1.5;
-  }
-
-  .hero-copy {
-    min-width: 0;
-  }
-
-  .hero-action {
-    width: fit-content;
-    max-width: 100%;
-    margin-top: 2rem;
-  }
-
-  .hero-download {
-    display: inline-flex;
-    min-height: 54px;
-    align-items: center;
-    justify-content: center;
-    gap: 0.6rem;
-    --squircle-radius: 1.5rem;
-    padding: 0.9rem 1.5rem;
-    background: var(--color-brand);
-    color: white;
-    font-size: 1.05rem;
-    font-weight: 600;
-    line-height: 1.3;
-    text-decoration: none;
-    transition: background-color 140ms ease;
-  }
-
-  .hero-download:hover {
-    background: var(--color-brand-hover);
-  }
-
-  .hero-download svg {
-    width: 23px;
-    height: 23px;
-    flex-shrink: 0;
-  }
-
-  .hero-trial {
-    margin-top: 0.65rem;
-    color: var(--color-muted);
-    font-size: 0.8rem;
-    line-height: 1.5;
-    text-align: center;
-  }
-
-  .hero-art {
-    position: relative;
-    isolation: isolate;
-    display: grid;
-    min-width: 0;
-    place-items: center;
-    padding: 1rem 0;
-  }
-
-  .hero-art::before {
-    position: absolute;
-    z-index: -1;
-    top: 13%;
-    right: 5%;
-    width: 90%;
-    aspect-ratio: 1;
-    border-radius: 38%;
-    corner-shape: squircle;
-    background: #fae3cf;
-    content: "";
-    transform: rotate(-12deg);
-  }
-
-  .hero-art::after {
-    position: absolute;
-    z-index: -1;
-    bottom: 3%;
-    left: -5%;
-    width: 36%;
-    aspect-ratio: 1;
-    border-radius: 38%;
-    corner-shape: squircle;
-    background: var(--color-brand-soft);
-    content: "";
-    transform: rotate(12deg);
-  }
-
-  @media (max-width: 850px) {
-    .hero {
-      width: calc(100% - 48px);
-      gap: 1.75rem;
-    }
-  }
-
-  @media (max-width: 630px) {
-    .hero {
-      /* Reserve room for copy and browser chrome before sizing the artwork. */
-      --hero-phone-width: clamp(100px, calc((100svh - 425px) / 2.2), 172px);
-      width: calc(100% - 48px);
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
-      padding-block: 2rem 3rem;
-    }
-
-    .hero-copy {
-      text-align: center;
-    }
-
-    h1 {
-      max-width: 14ch;
-      margin-inline: auto;
-      font-size: clamp(1.875rem, 8.2vw, 2.25rem);
-      line-height: 1.12;
-    }
-
-    .hero-intro {
-      margin: 1rem auto 0;
-      font-size: 0.9375rem;
-      line-height: 1.45;
-    }
-
-    .hero-action {
-      margin: 1.5rem auto 0;
-    }
-
-    .hero-download {
-      min-height: 48px;
-      padding: 0.75rem 1.25rem;
-      font-size: 0.9375rem;
-    }
-
-    .hero-trial {
-      margin-top: 0.5rem;
-      font-size: 0.75rem;
-    }
-
-    .hero-art {
-      width: min(100%, calc(var(--hero-phone-width) * 1.5));
-      justify-self: center;
-      place-items: center;
-      padding: 0.5rem 1rem;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .hero-download {
-      transition: none;
-    }
-  }
-</style>

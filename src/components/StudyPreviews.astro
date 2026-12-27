@@ -20,23 +20,31 @@ const status = await getImage({
 });
 ---
 
-<div class="cards">
-  <article class="squircle">
-    <h3>{t("Android widgets")}</h3>
-    <p>
+<div class="cards mt-8 grid grid-cols-[1.1fr_1fr] items-start gap-6 at-most-900:mx-auto at-most-900:max-w-[32rem] at-most-900:grid-cols-1">
+  <article class="flex min-h-[440px] flex-col overflow-hidden squircle bg-[#eae2fb] px-[clamp(1.25rem,_2.5vw,_2rem)] pt-[clamp(1.25rem,_2.5vw,_2rem)] pb-0 [--squircle-radius:3rem] at-most-900:min-h-[390px] at-most-900:[--squircle-radius:2.5rem]">
+    <h3 class="text-[length:clamp(1.35rem,_2.4vw,_1.7rem)] leading-[1.13] font-bold tracking-[-0.035em]">
+      {t("Android widgets")}
+    </h3>
+    <p class="mt-3 mb-7 leading-[1.55] text-pretty text-[#5d536f]">
       {t(
         "Check your daily plan at a glance. Resize the widget to fit your home screen.",
       )}
     </p>
-    <div class="widgets" aria-hidden="true">
-      <div class="panel compact">
+    <div
+      class="widgets @container mx-auto my-auto grid w-[min(100%,_360px)] justify-items-start gap-[clamp(1.25rem,_2vw,_1.75rem)] pb-8"
+      aria-hidden="true"
+    >
+      <div class="panel compact flex w-[56%] items-end justify-between rounded-[6cqw] bg-[#fcf8ff] px-[4.5cqw] py-[4cqw] text-[length:3.95cqw] leading-[1.35] text-[#60546e] shadow-[0_6px_16px_#39226112]">
         <div>
-          <span>{t("16 to study")}</span>
+          <span class="block text-[length:1.45em] font-medium tracking-[-0.03em] text-[#261b38]">
+            {t("16 to study")}
+          </span>
           {t("Review: 13:36 (9.12)")}
           <br />
           {t("Today: 7 min")}
         </div>
         <svg
+          class="w-[5.5cqw] text-[#237047]"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -47,15 +55,18 @@ const status = await getImage({
           <path d="m4 12 5 5 11-11" />
         </svg>
       </div>
-      <div class="panel">
+      <div class="panel flex w-full items-center justify-between rounded-[6cqw] bg-[#fcf8ff] px-[4.5cqw] py-[4cqw] text-[length:3.95cqw] leading-[1.35] text-[#60546e] shadow-[0_6px_16px_#39226112]">
         <div>
-          <span>{t("16 entries waiting")}</span>
+          <span class="block text-[length:1.45em] font-medium tracking-[-0.03em] text-[#261b38]">
+            {t("16 entries waiting")}
+          </span>
           {t("4 new · about 5 min")}
           <br />
           {t("Review: 13:36 - 9.12.2026")}
         </div>
-        <div class="elapsed">
+        <div class="elapsed flex items-center gap-[1.5cqw] self-stretch pl-[2cqw] [border-left:1px_solid_#d7c9eb]">
           <svg
+            class="w-[9cqw] text-brand"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
@@ -66,207 +77,49 @@ const status = await getImage({
             <path d="M12 6v6l4 2" />
           </svg>
           <div>
-            <b>{t("7 min")}</b>
+            <b class="block text-[length:1.3em] text-brand">{t("7 min")}</b>
             {t("Today")}
           </div>
         </div>
       </div>
     </div>
   </article>
-  <article class="squircle">
-    <h3>{t("Study reminders")}</h3>
-    <p>
+  <article class="mt-12 flex min-h-[440px] flex-col overflow-hidden squircle bg-[#fae7da] px-[clamp(1.25rem,_2.5vw,_2rem)] pt-[clamp(1.25rem,_2.5vw,_2rem)] pb-0 [--squircle-radius:3rem] at-most-900:mt-0 at-most-900:min-h-[390px] at-most-900:[--squircle-radius:2.5rem]">
+    <h3 class="text-[length:clamp(1.35rem,_2.4vw,_1.7rem)] leading-[1.13] font-bold tracking-[-0.035em]">
+      {t("Study reminders")}
+    </h3>
+    <p class="mt-3 mb-7 leading-[1.55] text-pretty text-[#5d536f]">
       {t(
         "Get a notification when reviews are ready or pick a time that fits your day.",
       )}
     </p>
     <div
-      class="device"
+      class="device @container isolate mx-auto mt-auto mb-0 aspect-[1/1.055] w-[min(100%,_324px)] overflow-hidden rounded-[36px_36px_0_0] border-[7px] border-solid border-[#241e2e] [background-size:100%_auto] text-center text-white shadow-[0_14px_34px_#42231136] [border-bottom:0]"
       aria-hidden="true"
       style={{ backgroundImage: "url(" + background.src + ")" }}
     >
       <div
-        class="status"
+        class="status h-[10cqw] [background-size:100%_auto] [mix-blend-mode:screen] [filter:invert(1)_grayscale(1)_contrast(2)] [clip-path:inset(0_0_0_75%)]"
         style={{ backgroundImage: "url(" + status.src + ")" }}
       ></div>
-      <div class="date">{t("Dec 15, Tue")}</div>
-      <div class="time">21:17</div>
-      <div class="notification">
+      <div class="date mt-[10cqw] text-[length:5cqw] leading-[7cqw] [text-shadow:0_1px_5px_#15212b44]">
+        {t("Dec 15, Tue")}
+      </div>
+      <div class="time text-[length:25cqw] leading-[23cqw] font-semibold tracking-[-0.025em] [text-shadow:0_1px_5px_#15212b44]">
+        21:17
+      </div>
+      <div class="notification mx-[3.6cqw] mt-[8cqw] mb-0 rounded-[6cqw] bg-[#1b1b1bf7] px-[5cqw] py-[4cqw] text-left text-[length:3.7cqw] leading-[1.36] text-[#e5e5e5]">
         <div
-          class="app"
+          class="app pl-[8cqw] leading-[6cqw] text-[#dedbe6] [background:left_center_/_6cqw_no-repeat]"
           style={{ backgroundImage: "url(" + withBase("/favicon.svg") + ")" }}
         >
           {t("VocaKeep · now")}
         </div>
-        <strong>{t("Time for a short review?")}</strong>
+        <strong class="mx-0 mt-[1.8cqw] mb-[0.7cqw] block text-[length:4.35cqw] text-white">
+          {t("Time for a short review?")}
+        </strong>
         {t("You have 16 words to review. Have a moment for a short session?")}
       </div>
     </div>
   </article>
 </div>
-<style>
-  .cards {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    align-items: start;
-    gap: 1.5rem;
-    margin-top: 2rem;
-  }
-  article {
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    background: #eae2fb;
-    --squircle-radius: 3rem;
-    min-height: 440px;
-    padding: clamp(1.25rem, 2.5vw, 2rem);
-    padding-bottom: 0;
-  }
-  article + article {
-    background: #fae7da;
-    margin-top: 3rem;
-  }
-  h3 {
-    font-weight: 700;
-    font-size: clamp(1.35rem, 2.4vw, 1.7rem);
-    line-height: 1.13;
-    letter-spacing: -0.035em;
-  }
-  p {
-    margin-block: 0.75rem 1.75rem;
-    color: #5d536f;
-    line-height: 1.55;
-    text-wrap: pretty;
-  }
-  .widgets,
-  .device {
-    container-type: inline-size;
-    width: min(100%, 360px);
-    margin: auto auto 0;
-  }
-  .widgets {
-    display: grid;
-    justify-items: start;
-    gap: clamp(1.25rem, 2vw, 1.75rem);
-    margin-block: auto;
-    padding-bottom: 2rem;
-  }
-  .panel,
-  .elapsed {
-    display: flex;
-    align-items: center;
-  }
-  .panel {
-    width: 100%;
-    box-shadow: 0 6px 16px #39226112;
-    border-radius: 6cqw;
-    background: #fcf8ff;
-    color: #60546e;
-    font-size: 3.95cqw;
-    line-height: 1.35;
-    padding: 4cqw 4.5cqw;
-    justify-content: space-between;
-  }
-  .compact {
-    width: 56%;
-    align-items: flex-end;
-  }
-  .compact svg {
-    width: 5.5cqw;
-    color: #237047;
-  }
-  .panel span {
-    display: block;
-    font-size: 1.45em;
-    color: #261b38;
-    font-weight: 500;
-    letter-spacing: -0.03em;
-  }
-  .elapsed {
-    padding-left: 2cqw;
-    border-left: 1px solid #d7c9eb;
-    gap: 1.5cqw;
-    align-self: stretch;
-  }
-  .elapsed svg {
-    width: 9cqw;
-    color: var(--color-brand);
-  }
-  .elapsed b {
-    display: block;
-    color: var(--color-brand);
-    font-size: 1.3em;
-  }
-  .device {
-    width: min(100%, 324px);
-    aspect-ratio: 1/1.055;
-    border: 7px solid #241e2e;
-    border-bottom: 0;
-    border-radius: 36px 36px 0 0;
-    background-size: 100% auto;
-    box-shadow: 0 14px 34px #42231136;
-    color: white;
-    text-align: center;
-    overflow: hidden;
-    isolation: isolate;
-  }
-  .status {
-    height: 10cqw;
-    /* Keep the emulator status icons without its second clock. */
-    clip-path: inset(0 0 0 75%);
-    background-size: 100% auto;
-    filter: invert(1) grayscale(1) contrast(2);
-    mix-blend-mode: screen;
-  }
-  .date,
-  .time {
-    text-shadow: 0 1px 5px #15212b44;
-  }
-  .date {
-    margin-top: 10cqw;
-    font-size: 5cqw;
-    line-height: 7cqw;
-  }
-  .time {
-    font-size: 25cqw;
-    font-weight: 600;
-    line-height: 23cqw;
-    letter-spacing: -0.025em;
-  }
-  .notification {
-    margin: 8cqw 3.6cqw 0;
-    border-radius: 6cqw;
-    padding: 4cqw 5cqw;
-    background: #1b1b1bf7;
-    color: #e5e5e5;
-    text-align: left;
-    font-size: 3.7cqw;
-    line-height: 1.36;
-  }
-  .app {
-    background: left center / 6cqw no-repeat;
-    padding-left: 8cqw;
-    line-height: 6cqw;
-    color: #dedbe6;
-  }
-  strong {
-    display: block;
-    color: white;
-    font-size: 4.35cqw;
-    margin: 1.8cqw 0 0.7cqw;
-  }
-  @media (max-width: 900px) {
-    .cards {
-      grid-template-columns: 1fr;
-      max-width: 32rem;
-      margin-inline: auto;
-    }
-    article + article {
-      margin-top: 0;
-    }
-    article {
-      --squircle-radius: 2.5rem;
-      min-height: 390px;
-    }
-  }
-</style>

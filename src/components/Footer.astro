@@ -1,4 +1,5 @@
 ---
+import { footerLink } from "../styles/ui";
 import { getI18n, routeInfo } from "../i18n";
 import CookieSettings from "./CookieSettings.astro";
 const { t, href: localizedHref } = getI18n(Astro.url);
@@ -35,7 +36,7 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
                   ? "page"
                   : undefined
               }
-              class="footer-link"
+              class={footerLink}
             >
               {t(label)}
             </a>
@@ -44,7 +45,7 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
         <li>
           <a
             href={externalLinks.playStore}
-            class="footer-link"
+            class={footerLink}
             data-analytics-position="footer"
           >
             {t("Android App")}
@@ -63,7 +64,7 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
                 ? "page"
                 : undefined
             }
-            class="footer-link"
+            class={footerLink}
           >
             {t("Contact")}
           </a>
@@ -78,14 +79,14 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
                   ? "page"
                   : undefined
               }
-              class="footer-link"
+              class={footerLink}
             >
               {t(label)}
             </a>
           </li>
         ))}
         <li>
-          <CookieSettings class="footer-link" />
+          <CookieSettings class={footerLink} />
         </li>
       </ul>
     </nav>
@@ -97,7 +98,7 @@ const isHome = currentPath === localizedHref("/").replace(/\/$/, "");
       </p>
       <a
         href={externalLinks.contact}
-        class="footer-contact-link mt-[18px] inline-flex max-w-full items-center gap-3 text-base leading-[1.2] font-medium"
+        class="footer-contact-link relative isolate mt-[18px] inline-flex max-w-full items-center gap-3 text-base leading-[1.2] font-medium text-muted no-underline transition-[color] duration-[140ms] ease-[ease] before:pointer-events-none before:absolute before:top-[-5px] before:right-[-8px] before:bottom-[-5px] before:left-[-8px] before:-z-1 before:rounded-lg before:bg-brand-soft before:opacity-0 before:transition-[opacity] before:duration-[140ms] before:ease-[ease] before:content-[''] focus-visible:text-brand motion-reduce:transition-none motion-reduce:before:transition-none [&:focus-visible::before]:opacity-100 [@media(hover:hover)]:hover:text-brand [@media(hover:hover)]:[&:hover::before]:opacity-100"
       >
         <svg
           viewBox="0 0 24 24"

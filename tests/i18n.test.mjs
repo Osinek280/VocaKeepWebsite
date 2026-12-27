@@ -96,7 +96,9 @@ for (const locale of languages) {
         if (["privacy-policy/", "terms-of-service/"].includes(route)) {
           const current = [...html.matchAll(/<a\b[^>]*>/g)].find(
             ([tag]) =>
-              tag.includes('class="footer-link"') &&
+              (tag.match(/\bclass="([^"]*)"/)?.[1] || "")
+                .split(/\s+/)
+                .includes("footer-link") &&
               tag.includes(`href="${base}${location}"`),
           );
           assert.ok(

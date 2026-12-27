@@ -8,8 +8,16 @@ interface Props {
 const { src, alt, hero = false } = Astro.props;
 ---
 
-<figure class:list={["phone", { hero }]}>
+<figure
+  class:list={[
+    "overflow-hidden rounded-[2rem] border border-solid border-[#605768] bg-[#241e2e] p-[6px] shadow-[0_17px_38px_#28194134] at-most-630:rounded-[1.35rem] at-most-630:p-1",
+    hero
+      ? "w-[min(77%,292px)] [transform:rotate(-3deg)] at-most-850:w-[min(79%,205px)] at-most-630:w-[var(--hero-phone-width,172px)]"
+      : "w-[min(76%,254px)] at-most-630:w-[min(86%,215px)]",
+  ]}
+>
   <Image
+    class="block h-auto w-full rounded-[1.58rem] at-most-630:rounded-[1.05rem]"
     src={src}
     alt={alt}
     format="webp"
@@ -24,43 +32,3 @@ const { src, alt, hero = false } = Astro.props;
     fetchpriority={hero ? "high" : "auto"}
   />
 </figure>
-
-<style>
-  .phone {
-    width: min(76%, 254px);
-    overflow: hidden;
-    border: 1px solid #605768;
-    border-radius: 2rem;
-    padding: 6px;
-    background: #241e2e;
-    box-shadow: 0 17px 38px #28194134;
-  }
-  .hero {
-    width: min(77%, 292px);
-    transform: rotate(-3deg);
-  }
-  img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 1.58rem;
-  }
-  @media (max-width: 850px) {
-    .hero {
-      width: min(79%, 205px);
-    }
-  }
-  @media (max-width: 630px) {
-    .phone {
-      width: min(86%, 215px);
-      border-radius: 1.35rem;
-      padding: 4px;
-    }
-    .hero {
-      width: var(--hero-phone-width, 172px);
-    }
-    img {
-      border-radius: 1.05rem;
-    }
-  }
-</style>

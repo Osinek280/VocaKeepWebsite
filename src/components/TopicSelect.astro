@@ -1,5 +1,10 @@
 ---
-import "../styles/dropdown.css";
+import {
+  dropdownTrigger,
+  dropdownPanel,
+  dropdownOption,
+  dropdownChevron,
+} from "../styles/ui";
 import { Check, ChevronDown } from "@lucide/astro";
 import { getI18n } from "../i18n";
 const { t } = getI18n(Astro.url);
@@ -10,11 +15,20 @@ const options = [
 ];
 ---
 
-<topic-select class="vk-dropdown">
-  <label id="contact-topic-label" for="contact-topic">
+<topic-select class="vk-dropdown relative grid gap-2 text-[length:0.875rem] leading-[1.25rem] text-inherit [&_[hidden]]:hidden!">
+  <label
+    class="text-[length:0.9375rem] font-semibold"
+    id="contact-topic-label"
+    for="contact-topic"
+  >
     {t("What is your message about?")}
   </label>
-  <select id="contact-topic" name="topic" required>
+  <select
+    class="min-h-11 w-full rounded-xl border border-solid border-[#9286ab33] bg-white px-3 py-[10px] [font-family:inherit] text-[length:inherit] leading-[inherit] [font-weight:inherit]"
+    id="contact-topic"
+    name="topic"
+    required
+  >
     <option value="" disabled selected>
       {t("Choose a topic")}
     </option>
@@ -22,9 +36,9 @@ const options = [
       <option value={value}>{title}</option>
     ))}
   </select>
-  <div class="topic-control" hidden>
+  <div class="topic-control relative [&[hidden]]:hidden!" hidden>
     <button
-      class="vk-dropdown-trigger"
+      class:list={[dropdownTrigger, "w-full grid-cols-[minmax(0,_1fr)_14px]"]}
       type="button"
       aria-haspopup="listbox"
       aria-expanded="false"
@@ -33,7 +47,7 @@ const options = [
     >
       <span id="contact-topic-value">{t("Choose a topic")}</span>
       <ChevronDown
-        class="vk-dropdown-chevron"
+        class={dropdownChevron}
         size={14}
         stroke-width={2}
         aria-hidden="true"
@@ -41,14 +55,17 @@ const options = [
     </button>
     <div
       id="contact-topics"
-      class="vk-dropdown-panel"
+      class:list={[dropdownPanel, "w-full min-w-0"]}
       role="listbox"
       aria-labelledby="contact-topic-label"
       hidden
     >
       {options.map(([value, title]) => (
         <button
-          class="vk-dropdown-option"
+          class:list={[
+            dropdownOption,
+            "whitespace-normal [&_svg]:opacity-0 [&[aria-selected='true']_svg]:opacity-100",
+          ]}
           type="button"
           role="option"
           aria-selected="false"
@@ -61,7 +78,12 @@ const options = [
       ))}
     </div>
   </div>
-  <p class="topic-error" role="alert" id="contact-topic-error" hidden></p>
+  <p
+    class="topic-error mx-0 my-0 text-[length:0.8125rem] text-[#8c2525]"
+    role="alert"
+    id="contact-topic-error"
+    hidden
+  ></p>
 </topic-select>
 
 <script>
@@ -237,52 +259,3 @@ const options = [
   if (!customElements.get("topic-select"))
     customElements.define("topic-select", TopicSelect);
 </script>
-
-<style>
-  topic-select {
-    display: grid;
-    gap: 0.5rem;
-  }
-  label {
-    font-size: 0.9375rem;
-    font-weight: 600;
-  }
-  .topic-control {
-    position: relative;
-  }
-  .topic-control[hidden],
-  [hidden] {
-    display: none !important;
-  }
-  .vk-dropdown-trigger {
-    width: 100%;
-    grid-template-columns: minmax(0, 1fr) 14px;
-  }
-  .vk-dropdown-panel {
-    width: 100%;
-    min-width: 0;
-  }
-  .vk-dropdown-option {
-    white-space: normal;
-  }
-  .vk-dropdown-option :global(svg) {
-    opacity: 0;
-  }
-  .vk-dropdown-option[aria-selected="true"] :global(svg) {
-    opacity: 1;
-  }
-  select {
-    min-height: 44px;
-    width: 100%;
-    border: 1px solid #9286ab33;
-    border-radius: 0.75rem;
-    padding: 10px 12px;
-    background: white;
-    font: inherit;
-  }
-  .topic-error {
-    margin: 0;
-    font-size: 0.8125rem;
-    color: #8c2525;
-  }
-</style>

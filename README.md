@@ -42,6 +42,14 @@ npm run format
 Prettier formats Astro files and sorts Tailwind classes. VS Code is configured
 for formatting on save; install the workspace's recommended extensions.
 
+Use Tailwind utilities in Astro markup for layouts, typography, states and
+responsive styling. Repeated control styles live in `src/styles/ui.ts`.
+`src/styles/utilities.css` defines the shared theme, inclusive `at-most-*`
+breakpoints and the `squircle` utility. It also supplies utilities to the guide
+without Preflight, so Starlight keeps its own defaults. Keep handwritten CSS
+for global defaults and integration overrides of Starlight's generated markup
+(`guide.css` and the search control in `GuideHeader.astro`).
+
 ## Pages and shared layout
 
 - `/` — personal dictionary, five exercise previews in three groups, everyday and focused practice, import options and pricing links.

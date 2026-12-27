@@ -7,29 +7,34 @@ import ThemeSelect from "./GuideThemeSelect.astro";
 import { withBase } from "../site";
 ---
 
-<div class="guide-header">
+<div class="guide-header flex h-full items-center justify-between gap-4 min-[50rem]:grid min-[50rem]:grid-cols-[max-content_minmax(0,_1fr)_max-content] guide-mobile:gap-[0.4rem]">
   <a
-    class="brand"
+    class="brand flex shrink-0 items-center font-semibold text-[var(--sl-color-white)] no-underline guide-mobile:mr-auto [[data-theme='dark']_&_img]:[filter:invert(1)_hue-rotate(180deg)]"
     href={localizedHref("/features/")}
     aria-label={t("VocaKeep Guide")}
   >
     <img
+      class="guide-narrow:h-auto guide-narrow:w-[101px] guide-tiny:w-22"
       src={withBase("/brand/logo-horizontal.svg")}
       width="126"
       height="36"
       alt="VocaKeep"
     />
-    <span>{t("Guide")}</span>
+    <span class="ml-[14px] pl-[14px] text-[length:1rem] [border-left:1px_solid_var(--sl-color-gray-5)] min-[50rem]:guide-tablet:hidden guide-mobile:hidden guide-narrow:ml-[6px] guide-narrow:pl-[6px] guide-narrow:text-[length:0.875rem]">
+      {t("Guide")}
+    </span>
   </a>
   <Search />
-  <div class="actions">
+  <div class="actions flex shrink-0 items-center gap-4 min-[50rem]:justify-self-end guide-tiny:gap-2">
     <LanguageSwitcher compact />
     <a
-      class="website"
+      class="website flex items-center gap-1 py-2 text-[length:0.875rem] font-semibold text-[var(--sl-color-white)] no-underline hover:text-[var(--sl-color-text-accent)] guide-mobile:px-2 guide-mobile:py-2"
       href={localizedHref("/")}
       aria-label={t("Back to VocaKeep website")}
     >
-      <span>{t("Website")}</span>
+      <span class="min-[50rem]:guide-tablet:hidden guide-mobile:hidden">
+        {t("Website")}
+      </span>
       <svg
         width="17"
         height="17"
@@ -44,114 +49,19 @@ import { withBase } from "../site";
         <path d="M6 18 18 6M6 6h12v12" />
       </svg>
     </a>
-    <div class="theme">
+    <div class="theme pl-4 [border-left:1px_solid_var(--sl-color-gray-5)] guide-mobile:hidden">
       <ThemeSelect />
     </div>
   </div>
 </div>
+
 <style>
-  .guide-header,
-  .brand,
-  .actions,
-  .website {
-    display: flex;
-    align-items: center;
-  }
-  .guide-header {
-    height: 100%;
-    gap: 1rem;
-    justify-content: space-between;
-  }
-  .brand,
-  .website {
-    text-decoration: none;
-    font-weight: 600;
-    color: var(--sl-color-white);
-  }
-  .brand,
-  .actions {
-    flex-shrink: 0;
-  }
-  .brand span {
-    margin-left: 14px;
-    padding-left: 14px;
-    border-left: 1px solid var(--sl-color-gray-5);
-    font-size: 1rem;
-  }
-  :global([data-theme="dark"]) .brand img {
-    filter: invert(1) hue-rotate(180deg);
-  }
-  .website {
-    gap: 4px;
-    padding-block: 0.5rem;
-    font-size: 0.875rem;
-  }
-  .website:hover {
-    color: var(--sl-color-text-accent);
-  }
-  .actions {
-    gap: 1rem;
-  }
-  .theme {
-    padding-left: 1rem;
-    border-left: 1px solid var(--sl-color-gray-5);
-  }
   @media (min-width: 50rem) {
-    .guide-header {
-      display: grid;
-      grid-template-columns: max-content minmax(0, 1fr) max-content;
-    }
-    .actions {
-      justify-self: end;
-    }
     .guide-header :global(site-search button[data-open-modal]) {
       width: 100%;
       min-width: 0;
       max-width: 26rem;
       justify-self: center;
-    }
-  }
-  @media (min-width: 50rem) and (max-width: 70rem) {
-    .brand span,
-    .website span {
-      display: none;
-    }
-  }
-  @media (max-width: 49.999rem) {
-    .brand span {
-      display: none;
-    }
-    .brand {
-      margin-right: auto;
-    }
-    .theme,
-    .website span {
-      display: none;
-    }
-    .website {
-      padding: 0.5rem;
-    }
-    .guide-header {
-      gap: 0.4rem;
-    }
-  }
-  @media (max-width: 26rem) {
-    .brand img {
-      width: 101px;
-      height: auto;
-    }
-    .brand span {
-      margin-left: 6px;
-      padding-left: 6px;
-      font-size: 0.875rem;
-    }
-  }
-  @media (max-width: 22rem) {
-    .brand img {
-      width: 88px;
-    }
-    .actions {
-      gap: 0.5rem;
     }
   }
 </style>

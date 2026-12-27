@@ -1,5 +1,10 @@
 ---
-import "../styles/dropdown.css";
+import {
+  dropdownTrigger,
+  dropdownPanel,
+  dropdownOption,
+  dropdownChevron,
+} from "../styles/ui";
 import { getI18n, languages, locales, localizedPath } from "../i18n";
 import { Check, ChevronDown, Globe } from "@lucide/astro";
 interface Props {
@@ -9,10 +14,18 @@ const { compact = false } = Astro.props;
 const { locale, path, t } = getI18n(Astro.url);
 ---
 
-<language-menu class:list={{ compact }}>
-  <details class="language-switcher vk-dropdown">
+<language-menu
+  class:list={[
+    "inline-block shrink-0 align-middle guide-mobile:[&.compact_.language-name]:hidden guide-mobile:[&.compact_.language-trigger]:grid-cols-[18px_10px] guide-mobile:[&.compact_.language-trigger]:gap-1 guide-mobile:[&.compact_.language-trigger]:px-2 guide-mobile:[&.compact_.language-trigger_.language-chevron]:h-[10px] guide-mobile:[&.compact_.language-trigger_.language-chevron]:w-[10px] at-most-1023:[.mobile-navigation_&]:grid at-most-1023:[.mobile-navigation_&]:w-full",
+    { compact },
+  ]}
+>
+  <details class="language-switcher vk-dropdown relative text-[length:0.875rem] leading-[1.25rem] text-inherit [&[open]_>_.vk-dropdown-trigger]:bg-[#9286ab18] [&[open]_>_.vk-dropdown-trigger_.vk-dropdown-chevron]:[transform:rotate(180deg)]">
     <summary
-      class="language-trigger vk-dropdown-trigger"
+      class:list={[
+        dropdownTrigger,
+        "language-trigger w-max grid-cols-[18px_minmax(0,_1fr)_14px] [&_svg]:mx-0 [&_svg]:my-0 [&_svg]:block [&_svg]:shrink-0 at-most-1023:[.mobile-navigation_&]:grid at-most-1023:[.mobile-navigation_&]:w-full",
+      ]}
       aria-label={`${t("Change language")}: ${languages[locale]}`}
     >
       <Globe
@@ -21,18 +34,26 @@ const { locale, path, t } = getI18n(Astro.url);
         stroke-width={1.75}
         aria-hidden="true"
       />
-      <span class="language-name">{languages[locale]}</span>
+      <span class="language-name min-w-0 leading-[20px]">
+        {languages[locale]}
+      </span>
       <ChevronDown
-        class="language-chevron vk-dropdown-chevron"
+        class:list={[dropdownChevron, "language-chevron"]}
         size={14}
         stroke-width={2}
         aria-hidden="true"
       />
     </summary>
-    <nav class="vk-dropdown-panel" aria-label={t("Change language")}>
+    <nav
+      class:list={[
+        dropdownPanel,
+        "w-max min-w-44 at-most-1023:[.mobile-navigation_&]:static at-most-1023:[.mobile-navigation_&]:mt-2 at-most-1023:[.mobile-navigation_&]:w-full at-most-1023:[.mobile-navigation_&]:shadow-none",
+      ]}
+      aria-label={t("Change language")}
+    >
       {locales.map((language) => (
         <a
-          class="vk-dropdown-option"
+          class:list={[dropdownOption, "whitespace-nowrap"]}
           href={localizedPath(path, language)}
           lang={language}
           aria-label={languages[language]}
@@ -41,7 +62,10 @@ const { locale, path, t } = getI18n(Astro.url);
           aria-current={language === locale ? "true" : undefined}
         >
           <span>{languages[language]}</span>
-          <span class="language-selection" aria-hidden="true">
+          <span
+            class="language-selection grid h-5 w-4 place-items-center [&_svg]:mx-0 [&_svg]:my-0 [&_svg]:block [&_svg]:shrink-0"
+            aria-hidden="true"
+          >
             {language === locale && <Check size={16} stroke-width={2} />}
           </span>
         </a>
@@ -110,67 +134,3 @@ const { locale, path, t } = getI18n(Astro.url);
   if (!customElements.get("language-menu"))
     customElements.define("language-menu", LanguageMenu);
 </script>
-
-<style>
-  .language-switcher {
-    position: relative;
-    color: inherit;
-    font-size: 0.875rem;
-    line-height: 1.25rem;
-  }
-  language-menu {
-    display: inline-block;
-    flex-shrink: 0;
-    vertical-align: middle;
-  }
-  .language-trigger {
-    width: max-content;
-    grid-template-columns: 18px minmax(0, 1fr) 14px;
-  }
-  .language-trigger::-webkit-details-marker {
-    display: none;
-  }
-  .language-name {
-    min-width: 0;
-    line-height: 20px;
-  }
-  .language-trigger :global(svg),
-  .language-selection :global(svg) {
-    display: block;
-    flex-shrink: 0;
-    margin: 0;
-  }
-  .language-selection {
-    display: grid;
-    width: 16px;
-    height: 20px;
-    place-items: center;
-  }
-  @media (max-width: 1023px) {
-    :global(.mobile-navigation) language-menu,
-    :global(.mobile-navigation) .language-trigger {
-      display: grid;
-      width: 100%;
-    }
-    :global(.mobile-navigation) nav {
-      position: static;
-      width: 100%;
-      margin-top: 0.5rem;
-      box-shadow: none;
-    }
-  }
-  @media (max-width: 49.999rem) {
-    .compact .language-name {
-      display: none;
-    }
-    .compact .language-trigger {
-      grid-template-columns: 18px 10px;
-      gap: 4px;
-      padding-inline: 8px;
-    }
-    .compact .language-trigger :global(.language-chevron) {
-      width: 10px;
-      height: 10px;
-    }
-  }
-</style>
