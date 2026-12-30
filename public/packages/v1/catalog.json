@@ -89,6 +89,2049 @@
       "previewTerms": ["medio kilo", "una lata de atún", "metro cuadrado"],
       "title": "Medidas y envases",
       "revision": 1
+    },
+    {
+      "id": "5a546e9a-a9f1-50bd-8d3e-41d84af77c80",
+      "title": "La casa",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Dom",
+          "description": "Słownictwo A1: pomieszczenia, meble, wyposażenie i codzienne czynności w domu. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Dom",
+          "tags": ["Pomieszczenia", "Meble", "Czynności domowe"]
+        },
+        "en": {
+          "title": "Spanish – Home",
+          "description": "A1 vocabulary: rooms, furniture, household items and everyday activities at home. Entries with translations and examples.",
+          "suggestedTag": "Home",
+          "tags": ["Rooms", "Furniture", "Household activities"]
+        },
+        "es": {
+          "title": "Español – La casa",
+          "description": "Vocabulario A1: habitaciones, muebles, objetos y actividades cotidianas en casa. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La casa",
+          "tags": ["Habitaciones", "Muebles", "Tareas de casa"]
+        },
+        "de": {
+          "title": "Spanisch – Zuhause",
+          "description": "A1-Wortschatz: Räume, Möbel, Gegenstände und alltägliche Tätigkeiten zu Hause. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Zuhause",
+          "tags": ["Räume", "Möbel", "Tätigkeiten im Haushalt"]
+        },
+        "fr": {
+          "title": "Espagnol – La maison",
+          "description": "Vocabulaire A1 : pièces, meubles, objets et activités quotidiennes à la maison. Entrées avec traductions et exemples.",
+          "suggestedTag": "La maison",
+          "tags": ["Pièces", "Meubles", "Activités ménagères"]
+        },
+        "uk": {
+          "title": "Іспанська – Дім",
+          "description": "Лексика рівня A1: кімнати, меблі, домашні речі та щоденні справи вдома. Слова з перекладами й прикладами.",
+          "suggestedTag": "Дім",
+          "tags": ["Кімнати", "Меблі", "Домашні справи"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["la cocina", "la ventana", "poner la mesa"],
+      "revision": 1
+    },
+    {
+      "id": "bc0006e9-583e-5ded-b46d-a84825b69445",
+      "title": "Home",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Dom",
+          "description": "Słownictwo A1: pomieszczenia, meble, wyposażenie i codzienne czynności w domu. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Dom",
+          "tags": ["Pomieszczenia", "Meble", "Czynności domowe"]
+        },
+        "en": {
+          "title": "English – Home",
+          "description": "A1 vocabulary: rooms, furniture, household items and everyday activities at home. Entries with translations and examples.",
+          "suggestedTag": "Home",
+          "tags": ["Rooms", "Furniture", "Household activities"]
+        },
+        "es": {
+          "title": "Inglés – La casa",
+          "description": "Vocabulario A1: habitaciones, muebles, objetos y actividades cotidianas en casa. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La casa",
+          "tags": ["Habitaciones", "Muebles", "Tareas de casa"]
+        },
+        "de": {
+          "title": "Englisch – Zuhause",
+          "description": "A1-Wortschatz: Räume, Möbel, Gegenstände und alltägliche Tätigkeiten zu Hause. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Zuhause",
+          "tags": ["Räume", "Möbel", "Tätigkeiten im Haushalt"]
+        },
+        "fr": {
+          "title": "Anglais – La maison",
+          "description": "Vocabulaire A1 : pièces, meubles, objets et activités quotidiennes à la maison. Entrées avec traductions et exemples.",
+          "suggestedTag": "La maison",
+          "tags": ["Pièces", "Meubles", "Activités ménagères"]
+        },
+        "uk": {
+          "title": "Англійська – Дім",
+          "description": "Лексика рівня A1: кімнати, меблі, домашні речі та щоденні справи вдома. Слова з перекладами й прикладами.",
+          "suggestedTag": "Дім",
+          "tags": ["Кімнати", "Меблі", "Домашні справи"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["kitchen", "window", "set the table"],
+      "revision": 1
+    },
+    {
+      "id": "e9eae916-09f8-5112-8397-0ba452ffd0aa",
+      "title": "Los números",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Liczebniki",
+          "description": "Liczebniki główne: wiele liczb od 1 do 100, wszystkie pełne setki do 1000 i wybrane większe liczby aż do miliona.",
+          "suggestedTag": "Liczebniki",
+          "tags": ["1–100", "Setki", "Duże liczby"]
+        },
+        "en": {
+          "title": "Spanish – Numbers",
+          "description": "Cardinal numbers: many numbers from 1 to 100, every round hundred up to 1000 and selected larger numbers up to a million.",
+          "suggestedTag": "Numbers",
+          "tags": ["1–100", "Hundreds", "Large numbers"]
+        },
+        "es": {
+          "title": "Español – Los números",
+          "description": "Números cardinales: muchos números del 1 al 100, todas las centenas hasta 1000 y algunos números mayores hasta un millón.",
+          "suggestedTag": "Los números",
+          "tags": ["1–100", "Centenas", "Números grandes"]
+        },
+        "de": {
+          "title": "Spanisch – Zahlen",
+          "description": "Grundzahlen: viele Zahlen von 1 bis 100, alle vollen Hunderter bis 1000 und ausgewählte größere Zahlen bis zu einer Million.",
+          "suggestedTag": "Zahlen",
+          "tags": ["1–100", "Hunderter", "Große Zahlen"]
+        },
+        "fr": {
+          "title": "Espagnol – Les nombres",
+          "description": "Nombres cardinaux : beaucoup de nombres de 1 à 100, toutes les centaines jusqu'à 1000 et quelques nombres plus grands jusqu'à un million.",
+          "suggestedTag": "Les nombres",
+          "tags": ["1–100", "Centaines", "Grands nombres"]
+        },
+        "uk": {
+          "title": "Іспанська – Числівники",
+          "description": "Кількісні числівники: багато чисел від 1 до 100, усі круглі сотні до 1000 та вибрані більші числа до мільйона.",
+          "suggestedTag": "Числівники",
+          "tags": ["1–100", "Сотні", "Великі числа"]
+        }
+      },
+      "entriesCount": 95,
+      "previewTerms": ["siete", "cuarenta y cinco", "trescientos"],
+      "revision": 1
+    },
+    {
+      "id": "e84f0c07-ec1f-5c98-b3f1-9e02ef709296",
+      "title": "Numbers",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Liczebniki",
+          "description": "Liczebniki główne: wiele liczb od 1 do 100, wszystkie pełne setki do 1000 i wybrane większe liczby aż do miliona.",
+          "suggestedTag": "Liczebniki",
+          "tags": ["1–100", "Setki", "Duże liczby"]
+        },
+        "en": {
+          "title": "English – Numbers",
+          "description": "Cardinal numbers: many numbers from 1 to 100, every round hundred up to 1000 and selected larger numbers up to a million.",
+          "suggestedTag": "Numbers",
+          "tags": ["1–100", "Hundreds", "Large numbers"]
+        },
+        "es": {
+          "title": "Inglés – Los números",
+          "description": "Números cardinales: muchos números del 1 al 100, todas las centenas hasta 1000 y algunos números mayores hasta un millón.",
+          "suggestedTag": "Los números",
+          "tags": ["1–100", "Centenas", "Números grandes"]
+        },
+        "de": {
+          "title": "Englisch – Zahlen",
+          "description": "Grundzahlen: viele Zahlen von 1 bis 100, alle vollen Hunderter bis 1000 und ausgewählte größere Zahlen bis zu einer Million.",
+          "suggestedTag": "Zahlen",
+          "tags": ["1–100", "Hunderter", "Große Zahlen"]
+        },
+        "fr": {
+          "title": "Anglais – Les nombres",
+          "description": "Nombres cardinaux : beaucoup de nombres de 1 à 100, toutes les centaines jusqu'à 1000 et quelques nombres plus grands jusqu'à un million.",
+          "suggestedTag": "Les nombres",
+          "tags": ["1–100", "Centaines", "Grands nombres"]
+        },
+        "uk": {
+          "title": "Англійська – Числівники",
+          "description": "Кількісні числівники: багато чисел від 1 до 100, усі круглі сотні до 1000 та вибрані більші числа до мільйона.",
+          "suggestedTag": "Числівники",
+          "tags": ["1–100", "Сотні", "Великі числа"]
+        }
+      },
+      "entriesCount": 95,
+      "previewTerms": ["seven", "forty-five", "three hundred"],
+      "revision": 1
+    },
+    {
+      "id": "ec445f96-ae8f-5028-bc4a-ff953017683d",
+      "title": "Casa",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Dom",
+          "description": "Słownictwo A1: pomieszczenia, meble, wyposażenie i codzienne czynności w domu. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Dom",
+          "tags": ["Pomieszczenia", "Meble", "Czynności domowe"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Home",
+          "description": "A1 vocabulary: rooms, furniture, household items and everyday activities at home. Entries with translations and examples.",
+          "suggestedTag": "Home",
+          "tags": ["Rooms", "Furniture", "Household activities"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – La casa",
+          "description": "Vocabulario A1: habitaciones, muebles, objetos y actividades cotidianas en casa. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La casa",
+          "tags": ["Habitaciones", "Muebles", "Tareas de casa"]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Zuhause",
+          "description": "A1-Wortschatz: Räume, Möbel, Gegenstände und alltägliche Tätigkeiten zu Hause. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Zuhause",
+          "tags": ["Räume", "Möbel", "Tätigkeiten im Haushalt"]
+        },
+        "fr": {
+          "title": "Portugais (européen) – La maison",
+          "description": "Vocabulaire A1 : pièces, meubles, objets et activités quotidiennes à la maison. Entrées avec traductions et exemples.",
+          "suggestedTag": "La maison",
+          "tags": ["Pièces", "Meubles", "Activités ménagères"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Дім",
+          "description": "Лексика рівня A1: кімнати, меблі, домашні речі та щоденні справи вдома. Слова з перекладами й прикладами.",
+          "suggestedTag": "Дім",
+          "tags": ["Кімнати", "Меблі", "Домашні справи"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["a cozinha", "a janela", "pôr a mesa"],
+      "revision": 1
+    },
+    {
+      "id": "a8dfe808-7357-5a0d-9d79-cd51ef933fe7",
+      "title": "Os números",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Liczebniki",
+          "description": "Liczebniki główne: wiele liczb od 1 do 100, wszystkie pełne setki do 1000 i wybrane większe liczby aż do miliona.",
+          "suggestedTag": "Liczebniki",
+          "tags": ["1–100", "Setki", "Duże liczby"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Numbers",
+          "description": "Cardinal numbers: many numbers from 1 to 100, every round hundred up to 1000 and selected larger numbers up to a million.",
+          "suggestedTag": "Numbers",
+          "tags": ["1–100", "Hundreds", "Large numbers"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – Los números",
+          "description": "Números cardinales: muchos números del 1 al 100, todas las centenas hasta 1000 y algunos números mayores hasta un millón.",
+          "suggestedTag": "Los números",
+          "tags": ["1–100", "Centenas", "Números grandes"]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Zahlen",
+          "description": "Grundzahlen: viele Zahlen von 1 bis 100, alle vollen Hunderter bis 1000 und ausgewählte größere Zahlen bis zu einer Million.",
+          "suggestedTag": "Zahlen",
+          "tags": ["1–100", "Hunderter", "Große Zahlen"]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Les nombres",
+          "description": "Nombres cardinaux : beaucoup de nombres de 1 à 100, toutes les centaines jusqu'à 1000 et quelques nombres plus grands jusqu'à un million.",
+          "suggestedTag": "Les nombres",
+          "tags": ["1–100", "Centaines", "Grands nombres"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Числівники",
+          "description": "Кількісні числівники: багато чисел від 1 до 100, усі круглі сотні до 1000 та вибрані більші числа до мільйона.",
+          "suggestedTag": "Числівники",
+          "tags": ["1–100", "Сотні", "Великі числа"]
+        }
+      },
+      "entriesCount": 95,
+      "previewTerms": ["sete", "quarenta e cinco", "trezentos"],
+      "revision": 1
+    },
+    {
+      "id": "acf1d8d4-4226-5cdc-9bff-940e04a6d79d",
+      "title": "Calendar and time",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Kalendarz i czas",
+          "description": "Słownictwo A1: dni tygodnia, miesiące, pory roku i pory dnia. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kalendarz i czas",
+          "tags": ["Dni tygodnia", "Miesiące i pory roku", "Pory dnia i czas"]
+        },
+        "en": {
+          "title": "English – Calendar and time",
+          "description": "A1 vocabulary: days of the week, months, seasons and times of day. Entries with translations and examples.",
+          "suggestedTag": "Calendar and time",
+          "tags": [
+            "Days of the week",
+            "Months and seasons",
+            "Times of day and time"
+          ]
+        },
+        "es": {
+          "title": "Inglés – El calendario y el tiempo",
+          "description": "Vocabulario A1: días de la semana, meses, estaciones y partes del día. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "El calendario y el tiempo",
+          "tags": [
+            "Días de la semana",
+            "Meses y estaciones",
+            "Partes del día y tiempo"
+          ]
+        },
+        "de": {
+          "title": "Englisch – Kalender und Zeit",
+          "description": "A1-Wortschatz: Wochentage, Monate, Jahreszeiten und Tageszeiten. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Kalender und Zeit",
+          "tags": [
+            "Wochentage",
+            "Monate und Jahreszeiten",
+            "Tageszeiten und Zeit"
+          ]
+        },
+        "fr": {
+          "title": "Anglais – Le calendrier et le temps",
+          "description": "Vocabulaire A1 : jours de la semaine, mois, saisons et moments de la journée. Entrées avec traductions et exemples.",
+          "suggestedTag": "Le calendrier et le temps",
+          "tags": [
+            "Jours de la semaine",
+            "Mois et saisons",
+            "Moments de la journée et temps"
+          ]
+        },
+        "uk": {
+          "title": "Англійська – Календар і час",
+          "description": "Лексика рівня A1: дні тижня, місяці, пори року та частини доби. Слова з перекладами й прикладами.",
+          "suggestedTag": "Календар і час",
+          "tags": ["Дні тижня", "Місяці та пори року", "Частини доби й час"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["Monday", "spring", "tomorrow"],
+      "revision": 1
+    },
+    {
+      "id": "6d510529-b1fa-5791-886d-a32e8fb32868",
+      "title": "Colours and qualities",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Kolory i cechy",
+          "description": "Słownictwo A1: kolory oraz przymiotniki opisujące wygląd, stan i cechy rzeczy. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kolory i cechy",
+          "tags": ["Kolory", "Wygląd i stan rzeczy", "Ocena i cechy"]
+        },
+        "en": {
+          "title": "English – Colours and qualities",
+          "description": "A1 vocabulary: colours and adjectives for the look, condition and qualities of things. Entries with translations and examples.",
+          "suggestedTag": "Colours and qualities",
+          "tags": ["Colours", "Look and condition", "Opinions and qualities"]
+        },
+        "es": {
+          "title": "Inglés – Colores y cualidades",
+          "description": "Vocabulario A1: colores y adjetivos para describir el aspecto, el estado y las cualidades de las cosas. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Colores y cualidades",
+          "tags": ["Colores", "Aspecto y estado", "Opiniones y cualidades"]
+        },
+        "de": {
+          "title": "Englisch – Farben und Eigenschaften",
+          "description": "A1-Wortschatz: Farben und Adjektive für Aussehen, Zustand und Eigenschaften von Dingen. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Farben und Eigenschaften",
+          "tags": [
+            "Farben",
+            "Aussehen und Zustand",
+            "Bewertung und Eigenschaften"
+          ]
+        },
+        "fr": {
+          "title": "Anglais – Couleurs et qualités",
+          "description": "Vocabulaire A1 : couleurs et adjectifs pour décrire l'aspect, l'état et les qualités des choses. Entrées avec traductions et exemples.",
+          "suggestedTag": "Couleurs et qualités",
+          "tags": ["Couleurs", "Aspect et état", "Avis et qualités"]
+        },
+        "uk": {
+          "title": "Англійська – Кольори та якості",
+          "description": "Лексика рівня A1: кольори та прикметники для опису вигляду, стану й якостей речей. Слова з перекладами й прикладами.",
+          "suggestedTag": "Кольори та якості",
+          "tags": ["Кольори", "Вигляд і стан речей", "Оцінка та якості"]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["red", "new", "easy"],
+      "revision": 1
+    },
+    {
+      "id": "89e55eb5-5ebf-54c3-aac6-67ed6be50536",
+      "title": "Countries and nationalities",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Kraje i narodowości",
+          "description": "Słownictwo A1: kraje, narodowości, języki i podróż za granicę. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kraje i narodowości",
+          "tags": ["Kraje", "Narodowości", "Podróż i języki"]
+        },
+        "en": {
+          "title": "English – Countries and nationalities",
+          "description": "A1 vocabulary: countries, nationalities, languages and going abroad. Entries with translations and examples.",
+          "suggestedTag": "Countries and nationalities",
+          "tags": ["Countries", "Nationalities", "Travel and languages"]
+        },
+        "es": {
+          "title": "Inglés – Países y nacionalidades",
+          "description": "Vocabulario A1: países, nacionalidades, idiomas y viajes al extranjero. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Países y nacionalidades",
+          "tags": ["Países", "Nacionalidades", "Viajes e idiomas"]
+        },
+        "de": {
+          "title": "Englisch – Länder und Nationalitäten",
+          "description": "A1-Wortschatz: Länder, Nationalitäten, Sprachen und Reisen ins Ausland. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Länder und Nationalitäten",
+          "tags": ["Länder", "Nationalitäten", "Reisen und Sprachen"]
+        },
+        "fr": {
+          "title": "Anglais – Pays et nationalités",
+          "description": "Vocabulaire A1 : pays, nationalités, langues et voyages à l'étranger. Entrées avec traductions et exemples.",
+          "suggestedTag": "Pays et nationalités",
+          "tags": ["Pays", "Nationalités", "Voyages et langues"]
+        },
+        "uk": {
+          "title": "Англійська – Країни та національності",
+          "description": "Лексика рівня A1: країни, національності, мови та подорожі за кордон. Слова з перекладами й прикладами.",
+          "suggestedTag": "Країни та національності",
+          "tags": ["Країни", "Національності", "Подорожі та мови"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["Spain", "Polish", "language"],
+      "revision": 1
+    },
+    {
+      "id": "48dfd16d-e3ea-58dd-9dab-f72bc8d87821",
+      "title": "Food and drink",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Jedzenie i napoje",
+          "description": "Słownictwo A1: produkty spożywcze, owoce i warzywa, napoje i posiłki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Jedzenie i napoje",
+          "tags": ["Produkty", "Owoce i warzywa", "Napoje", "Posiłki"]
+        },
+        "en": {
+          "title": "English – Food and drink",
+          "description": "A1 vocabulary: food, fruit and vegetables, drinks and meals. Entries with translations and examples.",
+          "suggestedTag": "Food and drink",
+          "tags": ["Food", "Fruit and vegetables", "Drinks", "Meals"]
+        },
+        "es": {
+          "title": "Inglés – Comida y bebida",
+          "description": "Vocabulario A1: alimentos, frutas y verduras, bebidas y comidas del día. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Comida y bebida",
+          "tags": [
+            "Alimentos",
+            "Frutas y verduras",
+            "Bebidas",
+            "Comidas del día"
+          ]
+        },
+        "de": {
+          "title": "Englisch – Essen und Trinken",
+          "description": "A1-Wortschatz: Lebensmittel, Obst und Gemüse, Getränke und Mahlzeiten. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Essen und Trinken",
+          "tags": ["Lebensmittel", "Obst und Gemüse", "Getränke", "Mahlzeiten"]
+        },
+        "fr": {
+          "title": "Anglais – Nourriture et boissons",
+          "description": "Vocabulaire A1 : aliments, fruits et légumes, boissons et repas. Entrées avec traductions et exemples.",
+          "suggestedTag": "Nourriture et boissons",
+          "tags": ["Aliments", "Fruits et légumes", "Boissons", "Repas"]
+        },
+        "uk": {
+          "title": "Англійська – Їжа та напої",
+          "description": "Лексика рівня A1: продукти, фрукти й овочі, напої та прийоми їжі. Слова з перекладами й прикладами.",
+          "suggestedTag": "Їжа та напої",
+          "tags": ["Продукти", "Фрукти й овочі", "Напої", "Прийоми їжі"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["bread", "apple", "breakfast"],
+      "revision": 1
+    },
+    {
+      "id": "b8cd6e66-2f49-50b5-914d-7dd63d307304",
+      "title": "Family and people",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Rodzina i ludzie",
+          "description": "Słownictwo A1: członkowie rodziny, ludzie, wygląd, charakter i nastrój. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Rodzina i ludzie",
+          "tags": ["Rodzina", "Ludzie", "Wygląd", "Charakter i nastrój"]
+        },
+        "en": {
+          "title": "English – Family and people",
+          "description": "A1 vocabulary: family members, people, appearance, character and mood. Entries with translations and examples.",
+          "suggestedTag": "Family and people",
+          "tags": ["Family", "People", "Appearance", "Character and mood"]
+        },
+        "es": {
+          "title": "Inglés – La familia y la gente",
+          "description": "Vocabulario A1: miembros de la familia, personas, aspecto, carácter y estado de ánimo. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La familia y la gente",
+          "tags": ["Familia", "Personas", "Aspecto", "Carácter y ánimo"]
+        },
+        "de": {
+          "title": "Englisch – Familie und Menschen",
+          "description": "A1-Wortschatz: Familienmitglieder, Menschen, Aussehen, Charakter und Stimmung. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Familie und Menschen",
+          "tags": ["Familie", "Menschen", "Aussehen", "Charakter und Stimmung"]
+        },
+        "fr": {
+          "title": "Anglais – La famille et les gens",
+          "description": "Vocabulaire A1 : membres de la famille, personnes, apparence, caractère et humeur. Entrées avec traductions et exemples.",
+          "suggestedTag": "La famille et les gens",
+          "tags": ["Famille", "Personnes", "Apparence", "Caractère et humeur"]
+        },
+        "uk": {
+          "title": "Англійська – Родина та люди",
+          "description": "Лексика рівня A1: члени родини, люди, зовнішність, характер і настрій. Слова з перекладами й прикладами.",
+          "suggestedTag": "Родина та люди",
+          "tags": ["Родина", "Люди", "Зовнішність", "Характер і настрій"]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["sister", "friend", "tall"],
+      "revision": 1
+    },
+    {
+      "id": "19f6e0bb-252e-5f77-9c9c-9f10d08ec7e8",
+      "title": "Body and clothes",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Ciało i ubrania",
+          "description": "Słownictwo A1: części ciała, ubrania, buty i dodatki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Ciało i ubrania",
+          "tags": ["Części ciała", "Ubrania", "Buty i dodatki"]
+        },
+        "en": {
+          "title": "English – Body and clothes",
+          "description": "A1 vocabulary: parts of the body, clothes, shoes and accessories. Entries with translations and examples.",
+          "suggestedTag": "Body and clothes",
+          "tags": ["Parts of the body", "Clothes", "Shoes and accessories"]
+        },
+        "es": {
+          "title": "Inglés – El cuerpo y la ropa",
+          "description": "Vocabulario A1: partes del cuerpo, ropa, zapatos y complementos. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "El cuerpo y la ropa",
+          "tags": ["Partes del cuerpo", "Ropa", "Zapatos y complementos"]
+        },
+        "de": {
+          "title": "Englisch – Körper und Kleidung",
+          "description": "A1-Wortschatz: Körperteile, Kleidung, Schuhe und Accessoires. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Körper und Kleidung",
+          "tags": ["Körperteile", "Kleidung", "Schuhe und Accessoires"]
+        },
+        "fr": {
+          "title": "Anglais – Le corps et les vêtements",
+          "description": "Vocabulaire A1 : parties du corps, vêtements, chaussures et accessoires. Entrées avec traductions et exemples.",
+          "suggestedTag": "Le corps et les vêtements",
+          "tags": ["Parties du corps", "Vêtements", "Chaussures et accessoires"]
+        },
+        "uk": {
+          "title": "Англійська – Тіло та одяг",
+          "description": "Лексика рівня A1: частини тіла, одяг, взуття та аксесуари. Слова з перекладами й прикладами.",
+          "suggestedTag": "Тіло та одяг",
+          "tags": ["Частини тіла", "Одяг", "Взуття та аксесуари"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["head", "shirt", "shoes"],
+      "revision": 1
+    },
+    {
+      "id": "ca7363cd-4565-5c3b-9ece-6e5e70b9b9af",
+      "title": "City and shopping",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Miasto i zakupy",
+          "description": "Słownictwo A1: miejsca w mieście, sklepy, zakupy i kierunki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Miasto i zakupy",
+          "tags": [
+            "W mieście",
+            "Miejsca",
+            "Sklepy i zakupy",
+            "Droga i kierunki"
+          ]
+        },
+        "en": {
+          "title": "English – City and shopping",
+          "description": "A1 vocabulary: places in the city, shops, shopping and directions. Entries with translations and examples.",
+          "suggestedTag": "City and shopping",
+          "tags": ["In the city", "Places", "Shops and shopping", "Directions"]
+        },
+        "es": {
+          "title": "Inglés – La ciudad y las compras",
+          "description": "Vocabulario A1: lugares de la ciudad, tiendas, compras y direcciones. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La ciudad y las compras",
+          "tags": [
+            "En la ciudad",
+            "Lugares",
+            "Tiendas y compras",
+            "Direcciones"
+          ]
+        },
+        "de": {
+          "title": "Englisch – Stadt und Einkaufen",
+          "description": "A1-Wortschatz: Orte in der Stadt, Geschäfte, Einkaufen und Wegbeschreibung. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Stadt und Einkaufen",
+          "tags": [
+            "In der Stadt",
+            "Orte",
+            "Geschäfte und Einkaufen",
+            "Wegbeschreibung"
+          ]
+        },
+        "fr": {
+          "title": "Anglais – La ville et les achats",
+          "description": "Vocabulaire A1 : lieux de la ville, magasins, achats et directions. Entrées avec traductions et exemples.",
+          "suggestedTag": "La ville et les achats",
+          "tags": ["En ville", "Lieux", "Magasins et achats", "Directions"]
+        },
+        "uk": {
+          "title": "Англійська – Місто та покупки",
+          "description": "Лексика рівня A1: місця в місті, магазини, покупки та напрямки. Слова з перекладами й прикладами.",
+          "suggestedTag": "Місто та покупки",
+          "tags": [
+            "У місті",
+            "Місця",
+            "Магазини та покупки",
+            "Дорога й напрямки"
+          ]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["street", "bakery", "on the left"],
+      "revision": 1
+    },
+    {
+      "id": "91e8b11e-d4e4-5689-be85-01bdbcb49817",
+      "title": "School and work",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Szkoła i praca",
+          "description": "Słownictwo A1: szkoła, przybory, nauka, zawody i praca. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Szkoła i praca",
+          "tags": ["W szkole", "Przybory szkolne", "Nauka", "Zawody", "W pracy"]
+        },
+        "en": {
+          "title": "English – School and work",
+          "description": "A1 vocabulary: school, school supplies, learning, jobs and work. Entries with translations and examples.",
+          "suggestedTag": "School and work",
+          "tags": [
+            "At school",
+            "School supplies",
+            "Learning",
+            "Jobs",
+            "At work"
+          ]
+        },
+        "es": {
+          "title": "Inglés – La escuela y el trabajo",
+          "description": "Vocabulario A1: escuela, material escolar, estudio, profesiones y trabajo. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La escuela y el trabajo",
+          "tags": [
+            "En la escuela",
+            "Material escolar",
+            "Estudio",
+            "Profesiones",
+            "En el trabajo"
+          ]
+        },
+        "de": {
+          "title": "Englisch – Schule und Arbeit",
+          "description": "A1-Wortschatz: Schule, Schulsachen, Lernen, Berufe und Arbeit. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Schule und Arbeit",
+          "tags": [
+            "In der Schule",
+            "Schulsachen",
+            "Lernen",
+            "Berufe",
+            "Bei der Arbeit"
+          ]
+        },
+        "fr": {
+          "title": "Anglais – L'école et le travail",
+          "description": "Vocabulaire A1 : école, fournitures, études, métiers et travail. Entrées avec traductions et exemples.",
+          "suggestedTag": "L'école et le travail",
+          "tags": [
+            "À l'école",
+            "Fournitures scolaires",
+            "Études",
+            "Métiers",
+            "Au travail"
+          ]
+        },
+        "uk": {
+          "title": "Англійська – Школа та робота",
+          "description": "Лексика рівня A1: школа, шкільне приладдя, навчання, професії та робота. Слова з перекладами й прикладами.",
+          "suggestedTag": "Школа та робота",
+          "tags": [
+            "У школі",
+            "Шкільне приладдя",
+            "Навчання",
+            "Професії",
+            "На роботі"
+          ]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["book", "doctor", "work"],
+      "revision": 1
+    },
+    {
+      "id": "73eda65e-2592-55af-8553-49b20eef6ae6",
+      "title": "Transport and travel",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Transport i podróże",
+          "description": "Słownictwo A1: środki transportu, dworzec i lotnisko, droga i podróżowanie. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Transport i podróże",
+          "tags": [
+            "Środki transportu",
+            "Na dworcu i lotnisku",
+            "Na drodze",
+            "Podróżowanie"
+          ]
+        },
+        "en": {
+          "title": "English – Transport and travel",
+          "description": "A1 vocabulary: means of transport, stations and airports, the road and travelling. Entries with translations and examples.",
+          "suggestedTag": "Transport and travel",
+          "tags": [
+            "Means of transport",
+            "At the station and airport",
+            "On the road",
+            "Travelling"
+          ]
+        },
+        "es": {
+          "title": "Inglés – Transporte y viajes",
+          "description": "Vocabulario A1: medios de transporte, estación y aeropuerto, carretera y viajes. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Transporte y viajes",
+          "tags": [
+            "Medios de transporte",
+            "En la estación y el aeropuerto",
+            "En la carretera",
+            "Viajar"
+          ]
+        },
+        "de": {
+          "title": "Englisch – Verkehr und Reisen",
+          "description": "A1-Wortschatz: Verkehrsmittel, Bahnhof und Flughafen, Straße und Reisen. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Verkehr und Reisen",
+          "tags": [
+            "Verkehrsmittel",
+            "Am Bahnhof und Flughafen",
+            "Auf der Straße",
+            "Reisen"
+          ]
+        },
+        "fr": {
+          "title": "Anglais – Transports et voyages",
+          "description": "Vocabulaire A1 : moyens de transport, gare et aéroport, route et voyages. Entrées avec traductions et exemples.",
+          "suggestedTag": "Transports et voyages",
+          "tags": [
+            "Moyens de transport",
+            "À la gare et à l'aéroport",
+            "Sur la route",
+            "Voyager"
+          ]
+        },
+        "uk": {
+          "title": "Англійська – Транспорт і подорожі",
+          "description": "Лексика рівня A1: види транспорту, вокзал і аеропорт, дорога та подорожі. Слова з перекладами й прикладами.",
+          "suggestedTag": "Транспорт і подорожі",
+          "tags": [
+            "Види транспорту",
+            "На вокзалі та в аеропорту",
+            "На дорозі",
+            "Подорожування"
+          ]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["train", "ticket", "travel"],
+      "revision": 1
+    },
+    {
+      "id": "55152afa-d0ec-521d-ad2a-1b62efe24239",
+      "title": "Sport and free time",
+      "sourceLanguage": "en",
+      "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Angielski – Sport i czas wolny",
+          "description": "Słownictwo A1: sport, muzyka, film, rozrywka i wakacje. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Sport i czas wolny",
+          "tags": ["Sport", "W czasie wolnym", "Wakacje"]
+        },
+        "en": {
+          "title": "English – Sport and free time",
+          "description": "A1 vocabulary: sport, music, film, entertainment and holidays. Entries with translations and examples.",
+          "suggestedTag": "Sport and free time",
+          "tags": ["Sport", "In your free time", "Holidays"]
+        },
+        "es": {
+          "title": "Inglés – Deporte y tiempo libre",
+          "description": "Vocabulario A1: deporte, música, cine, ocio y vacaciones. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Deporte y tiempo libre",
+          "tags": ["Deporte", "En el tiempo libre", "Vacaciones"]
+        },
+        "de": {
+          "title": "Englisch – Sport und Freizeit",
+          "description": "A1-Wortschatz: Sport, Musik, Film, Unterhaltung und Urlaub. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Sport und Freizeit",
+          "tags": ["Sport", "In der Freizeit", "Urlaub"]
+        },
+        "fr": {
+          "title": "Anglais – Sport et temps libre",
+          "description": "Vocabulaire A1 : sport, musique, cinéma, loisirs et vacances. Entrées avec traductions et exemples.",
+          "suggestedTag": "Sport et temps libre",
+          "tags": ["Sport", "Pendant le temps libre", "Vacances"]
+        },
+        "uk": {
+          "title": "Англійська – Спорт і вільний час",
+          "description": "Лексика рівня A1: спорт, музика, кіно, розваги та відпустка. Слова з перекладами й прикладами.",
+          "suggestedTag": "Спорт і вільний час",
+          "tags": ["Спорт", "У вільний час", "Відпустка"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["football", "music", "beach"],
+      "revision": 1
+    },
+    {
+      "id": "3ff5a9a9-c33a-54cd-a18a-550e27302f62",
+      "title": "El calendario y el tiempo",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Kalendarz i czas",
+          "description": "Słownictwo A1: dni tygodnia, miesiące, pory roku i pory dnia. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kalendarz i czas",
+          "tags": ["Dni tygodnia", "Miesiące i pory roku", "Pory dnia i czas"]
+        },
+        "en": {
+          "title": "Spanish – Calendar and time",
+          "description": "A1 vocabulary: days of the week, months, seasons and times of day. Entries with translations and examples.",
+          "suggestedTag": "Calendar and time",
+          "tags": [
+            "Days of the week",
+            "Months and seasons",
+            "Times of day and time"
+          ]
+        },
+        "es": {
+          "title": "Español – El calendario y el tiempo",
+          "description": "Vocabulario A1: días de la semana, meses, estaciones y partes del día. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "El calendario y el tiempo",
+          "tags": [
+            "Días de la semana",
+            "Meses y estaciones",
+            "Partes del día y tiempo"
+          ]
+        },
+        "de": {
+          "title": "Spanisch – Kalender und Zeit",
+          "description": "A1-Wortschatz: Wochentage, Monate, Jahreszeiten und Tageszeiten. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Kalender und Zeit",
+          "tags": [
+            "Wochentage",
+            "Monate und Jahreszeiten",
+            "Tageszeiten und Zeit"
+          ]
+        },
+        "fr": {
+          "title": "Espagnol – Le calendrier et le temps",
+          "description": "Vocabulaire A1 : jours de la semaine, mois, saisons et moments de la journée. Entrées avec traductions et exemples.",
+          "suggestedTag": "Le calendrier et le temps",
+          "tags": [
+            "Jours de la semaine",
+            "Mois et saisons",
+            "Moments de la journée et temps"
+          ]
+        },
+        "uk": {
+          "title": "Іспанська – Календар і час",
+          "description": "Лексика рівня A1: дні тижня, місяці, пори року та частини доби. Слова з перекладами й прикладами.",
+          "suggestedTag": "Календар і час",
+          "tags": ["Дні тижня", "Місяці та пори року", "Частини доби й час"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["el lunes", "la primavera", "mañana"],
+      "revision": 1
+    },
+    {
+      "id": "76b78c1c-7da7-5bc7-8833-cf7d9d599262",
+      "title": "Colores y cualidades",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Kolory i cechy",
+          "description": "Słownictwo A1: kolory oraz przymiotniki opisujące wygląd, stan i cechy rzeczy. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kolory i cechy",
+          "tags": ["Kolory", "Wygląd i stan rzeczy", "Ocena i cechy"]
+        },
+        "en": {
+          "title": "Spanish – Colours and qualities",
+          "description": "A1 vocabulary: colours and adjectives for the look, condition and qualities of things. Entries with translations and examples.",
+          "suggestedTag": "Colours and qualities",
+          "tags": ["Colours", "Look and condition", "Opinions and qualities"]
+        },
+        "es": {
+          "title": "Español – Colores y cualidades",
+          "description": "Vocabulario A1: colores y adjetivos para describir el aspecto, el estado y las cualidades de las cosas. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Colores y cualidades",
+          "tags": ["Colores", "Aspecto y estado", "Opiniones y cualidades"]
+        },
+        "de": {
+          "title": "Spanisch – Farben und Eigenschaften",
+          "description": "A1-Wortschatz: Farben und Adjektive für Aussehen, Zustand und Eigenschaften von Dingen. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Farben und Eigenschaften",
+          "tags": [
+            "Farben",
+            "Aussehen und Zustand",
+            "Bewertung und Eigenschaften"
+          ]
+        },
+        "fr": {
+          "title": "Espagnol – Couleurs et qualités",
+          "description": "Vocabulaire A1 : couleurs et adjectifs pour décrire l'aspect, l'état et les qualités des choses. Entrées avec traductions et exemples.",
+          "suggestedTag": "Couleurs et qualités",
+          "tags": ["Couleurs", "Aspect et état", "Avis et qualités"]
+        },
+        "uk": {
+          "title": "Іспанська – Кольори та якості",
+          "description": "Лексика рівня A1: кольори та прикметники для опису вигляду, стану й якостей речей. Слова з перекладами й прикладами.",
+          "suggestedTag": "Кольори та якості",
+          "tags": ["Кольори", "Вигляд і стан речей", "Оцінка та якості"]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["rojo", "nuevo", "fácil"],
+      "revision": 1
+    },
+    {
+      "id": "dc64c613-e3c0-5226-b232-e3af7970cc7c",
+      "title": "Países y nacionalidades",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Kraje i narodowości",
+          "description": "Słownictwo A1: kraje, narodowości, języki i podróż za granicę. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kraje i narodowości",
+          "tags": ["Kraje", "Narodowości", "Podróż i języki"]
+        },
+        "en": {
+          "title": "Spanish – Countries and nationalities",
+          "description": "A1 vocabulary: countries, nationalities, languages and going abroad. Entries with translations and examples.",
+          "suggestedTag": "Countries and nationalities",
+          "tags": ["Countries", "Nationalities", "Travel and languages"]
+        },
+        "es": {
+          "title": "Español – Países y nacionalidades",
+          "description": "Vocabulario A1: países, nacionalidades, idiomas y viajes al extranjero. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Países y nacionalidades",
+          "tags": ["Países", "Nacionalidades", "Viajes e idiomas"]
+        },
+        "de": {
+          "title": "Spanisch – Länder und Nationalitäten",
+          "description": "A1-Wortschatz: Länder, Nationalitäten, Sprachen und Reisen ins Ausland. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Länder und Nationalitäten",
+          "tags": ["Länder", "Nationalitäten", "Reisen und Sprachen"]
+        },
+        "fr": {
+          "title": "Espagnol – Pays et nationalités",
+          "description": "Vocabulaire A1 : pays, nationalités, langues et voyages à l'étranger. Entrées avec traductions et exemples.",
+          "suggestedTag": "Pays et nationalités",
+          "tags": ["Pays", "Nationalités", "Voyages et langues"]
+        },
+        "uk": {
+          "title": "Іспанська – Країни та національності",
+          "description": "Лексика рівня A1: країни, національності, мови та подорожі за кордон. Слова з перекладами й прикладами.",
+          "suggestedTag": "Країни та національності",
+          "tags": ["Країни", "Національності", "Подорожі та мови"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["España", "polaco", "el idioma"],
+      "revision": 1
+    },
+    {
+      "id": "71648545-6de7-5c50-a627-1bd462acac71",
+      "title": "Comida y bebida",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Jedzenie i napoje",
+          "description": "Słownictwo A1: produkty spożywcze, owoce i warzywa, napoje i posiłki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Jedzenie i napoje",
+          "tags": ["Produkty", "Owoce i warzywa", "Napoje", "Posiłki"]
+        },
+        "en": {
+          "title": "Spanish – Food and drink",
+          "description": "A1 vocabulary: food, fruit and vegetables, drinks and meals. Entries with translations and examples.",
+          "suggestedTag": "Food and drink",
+          "tags": ["Food", "Fruit and vegetables", "Drinks", "Meals"]
+        },
+        "es": {
+          "title": "Español – Comida y bebida",
+          "description": "Vocabulario A1: alimentos, frutas y verduras, bebidas y comidas del día. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Comida y bebida",
+          "tags": [
+            "Alimentos",
+            "Frutas y verduras",
+            "Bebidas",
+            "Comidas del día"
+          ]
+        },
+        "de": {
+          "title": "Spanisch – Essen und Trinken",
+          "description": "A1-Wortschatz: Lebensmittel, Obst und Gemüse, Getränke und Mahlzeiten. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Essen und Trinken",
+          "tags": ["Lebensmittel", "Obst und Gemüse", "Getränke", "Mahlzeiten"]
+        },
+        "fr": {
+          "title": "Espagnol – Nourriture et boissons",
+          "description": "Vocabulaire A1 : aliments, fruits et légumes, boissons et repas. Entrées avec traductions et exemples.",
+          "suggestedTag": "Nourriture et boissons",
+          "tags": ["Aliments", "Fruits et légumes", "Boissons", "Repas"]
+        },
+        "uk": {
+          "title": "Іспанська – Їжа та напої",
+          "description": "Лексика рівня A1: продукти, фрукти й овочі, напої та прийоми їжі. Слова з перекладами й прикладами.",
+          "suggestedTag": "Їжа та напої",
+          "tags": ["Продукти", "Фрукти й овочі", "Напої", "Прийоми їжі"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["el pan", "la manzana", "el desayuno"],
+      "revision": 1
+    },
+    {
+      "id": "3924219a-bd52-5567-8eec-e022bdff8ae9",
+      "title": "La familia y la gente",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Rodzina i ludzie",
+          "description": "Słownictwo A1: członkowie rodziny, ludzie, wygląd, charakter i nastrój. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Rodzina i ludzie",
+          "tags": ["Rodzina", "Ludzie", "Wygląd", "Charakter i nastrój"]
+        },
+        "en": {
+          "title": "Spanish – Family and people",
+          "description": "A1 vocabulary: family members, people, appearance, character and mood. Entries with translations and examples.",
+          "suggestedTag": "Family and people",
+          "tags": ["Family", "People", "Appearance", "Character and mood"]
+        },
+        "es": {
+          "title": "Español – La familia y la gente",
+          "description": "Vocabulario A1: miembros de la familia, personas, aspecto, carácter y estado de ánimo. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La familia y la gente",
+          "tags": ["Familia", "Personas", "Aspecto", "Carácter y ánimo"]
+        },
+        "de": {
+          "title": "Spanisch – Familie und Menschen",
+          "description": "A1-Wortschatz: Familienmitglieder, Menschen, Aussehen, Charakter und Stimmung. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Familie und Menschen",
+          "tags": ["Familie", "Menschen", "Aussehen", "Charakter und Stimmung"]
+        },
+        "fr": {
+          "title": "Espagnol – La famille et les gens",
+          "description": "Vocabulaire A1 : membres de la famille, personnes, apparence, caractère et humeur. Entrées avec traductions et exemples.",
+          "suggestedTag": "La famille et les gens",
+          "tags": ["Famille", "Personnes", "Apparence", "Caractère et humeur"]
+        },
+        "uk": {
+          "title": "Іспанська – Родина та люди",
+          "description": "Лексика рівня A1: члени родини, люди, зовнішність, характер і настрій. Слова з перекладами й прикладами.",
+          "suggestedTag": "Родина та люди",
+          "tags": ["Родина", "Люди", "Зовнішність", "Характер і настрій"]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["la hermana", "el amigo", "alto"],
+      "revision": 1
+    },
+    {
+      "id": "97ba5abd-626a-5900-8196-e1c2e479d899",
+      "title": "El cuerpo y la ropa",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Ciało i ubrania",
+          "description": "Słownictwo A1: części ciała, ubrania, buty i dodatki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Ciało i ubrania",
+          "tags": ["Części ciała", "Ubrania", "Buty i dodatki"]
+        },
+        "en": {
+          "title": "Spanish – Body and clothes",
+          "description": "A1 vocabulary: parts of the body, clothes, shoes and accessories. Entries with translations and examples.",
+          "suggestedTag": "Body and clothes",
+          "tags": ["Parts of the body", "Clothes", "Shoes and accessories"]
+        },
+        "es": {
+          "title": "Español – El cuerpo y la ropa",
+          "description": "Vocabulario A1: partes del cuerpo, ropa, zapatos y complementos. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "El cuerpo y la ropa",
+          "tags": ["Partes del cuerpo", "Ropa", "Zapatos y complementos"]
+        },
+        "de": {
+          "title": "Spanisch – Körper und Kleidung",
+          "description": "A1-Wortschatz: Körperteile, Kleidung, Schuhe und Accessoires. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Körper und Kleidung",
+          "tags": ["Körperteile", "Kleidung", "Schuhe und Accessoires"]
+        },
+        "fr": {
+          "title": "Espagnol – Le corps et les vêtements",
+          "description": "Vocabulaire A1 : parties du corps, vêtements, chaussures et accessoires. Entrées avec traductions et exemples.",
+          "suggestedTag": "Le corps et les vêtements",
+          "tags": ["Parties du corps", "Vêtements", "Chaussures et accessoires"]
+        },
+        "uk": {
+          "title": "Іспанська – Тіло та одяг",
+          "description": "Лексика рівня A1: частини тіла, одяг, взуття та аксесуари. Слова з перекладами й прикладами.",
+          "suggestedTag": "Тіло та одяг",
+          "tags": ["Частини тіла", "Одяг", "Взуття та аксесуари"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["la cabeza", "la camisa", "los zapatos"],
+      "revision": 1
+    },
+    {
+      "id": "23b871c6-d671-5c1d-ae69-bde062e6ec38",
+      "title": "La ciudad y las compras",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Miasto i zakupy",
+          "description": "Słownictwo A1: miejsca w mieście, sklepy, zakupy i kierunki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Miasto i zakupy",
+          "tags": [
+            "W mieście",
+            "Miejsca",
+            "Sklepy i zakupy",
+            "Droga i kierunki"
+          ]
+        },
+        "en": {
+          "title": "Spanish – City and shopping",
+          "description": "A1 vocabulary: places in the city, shops, shopping and directions. Entries with translations and examples.",
+          "suggestedTag": "City and shopping",
+          "tags": ["In the city", "Places", "Shops and shopping", "Directions"]
+        },
+        "es": {
+          "title": "Español – La ciudad y las compras",
+          "description": "Vocabulario A1: lugares de la ciudad, tiendas, compras y direcciones. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La ciudad y las compras",
+          "tags": [
+            "En la ciudad",
+            "Lugares",
+            "Tiendas y compras",
+            "Direcciones"
+          ]
+        },
+        "de": {
+          "title": "Spanisch – Stadt und Einkaufen",
+          "description": "A1-Wortschatz: Orte in der Stadt, Geschäfte, Einkaufen und Wegbeschreibung. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Stadt und Einkaufen",
+          "tags": [
+            "In der Stadt",
+            "Orte",
+            "Geschäfte und Einkaufen",
+            "Wegbeschreibung"
+          ]
+        },
+        "fr": {
+          "title": "Espagnol – La ville et les achats",
+          "description": "Vocabulaire A1 : lieux de la ville, magasins, achats et directions. Entrées avec traductions et exemples.",
+          "suggestedTag": "La ville et les achats",
+          "tags": ["En ville", "Lieux", "Magasins et achats", "Directions"]
+        },
+        "uk": {
+          "title": "Іспанська – Місто та покупки",
+          "description": "Лексика рівня A1: місця в місті, магазини, покупки та напрямки. Слова з перекладами й прикладами.",
+          "suggestedTag": "Місто та покупки",
+          "tags": [
+            "У місті",
+            "Місця",
+            "Магазини та покупки",
+            "Дорога й напрямки"
+          ]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["la calle", "la panadería", "a la izquierda"],
+      "revision": 1
+    },
+    {
+      "id": "8493b9f1-402f-539d-8fcf-3b24ae1a19f6",
+      "title": "La escuela y el trabajo",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Szkoła i praca",
+          "description": "Słownictwo A1: szkoła, przybory, nauka, zawody i praca. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Szkoła i praca",
+          "tags": ["W szkole", "Przybory szkolne", "Nauka", "Zawody", "W pracy"]
+        },
+        "en": {
+          "title": "Spanish – School and work",
+          "description": "A1 vocabulary: school, school supplies, learning, jobs and work. Entries with translations and examples.",
+          "suggestedTag": "School and work",
+          "tags": [
+            "At school",
+            "School supplies",
+            "Learning",
+            "Jobs",
+            "At work"
+          ]
+        },
+        "es": {
+          "title": "Español – La escuela y el trabajo",
+          "description": "Vocabulario A1: escuela, material escolar, estudio, profesiones y trabajo. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La escuela y el trabajo",
+          "tags": [
+            "En la escuela",
+            "Material escolar",
+            "Estudio",
+            "Profesiones",
+            "En el trabajo"
+          ]
+        },
+        "de": {
+          "title": "Spanisch – Schule und Arbeit",
+          "description": "A1-Wortschatz: Schule, Schulsachen, Lernen, Berufe und Arbeit. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Schule und Arbeit",
+          "tags": [
+            "In der Schule",
+            "Schulsachen",
+            "Lernen",
+            "Berufe",
+            "Bei der Arbeit"
+          ]
+        },
+        "fr": {
+          "title": "Espagnol – L'école et le travail",
+          "description": "Vocabulaire A1 : école, fournitures, études, métiers et travail. Entrées avec traductions et exemples.",
+          "suggestedTag": "L'école et le travail",
+          "tags": [
+            "À l'école",
+            "Fournitures scolaires",
+            "Études",
+            "Métiers",
+            "Au travail"
+          ]
+        },
+        "uk": {
+          "title": "Іспанська – Школа та робота",
+          "description": "Лексика рівня A1: школа, шкільне приладдя, навчання, професії та робота. Слова з перекладами й прикладами.",
+          "suggestedTag": "Школа та робота",
+          "tags": [
+            "У школі",
+            "Шкільне приладдя",
+            "Навчання",
+            "Професії",
+            "На роботі"
+          ]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["el libro", "el médico", "trabajar"],
+      "revision": 1
+    },
+    {
+      "id": "3a42fb7b-6bdd-5f83-8e31-1161ba57a308",
+      "title": "Transporte y viajes",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Transport i podróże",
+          "description": "Słownictwo A1: środki transportu, dworzec i lotnisko, droga i podróżowanie. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Transport i podróże",
+          "tags": [
+            "Środki transportu",
+            "Na dworcu i lotnisku",
+            "Na drodze",
+            "Podróżowanie"
+          ]
+        },
+        "en": {
+          "title": "Spanish – Transport and travel",
+          "description": "A1 vocabulary: means of transport, stations and airports, the road and travelling. Entries with translations and examples.",
+          "suggestedTag": "Transport and travel",
+          "tags": [
+            "Means of transport",
+            "At the station and airport",
+            "On the road",
+            "Travelling"
+          ]
+        },
+        "es": {
+          "title": "Español – Transporte y viajes",
+          "description": "Vocabulario A1: medios de transporte, estación y aeropuerto, carretera y viajes. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Transporte y viajes",
+          "tags": [
+            "Medios de transporte",
+            "En la estación y el aeropuerto",
+            "En la carretera",
+            "Viajar"
+          ]
+        },
+        "de": {
+          "title": "Spanisch – Verkehr und Reisen",
+          "description": "A1-Wortschatz: Verkehrsmittel, Bahnhof und Flughafen, Straße und Reisen. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Verkehr und Reisen",
+          "tags": [
+            "Verkehrsmittel",
+            "Am Bahnhof und Flughafen",
+            "Auf der Straße",
+            "Reisen"
+          ]
+        },
+        "fr": {
+          "title": "Espagnol – Transports et voyages",
+          "description": "Vocabulaire A1 : moyens de transport, gare et aéroport, route et voyages. Entrées avec traductions et exemples.",
+          "suggestedTag": "Transports et voyages",
+          "tags": [
+            "Moyens de transport",
+            "À la gare et à l'aéroport",
+            "Sur la route",
+            "Voyager"
+          ]
+        },
+        "uk": {
+          "title": "Іспанська – Транспорт і подорожі",
+          "description": "Лексика рівня A1: види транспорту, вокзал і аеропорт, дорога та подорожі. Слова з перекладами й прикладами.",
+          "suggestedTag": "Транспорт і подорожі",
+          "tags": [
+            "Види транспорту",
+            "На вокзалі та в аеропорту",
+            "На дорозі",
+            "Подорожування"
+          ]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["el tren", "el billete", "viajar"],
+      "revision": 1
+    },
+    {
+      "id": "491b6847-b7b9-58a1-b188-c3fce7a40fad",
+      "title": "Deporte y tiempo libre",
+      "sourceLanguage": "es",
+      "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Hiszpański – Sport i czas wolny",
+          "description": "Słownictwo A1: sport, muzyka, film, rozrywka i wakacje. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Sport i czas wolny",
+          "tags": ["Sport", "W czasie wolnym", "Wakacje"]
+        },
+        "en": {
+          "title": "Spanish – Sport and free time",
+          "description": "A1 vocabulary: sport, music, film, entertainment and holidays. Entries with translations and examples.",
+          "suggestedTag": "Sport and free time",
+          "tags": ["Sport", "In your free time", "Holidays"]
+        },
+        "es": {
+          "title": "Español – Deporte y tiempo libre",
+          "description": "Vocabulario A1: deporte, música, cine, ocio y vacaciones. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Deporte y tiempo libre",
+          "tags": ["Deporte", "En el tiempo libre", "Vacaciones"]
+        },
+        "de": {
+          "title": "Spanisch – Sport und Freizeit",
+          "description": "A1-Wortschatz: Sport, Musik, Film, Unterhaltung und Urlaub. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Sport und Freizeit",
+          "tags": ["Sport", "In der Freizeit", "Urlaub"]
+        },
+        "fr": {
+          "title": "Espagnol – Sport et temps libre",
+          "description": "Vocabulaire A1 : sport, musique, cinéma, loisirs et vacances. Entrées avec traductions et exemples.",
+          "suggestedTag": "Sport et temps libre",
+          "tags": ["Sport", "Pendant le temps libre", "Vacances"]
+        },
+        "uk": {
+          "title": "Іспанська – Спорт і вільний час",
+          "description": "Лексика рівня A1: спорт, музика, кіно, розваги та відпустка. Слова з перекладами й прикладами.",
+          "suggestedTag": "Спорт і вільний час",
+          "tags": ["Спорт", "У вільний час", "Відпустка"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["el fútbol", "la música", "la playa"],
+      "revision": 1
+    },
+    {
+      "id": "160db531-e35b-5509-8c85-09f92ecb3020",
+      "title": "O calendário e o tempo",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Kalendarz i czas",
+          "description": "Słownictwo A1: dni tygodnia, miesiące, pory roku i pory dnia. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kalendarz i czas",
+          "tags": ["Dni tygodnia", "Miesiące i pory roku", "Pory dnia i czas"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Calendar and time",
+          "description": "A1 vocabulary: days of the week, months, seasons and times of day. Entries with translations and examples.",
+          "suggestedTag": "Calendar and time",
+          "tags": [
+            "Days of the week",
+            "Months and seasons",
+            "Times of day and time"
+          ]
+        },
+        "es": {
+          "title": "Portugués (europeo) – El calendario y el tiempo",
+          "description": "Vocabulario A1: días de la semana, meses, estaciones y partes del día. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "El calendario y el tiempo",
+          "tags": [
+            "Días de la semana",
+            "Meses y estaciones",
+            "Partes del día y tiempo"
+          ]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Kalender und Zeit",
+          "description": "A1-Wortschatz: Wochentage, Monate, Jahreszeiten und Tageszeiten. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Kalender und Zeit",
+          "tags": [
+            "Wochentage",
+            "Monate und Jahreszeiten",
+            "Tageszeiten und Zeit"
+          ]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Le calendrier et le temps",
+          "description": "Vocabulaire A1 : jours de la semaine, mois, saisons et moments de la journée. Entrées avec traductions et exemples.",
+          "suggestedTag": "Le calendrier et le temps",
+          "tags": [
+            "Jours de la semaine",
+            "Mois et saisons",
+            "Moments de la journée et temps"
+          ]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Календар і час",
+          "description": "Лексика рівня A1: дні тижня, місяці, пори року та частини доби. Слова з перекладами й прикладами.",
+          "suggestedTag": "Календар і час",
+          "tags": ["Дні тижня", "Місяці та пори року", "Частини доби й час"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["a segunda-feira", "a primavera", "amanhã"],
+      "revision": 1
+    },
+    {
+      "id": "342c57ea-d6ba-5c33-aadf-04caaeb9d9ef",
+      "title": "Cores e qualidades",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Kolory i cechy",
+          "description": "Słownictwo A1: kolory oraz przymiotniki opisujące wygląd, stan i cechy rzeczy. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kolory i cechy",
+          "tags": ["Kolory", "Wygląd i stan rzeczy", "Ocena i cechy"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Colours and qualities",
+          "description": "A1 vocabulary: colours and adjectives for the look, condition and qualities of things. Entries with translations and examples.",
+          "suggestedTag": "Colours and qualities",
+          "tags": ["Colours", "Look and condition", "Opinions and qualities"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – Colores y cualidades",
+          "description": "Vocabulario A1: colores y adjetivos para describir el aspecto, el estado y las cualidades de las cosas. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Colores y cualidades",
+          "tags": ["Colores", "Aspecto y estado", "Opiniones y cualidades"]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Farben und Eigenschaften",
+          "description": "A1-Wortschatz: Farben und Adjektive für Aussehen, Zustand und Eigenschaften von Dingen. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Farben und Eigenschaften",
+          "tags": [
+            "Farben",
+            "Aussehen und Zustand",
+            "Bewertung und Eigenschaften"
+          ]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Couleurs et qualités",
+          "description": "Vocabulaire A1 : couleurs et adjectifs pour décrire l'aspect, l'état et les qualités des choses. Entrées avec traductions et exemples.",
+          "suggestedTag": "Couleurs et qualités",
+          "tags": ["Couleurs", "Aspect et état", "Avis et qualités"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Кольори та якості",
+          "description": "Лексика рівня A1: кольори та прикметники для опису вигляду, стану й якостей речей. Слова з перекладами й прикладами.",
+          "suggestedTag": "Кольори та якості",
+          "tags": ["Кольори", "Вигляд і стан речей", "Оцінка та якості"]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["vermelho", "novo", "fácil"],
+      "revision": 1
+    },
+    {
+      "id": "0a7debeb-2b18-5a60-816b-f850b3739f54",
+      "title": "Países e nacionalidades",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Kraje i narodowości",
+          "description": "Słownictwo A1: kraje, narodowości, języki i podróż za granicę. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Kraje i narodowości",
+          "tags": ["Kraje", "Narodowości", "Podróż i języki"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Countries and nationalities",
+          "description": "A1 vocabulary: countries, nationalities, languages and going abroad. Entries with translations and examples.",
+          "suggestedTag": "Countries and nationalities",
+          "tags": ["Countries", "Nationalities", "Travel and languages"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – Países y nacionalidades",
+          "description": "Vocabulario A1: países, nacionalidades, idiomas y viajes al extranjero. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Países y nacionalidades",
+          "tags": ["Países", "Nacionalidades", "Viajes e idiomas"]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Länder und Nationalitäten",
+          "description": "A1-Wortschatz: Länder, Nationalitäten, Sprachen und Reisen ins Ausland. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Länder und Nationalitäten",
+          "tags": ["Länder", "Nationalitäten", "Reisen und Sprachen"]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Pays et nationalités",
+          "description": "Vocabulaire A1 : pays, nationalités, langues et voyages à l'étranger. Entrées avec traductions et exemples.",
+          "suggestedTag": "Pays et nationalités",
+          "tags": ["Pays", "Nationalités", "Voyages et langues"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Країни та національності",
+          "description": "Лексика рівня A1: країни, національності, мови та подорожі за кордон. Слова з перекладами й прикладами.",
+          "suggestedTag": "Країни та національності",
+          "tags": ["Країни", "Національності", "Подорожі та мови"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["a Espanha", "polaco", "a língua"],
+      "revision": 1
+    },
+    {
+      "id": "6cbed6fc-b687-5eda-921a-98e6c7ae13ca",
+      "title": "Comida e bebida",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Jedzenie i napoje",
+          "description": "Słownictwo A1: produkty spożywcze, owoce i warzywa, napoje i posiłki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Jedzenie i napoje",
+          "tags": ["Produkty", "Owoce i warzywa", "Napoje", "Posiłki"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Food and drink",
+          "description": "A1 vocabulary: food, fruit and vegetables, drinks and meals. Entries with translations and examples.",
+          "suggestedTag": "Food and drink",
+          "tags": ["Food", "Fruit and vegetables", "Drinks", "Meals"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – Comida y bebida",
+          "description": "Vocabulario A1: alimentos, frutas y verduras, bebidas y comidas del día. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Comida y bebida",
+          "tags": [
+            "Alimentos",
+            "Frutas y verduras",
+            "Bebidas",
+            "Comidas del día"
+          ]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Essen und Trinken",
+          "description": "A1-Wortschatz: Lebensmittel, Obst und Gemüse, Getränke und Mahlzeiten. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Essen und Trinken",
+          "tags": ["Lebensmittel", "Obst und Gemüse", "Getränke", "Mahlzeiten"]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Nourriture et boissons",
+          "description": "Vocabulaire A1 : aliments, fruits et légumes, boissons et repas. Entrées avec traductions et exemples.",
+          "suggestedTag": "Nourriture et boissons",
+          "tags": ["Aliments", "Fruits et légumes", "Boissons", "Repas"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Їжа та напої",
+          "description": "Лексика рівня A1: продукти, фрукти й овочі, напої та прийоми їжі. Слова з перекладами й прикладами.",
+          "suggestedTag": "Їжа та напої",
+          "tags": ["Продукти", "Фрукти й овочі", "Напої", "Прийоми їжі"]
+        }
+      },
+      "entriesCount": 42,
+      "previewTerms": ["o pão", "a maçã", "o pequeno-almoço"],
+      "revision": 1
+    },
+    {
+      "id": "ddcb65a0-bc27-5daf-a2e3-db07c2b58ac9",
+      "title": "A família e as pessoas",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Rodzina i ludzie",
+          "description": "Słownictwo A1: członkowie rodziny, ludzie, wygląd, charakter i nastrój. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Rodzina i ludzie",
+          "tags": ["Rodzina", "Ludzie", "Wygląd", "Charakter i nastrój"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Family and people",
+          "description": "A1 vocabulary: family members, people, appearance, character and mood. Entries with translations and examples.",
+          "suggestedTag": "Family and people",
+          "tags": ["Family", "People", "Appearance", "Character and mood"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – La familia y la gente",
+          "description": "Vocabulario A1: miembros de la familia, personas, aspecto, carácter y estado de ánimo. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La familia y la gente",
+          "tags": ["Familia", "Personas", "Aspecto", "Carácter y ánimo"]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Familie und Menschen",
+          "description": "A1-Wortschatz: Familienmitglieder, Menschen, Aussehen, Charakter und Stimmung. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Familie und Menschen",
+          "tags": ["Familie", "Menschen", "Aussehen", "Charakter und Stimmung"]
+        },
+        "fr": {
+          "title": "Portugais (européen) – La famille et les gens",
+          "description": "Vocabulaire A1 : membres de la famille, personnes, apparence, caractère et humeur. Entrées avec traductions et exemples.",
+          "suggestedTag": "La famille et les gens",
+          "tags": ["Famille", "Personnes", "Apparence", "Caractère et humeur"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Родина та люди",
+          "description": "Лексика рівня A1: члени родини, люди, зовнішність, характер і настрій. Слова з перекладами й прикладами.",
+          "suggestedTag": "Родина та люди",
+          "tags": ["Родина", "Люди", "Зовнішність", "Характер і настрій"]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["a irmã", "o amigo", "alto"],
+      "revision": 1
+    },
+    {
+      "id": "325315c1-1a55-5c5b-b95b-fd8be23523b1",
+      "title": "O corpo e a roupa",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Ciało i ubrania",
+          "description": "Słownictwo A1: części ciała, ubrania, buty i dodatki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Ciało i ubrania",
+          "tags": ["Części ciała", "Ubrania", "Buty i dodatki"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Body and clothes",
+          "description": "A1 vocabulary: parts of the body, clothes, shoes and accessories. Entries with translations and examples.",
+          "suggestedTag": "Body and clothes",
+          "tags": ["Parts of the body", "Clothes", "Shoes and accessories"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – El cuerpo y la ropa",
+          "description": "Vocabulario A1: partes del cuerpo, ropa, zapatos y complementos. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "El cuerpo y la ropa",
+          "tags": ["Partes del cuerpo", "Ropa", "Zapatos y complementos"]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Körper und Kleidung",
+          "description": "A1-Wortschatz: Körperteile, Kleidung, Schuhe und Accessoires. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Körper und Kleidung",
+          "tags": ["Körperteile", "Kleidung", "Schuhe und Accessoires"]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Le corps et les vêtements",
+          "description": "Vocabulaire A1 : parties du corps, vêtements, chaussures et accessoires. Entrées avec traductions et exemples.",
+          "suggestedTag": "Le corps et les vêtements",
+          "tags": ["Parties du corps", "Vêtements", "Chaussures et accessoires"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Тіло та одяг",
+          "description": "Лексика рівня A1: частини тіла, одяг, взуття та аксесуари. Слова з перекладами й прикладами.",
+          "suggestedTag": "Тіло та одяг",
+          "tags": ["Частини тіла", "Одяг", "Взуття та аксесуари"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["a cabeça", "a camisa", "os sapatos"],
+      "revision": 1
+    },
+    {
+      "id": "c8660e15-f747-5661-90c0-5182891ade7c",
+      "title": "A cidade e as compras",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Miasto i zakupy",
+          "description": "Słownictwo A1: miejsca w mieście, sklepy, zakupy i kierunki. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Miasto i zakupy",
+          "tags": [
+            "W mieście",
+            "Miejsca",
+            "Sklepy i zakupy",
+            "Droga i kierunki"
+          ]
+        },
+        "en": {
+          "title": "Portuguese (European) – City and shopping",
+          "description": "A1 vocabulary: places in the city, shops, shopping and directions. Entries with translations and examples.",
+          "suggestedTag": "City and shopping",
+          "tags": ["In the city", "Places", "Shops and shopping", "Directions"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – La ciudad y las compras",
+          "description": "Vocabulario A1: lugares de la ciudad, tiendas, compras y direcciones. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La ciudad y las compras",
+          "tags": [
+            "En la ciudad",
+            "Lugares",
+            "Tiendas y compras",
+            "Direcciones"
+          ]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Stadt und Einkaufen",
+          "description": "A1-Wortschatz: Orte in der Stadt, Geschäfte, Einkaufen und Wegbeschreibung. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Stadt und Einkaufen",
+          "tags": [
+            "In der Stadt",
+            "Orte",
+            "Geschäfte und Einkaufen",
+            "Wegbeschreibung"
+          ]
+        },
+        "fr": {
+          "title": "Portugais (européen) – La ville et les achats",
+          "description": "Vocabulaire A1 : lieux de la ville, magasins, achats et directions. Entrées avec traductions et exemples.",
+          "suggestedTag": "La ville et les achats",
+          "tags": ["En ville", "Lieux", "Magasins et achats", "Directions"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Місто та покупки",
+          "description": "Лексика рівня A1: місця в місті, магазини, покупки та напрямки. Слова з перекладами й прикладами.",
+          "suggestedTag": "Місто та покупки",
+          "tags": [
+            "У місті",
+            "Місця",
+            "Магазини та покупки",
+            "Дорога й напрямки"
+          ]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["a rua", "a padaria", "à esquerda"],
+      "revision": 1
+    },
+    {
+      "id": "54cfa236-c4a4-5fa9-afb8-89dba7177c95",
+      "title": "A escola e o trabalho",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Szkoła i praca",
+          "description": "Słownictwo A1: szkoła, przybory, nauka, zawody i praca. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Szkoła i praca",
+          "tags": ["W szkole", "Przybory szkolne", "Nauka", "Zawody", "W pracy"]
+        },
+        "en": {
+          "title": "Portuguese (European) – School and work",
+          "description": "A1 vocabulary: school, school supplies, learning, jobs and work. Entries with translations and examples.",
+          "suggestedTag": "School and work",
+          "tags": [
+            "At school",
+            "School supplies",
+            "Learning",
+            "Jobs",
+            "At work"
+          ]
+        },
+        "es": {
+          "title": "Portugués (europeo) – La escuela y el trabajo",
+          "description": "Vocabulario A1: escuela, material escolar, estudio, profesiones y trabajo. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "La escuela y el trabajo",
+          "tags": [
+            "En la escuela",
+            "Material escolar",
+            "Estudio",
+            "Profesiones",
+            "En el trabajo"
+          ]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Schule und Arbeit",
+          "description": "A1-Wortschatz: Schule, Schulsachen, Lernen, Berufe und Arbeit. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Schule und Arbeit",
+          "tags": [
+            "In der Schule",
+            "Schulsachen",
+            "Lernen",
+            "Berufe",
+            "Bei der Arbeit"
+          ]
+        },
+        "fr": {
+          "title": "Portugais (européen) – L'école et le travail",
+          "description": "Vocabulaire A1 : école, fournitures, études, métiers et travail. Entrées avec traductions et exemples.",
+          "suggestedTag": "L'école et le travail",
+          "tags": [
+            "À l'école",
+            "Fournitures scolaires",
+            "Études",
+            "Métiers",
+            "Au travail"
+          ]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Школа та робота",
+          "description": "Лексика рівня A1: школа, шкільне приладдя, навчання, професії та робота. Слова з перекладами й прикладами.",
+          "suggestedTag": "Школа та робота",
+          "tags": [
+            "У школі",
+            "Шкільне приладдя",
+            "Навчання",
+            "Професії",
+            "На роботі"
+          ]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["o livro", "o médico", "trabalhar"],
+      "revision": 1
+    },
+    {
+      "id": "ca30c488-efc3-5474-92c9-469e89520a48",
+      "title": "Transportes e viagens",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Transport i podróże",
+          "description": "Słownictwo A1: środki transportu, dworzec i lotnisko, droga i podróżowanie. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Transport i podróże",
+          "tags": [
+            "Środki transportu",
+            "Na dworcu i lotnisku",
+            "Na drodze",
+            "Podróżowanie"
+          ]
+        },
+        "en": {
+          "title": "Portuguese (European) – Transport and travel",
+          "description": "A1 vocabulary: means of transport, stations and airports, the road and travelling. Entries with translations and examples.",
+          "suggestedTag": "Transport and travel",
+          "tags": [
+            "Means of transport",
+            "At the station and airport",
+            "On the road",
+            "Travelling"
+          ]
+        },
+        "es": {
+          "title": "Portugués (europeo) – Transporte y viajes",
+          "description": "Vocabulario A1: medios de transporte, estación y aeropuerto, carretera y viajes. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Transporte y viajes",
+          "tags": [
+            "Medios de transporte",
+            "En la estación y el aeropuerto",
+            "En la carretera",
+            "Viajar"
+          ]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Verkehr und Reisen",
+          "description": "A1-Wortschatz: Verkehrsmittel, Bahnhof und Flughafen, Straße und Reisen. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Verkehr und Reisen",
+          "tags": [
+            "Verkehrsmittel",
+            "Am Bahnhof und Flughafen",
+            "Auf der Straße",
+            "Reisen"
+          ]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Transports et voyages",
+          "description": "Vocabulaire A1 : moyens de transport, gare et aéroport, route et voyages. Entrées avec traductions et exemples.",
+          "suggestedTag": "Transports et voyages",
+          "tags": [
+            "Moyens de transport",
+            "À la gare et à l'aéroport",
+            "Sur la route",
+            "Voyager"
+          ]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Транспорт і подорожі",
+          "description": "Лексика рівня A1: види транспорту, вокзал і аеропорт, дорога та подорожі. Слова з перекладами й прикладами.",
+          "suggestedTag": "Транспорт і подорожі",
+          "tags": [
+            "Види транспорту",
+            "На вокзалі та в аеропорту",
+            "На дорозі",
+            "Подорожування"
+          ]
+        }
+      },
+      "entriesCount": 39,
+      "previewTerms": ["o comboio", "o bilhete", "viajar"],
+      "revision": 1
+    },
+    {
+      "id": "54a2a45f-3232-5689-98ef-748d3ea35be5",
+      "title": "Desporto e tempos livres",
+      "sourceLanguage": "pt",
+      "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+      "level": "A1",
+      "localizations": {
+        "pl": {
+          "title": "Portugalski (europejski) – Sport i czas wolny",
+          "description": "Słownictwo A1: sport, muzyka, film, rozrywka i wakacje. Hasła z tłumaczeniami i przykładami.",
+          "suggestedTag": "Sport i czas wolny",
+          "tags": ["Sport", "W czasie wolnym", "Wakacje"]
+        },
+        "en": {
+          "title": "Portuguese (European) – Sport and free time",
+          "description": "A1 vocabulary: sport, music, film, entertainment and holidays. Entries with translations and examples.",
+          "suggestedTag": "Sport and free time",
+          "tags": ["Sport", "In your free time", "Holidays"]
+        },
+        "es": {
+          "title": "Portugués (europeo) – Deporte y tiempo libre",
+          "description": "Vocabulario A1: deporte, música, cine, ocio y vacaciones. Entradas con traducciones y ejemplos.",
+          "suggestedTag": "Deporte y tiempo libre",
+          "tags": ["Deporte", "En el tiempo libre", "Vacaciones"]
+        },
+        "de": {
+          "title": "Portugiesisch (europäisch) – Sport und Freizeit",
+          "description": "A1-Wortschatz: Sport, Musik, Film, Unterhaltung und Urlaub. Einträge mit Übersetzungen und Beispielen.",
+          "suggestedTag": "Sport und Freizeit",
+          "tags": ["Sport", "In der Freizeit", "Urlaub"]
+        },
+        "fr": {
+          "title": "Portugais (européen) – Sport et temps libre",
+          "description": "Vocabulaire A1 : sport, musique, cinéma, loisirs et vacances. Entrées avec traductions et exemples.",
+          "suggestedTag": "Sport et temps libre",
+          "tags": ["Sport", "Pendant le temps libre", "Vacances"]
+        },
+        "uk": {
+          "title": "Португальська (європейська) – Спорт і вільний час",
+          "description": "Лексика рівня A1: спорт, музика, кіно, розваги та відпустка. Слова з перекладами й прикладами.",
+          "suggestedTag": "Спорт і вільний час",
+          "tags": ["Спорт", "У вільний час", "Відпустка"]
+        }
+      },
+      "entriesCount": 40,
+      "previewTerms": ["o futebol", "a música", "a praia"],
+      "revision": 1
     }
   ],
   "schemaVersion": 1

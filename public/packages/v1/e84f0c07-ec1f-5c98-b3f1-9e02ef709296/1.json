@@ -1,0 +1,1527 @@
+{
+  "packageId": "e84f0c07-ec1f-5c98-b3f1-9e02ef709296",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "one",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1",
+      "contexts": [],
+      "id": "ca1fc0ed-828d-51ad-9477-9603cd6ba462",
+      "translations": {
+        "pl": "1",
+        "es": "1",
+        "de": "1",
+        "fr": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "term": "two",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "2",
+      "contexts": [],
+      "id": "fd4f9e43-ba57-5818-aa1e-2efe373bc1b5",
+      "translations": {
+        "pl": "2",
+        "es": "2",
+        "de": "2",
+        "fr": "2",
+        "uk": "2"
+      }
+    },
+    {
+      "term": "three",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "3",
+      "contexts": [],
+      "id": "c27c48e6-3b2b-5b61-910e-adab6487dd22",
+      "translations": {
+        "pl": "3",
+        "es": "3",
+        "de": "3",
+        "fr": "3",
+        "uk": "3"
+      }
+    },
+    {
+      "term": "four",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "4",
+      "contexts": [],
+      "id": "6e4219d6-9088-59ca-95fc-fb5b54a4a72d",
+      "translations": {
+        "pl": "4",
+        "es": "4",
+        "de": "4",
+        "fr": "4",
+        "uk": "4"
+      }
+    },
+    {
+      "term": "five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "5",
+      "contexts": [],
+      "id": "eb7d3188-41fa-5b8c-a336-cabb6de2ca6e",
+      "translations": {
+        "pl": "5",
+        "es": "5",
+        "de": "5",
+        "fr": "5",
+        "uk": "5"
+      }
+    },
+    {
+      "term": "six",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "6",
+      "contexts": [],
+      "id": "ed2b36d1-a257-5928-ac29-7b0af8e112af",
+      "translations": {
+        "pl": "6",
+        "es": "6",
+        "de": "6",
+        "fr": "6",
+        "uk": "6"
+      }
+    },
+    {
+      "term": "seven",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "7",
+      "contexts": [],
+      "id": "37890048-6f58-5031-a838-e6611d344ea4",
+      "translations": {
+        "pl": "7",
+        "es": "7",
+        "de": "7",
+        "fr": "7",
+        "uk": "7"
+      }
+    },
+    {
+      "term": "eight",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "8",
+      "contexts": [],
+      "id": "65d43504-7d26-5160-8ce4-7185872618eb",
+      "translations": {
+        "pl": "8",
+        "es": "8",
+        "de": "8",
+        "fr": "8",
+        "uk": "8"
+      }
+    },
+    {
+      "term": "nine",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "9",
+      "contexts": [],
+      "id": "352bd74b-8123-5696-aa1e-c20627ba314a",
+      "translations": {
+        "pl": "9",
+        "es": "9",
+        "de": "9",
+        "fr": "9",
+        "uk": "9"
+      }
+    },
+    {
+      "term": "ten",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "10",
+      "contexts": [],
+      "id": "cadf4812-1e39-59ec-a88a-c4a2faf61128",
+      "translations": {
+        "pl": "10",
+        "es": "10",
+        "de": "10",
+        "fr": "10",
+        "uk": "10"
+      }
+    },
+    {
+      "term": "eleven",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "11",
+      "contexts": [],
+      "id": "858fbcdd-75a0-5028-a824-1db608107dec",
+      "translations": {
+        "pl": "11",
+        "es": "11",
+        "de": "11",
+        "fr": "11",
+        "uk": "11"
+      }
+    },
+    {
+      "term": "twelve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "12",
+      "contexts": [],
+      "id": "6a3fac63-7cdc-5e82-a0c3-eaf4391e615f",
+      "translations": {
+        "pl": "12",
+        "es": "12",
+        "de": "12",
+        "fr": "12",
+        "uk": "12"
+      }
+    },
+    {
+      "term": "thirteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "13",
+      "contexts": [],
+      "id": "214d1553-2c92-58ca-a2fa-4f045d0203c1",
+      "translations": {
+        "pl": "13",
+        "es": "13",
+        "de": "13",
+        "fr": "13",
+        "uk": "13"
+      }
+    },
+    {
+      "term": "fourteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "14",
+      "contexts": [],
+      "id": "7c3cdfc3-9a99-5539-8721-15695914343f",
+      "translations": {
+        "pl": "14",
+        "es": "14",
+        "de": "14",
+        "fr": "14",
+        "uk": "14"
+      }
+    },
+    {
+      "term": "fifteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "15",
+      "contexts": [],
+      "id": "abb3f2aa-cce4-5e7c-b642-6346afa86e4c",
+      "translations": {
+        "pl": "15",
+        "es": "15",
+        "de": "15",
+        "fr": "15",
+        "uk": "15"
+      }
+    },
+    {
+      "term": "sixteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "16",
+      "contexts": [],
+      "id": "f9f13da5-b623-54cf-b9f7-87ff4de06fdb",
+      "translations": {
+        "pl": "16",
+        "es": "16",
+        "de": "16",
+        "fr": "16",
+        "uk": "16"
+      }
+    },
+    {
+      "term": "seventeen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "17",
+      "contexts": [],
+      "id": "44439985-df5a-5bc5-ab6d-e08957529dff",
+      "translations": {
+        "pl": "17",
+        "es": "17",
+        "de": "17",
+        "fr": "17",
+        "uk": "17"
+      }
+    },
+    {
+      "term": "eighteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "18",
+      "contexts": [],
+      "id": "cfed4da6-bc81-520c-acba-9ef04dcfdc61",
+      "translations": {
+        "pl": "18",
+        "es": "18",
+        "de": "18",
+        "fr": "18",
+        "uk": "18"
+      }
+    },
+    {
+      "term": "nineteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "19",
+      "contexts": [],
+      "id": "601598ae-e46d-5e6e-94b3-92dc55953beb",
+      "translations": {
+        "pl": "19",
+        "es": "19",
+        "de": "19",
+        "fr": "19",
+        "uk": "19"
+      }
+    },
+    {
+      "term": "twenty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "20",
+      "contexts": [],
+      "id": "56b51d75-7dd4-542a-a142-af59e8e8cfc4",
+      "translations": {
+        "pl": "20",
+        "es": "20",
+        "de": "20",
+        "fr": "20",
+        "uk": "20"
+      }
+    },
+    {
+      "term": "twenty-one",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "21",
+      "contexts": [],
+      "id": "680a6098-4641-5573-83be-9fd97c057586",
+      "translations": {
+        "pl": "21",
+        "es": "21",
+        "de": "21",
+        "fr": "21",
+        "uk": "21"
+      }
+    },
+    {
+      "term": "twenty-two",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "22",
+      "contexts": [],
+      "id": "5f205e7c-9179-5240-9941-48893cc70188",
+      "translations": {
+        "pl": "22",
+        "es": "22",
+        "de": "22",
+        "fr": "22",
+        "uk": "22"
+      }
+    },
+    {
+      "term": "twenty-three",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "23",
+      "contexts": [],
+      "id": "461c26d9-1df8-5397-9283-0a739fc5104e",
+      "translations": {
+        "pl": "23",
+        "es": "23",
+        "de": "23",
+        "fr": "23",
+        "uk": "23"
+      }
+    },
+    {
+      "term": "twenty-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "25",
+      "contexts": [],
+      "id": "0af1f4e5-1855-5425-b119-28ecb91ecf2f",
+      "translations": {
+        "pl": "25",
+        "es": "25",
+        "de": "25",
+        "fr": "25",
+        "uk": "25"
+      }
+    },
+    {
+      "term": "twenty-six",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "26",
+      "contexts": [],
+      "id": "81677251-f03a-5949-b9ab-b46eea551663",
+      "translations": {
+        "pl": "26",
+        "es": "26",
+        "de": "26",
+        "fr": "26",
+        "uk": "26"
+      }
+    },
+    {
+      "term": "twenty-eight",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "28",
+      "contexts": [],
+      "id": "ced5b855-a302-564b-95dc-fe1a04c072ac",
+      "translations": {
+        "pl": "28",
+        "es": "28",
+        "de": "28",
+        "fr": "28",
+        "uk": "28"
+      }
+    },
+    {
+      "term": "thirty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "30",
+      "contexts": [],
+      "id": "37f70160-c7e7-5ff4-b040-b8270f504973",
+      "translations": {
+        "pl": "30",
+        "es": "30",
+        "de": "30",
+        "fr": "30",
+        "uk": "30"
+      }
+    },
+    {
+      "term": "thirty-one",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "31",
+      "contexts": [],
+      "id": "db167c14-df68-5a4d-8757-efbcd14850fd",
+      "translations": {
+        "pl": "31",
+        "es": "31",
+        "de": "31",
+        "fr": "31",
+        "uk": "31"
+      }
+    },
+    {
+      "term": "thirty-four",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "34",
+      "contexts": [],
+      "id": "0e6dcb3f-8940-50e3-b028-46de61fe1489",
+      "translations": {
+        "pl": "34",
+        "es": "34",
+        "de": "34",
+        "fr": "34",
+        "uk": "34"
+      }
+    },
+    {
+      "term": "thirty-seven",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "37",
+      "contexts": [],
+      "id": "60e3edc1-9502-5d8c-8c5f-a8a08c3b3498",
+      "translations": {
+        "pl": "37",
+        "es": "37",
+        "de": "37",
+        "fr": "37",
+        "uk": "37"
+      }
+    },
+    {
+      "term": "thirty-nine",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "39",
+      "contexts": [],
+      "id": "5a986118-1b83-58cf-b1ba-0177b8a02495",
+      "translations": {
+        "pl": "39",
+        "es": "39",
+        "de": "39",
+        "fr": "39",
+        "uk": "39"
+      }
+    },
+    {
+      "term": "forty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "40",
+      "contexts": [],
+      "id": "def07b1a-e838-5f9e-b90c-a2ae67276a34",
+      "translations": {
+        "pl": "40",
+        "es": "40",
+        "de": "40",
+        "fr": "40",
+        "uk": "40"
+      }
+    },
+    {
+      "term": "forty-two",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "42",
+      "contexts": [],
+      "id": "137c78c0-133c-5f10-a0ee-15910d5d6544",
+      "translations": {
+        "pl": "42",
+        "es": "42",
+        "de": "42",
+        "fr": "42",
+        "uk": "42"
+      }
+    },
+    {
+      "term": "forty-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "45",
+      "contexts": [],
+      "id": "2bf65b09-a359-5973-9685-f193d412e3e4",
+      "translations": {
+        "pl": "45",
+        "es": "45",
+        "de": "45",
+        "fr": "45",
+        "uk": "45"
+      }
+    },
+    {
+      "term": "forty-six",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "46",
+      "contexts": [],
+      "id": "ff615852-29a0-5df8-9416-7eaf79c29436",
+      "translations": {
+        "pl": "46",
+        "es": "46",
+        "de": "46",
+        "fr": "46",
+        "uk": "46"
+      }
+    },
+    {
+      "term": "forty-eight",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "48",
+      "contexts": [],
+      "id": "8e39c387-4b08-5eff-936b-69e8e34929eb",
+      "translations": {
+        "pl": "48",
+        "es": "48",
+        "de": "48",
+        "fr": "48",
+        "uk": "48"
+      }
+    },
+    {
+      "term": "fifty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "50",
+      "contexts": [],
+      "id": "bb65f876-f989-557e-aa21-688fa017e61d",
+      "translations": {
+        "pl": "50",
+        "es": "50",
+        "de": "50",
+        "fr": "50",
+        "uk": "50"
+      }
+    },
+    {
+      "term": "fifty-one",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "51",
+      "contexts": [],
+      "id": "a925c0da-d99c-5650-84cd-2247c17c9d02",
+      "translations": {
+        "pl": "51",
+        "es": "51",
+        "de": "51",
+        "fr": "51",
+        "uk": "51"
+      }
+    },
+    {
+      "term": "fifty-three",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "53",
+      "contexts": [],
+      "id": "2061c01f-cd8e-5d95-812a-00542dd27360",
+      "translations": {
+        "pl": "53",
+        "es": "53",
+        "de": "53",
+        "fr": "53",
+        "uk": "53"
+      }
+    },
+    {
+      "term": "fifty-seven",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "57",
+      "contexts": [],
+      "id": "97784dfb-7f29-53a2-8766-5902e898ff80",
+      "translations": {
+        "pl": "57",
+        "es": "57",
+        "de": "57",
+        "fr": "57",
+        "uk": "57"
+      }
+    },
+    {
+      "term": "fifty-nine",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "59",
+      "contexts": [],
+      "id": "ef345267-d770-5b4e-b81c-7ab3821cb7a0",
+      "translations": {
+        "pl": "59",
+        "es": "59",
+        "de": "59",
+        "fr": "59",
+        "uk": "59"
+      }
+    },
+    {
+      "term": "sixty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "60",
+      "contexts": [],
+      "id": "6f8c4a67-fd2f-5228-a8f2-f78a9e689f59",
+      "translations": {
+        "pl": "60",
+        "es": "60",
+        "de": "60",
+        "fr": "60",
+        "uk": "60"
+      }
+    },
+    {
+      "term": "sixty-two",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "62",
+      "contexts": [],
+      "id": "cbe34fad-1315-59ad-a51b-ddaeb4e51fa1",
+      "translations": {
+        "pl": "62",
+        "es": "62",
+        "de": "62",
+        "fr": "62",
+        "uk": "62"
+      }
+    },
+    {
+      "term": "sixty-four",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "64",
+      "contexts": [],
+      "id": "b3b769ec-1837-58d3-8193-2cc74c0cc839",
+      "translations": {
+        "pl": "64",
+        "es": "64",
+        "de": "64",
+        "fr": "64",
+        "uk": "64"
+      }
+    },
+    {
+      "term": "sixty-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "65",
+      "contexts": [],
+      "id": "0849fdcd-2702-5b75-b825-1df245eee05b",
+      "translations": {
+        "pl": "65",
+        "es": "65",
+        "de": "65",
+        "fr": "65",
+        "uk": "65"
+      }
+    },
+    {
+      "term": "sixty-eight",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "68",
+      "contexts": [],
+      "id": "61f880ca-ab20-5443-a19b-6f1c9a941b97",
+      "translations": {
+        "pl": "68",
+        "es": "68",
+        "de": "68",
+        "fr": "68",
+        "uk": "68"
+      }
+    },
+    {
+      "term": "seventy",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "70",
+      "contexts": [],
+      "id": "5ef082f1-0663-520d-8202-cbef9c67857a",
+      "translations": {
+        "pl": "70",
+        "es": "70",
+        "de": "70",
+        "fr": "70",
+        "uk": "70"
+      }
+    },
+    {
+      "term": "seventy-one",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "71",
+      "contexts": [],
+      "id": "3894fdb5-fcb7-5d8c-9df6-a7a1977cf253",
+      "translations": {
+        "pl": "71",
+        "es": "71",
+        "de": "71",
+        "fr": "71",
+        "uk": "71"
+      }
+    },
+    {
+      "term": "seventy-three",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "73",
+      "contexts": [],
+      "id": "f11a563e-13d4-53b1-8cf1-c32b07fd7da9",
+      "translations": {
+        "pl": "73",
+        "es": "73",
+        "de": "73",
+        "fr": "73",
+        "uk": "73"
+      }
+    },
+    {
+      "term": "seventy-six",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "76",
+      "contexts": [],
+      "id": "af0dae92-fe9a-5fc0-860c-5651836648a7",
+      "translations": {
+        "pl": "76",
+        "es": "76",
+        "de": "76",
+        "fr": "76",
+        "uk": "76"
+      }
+    },
+    {
+      "term": "seventy-nine",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "79",
+      "contexts": [],
+      "id": "d9184dcf-eaa1-5578-9c84-3f146a36559c",
+      "translations": {
+        "pl": "79",
+        "es": "79",
+        "de": "79",
+        "fr": "79",
+        "uk": "79"
+      }
+    },
+    {
+      "term": "eighty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "80",
+      "contexts": [],
+      "id": "b02a72ba-b6c5-511e-b834-e7d5dd6418be",
+      "translations": {
+        "pl": "80",
+        "es": "80",
+        "de": "80",
+        "fr": "80",
+        "uk": "80"
+      }
+    },
+    {
+      "term": "eighty-two",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "82",
+      "contexts": [],
+      "id": "79628c54-7999-551e-8fad-2abdaea58a4d",
+      "translations": {
+        "pl": "82",
+        "es": "82",
+        "de": "82",
+        "fr": "82",
+        "uk": "82"
+      }
+    },
+    {
+      "term": "eighty-four",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "84",
+      "contexts": [],
+      "id": "f153f4d9-4043-57fb-9b63-ff19e7479863",
+      "translations": {
+        "pl": "84",
+        "es": "84",
+        "de": "84",
+        "fr": "84",
+        "uk": "84"
+      }
+    },
+    {
+      "term": "eighty-seven",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "87",
+      "contexts": [],
+      "id": "54655a7b-7897-5f33-996e-71f2bf94641b",
+      "translations": {
+        "pl": "87",
+        "es": "87",
+        "de": "87",
+        "fr": "87",
+        "uk": "87"
+      }
+    },
+    {
+      "term": "eighty-eight",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "88",
+      "contexts": [],
+      "id": "f37118c3-2de4-5336-812e-c795ff6983f9",
+      "translations": {
+        "pl": "88",
+        "es": "88",
+        "de": "88",
+        "fr": "88",
+        "uk": "88"
+      }
+    },
+    {
+      "term": "ninety",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "90",
+      "contexts": [],
+      "id": "179573fe-5dcd-5dae-a089-318854f67e6f",
+      "translations": {
+        "pl": "90",
+        "es": "90",
+        "de": "90",
+        "fr": "90",
+        "uk": "90"
+      }
+    },
+    {
+      "term": "ninety-one",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "91",
+      "contexts": [],
+      "id": "6dabceb8-438e-586c-8e5a-5a7979fd861a",
+      "translations": {
+        "pl": "91",
+        "es": "91",
+        "de": "91",
+        "fr": "91",
+        "uk": "91"
+      }
+    },
+    {
+      "term": "ninety-three",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "93",
+      "contexts": [],
+      "id": "73ba872d-c15b-5b77-a125-3c58ee4fcc20",
+      "translations": {
+        "pl": "93",
+        "es": "93",
+        "de": "93",
+        "fr": "93",
+        "uk": "93"
+      }
+    },
+    {
+      "term": "ninety-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "95",
+      "contexts": [],
+      "id": "09ee2795-e178-5d50-9cc8-eae919455aea",
+      "translations": {
+        "pl": "95",
+        "es": "95",
+        "de": "95",
+        "fr": "95",
+        "uk": "95"
+      }
+    },
+    {
+      "term": "ninety-nine",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "99",
+      "contexts": [],
+      "id": "400fa633-13d0-583b-8257-e2331593a77e",
+      "translations": {
+        "pl": "99",
+        "es": "99",
+        "de": "99",
+        "fr": "99",
+        "uk": "99"
+      }
+    },
+    {
+      "term": "one hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "100",
+      "contexts": [],
+      "id": "fa197c27-c4eb-58e6-88d5-0baa452b3e39",
+      "translations": {
+        "pl": "100",
+        "es": "100",
+        "de": "100",
+        "fr": "100",
+        "uk": "100"
+      }
+    },
+    {
+      "term": "one hundred and one",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "101",
+      "contexts": [],
+      "id": "927cef94-785a-536d-89fc-6421311ee782",
+      "translations": {
+        "pl": "101",
+        "es": "101",
+        "de": "101",
+        "fr": "101",
+        "uk": "101"
+      }
+    },
+    {
+      "term": "one hundred and ten",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "110",
+      "contexts": [],
+      "id": "22d24202-cc3e-56d9-b0df-0c971b8759da",
+      "translations": {
+        "pl": "110",
+        "es": "110",
+        "de": "110",
+        "fr": "110",
+        "uk": "110"
+      }
+    },
+    {
+      "term": "one hundred and fifteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "115",
+      "contexts": [],
+      "id": "176c2631-f38c-5c35-ab69-4e57479fb041",
+      "translations": {
+        "pl": "115",
+        "es": "115",
+        "de": "115",
+        "fr": "115",
+        "uk": "115"
+      }
+    },
+    {
+      "term": "one hundred and twenty-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "125",
+      "contexts": [],
+      "id": "323bf84e-862a-5070-8c2f-04af83cc8788",
+      "translations": {
+        "pl": "125",
+        "es": "125",
+        "de": "125",
+        "fr": "125",
+        "uk": "125"
+      }
+    },
+    {
+      "term": "one hundred and fifty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "150",
+      "contexts": [],
+      "id": "ba433776-f002-5ce0-85e1-2bc20d71963d",
+      "translations": {
+        "pl": "150",
+        "es": "150",
+        "de": "150",
+        "fr": "150",
+        "uk": "150"
+      }
+    },
+    {
+      "term": "two hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "200",
+      "contexts": [],
+      "id": "4d9eb323-be75-5122-8c7d-2a0db0cc7211",
+      "translations": {
+        "pl": "200",
+        "es": "200",
+        "de": "200",
+        "fr": "200",
+        "uk": "200"
+      }
+    },
+    {
+      "term": "two hundred and fifty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "250",
+      "contexts": [],
+      "id": "36957d8d-1223-5388-bab4-be3302649801",
+      "translations": {
+        "pl": "250",
+        "es": "250",
+        "de": "250",
+        "fr": "250",
+        "uk": "250"
+      }
+    },
+    {
+      "term": "three hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "300",
+      "contexts": [],
+      "id": "0298322c-4b80-566b-8896-fb9987d87512",
+      "translations": {
+        "pl": "300",
+        "es": "300",
+        "de": "300",
+        "fr": "300",
+        "uk": "300"
+      }
+    },
+    {
+      "term": "three hundred and sixty-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "365",
+      "contexts": [],
+      "id": "19835811-d27b-5260-a558-293f381f5a29",
+      "translations": {
+        "pl": "365",
+        "es": "365",
+        "de": "365",
+        "fr": "365",
+        "uk": "365"
+      }
+    },
+    {
+      "term": "four hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "400",
+      "contexts": [],
+      "id": "a73f39a2-e5b8-5285-b35c-ad6b797ece13",
+      "translations": {
+        "pl": "400",
+        "es": "400",
+        "de": "400",
+        "fr": "400",
+        "uk": "400"
+      }
+    },
+    {
+      "term": "four hundred and eighty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "480",
+      "contexts": [],
+      "id": "34b00622-21a8-575e-9055-6a9cacfcf59d",
+      "translations": {
+        "pl": "480",
+        "es": "480",
+        "de": "480",
+        "fr": "480",
+        "uk": "480"
+      }
+    },
+    {
+      "term": "five hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "500",
+      "contexts": [],
+      "id": "2ce819ca-3b01-5c25-b160-22888b81af7c",
+      "translations": {
+        "pl": "500",
+        "es": "500",
+        "de": "500",
+        "fr": "500",
+        "uk": "500"
+      }
+    },
+    {
+      "term": "five hundred and fifty-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "555",
+      "contexts": [],
+      "id": "573b9727-6170-5f6a-9521-3bb3f1f03e8f",
+      "translations": {
+        "pl": "555",
+        "es": "555",
+        "de": "555",
+        "fr": "555",
+        "uk": "555"
+      }
+    },
+    {
+      "term": "six hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "600",
+      "contexts": [],
+      "id": "de3c8316-a480-524b-af26-c5f58476b210",
+      "translations": {
+        "pl": "600",
+        "es": "600",
+        "de": "600",
+        "fr": "600",
+        "uk": "600"
+      }
+    },
+    {
+      "term": "seven hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "700",
+      "contexts": [],
+      "id": "a02ad895-9f2d-5a52-bdd2-ffa400d952e7",
+      "translations": {
+        "pl": "700",
+        "es": "700",
+        "de": "700",
+        "fr": "700",
+        "uk": "700"
+      }
+    },
+    {
+      "term": "seven hundred and twenty",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "720",
+      "contexts": [],
+      "id": "e1ebe804-1c58-5a79-97ed-ed63287f552b",
+      "translations": {
+        "pl": "720",
+        "es": "720",
+        "de": "720",
+        "fr": "720",
+        "uk": "720"
+      }
+    },
+    {
+      "term": "eight hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "800",
+      "contexts": [],
+      "id": "67222eed-0d17-55ec-a1e4-5158eb2d4268",
+      "translations": {
+        "pl": "800",
+        "es": "800",
+        "de": "800",
+        "fr": "800",
+        "uk": "800"
+      }
+    },
+    {
+      "term": "nine hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "900",
+      "contexts": [],
+      "id": "490d457d-ca8a-55ed-97e9-0409f32dcd48",
+      "translations": {
+        "pl": "900",
+        "es": "900",
+        "de": "900",
+        "fr": "900",
+        "uk": "900"
+      }
+    },
+    {
+      "term": "nine hundred and ninety-nine",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "999",
+      "contexts": [],
+      "id": "3955ee8e-6f90-55b6-bae5-c5b222532a58",
+      "translations": {
+        "pl": "999",
+        "es": "999",
+        "de": "999",
+        "fr": "999",
+        "uk": "999"
+      }
+    },
+    {
+      "term": "one thousand",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1000",
+      "contexts": [],
+      "id": "fb8e9c26-dcbe-512f-8a23-653721d88fe7",
+      "translations": {
+        "pl": "1000",
+        "es": "1000",
+        "de": "1000",
+        "fr": "1000",
+        "uk": "1000"
+      }
+    },
+    {
+      "term": "one thousand two hundred and thirty-four",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1234",
+      "contexts": [],
+      "id": "2d26973c-b0e3-54f3-ad77-025ffca35f49",
+      "translations": {
+        "pl": "1234",
+        "es": "1234",
+        "de": "1234",
+        "fr": "1234",
+        "uk": "1234"
+      }
+    },
+    {
+      "term": "one thousand five hundred",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1500",
+      "contexts": [],
+      "id": "7d432e13-a00f-5363-a95d-e2067f3944ab",
+      "translations": {
+        "pl": "1500",
+        "es": "1500",
+        "de": "1500",
+        "fr": "1500",
+        "uk": "1500"
+      }
+    },
+    {
+      "term": "one thousand nine hundred and eighty-nine",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1989",
+      "contexts": [],
+      "id": "60a24ac2-f194-5bda-8638-613e9a5fbf98",
+      "translations": {
+        "pl": "1989",
+        "es": "1989",
+        "de": "1989",
+        "fr": "1989",
+        "uk": "1989"
+      }
+    },
+    {
+      "term": "two thousand",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "2000",
+      "contexts": [],
+      "id": "756cfcfe-58c7-5087-86f6-26ab85220a06",
+      "translations": {
+        "pl": "2000",
+        "es": "2000",
+        "de": "2000",
+        "fr": "2000",
+        "uk": "2000"
+      }
+    },
+    {
+      "term": "two thousand and twenty-six",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "2026",
+      "contexts": [],
+      "id": "b64854fe-665a-55e0-a26e-6b4e75b4aade",
+      "translations": {
+        "pl": "2026",
+        "es": "2026",
+        "de": "2026",
+        "fr": "2026",
+        "uk": "2026"
+      }
+    },
+    {
+      "term": "three thousand four hundred and seven",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "3407",
+      "contexts": [],
+      "id": "1e481778-3ba4-5cd1-8025-cfa55194fd5a",
+      "translations": {
+        "pl": "3407",
+        "es": "3407",
+        "de": "3407",
+        "fr": "3407",
+        "uk": "3407"
+      }
+    },
+    {
+      "term": "five thousand",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "5000",
+      "contexts": [],
+      "id": "8ffcbdae-67a0-521e-a15b-3802622f4a35",
+      "translations": {
+        "pl": "5000",
+        "es": "5000",
+        "de": "5000",
+        "fr": "5000",
+        "uk": "5000"
+      }
+    },
+    {
+      "term": "eight thousand six hundred and fifty-two",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "8652",
+      "contexts": [],
+      "id": "b87da39b-e74c-5bd3-a9f7-83b48897f306",
+      "translations": {
+        "pl": "8652",
+        "es": "8652",
+        "de": "8652",
+        "fr": "8652",
+        "uk": "8652"
+      }
+    },
+    {
+      "term": "ten thousand",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "10000",
+      "contexts": [],
+      "id": "fa0dc35f-1f82-510d-b038-834a45c5a629",
+      "translations": {
+        "pl": "10000",
+        "es": "10000",
+        "de": "10000",
+        "fr": "10000",
+        "uk": "10000"
+      }
+    },
+    {
+      "term": "twelve thousand six hundred and seventy-five",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "12675",
+      "contexts": [],
+      "id": "6e5dfad6-0c6d-55f8-9a88-48771343889a",
+      "translations": {
+        "pl": "12675",
+        "es": "12675",
+        "de": "12675",
+        "fr": "12675",
+        "uk": "12675"
+      }
+    },
+    {
+      "term": "one hundred thousand",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "100000",
+      "contexts": [],
+      "id": "33b6d1bb-853e-57b9-a2e4-77ee4a3b8ba4",
+      "translations": {
+        "pl": "100000",
+        "es": "100000",
+        "de": "100000",
+        "fr": "100000",
+        "uk": "100000"
+      }
+    },
+    {
+      "term": "two hundred and fifty-three thousand four hundred and eighteen",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "253418",
+      "contexts": [],
+      "id": "36e37577-c02e-5fb3-b844-ba2c2157b2e6",
+      "translations": {
+        "pl": "253418",
+        "es": "253418",
+        "de": "253418",
+        "fr": "253418",
+        "uk": "253418"
+      }
+    },
+    {
+      "term": "one million",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1000000",
+      "contexts": [],
+      "id": "0220457c-0fa7-54a5-8fa4-5623ff252b71",
+      "translations": {
+        "pl": "1000000",
+        "es": "1000000",
+        "de": "1000000",
+        "fr": "1000000",
+        "uk": "1000000"
+      }
+    }
+  ]
+}

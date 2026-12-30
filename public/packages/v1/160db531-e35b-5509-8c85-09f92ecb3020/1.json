@@ -1,0 +1,1561 @@
+{
+  "packageId": "160db531-e35b-5509-8c85-09f92ecb3020",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a segunda-feira",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Começo um trabalho novo na segunda-feira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 40
+            }
+          ],
+          "id": "3272248e-89ba-53ff-ae09-d1145e583f22",
+          "translations": {
+            "pl": "W poniedziałek zaczynam nową pracę.",
+            "en": "I start a new job on Monday.",
+            "es": "Empiezo un trabajo nuevo el lunes.",
+            "de": "Am Montag fange ich eine neue Arbeit an.",
+            "fr": "Je commence un nouveau travail lundi.",
+            "uk": "У понеділок я починаю нову роботу."
+          }
+        }
+      ],
+      "id": "bd6b4ae3-6761-59dc-aed2-feef9dbfbe38",
+      "translations": {
+        "pl": "poniedziałek",
+        "en": "Monday",
+        "es": "lunes",
+        "de": "Montag",
+        "fr": "lundi",
+        "uk": "понеділок"
+      }
+    },
+    {
+      "term": "a terça-feira",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O museu está fechado na terça-feira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 35
+            }
+          ],
+          "id": "aefd0170-c975-5a9b-8e17-16627a2479a5",
+          "translations": {
+            "pl": "We wtorek muzeum jest zamknięte.",
+            "en": "The museum is closed on Tuesday.",
+            "es": "El museo está cerrado el martes.",
+            "de": "Am Dienstag ist das Museum geschlossen.",
+            "fr": "Le musée est fermé mardi.",
+            "uk": "У вівторок музей зачинений."
+          }
+        }
+      ],
+      "id": "f6935e6e-f818-5965-ba07-40fbe413a5fb",
+      "translations": {
+        "pl": "wtorek",
+        "en": "Tuesday",
+        "es": "martes",
+        "de": "Dienstag",
+        "fr": "mardi",
+        "uk": "вівторок"
+      }
+    },
+    {
+      "term": "a quarta-feira",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Vou ao dentista na quarta-feira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 31
+            }
+          ],
+          "id": "f23645e7-9214-53b9-bae6-8133c260c807",
+          "translations": {
+            "pl": "W środę idę do dentysty.",
+            "en": "I am going to the dentist on Wednesday.",
+            "es": "Voy al dentista el miércoles.",
+            "de": "Am Mittwoch gehe ich zum Zahnarzt.",
+            "fr": "Je vais chez le dentiste mercredi.",
+            "uk": "У середу я йду до стоматолога."
+          }
+        }
+      ],
+      "id": "24c276b9-4ee9-58a7-9360-0789ac8191a3",
+      "translations": {
+        "pl": "środa",
+        "en": "Wednesday",
+        "es": "miércoles",
+        "de": "Mittwoch",
+        "fr": "mercredi",
+        "uk": "середа"
+      }
+    },
+    {
+      "term": "a quinta-feira",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Temos um exame de história na quinta-feira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 42
+            }
+          ],
+          "id": "55f69685-69e9-5013-8d41-dd7fcd388895",
+          "translations": {
+            "pl": "W czwartek mamy egzamin z historii.",
+            "en": "We have a history exam on Thursday.",
+            "es": "Tenemos un examen de historia el jueves.",
+            "de": "Am Donnerstag haben wir eine Prüfung in Geschichte.",
+            "fr": "Nous avons un examen d'histoire jeudi.",
+            "uk": "У четвер у нас іспит з історії."
+          }
+        }
+      ],
+      "id": "b9ce2716-5982-5903-967b-1de559b2287a",
+      "translations": {
+        "pl": "czwartek",
+        "en": "Thursday",
+        "es": "jueves",
+        "de": "Donnerstag",
+        "fr": "jeudi",
+        "uk": "четвер"
+      }
+    },
+    {
+      "term": "a sexta-feira",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na sexta-feira acabo o trabalho às três.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 14
+            }
+          ],
+          "id": "117b1a24-be3f-5520-9645-72cf288a56db",
+          "translations": {
+            "pl": "W piątek kończę pracę o trzeciej.",
+            "en": "I finish work at three on Friday.",
+            "es": "Termino de trabajar a las tres el viernes.",
+            "de": "Am Freitag habe ich um drei Feierabend.",
+            "fr": "Vendredi, je finis le travail à trois heures.",
+            "uk": "У п'ятницю я закінчую роботу о третій."
+          }
+        }
+      ],
+      "id": "22a43095-7691-583e-a71e-a58f78cb27c4",
+      "translations": {
+        "pl": "piątek",
+        "en": "Friday",
+        "es": "viernes",
+        "de": "Freitag",
+        "fr": "vendredi",
+        "uk": "п'ятниця"
+      }
+    },
+    {
+      "term": "o sábado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O casamento da minha prima é no sábado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "030a0a0d-3538-5959-943b-c412339184b4",
+          "translations": {
+            "pl": "Ślub mojej kuzynki jest w sobotę.",
+            "en": "My cousin's wedding is on Saturday.",
+            "es": "La boda de mi prima es el sábado.",
+            "de": "Die Hochzeit meiner Cousine ist am Samstag.",
+            "fr": "Le mariage de ma cousine est samedi.",
+            "uk": "Весілля моєї двоюрідної сестри в суботу."
+          }
+        }
+      ],
+      "id": "85f3c121-6880-536e-9fbd-1f40cee6fb84",
+      "translations": {
+        "pl": "sobota",
+        "en": "Saturday",
+        "es": "sábado",
+        "de": "Samstag",
+        "fr": "samedi",
+        "uk": "субота"
+      }
+    },
+    {
+      "term": "o domingo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A avó vem no domingo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 20
+            }
+          ],
+          "id": "14404b4a-96b8-5452-8897-ddb2d2ff0c1c",
+          "translations": {
+            "pl": "Babcia przyjeżdża w niedzielę.",
+            "en": "Grandma is coming on Sunday.",
+            "es": "La abuela viene el domingo.",
+            "de": "Oma kommt am Sonntag.",
+            "fr": "Mamie vient dimanche.",
+            "uk": "Бабуся приїжджає в неділю."
+          }
+        }
+      ],
+      "id": "f9c94f4f-5512-5ef0-ad74-d371d9132158",
+      "translations": {
+        "pl": "niedziela",
+        "en": "Sunday",
+        "es": "domingo",
+        "de": "Sonntag",
+        "fr": "dimanche",
+        "uk": "неділя"
+      }
+    },
+    {
+      "term": "o fim de semana",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O que fazes no fim de semana?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 28
+            }
+          ],
+          "id": "aa17f6fa-e204-5330-bafa-1a859dfdc538",
+          "translations": {
+            "pl": "Co robisz w weekend?",
+            "en": "What are you doing at the weekend?",
+            "es": "¿Qué haces el fin de semana?",
+            "de": "Was machst du am Wochenende?",
+            "fr": "Qu'est-ce que tu fais ce week-end ?",
+            "uk": "Що ти робиш на вихідних?"
+          }
+        }
+      ],
+      "id": "d43440e2-daeb-50dd-80d2-fa771afe3af9",
+      "translations": {
+        "pl": "weekend",
+        "en": "weekend",
+        "es": "fin de semana",
+        "de": "Wochenende",
+        "fr": "week-end",
+        "uk": "вихідні"
+      }
+    },
+    {
+      "term": "janeiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Neva muitas vezes em janeiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "cc6c7c20-7a12-5e0f-bc98-c47a0b536847",
+          "translations": {
+            "pl": "W styczniu często pada śnieg.",
+            "en": "It often snows in January.",
+            "es": "Nieva a menudo en enero.",
+            "de": "Im Januar schneit es oft.",
+            "fr": "Il neige souvent en janvier.",
+            "uk": "У січні часто йде сніг."
+          }
+        }
+      ],
+      "id": "5f918ff1-8fe0-516b-b9d0-074d79037e7e",
+      "translations": {
+        "pl": "styczeń",
+        "en": "January",
+        "es": "enero",
+        "de": "Januar",
+        "fr": "janvier",
+        "uk": "січень"
+      }
+    },
+    {
+      "term": "fevereiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Em fevereiro há menos dias do que em janeiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "ed5e0a4b-8c3a-5aff-972a-d78717ea1d52",
+          "translations": {
+            "pl": "W lutym jest mniej dni niż w styczniu.",
+            "en": "There are fewer days in February than in January.",
+            "es": "En febrero hay menos días que en enero.",
+            "de": "Im Februar gibt es weniger Tage als im Januar.",
+            "fr": "En février, il y a moins de jours qu'en janvier.",
+            "uk": "У лютому менше днів, ніж у січні."
+          }
+        }
+      ],
+      "id": "5d904ddc-f36d-5f7c-a7eb-f0a64b55c670",
+      "translations": {
+        "pl": "luty",
+        "en": "February",
+        "es": "febrero",
+        "de": "Februar",
+        "fr": "février",
+        "uk": "лютий"
+      }
+    },
+    {
+      "term": "março",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Plantamos flores em março.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 25
+            }
+          ],
+          "id": "0f8e6196-e218-5c70-94cf-52dc68a10b8a",
+          "translations": {
+            "pl": "W marcu sadzimy kwiaty.",
+            "en": "We plant flowers in March.",
+            "es": "Plantamos flores en marzo.",
+            "de": "Im März pflanzen wir Blumen.",
+            "fr": "Nous plantons des fleurs en mars.",
+            "uk": "У березні ми садимо квіти."
+          }
+        }
+      ],
+      "id": "225b7d22-5b7f-566e-b0bb-699aa2b8a3a7",
+      "translations": {
+        "pl": "marzec",
+        "en": "March",
+        "es": "marzo",
+        "de": "März",
+        "fr": "mars",
+        "uk": "березень"
+      }
+    },
+    {
+      "term": "abril",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Chove muito em abril.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "696ec709-46a6-5579-b213-c320dabeaec3",
+          "translations": {
+            "pl": "W kwietniu często pada deszcz.",
+            "en": "It rains a lot in April.",
+            "es": "Llueve mucho en abril.",
+            "de": "Im April regnet es viel.",
+            "fr": "Il pleut beaucoup en avril.",
+            "uk": "У квітні часто йде дощ."
+          }
+        }
+      ],
+      "id": "257e81b7-8157-5721-9605-577c4a672886",
+      "translations": {
+        "pl": "kwiecień",
+        "en": "April",
+        "es": "abril",
+        "de": "April",
+        "fr": "avril",
+        "uk": "квітень"
+      }
+    },
+    {
+      "term": "maio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O parque está cheio de flores em maio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 37
+            }
+          ],
+          "id": "98bd385d-99ae-5af0-b89e-bfcdf88ff0ae",
+          "translations": {
+            "pl": "W maju park jest pełen kwiatów.",
+            "en": "The park is full of flowers in May.",
+            "es": "El parque está lleno de flores en mayo.",
+            "de": "Im Mai ist der Park voller Blumen.",
+            "fr": "Le parc est plein de fleurs en mai.",
+            "uk": "У травні парк повний квітів."
+          }
+        }
+      ],
+      "id": "17bd91a8-ba7d-5b4e-bab7-02acb2692b79",
+      "translations": {
+        "pl": "maj",
+        "en": "May",
+        "es": "mayo",
+        "de": "Mai",
+        "fr": "mai",
+        "uk": "травень"
+      }
+    },
+    {
+      "term": "junho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha irmã acaba a universidade em junho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 42
+            }
+          ],
+          "id": "ced0d97d-f877-59b1-9de1-cd62258534f3",
+          "translations": {
+            "pl": "Moja siostra kończy studia w czerwcu.",
+            "en": "My sister finishes university in June.",
+            "es": "Mi hermana termina la universidad en junio.",
+            "de": "Meine Schwester beendet im Juni ihr Studium.",
+            "fr": "Ma sœur termine ses études en juin.",
+            "uk": "Моя сестра закінчує університет у червні."
+          }
+        }
+      ],
+      "id": "b53740c4-c84d-5058-879e-f912b6c87493",
+      "translations": {
+        "pl": "czerwiec",
+        "en": "June",
+        "es": "junio",
+        "de": "Juni",
+        "fr": "juin",
+        "uk": "червень"
+      }
+    },
+    {
+      "term": "julho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não tenho aulas em julho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 24
+            }
+          ],
+          "id": "b3eca2e6-c25a-54f8-81f4-de1e78b43239",
+          "translations": {
+            "pl": "W lipcu nie mam lekcji.",
+            "en": "I don't have lessons in July.",
+            "es": "No tengo clases en julio.",
+            "de": "Im Juli habe ich keinen Unterricht.",
+            "fr": "Je n'ai pas cours en juillet.",
+            "uk": "У липні в мене немає уроків."
+          }
+        }
+      ],
+      "id": "6eacdd5e-5028-5ef8-87ed-e03ae4e1e1a3",
+      "translations": {
+        "pl": "lipiec",
+        "en": "July",
+        "es": "julio",
+        "de": "Juli",
+        "fr": "juillet",
+        "uk": "липень"
+      }
+    },
+    {
+      "term": "agosto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Há muitos turistas aqui em agosto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 33
+            }
+          ],
+          "id": "af2c59fb-4e51-5f93-a7a1-e5421cd83f7a",
+          "translations": {
+            "pl": "W sierpniu jest tu wielu turystów.",
+            "en": "There are many tourists here in August.",
+            "es": "Hay muchos turistas aquí en agosto.",
+            "de": "Im August sind hier viele Touristen.",
+            "fr": "Il y a beaucoup de touristes ici en août.",
+            "uk": "У серпні тут багато туристів."
+          }
+        }
+      ],
+      "id": "8b075c27-426d-522f-bf6a-1c135b0fcae9",
+      "translations": {
+        "pl": "sierpień",
+        "en": "August",
+        "es": "agosto",
+        "de": "August",
+        "fr": "août",
+        "uk": "серпень"
+      }
+    },
+    {
+      "term": "setembro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "As crianças voltam à escola em setembro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 39
+            }
+          ],
+          "id": "5ae75a19-ca55-52a4-ad79-dde9352f69be",
+          "translations": {
+            "pl": "We wrześniu dzieci wracają do szkoły.",
+            "en": "The children go back to school in September.",
+            "es": "Los niños vuelven al colegio en septiembre.",
+            "de": "Im September gehen die Kinder wieder zur Schule.",
+            "fr": "Les enfants retournent à l'école en septembre.",
+            "uk": "У вересні діти повертаються до школи."
+          }
+        }
+      ],
+      "id": "e03bb399-1670-572a-b6a4-86cfb9d5c398",
+      "translations": {
+        "pl": "wrzesień",
+        "en": "September",
+        "es": "septiembre",
+        "de": "September",
+        "fr": "septembre",
+        "uk": "вересень"
+      }
+    },
+    {
+      "term": "outubro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "As folhas estão amarelas em outubro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 35
+            }
+          ],
+          "id": "6da21944-13dd-548b-bcec-00da0925b268",
+          "translations": {
+            "pl": "W październiku liście są żółte.",
+            "en": "The leaves are yellow in October.",
+            "es": "Las hojas están amarillas en octubre.",
+            "de": "Im Oktober sind die Blätter gelb.",
+            "fr": "Les feuilles sont jaunes en octobre.",
+            "uk": "У жовтні листя жовте."
+          }
+        }
+      ],
+      "id": "4b8eea25-bdca-5c8e-886c-b9395341511b",
+      "translations": {
+        "pl": "październik",
+        "en": "October",
+        "es": "octubre",
+        "de": "Oktober",
+        "fr": "octobre",
+        "uk": "жовтень"
+      }
+    },
+    {
+      "term": "novembro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Escurece cedo em novembro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 25
+            }
+          ],
+          "id": "726a0181-1cac-545e-a69d-ce89ca443bea",
+          "translations": {
+            "pl": "W listopadzie szybko robi się ciemno.",
+            "en": "It gets dark early in November.",
+            "es": "Oscurece pronto en noviembre.",
+            "de": "Im November wird es früh dunkel.",
+            "fr": "Il fait nuit tôt en novembre.",
+            "uk": "У листопаді рано темніє."
+          }
+        }
+      ],
+      "id": "547e36b9-3152-5a2f-b72e-9fc44ea2c446",
+      "translations": {
+        "pl": "listopad",
+        "en": "November",
+        "es": "noviembre",
+        "de": "November",
+        "fr": "novembre",
+        "uk": "листопад"
+      }
+    },
+    {
+      "term": "dezembro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Compramos presentes em dezembro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "0bde417a-2918-5049-af73-05ae33b4a202",
+          "translations": {
+            "pl": "W grudniu kupujemy prezenty.",
+            "en": "We buy presents in December.",
+            "es": "Compramos regalos en diciembre.",
+            "de": "Im Dezember kaufen wir Geschenke.",
+            "fr": "Nous achetons des cadeaux en décembre.",
+            "uk": "У грудні ми купуємо подарунки."
+          }
+        }
+      ],
+      "id": "89e32d53-94f7-5efe-879e-183f17083bc7",
+      "translations": {
+        "pl": "grudzień",
+        "en": "December",
+        "es": "diciembre",
+        "de": "Dezember",
+        "fr": "décembre",
+        "uk": "грудень"
+      }
+    },
+    {
+      "term": "a primavera",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Os pássaros voltam na primavera.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 31
+            }
+          ],
+          "id": "ca95ebd1-ee7c-5d9e-933e-1bb61614763c",
+          "translations": {
+            "pl": "Ptaki wracają na wiosnę.",
+            "en": "The birds come back in spring.",
+            "es": "Los pájaros vuelven en primavera.",
+            "de": "Die Vögel kommen im Frühling zurück.",
+            "fr": "Les oiseaux reviennent au printemps.",
+            "uk": "Птахи повертаються навесні."
+          }
+        }
+      ],
+      "id": "175a420c-d17f-5962-9bea-bf8828e5cad8",
+      "translations": {
+        "pl": "wiosna",
+        "en": "spring",
+        "es": "primavera",
+        "de": "Frühling",
+        "fr": "printemps",
+        "uk": "весна"
+      }
+    },
+    {
+      "term": "o verão",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aqui o verão é muito quente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "986cc0c5-e99a-5f99-97e7-650cea9c0ee1",
+          "translations": {
+            "pl": "Lato jest tu bardzo gorące.",
+            "en": "The summer here is very hot.",
+            "es": "Aquí el verano es muy caluroso.",
+            "de": "Der Sommer ist hier sehr heiß.",
+            "fr": "Ici, l'été est très chaud.",
+            "uk": "Літо тут дуже спекотне."
+          }
+        }
+      ],
+      "id": "ee8e5c09-bc3d-5a6d-872e-44f506a75101",
+      "translations": {
+        "pl": "lato",
+        "en": "summer",
+        "es": "verano",
+        "de": "Sommer",
+        "fr": "été",
+        "uk": "літо"
+      }
+    },
+    {
+      "term": "o outono",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha estação preferida é o outono.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 36
+            }
+          ],
+          "id": "4ca2e972-8858-5864-ba54-a7f8c1b77faa",
+          "translations": {
+            "pl": "Moja ulubiona pora roku to jesień.",
+            "en": "My favourite season is autumn.",
+            "es": "Mi estación favorita es el otoño.",
+            "de": "Meine Lieblingsjahreszeit ist der Herbst.",
+            "fr": "Ma saison préférée est l'automne.",
+            "uk": "Моя улюблена пора року — осінь."
+          }
+        }
+      ],
+      "id": "a0936e43-08a1-5cca-9fda-b75fe7d1611e",
+      "translations": {
+        "pl": "jesień",
+        "en": "autumn",
+        "es": "otoño",
+        "de": "Herbst",
+        "fr": "automne",
+        "uk": "осінь"
+      }
+    },
+    {
+      "term": "o inverno",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No meu país o inverno é longo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "996cff43-0a38-56c2-85ad-e57e62c827c3",
+          "translations": {
+            "pl": "W moim kraju zima jest długa.",
+            "en": "The winter is long in my country.",
+            "es": "En mi país el invierno es largo.",
+            "de": "In meinem Land ist der Winter lang.",
+            "fr": "Dans mon pays, l'hiver est long.",
+            "uk": "У моїй країні зима довга."
+          }
+        }
+      ],
+      "id": "57f43fcb-f270-5de2-a17d-6fa32973aef5",
+      "translations": {
+        "pl": "zima",
+        "en": "winter",
+        "es": "invierno",
+        "de": "Winter",
+        "fr": "hiver",
+        "uk": "зима"
+      }
+    },
+    {
+      "term": "o dia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nesse dia não posso vir.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 9
+            }
+          ],
+          "id": "f9ff88b9-2585-57d5-8fa0-38076568c927",
+          "translations": {
+            "pl": "Tego dnia nie mogę przyjść.",
+            "en": "I can't come on that day.",
+            "es": "Ese día no puedo venir.",
+            "de": "An diesem Tag kann ich nicht kommen.",
+            "fr": "Ce jour-là, je ne peux pas venir.",
+            "uk": "Того дня я не можу прийти."
+          }
+        }
+      ],
+      "id": "6524a53c-220c-5a8c-b88b-d72bbe40a424",
+      "translations": {
+        "pl": "dzień",
+        "en": "day",
+        "es": "día",
+        "de": "Tag",
+        "fr": "jour",
+        "uk": "день"
+      }
+    },
+    {
+      "term": "a semana",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A semana tem sete dias.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 8
+            }
+          ],
+          "id": "6a733404-e258-5aa2-bd7e-a5869cb0314b",
+          "translations": {
+            "pl": "Tydzień ma siedem dni.",
+            "en": "There are seven days in a week.",
+            "es": "La semana tiene siete días.",
+            "de": "Die Woche hat sieben Tage.",
+            "fr": "La semaine a sept jours.",
+            "uk": "Тиждень має сім днів."
+          }
+        }
+      ],
+      "id": "07ac08ff-4791-59ed-9084-f8872b1a8d57",
+      "translations": {
+        "pl": "tydzień",
+        "en": "week",
+        "es": "semana",
+        "de": "Woche",
+        "fr": "semaine",
+        "uk": "тиждень"
+      }
+    },
+    {
+      "term": "o mês",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este mês é muito caro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 8
+            }
+          ],
+          "id": "4346b922-813e-5981-b20d-31f5bf91f058",
+          "translations": {
+            "pl": "Ten miesiąc jest bardzo drogi.",
+            "en": "This month is very expensive.",
+            "es": "Este mes es muy caro.",
+            "de": "Dieser Monat ist sehr teuer.",
+            "fr": "Ce mois-ci est très cher.",
+            "uk": "Цей місяць дуже дорогий."
+          }
+        }
+      ],
+      "id": "c19018d4-e188-5cb8-81bf-03b7e987e278",
+      "translations": {
+        "pl": "miesiąc",
+        "en": "month",
+        "es": "mes",
+        "de": "Monat",
+        "fr": "mois",
+        "uk": "місяць"
+      }
+    },
+    {
+      "term": "o ano",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu filho tem um ano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 22
+            }
+          ],
+          "id": "5fa8ddcb-3c2f-5e15-b1b9-41f83f021b43",
+          "translations": {
+            "pl": "Mój syn ma jeden rok.",
+            "en": "My son is one year old.",
+            "es": "Mi hijo tiene un año.",
+            "de": "Mein Sohn ist ein Jahr alt.",
+            "fr": "Mon fils a un an.",
+            "uk": "Моєму синові один рік."
+          }
+        }
+      ],
+      "id": "10b81d23-8747-5d82-84c7-01152c4b0583",
+      "translations": {
+        "pl": "rok",
+        "en": "year",
+        "es": "año",
+        "de": "Jahr",
+        "fr": "année",
+        "uk": "рік"
+      }
+    },
+    {
+      "term": "a hora",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Estou à tua espera há uma hora.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 30
+            }
+          ],
+          "id": "463c61c9-2e21-587c-8f93-965990cd5a31",
+          "translations": {
+            "pl": "Czekam na ciebie od godziny.",
+            "en": "I have been waiting for you for an hour.",
+            "es": "Te espero desde hace una hora.",
+            "de": "Ich warte seit einer Stunde auf dich.",
+            "fr": "Je t'attends depuis une heure.",
+            "uk": "Я чекаю на тебе вже годину."
+          }
+        }
+      ],
+      "id": "a174b2b0-4008-5718-a176-948f34d5d783",
+      "translations": {
+        "pl": "godzina",
+        "en": "hour",
+        "es": "hora",
+        "de": "Stunde",
+        "fr": "heure",
+        "uk": "година"
+      }
+    },
+    {
+      "term": "o minuto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dá-me um minuto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "9b2be052-f5f7-5a44-9a21-f08305eeba9d",
+          "translations": {
+            "pl": "Daj mi jedną minutę.",
+            "en": "Give me one minute.",
+            "es": "Dame un minuto.",
+            "de": "Gib mir eine Minute.",
+            "fr": "Donne-moi une minute.",
+            "uk": "Дай мені одну хвилину."
+          }
+        }
+      ],
+      "id": "ee8fd480-5b8c-57b5-9580-c444084191ba",
+      "translations": {
+        "pl": "minuta",
+        "en": "minute",
+        "es": "minuto",
+        "de": "Minute",
+        "fr": "minute",
+        "uk": "хвилина"
+      }
+    },
+    {
+      "term": "o aniversário",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoje é o aniversário da minha mãe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 20
+            }
+          ],
+          "id": "f84c919a-765d-53aa-9271-14f063299491",
+          "translations": {
+            "pl": "Dziś są urodziny mojej mamy.",
+            "en": "Today is my mum's birthday.",
+            "es": "Hoy es el cumpleaños de mi madre.",
+            "de": "Heute hat meine Mutter Geburtstag.",
+            "fr": "Aujourd'hui, c'est l'anniversaire de ma mère.",
+            "uk": "Сьогодні день народження моєї мами."
+          }
+        }
+      ],
+      "id": "17462ae7-84a5-53ea-bf50-793b2f790e84",
+      "translations": {
+        "pl": "urodziny",
+        "en": "birthday",
+        "es": "cumpleaños",
+        "de": "Geburtstag",
+        "fr": "anniversaire",
+        "uk": "день народження"
+      }
+    },
+    {
+      "term": "de manhã",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Corro no parque de manhã.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 24
+            }
+          ],
+          "id": "377a189b-ecb3-57a8-9cd2-a195c05e7633",
+          "translations": {
+            "pl": "Rano biegam w parku.",
+            "en": "I run in the park in the morning.",
+            "es": "Corro en el parque por la mañana.",
+            "de": "Morgens laufe ich im Park.",
+            "fr": "Le matin, je cours dans le parc.",
+            "uk": "Вранці я бігаю в парку."
+          }
+        }
+      ],
+      "id": "fdc49beb-9c4a-5996-a184-9073a03fda46",
+      "translations": {
+        "pl": "rano",
+        "en": "in the morning",
+        "es": "por la mañana",
+        "de": "morgens",
+        "fr": "le matin",
+        "uk": "вранці"
+      }
+    },
+    {
+      "term": "à tarde",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Visito o meu avô à tarde.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "ee137d59-5f09-54a8-a1c7-959ae34d87c2",
+          "translations": {
+            "pl": "Po południu odwiedzam dziadka.",
+            "en": "I visit my grandfather in the afternoon.",
+            "es": "Visito a mi abuelo por la tarde.",
+            "de": "Nachmittags besuche ich meinen Opa.",
+            "fr": "L'après-midi, je rends visite à mon grand-père.",
+            "uk": "Після обіду я відвідую дідуся."
+          }
+        }
+      ],
+      "id": "571087fd-cc26-5a8a-b800-1e4c1cc546d5",
+      "translations": {
+        "pl": "po południu",
+        "en": "in the afternoon",
+        "es": "por la tarde",
+        "de": "nachmittags",
+        "fr": "l'après-midi",
+        "uk": "після обіду"
+      }
+    },
+    {
+      "term": "à noite",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A rua é calma à noite.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "22f87b01-90e7-5c80-a199-b25ceec27af3",
+          "translations": {
+            "pl": "W nocy ulica jest cicha.",
+            "en": "The street is quiet at night.",
+            "es": "La calle es tranquila por la noche.",
+            "de": "Nachts ist die Straße ruhig.",
+            "fr": "La nuit, la rue est calme.",
+            "uk": "Вночі вулиця тиха."
+          }
+        }
+      ],
+      "id": "9965381a-c639-574f-b4d9-32b3221aa675",
+      "translations": {
+        "pl": "w nocy",
+        "en": "at night",
+        "es": "por la noche",
+        "de": "nachts",
+        "fr": "la nuit",
+        "uk": "вночі"
+      }
+    },
+    {
+      "term": "hoje",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não tenho tempo hoje.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "afcb1ef7-ac0c-56c4-832f-cb9953db8465",
+          "translations": {
+            "pl": "Dzisiaj nie mam czasu.",
+            "en": "I don't have time today.",
+            "es": "No tengo tiempo hoy.",
+            "de": "Heute habe ich keine Zeit.",
+            "fr": "Je n'ai pas le temps aujourd'hui.",
+            "uk": "Сьогодні я не маю часу."
+          }
+        }
+      ],
+      "id": "7fb387c5-f13f-51d2-8e40-fead5cedea37",
+      "translations": {
+        "pl": "dzisiaj",
+        "en": "today",
+        "es": "hoy",
+        "de": "heute",
+        "fr": "aujourd'hui",
+        "uk": "сьогодні"
+      }
+    },
+    {
+      "term": "amanhã",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ligo-te amanhã.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "9e7a625e-c405-53e3-aaf9-446dab7d3c2f",
+          "translations": {
+            "pl": "Zadzwonię do ciebie jutro.",
+            "en": "I'll call you tomorrow.",
+            "es": "Te llamo mañana.",
+            "de": "Ich rufe dich morgen an.",
+            "fr": "Je t'appelle demain.",
+            "uk": "Я подзвоню тобі завтра."
+          }
+        }
+      ],
+      "id": "d57db5ad-73e2-5844-942b-d11fd7c8b491",
+      "translations": {
+        "pl": "jutro",
+        "en": "tomorrow",
+        "es": "mañana",
+        "de": "morgen",
+        "fr": "demain",
+        "uk": "завтра"
+      }
+    },
+    {
+      "term": "ontem",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Estive doente ontem.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 19
+            }
+          ],
+          "id": "a497cd4d-a66f-51ec-927b-14ab99aad271",
+          "translations": {
+            "pl": "Wczoraj byłem chory.",
+            "en": "I was ill yesterday.",
+            "es": "Estuve enfermo ayer.",
+            "de": "Ich war gestern krank.",
+            "fr": "J'étais malade hier.",
+            "uk": "Вчора я був хворий."
+          }
+        }
+      ],
+      "id": "9594269c-8690-5cc6-a510-7474ed3c6fc2",
+      "translations": {
+        "pl": "wczoraj",
+        "en": "yesterday",
+        "es": "ayer",
+        "de": "gestern",
+        "fr": "hier",
+        "uk": "вчора"
+      }
+    },
+    {
+      "term": "agora",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho de ir agora.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "713bc9c1-3504-57f3-a85f-961473ad031b",
+          "translations": {
+            "pl": "Muszę teraz iść.",
+            "en": "I have to go now.",
+            "es": "Tengo que irme ahora.",
+            "de": "Ich muss jetzt gehen.",
+            "fr": "Je dois partir maintenant.",
+            "uk": "Мені зараз треба йти."
+          }
+        }
+      ],
+      "id": "5a27b33b-4fe1-57b9-a42c-975c4e8fb062",
+      "translations": {
+        "pl": "teraz",
+        "en": "now",
+        "es": "ahora",
+        "de": "jetzt",
+        "fr": "maintenant",
+        "uk": "зараз"
+      }
+    },
+    {
+      "term": "sempre",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ela está sempre de bom humor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "8a85a6f2-970e-513d-b993-cf33c827bf4d",
+          "translations": {
+            "pl": "Ona zawsze ma dobry humor.",
+            "en": "She is always in a good mood.",
+            "es": "Ella siempre está de buen humor.",
+            "de": "Sie hat immer gute Laune.",
+            "fr": "Elle est toujours de bonne humeur.",
+            "uk": "Вона завжди в гарному настрої."
+          }
+        }
+      ],
+      "id": "09437dbf-114a-5187-b23b-a22dc7c18dad",
+      "translations": {
+        "pl": "zawsze",
+        "en": "always",
+        "es": "siempre",
+        "de": "immer",
+        "fr": "toujours",
+        "uk": "завжди"
+      }
+    },
+    {
+      "term": "nunca",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ele nunca toma o pequeno-almoço.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "5edfae72-31d8-5780-b023-2023ffaa42a1",
+          "translations": {
+            "pl": "On nigdy nie je śniadania.",
+            "en": "He never has breakfast.",
+            "es": "Él nunca desayuna.",
+            "de": "Er frühstückt nie.",
+            "fr": "Il ne prend jamais de petit-déjeuner.",
+            "uk": "Він ніколи не снідає."
+          }
+        }
+      ],
+      "id": "25980cb3-5fab-5984-b7cf-bea63ddc1d86",
+      "translations": {
+        "pl": "nigdy",
+        "en": "never",
+        "es": "nunca",
+        "de": "nie",
+        "fr": "jamais",
+        "uk": "ніколи"
+      }
+    },
+    {
+      "term": "cedo",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Durante a semana levanto-me cedo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 32
+            }
+          ],
+          "id": "e4dfba33-5bef-5327-ab7e-7aa7039bc533",
+          "translations": {
+            "pl": "W tygodniu wstaję wcześnie.",
+            "en": "I get up early during the week.",
+            "es": "Entre semana me levanto temprano.",
+            "de": "Unter der Woche stehe ich früh auf.",
+            "fr": "En semaine, je me lève tôt.",
+            "uk": "У будні я встаю рано."
+          }
+        }
+      ],
+      "id": "dd483df1-7693-5392-a2a9-a6cb0656f998",
+      "translations": {
+        "pl": "wcześnie",
+        "en": "early",
+        "es": "temprano",
+        "de": "früh",
+        "fr": "tôt",
+        "uk": "рано"
+      }
+    },
+    {
+      "term": "tarde",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu filho volta tarde.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "47bc08a4-d9c9-5067-987a-31148088b3c2",
+          "translations": {
+            "pl": "Mój syn wraca późno.",
+            "en": "My son comes back late.",
+            "es": "Mi hijo vuelve tarde.",
+            "de": "Mein Sohn kommt spät zurück.",
+            "fr": "Mon fils rentre tard.",
+            "uk": "Мій син повертається пізно."
+          }
+        }
+      ],
+      "id": "51049e27-3cfe-555f-b0fa-4278c42d6c9a",
+      "translations": {
+        "pl": "późno",
+        "en": "late",
+        "es": "tarde",
+        "de": "spät",
+        "fr": "tard",
+        "uk": "пізно"
+      }
+    }
+  ]
+}

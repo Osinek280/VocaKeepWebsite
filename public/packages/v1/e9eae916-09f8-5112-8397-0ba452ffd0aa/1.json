@@ -1,0 +1,1527 @@
+{
+  "packageId": "e9eae916-09f8-5112-8397-0ba452ffd0aa",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "uno",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1",
+      "contexts": [],
+      "id": "eeb4ab46-f287-5faa-adfb-49759e67ceee",
+      "translations": {
+        "pl": "1",
+        "en": "1",
+        "de": "1",
+        "fr": "1",
+        "uk": "1"
+      }
+    },
+    {
+      "term": "dos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "2",
+      "contexts": [],
+      "id": "5c95d642-56c7-5216-9de2-0b48a4fc6b87",
+      "translations": {
+        "pl": "2",
+        "en": "2",
+        "de": "2",
+        "fr": "2",
+        "uk": "2"
+      }
+    },
+    {
+      "term": "tres",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "3",
+      "contexts": [],
+      "id": "46156e86-4f78-51b2-ade4-bb21d73a7f6f",
+      "translations": {
+        "pl": "3",
+        "en": "3",
+        "de": "3",
+        "fr": "3",
+        "uk": "3"
+      }
+    },
+    {
+      "term": "cuatro",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "4",
+      "contexts": [],
+      "id": "1650bf8a-5e58-595d-833f-609cadde8778",
+      "translations": {
+        "pl": "4",
+        "en": "4",
+        "de": "4",
+        "fr": "4",
+        "uk": "4"
+      }
+    },
+    {
+      "term": "cinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "5",
+      "contexts": [],
+      "id": "f35ae3e4-1fb5-52a0-90c7-4f1e916bde3a",
+      "translations": {
+        "pl": "5",
+        "en": "5",
+        "de": "5",
+        "fr": "5",
+        "uk": "5"
+      }
+    },
+    {
+      "term": "seis",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "6",
+      "contexts": [],
+      "id": "652547a5-6b27-5985-a111-e700d57729a2",
+      "translations": {
+        "pl": "6",
+        "en": "6",
+        "de": "6",
+        "fr": "6",
+        "uk": "6"
+      }
+    },
+    {
+      "term": "siete",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "7",
+      "contexts": [],
+      "id": "614d4850-c6ee-531d-9bb5-dc168be7dc4a",
+      "translations": {
+        "pl": "7",
+        "en": "7",
+        "de": "7",
+        "fr": "7",
+        "uk": "7"
+      }
+    },
+    {
+      "term": "ocho",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "8",
+      "contexts": [],
+      "id": "71e2a48b-2ce7-5ab4-892e-71adbdcf9f91",
+      "translations": {
+        "pl": "8",
+        "en": "8",
+        "de": "8",
+        "fr": "8",
+        "uk": "8"
+      }
+    },
+    {
+      "term": "nueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "9",
+      "contexts": [],
+      "id": "e9724382-bd15-5ae9-ae87-11c26235ff70",
+      "translations": {
+        "pl": "9",
+        "en": "9",
+        "de": "9",
+        "fr": "9",
+        "uk": "9"
+      }
+    },
+    {
+      "term": "diez",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "10",
+      "contexts": [],
+      "id": "72964982-5588-5185-bfae-d717dadfd95b",
+      "translations": {
+        "pl": "10",
+        "en": "10",
+        "de": "10",
+        "fr": "10",
+        "uk": "10"
+      }
+    },
+    {
+      "term": "once",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "11",
+      "contexts": [],
+      "id": "ee47505e-c071-5ba1-898e-9139c6931662",
+      "translations": {
+        "pl": "11",
+        "en": "11",
+        "de": "11",
+        "fr": "11",
+        "uk": "11"
+      }
+    },
+    {
+      "term": "doce",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "12",
+      "contexts": [],
+      "id": "5e3a11fd-ec30-5787-a141-38a54ba689ba",
+      "translations": {
+        "pl": "12",
+        "en": "12",
+        "de": "12",
+        "fr": "12",
+        "uk": "12"
+      }
+    },
+    {
+      "term": "trece",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "13",
+      "contexts": [],
+      "id": "9207b204-4faa-56a7-a6c5-76a8475a2a88",
+      "translations": {
+        "pl": "13",
+        "en": "13",
+        "de": "13",
+        "fr": "13",
+        "uk": "13"
+      }
+    },
+    {
+      "term": "catorce",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "14",
+      "contexts": [],
+      "id": "0f2b2d13-a204-5ca4-bf51-bf849de02bce",
+      "translations": {
+        "pl": "14",
+        "en": "14",
+        "de": "14",
+        "fr": "14",
+        "uk": "14"
+      }
+    },
+    {
+      "term": "quince",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "15",
+      "contexts": [],
+      "id": "5ab41ebf-4c4c-59bb-b1d7-06780efcf559",
+      "translations": {
+        "pl": "15",
+        "en": "15",
+        "de": "15",
+        "fr": "15",
+        "uk": "15"
+      }
+    },
+    {
+      "term": "dieciséis",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "16",
+      "contexts": [],
+      "id": "a63dbdc9-9118-5a64-8bd6-d6b461ffc8ca",
+      "translations": {
+        "pl": "16",
+        "en": "16",
+        "de": "16",
+        "fr": "16",
+        "uk": "16"
+      }
+    },
+    {
+      "term": "diecisiete",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "17",
+      "contexts": [],
+      "id": "2772358e-e685-519c-8138-eba7e2ceb24e",
+      "translations": {
+        "pl": "17",
+        "en": "17",
+        "de": "17",
+        "fr": "17",
+        "uk": "17"
+      }
+    },
+    {
+      "term": "dieciocho",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "18",
+      "contexts": [],
+      "id": "09bacb1f-a21e-5f45-88ed-e2a3b59c0f69",
+      "translations": {
+        "pl": "18",
+        "en": "18",
+        "de": "18",
+        "fr": "18",
+        "uk": "18"
+      }
+    },
+    {
+      "term": "diecinueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "19",
+      "contexts": [],
+      "id": "cdcb6810-e43d-59c1-9c9f-d593d415a949",
+      "translations": {
+        "pl": "19",
+        "en": "19",
+        "de": "19",
+        "fr": "19",
+        "uk": "19"
+      }
+    },
+    {
+      "term": "veinte",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "20",
+      "contexts": [],
+      "id": "42ec9041-040f-567f-ba91-5029a49949c8",
+      "translations": {
+        "pl": "20",
+        "en": "20",
+        "de": "20",
+        "fr": "20",
+        "uk": "20"
+      }
+    },
+    {
+      "term": "veintiuno",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "21",
+      "contexts": [],
+      "id": "447cc95b-cbba-57f9-9106-fe413d4ffcf3",
+      "translations": {
+        "pl": "21",
+        "en": "21",
+        "de": "21",
+        "fr": "21",
+        "uk": "21"
+      }
+    },
+    {
+      "term": "veintidós",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "22",
+      "contexts": [],
+      "id": "09f37124-1b33-5152-8bee-6d318597c8ee",
+      "translations": {
+        "pl": "22",
+        "en": "22",
+        "de": "22",
+        "fr": "22",
+        "uk": "22"
+      }
+    },
+    {
+      "term": "veintitrés",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "23",
+      "contexts": [],
+      "id": "2c47af20-c6fc-5ed3-8bac-c63603f4807b",
+      "translations": {
+        "pl": "23",
+        "en": "23",
+        "de": "23",
+        "fr": "23",
+        "uk": "23"
+      }
+    },
+    {
+      "term": "veinticinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "25",
+      "contexts": [],
+      "id": "1dedd693-e72c-5f04-bef0-14289d5137bc",
+      "translations": {
+        "pl": "25",
+        "en": "25",
+        "de": "25",
+        "fr": "25",
+        "uk": "25"
+      }
+    },
+    {
+      "term": "veintiséis",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "26",
+      "contexts": [],
+      "id": "71f07f35-a7ef-500e-b1cc-f29cef2db5de",
+      "translations": {
+        "pl": "26",
+        "en": "26",
+        "de": "26",
+        "fr": "26",
+        "uk": "26"
+      }
+    },
+    {
+      "term": "veintiocho",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "28",
+      "contexts": [],
+      "id": "d8403850-322b-5aa8-b0ac-c0eb5d4fb3e6",
+      "translations": {
+        "pl": "28",
+        "en": "28",
+        "de": "28",
+        "fr": "28",
+        "uk": "28"
+      }
+    },
+    {
+      "term": "treinta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "30",
+      "contexts": [],
+      "id": "3d4ccd55-524f-5d57-8f9e-eed74f080e68",
+      "translations": {
+        "pl": "30",
+        "en": "30",
+        "de": "30",
+        "fr": "30",
+        "uk": "30"
+      }
+    },
+    {
+      "term": "treinta y uno",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "31",
+      "contexts": [],
+      "id": "a01e89f2-62ae-5d24-8f8d-7bf3d84c0cae",
+      "translations": {
+        "pl": "31",
+        "en": "31",
+        "de": "31",
+        "fr": "31",
+        "uk": "31"
+      }
+    },
+    {
+      "term": "treinta y cuatro",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "34",
+      "contexts": [],
+      "id": "c50d0e2a-1787-5098-b9c8-5fedc04fe3ca",
+      "translations": {
+        "pl": "34",
+        "en": "34",
+        "de": "34",
+        "fr": "34",
+        "uk": "34"
+      }
+    },
+    {
+      "term": "treinta y siete",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "37",
+      "contexts": [],
+      "id": "c85d7cfd-926c-5c62-bb00-ab19111f08a1",
+      "translations": {
+        "pl": "37",
+        "en": "37",
+        "de": "37",
+        "fr": "37",
+        "uk": "37"
+      }
+    },
+    {
+      "term": "treinta y nueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "39",
+      "contexts": [],
+      "id": "410bc814-0674-5f89-ae46-1b583d55007e",
+      "translations": {
+        "pl": "39",
+        "en": "39",
+        "de": "39",
+        "fr": "39",
+        "uk": "39"
+      }
+    },
+    {
+      "term": "cuarenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "40",
+      "contexts": [],
+      "id": "5d4737ea-393a-5f83-97be-38d65ec4946a",
+      "translations": {
+        "pl": "40",
+        "en": "40",
+        "de": "40",
+        "fr": "40",
+        "uk": "40"
+      }
+    },
+    {
+      "term": "cuarenta y dos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "42",
+      "contexts": [],
+      "id": "f7b60908-ba38-5dba-8ed2-35c98469ae63",
+      "translations": {
+        "pl": "42",
+        "en": "42",
+        "de": "42",
+        "fr": "42",
+        "uk": "42"
+      }
+    },
+    {
+      "term": "cuarenta y cinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "45",
+      "contexts": [],
+      "id": "2b272153-4061-535d-b743-b8de04c73f34",
+      "translations": {
+        "pl": "45",
+        "en": "45",
+        "de": "45",
+        "fr": "45",
+        "uk": "45"
+      }
+    },
+    {
+      "term": "cuarenta y seis",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "46",
+      "contexts": [],
+      "id": "9739b5e3-d172-554b-a76c-d14eb329dbe0",
+      "translations": {
+        "pl": "46",
+        "en": "46",
+        "de": "46",
+        "fr": "46",
+        "uk": "46"
+      }
+    },
+    {
+      "term": "cuarenta y ocho",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "48",
+      "contexts": [],
+      "id": "05803950-81f5-50fd-ba9e-4238474affbb",
+      "translations": {
+        "pl": "48",
+        "en": "48",
+        "de": "48",
+        "fr": "48",
+        "uk": "48"
+      }
+    },
+    {
+      "term": "cincuenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "50",
+      "contexts": [],
+      "id": "8c915348-89a1-5603-a43c-6ab348117ab6",
+      "translations": {
+        "pl": "50",
+        "en": "50",
+        "de": "50",
+        "fr": "50",
+        "uk": "50"
+      }
+    },
+    {
+      "term": "cincuenta y uno",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "51",
+      "contexts": [],
+      "id": "bd822f39-967b-59b9-9333-d80041b1666f",
+      "translations": {
+        "pl": "51",
+        "en": "51",
+        "de": "51",
+        "fr": "51",
+        "uk": "51"
+      }
+    },
+    {
+      "term": "cincuenta y tres",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "53",
+      "contexts": [],
+      "id": "d1b73b44-9aa8-587b-bbe3-1aa3993fa87b",
+      "translations": {
+        "pl": "53",
+        "en": "53",
+        "de": "53",
+        "fr": "53",
+        "uk": "53"
+      }
+    },
+    {
+      "term": "cincuenta y siete",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "57",
+      "contexts": [],
+      "id": "cdfc5a93-f26a-5c7a-a0c0-87119fb5e24f",
+      "translations": {
+        "pl": "57",
+        "en": "57",
+        "de": "57",
+        "fr": "57",
+        "uk": "57"
+      }
+    },
+    {
+      "term": "cincuenta y nueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "59",
+      "contexts": [],
+      "id": "d9e1f94d-936b-55fd-bb4f-2c56d438896d",
+      "translations": {
+        "pl": "59",
+        "en": "59",
+        "de": "59",
+        "fr": "59",
+        "uk": "59"
+      }
+    },
+    {
+      "term": "sesenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "60",
+      "contexts": [],
+      "id": "c41f68c2-e2bd-5d49-bdf0-6f25033da3c6",
+      "translations": {
+        "pl": "60",
+        "en": "60",
+        "de": "60",
+        "fr": "60",
+        "uk": "60"
+      }
+    },
+    {
+      "term": "sesenta y dos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "62",
+      "contexts": [],
+      "id": "89b0eaa3-ab7d-52b2-a49f-cf86e2a4970a",
+      "translations": {
+        "pl": "62",
+        "en": "62",
+        "de": "62",
+        "fr": "62",
+        "uk": "62"
+      }
+    },
+    {
+      "term": "sesenta y cuatro",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "64",
+      "contexts": [],
+      "id": "4d0629f3-b67d-5afe-bbce-dd3952b8792c",
+      "translations": {
+        "pl": "64",
+        "en": "64",
+        "de": "64",
+        "fr": "64",
+        "uk": "64"
+      }
+    },
+    {
+      "term": "sesenta y cinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "65",
+      "contexts": [],
+      "id": "8a270501-04e4-57ba-b383-cddb608b6216",
+      "translations": {
+        "pl": "65",
+        "en": "65",
+        "de": "65",
+        "fr": "65",
+        "uk": "65"
+      }
+    },
+    {
+      "term": "sesenta y ocho",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "68",
+      "contexts": [],
+      "id": "aab71bd6-b657-56ce-88ca-68603293077d",
+      "translations": {
+        "pl": "68",
+        "en": "68",
+        "de": "68",
+        "fr": "68",
+        "uk": "68"
+      }
+    },
+    {
+      "term": "setenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "70",
+      "contexts": [],
+      "id": "f80a85f6-8235-5315-921a-a43752c8f538",
+      "translations": {
+        "pl": "70",
+        "en": "70",
+        "de": "70",
+        "fr": "70",
+        "uk": "70"
+      }
+    },
+    {
+      "term": "setenta y uno",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "71",
+      "contexts": [],
+      "id": "956a5b79-3fcc-55cd-857c-398606432785",
+      "translations": {
+        "pl": "71",
+        "en": "71",
+        "de": "71",
+        "fr": "71",
+        "uk": "71"
+      }
+    },
+    {
+      "term": "setenta y tres",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "73",
+      "contexts": [],
+      "id": "e1e2a9ac-f834-54fd-a4e5-b37a1d8a506f",
+      "translations": {
+        "pl": "73",
+        "en": "73",
+        "de": "73",
+        "fr": "73",
+        "uk": "73"
+      }
+    },
+    {
+      "term": "setenta y seis",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "76",
+      "contexts": [],
+      "id": "22d44e10-a33f-5ed1-b305-3f13696c9e73",
+      "translations": {
+        "pl": "76",
+        "en": "76",
+        "de": "76",
+        "fr": "76",
+        "uk": "76"
+      }
+    },
+    {
+      "term": "setenta y nueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "79",
+      "contexts": [],
+      "id": "c20c13e7-34bb-5349-9b53-356df72ee093",
+      "translations": {
+        "pl": "79",
+        "en": "79",
+        "de": "79",
+        "fr": "79",
+        "uk": "79"
+      }
+    },
+    {
+      "term": "ochenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "80",
+      "contexts": [],
+      "id": "4ada6236-1e3a-5cb7-9af3-483d59947055",
+      "translations": {
+        "pl": "80",
+        "en": "80",
+        "de": "80",
+        "fr": "80",
+        "uk": "80"
+      }
+    },
+    {
+      "term": "ochenta y dos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "82",
+      "contexts": [],
+      "id": "a96c4b2a-4cb6-5f72-a9d2-85abc2a551d9",
+      "translations": {
+        "pl": "82",
+        "en": "82",
+        "de": "82",
+        "fr": "82",
+        "uk": "82"
+      }
+    },
+    {
+      "term": "ochenta y cuatro",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "84",
+      "contexts": [],
+      "id": "9e0b4374-df4c-59f4-bcb5-7cc0a4a42a8b",
+      "translations": {
+        "pl": "84",
+        "en": "84",
+        "de": "84",
+        "fr": "84",
+        "uk": "84"
+      }
+    },
+    {
+      "term": "ochenta y siete",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "87",
+      "contexts": [],
+      "id": "8d58b27d-8abf-5265-8f4e-c2471f05eb25",
+      "translations": {
+        "pl": "87",
+        "en": "87",
+        "de": "87",
+        "fr": "87",
+        "uk": "87"
+      }
+    },
+    {
+      "term": "ochenta y ocho",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "88",
+      "contexts": [],
+      "id": "199e9b01-bb84-55a9-8a11-7e4008cb25aa",
+      "translations": {
+        "pl": "88",
+        "en": "88",
+        "de": "88",
+        "fr": "88",
+        "uk": "88"
+      }
+    },
+    {
+      "term": "noventa",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "90",
+      "contexts": [],
+      "id": "6a8aaf65-eb77-5bb4-9b95-19035d49fc78",
+      "translations": {
+        "pl": "90",
+        "en": "90",
+        "de": "90",
+        "fr": "90",
+        "uk": "90"
+      }
+    },
+    {
+      "term": "noventa y uno",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "91",
+      "contexts": [],
+      "id": "ad24d010-c8b7-556b-aa1c-ec6cfebf8099",
+      "translations": {
+        "pl": "91",
+        "en": "91",
+        "de": "91",
+        "fr": "91",
+        "uk": "91"
+      }
+    },
+    {
+      "term": "noventa y tres",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "93",
+      "contexts": [],
+      "id": "c7f3c847-2f1d-503a-bef8-ffe76be60050",
+      "translations": {
+        "pl": "93",
+        "en": "93",
+        "de": "93",
+        "fr": "93",
+        "uk": "93"
+      }
+    },
+    {
+      "term": "noventa y cinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "95",
+      "contexts": [],
+      "id": "97b146e5-f4d4-5c6e-ac5b-ced157f17b33",
+      "translations": {
+        "pl": "95",
+        "en": "95",
+        "de": "95",
+        "fr": "95",
+        "uk": "95"
+      }
+    },
+    {
+      "term": "noventa y nueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "99",
+      "contexts": [],
+      "id": "b49211ad-b8c8-5464-9ec6-c8ded4a3698e",
+      "translations": {
+        "pl": "99",
+        "en": "99",
+        "de": "99",
+        "fr": "99",
+        "uk": "99"
+      }
+    },
+    {
+      "term": "cien",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "100",
+      "contexts": [],
+      "id": "2e01550f-2486-561c-a38c-0e0b3d2c18a8",
+      "translations": {
+        "pl": "100",
+        "en": "100",
+        "de": "100",
+        "fr": "100",
+        "uk": "100"
+      }
+    },
+    {
+      "term": "ciento uno",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "101",
+      "contexts": [],
+      "id": "3e6e4003-d119-5739-9b21-7d2eb0432b5d",
+      "translations": {
+        "pl": "101",
+        "en": "101",
+        "de": "101",
+        "fr": "101",
+        "uk": "101"
+      }
+    },
+    {
+      "term": "ciento diez",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "110",
+      "contexts": [],
+      "id": "2f468964-ae0b-562a-891a-f5029f2d9778",
+      "translations": {
+        "pl": "110",
+        "en": "110",
+        "de": "110",
+        "fr": "110",
+        "uk": "110"
+      }
+    },
+    {
+      "term": "ciento quince",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "115",
+      "contexts": [],
+      "id": "f9089761-50ba-55f0-a1b6-a6cec2d87bed",
+      "translations": {
+        "pl": "115",
+        "en": "115",
+        "de": "115",
+        "fr": "115",
+        "uk": "115"
+      }
+    },
+    {
+      "term": "ciento veinticinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "125",
+      "contexts": [],
+      "id": "4bde2b96-1d95-50da-a109-1061543ceb74",
+      "translations": {
+        "pl": "125",
+        "en": "125",
+        "de": "125",
+        "fr": "125",
+        "uk": "125"
+      }
+    },
+    {
+      "term": "ciento cincuenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "150",
+      "contexts": [],
+      "id": "d08b51c9-34f3-501c-9576-443fa5e70ff4",
+      "translations": {
+        "pl": "150",
+        "en": "150",
+        "de": "150",
+        "fr": "150",
+        "uk": "150"
+      }
+    },
+    {
+      "term": "doscientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "200",
+      "contexts": [],
+      "id": "4c173e52-76b6-5f22-b163-e4b7dfe81093",
+      "translations": {
+        "pl": "200",
+        "en": "200",
+        "de": "200",
+        "fr": "200",
+        "uk": "200"
+      }
+    },
+    {
+      "term": "doscientos cincuenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "250",
+      "contexts": [],
+      "id": "79d88644-1f7d-59b2-bfde-271719eea730",
+      "translations": {
+        "pl": "250",
+        "en": "250",
+        "de": "250",
+        "fr": "250",
+        "uk": "250"
+      }
+    },
+    {
+      "term": "trescientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "300",
+      "contexts": [],
+      "id": "77d5b036-6b67-5af2-ae24-716ea85198c4",
+      "translations": {
+        "pl": "300",
+        "en": "300",
+        "de": "300",
+        "fr": "300",
+        "uk": "300"
+      }
+    },
+    {
+      "term": "trescientos sesenta y cinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "365",
+      "contexts": [],
+      "id": "f54494c3-10e0-5a31-9292-3230c358e4e9",
+      "translations": {
+        "pl": "365",
+        "en": "365",
+        "de": "365",
+        "fr": "365",
+        "uk": "365"
+      }
+    },
+    {
+      "term": "cuatrocientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "400",
+      "contexts": [],
+      "id": "59a08487-ee27-5078-9d35-4f50d3f93676",
+      "translations": {
+        "pl": "400",
+        "en": "400",
+        "de": "400",
+        "fr": "400",
+        "uk": "400"
+      }
+    },
+    {
+      "term": "cuatrocientos ochenta",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "480",
+      "contexts": [],
+      "id": "c1608cdf-0054-54fb-b3a3-22b4c3e3e83b",
+      "translations": {
+        "pl": "480",
+        "en": "480",
+        "de": "480",
+        "fr": "480",
+        "uk": "480"
+      }
+    },
+    {
+      "term": "quinientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "500",
+      "contexts": [],
+      "id": "57b5d104-c738-5310-b0f3-37b171c55e70",
+      "translations": {
+        "pl": "500",
+        "en": "500",
+        "de": "500",
+        "fr": "500",
+        "uk": "500"
+      }
+    },
+    {
+      "term": "quinientos cincuenta y cinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "555",
+      "contexts": [],
+      "id": "52080e40-ff7d-55ee-a151-f9b30bad4328",
+      "translations": {
+        "pl": "555",
+        "en": "555",
+        "de": "555",
+        "fr": "555",
+        "uk": "555"
+      }
+    },
+    {
+      "term": "seiscientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "600",
+      "contexts": [],
+      "id": "4cbf6dfb-0524-5f22-8eb1-6abb7bb1ec22",
+      "translations": {
+        "pl": "600",
+        "en": "600",
+        "de": "600",
+        "fr": "600",
+        "uk": "600"
+      }
+    },
+    {
+      "term": "setecientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "700",
+      "contexts": [],
+      "id": "ce182212-d9a5-5825-b818-8352e3a40117",
+      "translations": {
+        "pl": "700",
+        "en": "700",
+        "de": "700",
+        "fr": "700",
+        "uk": "700"
+      }
+    },
+    {
+      "term": "setecientos veinte",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "720",
+      "contexts": [],
+      "id": "48bf55da-0b35-530b-a116-a8ba0d574ddc",
+      "translations": {
+        "pl": "720",
+        "en": "720",
+        "de": "720",
+        "fr": "720",
+        "uk": "720"
+      }
+    },
+    {
+      "term": "ochocientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "800",
+      "contexts": [],
+      "id": "45a76b0c-9344-53f8-b621-087b80a4b593",
+      "translations": {
+        "pl": "800",
+        "en": "800",
+        "de": "800",
+        "fr": "800",
+        "uk": "800"
+      }
+    },
+    {
+      "term": "novecientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "900",
+      "contexts": [],
+      "id": "9852a362-0d87-500d-905a-77f491252c2b",
+      "translations": {
+        "pl": "900",
+        "en": "900",
+        "de": "900",
+        "fr": "900",
+        "uk": "900"
+      }
+    },
+    {
+      "term": "novecientos noventa y nueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "999",
+      "contexts": [],
+      "id": "a891a98e-a1df-57ea-b8fa-b38fe2c0232e",
+      "translations": {
+        "pl": "999",
+        "en": "999",
+        "de": "999",
+        "fr": "999",
+        "uk": "999"
+      }
+    },
+    {
+      "term": "mil",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1000",
+      "contexts": [],
+      "id": "121f930a-2106-5234-a12d-7e343ea15453",
+      "translations": {
+        "pl": "1000",
+        "en": "1000",
+        "de": "1000",
+        "fr": "1000",
+        "uk": "1000"
+      }
+    },
+    {
+      "term": "mil doscientos treinta y cuatro",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1234",
+      "contexts": [],
+      "id": "23b65976-e60f-53fa-bf0a-e340addb0e36",
+      "translations": {
+        "pl": "1234",
+        "en": "1234",
+        "de": "1234",
+        "fr": "1234",
+        "uk": "1234"
+      }
+    },
+    {
+      "term": "mil quinientos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1500",
+      "contexts": [],
+      "id": "d4f0eaba-ccc4-5a7c-9245-1bd5a443fbce",
+      "translations": {
+        "pl": "1500",
+        "en": "1500",
+        "de": "1500",
+        "fr": "1500",
+        "uk": "1500"
+      }
+    },
+    {
+      "term": "mil novecientos ochenta y nueve",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1989",
+      "contexts": [],
+      "id": "c75d759e-20a6-5e92-bbb0-129bce1d4fc6",
+      "translations": {
+        "pl": "1989",
+        "en": "1989",
+        "de": "1989",
+        "fr": "1989",
+        "uk": "1989"
+      }
+    },
+    {
+      "term": "dos mil",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "2000",
+      "contexts": [],
+      "id": "c373697a-20f1-56c3-a4fb-1beb407bfa57",
+      "translations": {
+        "pl": "2000",
+        "en": "2000",
+        "de": "2000",
+        "fr": "2000",
+        "uk": "2000"
+      }
+    },
+    {
+      "term": "dos mil veintiséis",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "2026",
+      "contexts": [],
+      "id": "26b6238c-ad8b-59f5-ab7f-74a18f43fbfb",
+      "translations": {
+        "pl": "2026",
+        "en": "2026",
+        "de": "2026",
+        "fr": "2026",
+        "uk": "2026"
+      }
+    },
+    {
+      "term": "tres mil cuatrocientos siete",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "3407",
+      "contexts": [],
+      "id": "0f5e98df-7127-5a1c-8bef-1fdc3ff8b5e9",
+      "translations": {
+        "pl": "3407",
+        "en": "3407",
+        "de": "3407",
+        "fr": "3407",
+        "uk": "3407"
+      }
+    },
+    {
+      "term": "cinco mil",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "5000",
+      "contexts": [],
+      "id": "026259e5-f0dc-58ad-a03e-8b702fc54ad4",
+      "translations": {
+        "pl": "5000",
+        "en": "5000",
+        "de": "5000",
+        "fr": "5000",
+        "uk": "5000"
+      }
+    },
+    {
+      "term": "ocho mil seiscientos cincuenta y dos",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "8652",
+      "contexts": [],
+      "id": "f974b8d7-6a62-5107-b447-722cca34c685",
+      "translations": {
+        "pl": "8652",
+        "en": "8652",
+        "de": "8652",
+        "fr": "8652",
+        "uk": "8652"
+      }
+    },
+    {
+      "term": "diez mil",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "10000",
+      "contexts": [],
+      "id": "c6787500-3bde-54b8-8227-ccbacbb4c1c6",
+      "translations": {
+        "pl": "10000",
+        "en": "10000",
+        "de": "10000",
+        "fr": "10000",
+        "uk": "10000"
+      }
+    },
+    {
+      "term": "doce mil seiscientos setenta y cinco",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "12675",
+      "contexts": [],
+      "id": "5cd122ee-5b7d-5423-84fd-2c89eebe2e82",
+      "translations": {
+        "pl": "12675",
+        "en": "12675",
+        "de": "12675",
+        "fr": "12675",
+        "uk": "12675"
+      }
+    },
+    {
+      "term": "cien mil",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "100000",
+      "contexts": [],
+      "id": "2ded8266-b517-5d05-8000-8d97543a0681",
+      "translations": {
+        "pl": "100000",
+        "en": "100000",
+        "de": "100000",
+        "fr": "100000",
+        "uk": "100000"
+      }
+    },
+    {
+      "term": "doscientos cincuenta y tres mil cuatrocientos dieciocho",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "253418",
+      "contexts": [],
+      "id": "39b917b8-517a-548d-a760-af0e6888002c",
+      "translations": {
+        "pl": "253418",
+        "en": "253418",
+        "de": "253418",
+        "fr": "253418",
+        "uk": "253418"
+      }
+    },
+    {
+      "term": "un millón",
+      "kind": "NUMERAL",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": "1000000",
+      "contexts": [],
+      "id": "8dbc65b8-f5f2-564b-acca-cac531fbe19e",
+      "translations": {
+        "pl": "1000000",
+        "en": "1000000",
+        "de": "1000000",
+        "fr": "1000000",
+        "uk": "1000000"
+      }
+    }
+  ]
+}

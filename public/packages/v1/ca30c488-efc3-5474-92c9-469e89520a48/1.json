@@ -1,0 +1,1450 @@
+{
+  "packageId": "ca30c488-efc3-5474-92c9-469e89520a48",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "o carro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O carro do meu chefe é elétrico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 7
+            }
+          ],
+          "id": "d11426bd-db27-56fd-864d-e1f057c998a1",
+          "translations": {
+            "pl": "Samochód mojego szefa jest elektryczny.",
+            "en": "My boss's car is electric.",
+            "es": "El coche de mi jefe es eléctrico.",
+            "de": "Das Auto meines Chefs ist elektrisch.",
+            "fr": "La voiture de mon chef est électrique.",
+            "uk": "Автомобіль мого начальника електричний."
+          }
+        }
+      ],
+      "id": "65b61fc1-009a-5cba-a9b6-a72f1c3d21d6",
+      "translations": {
+        "pl": "samochód",
+        "en": "car",
+        "es": "coche",
+        "de": "Auto",
+        "fr": "voiture",
+        "uk": "автомобіль"
+      }
+    },
+    {
+      "term": "o autocarro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A esta hora o autocarro vai cheio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 23
+            }
+          ],
+          "id": "5d81dc31-aec9-58d4-afb1-5bef4913ec11",
+          "translations": {
+            "pl": "O tej porze autobus jest pełny.",
+            "en": "The bus is full at this time.",
+            "es": "A esta hora el autobús va lleno.",
+            "de": "Um diese Zeit ist der Bus voll.",
+            "fr": "À cette heure-ci, le bus est plein.",
+            "uk": "О цій порі автобус повний."
+          }
+        }
+      ],
+      "id": "545d7d9a-c9be-530e-8c6d-08e3cd2bfb1e",
+      "translations": {
+        "pl": "autobus",
+        "en": "bus",
+        "es": "autobús",
+        "de": "Bus",
+        "fr": "bus",
+        "uk": "автобус"
+      }
+    },
+    {
+      "term": "o comboio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O comboio para Lisboa parte às nove.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "63d037bf-d872-5a97-b4ee-c0eafc223ed2",
+          "translations": {
+            "pl": "Pociąg do Lizbony odjeżdża o dziewiątej.",
+            "en": "The train to Lisbon leaves at nine.",
+            "es": "El tren a Lisboa sale a las nueve.",
+            "de": "Der Zug nach Lissabon fährt um neun ab.",
+            "fr": "Le train pour Lisbonne part à neuf heures.",
+            "uk": "Поїзд до Лісабона відправляється о дев'ятій."
+          }
+        }
+      ],
+      "id": "be804f0e-57f5-54cd-9737-a1e85594e8df",
+      "translations": {
+        "pl": "pociąg",
+        "en": "train",
+        "es": "tren",
+        "de": "Zug",
+        "fr": "train",
+        "uk": "поїзд"
+      }
+    },
+    {
+      "term": "o metro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De metro é mais rápido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "f21210ee-90f6-5fc4-bdfb-9875af018b28",
+          "translations": {
+            "pl": "Metrem jest szybciej.",
+            "en": "It's faster by underground.",
+            "es": "En metro es más rápido.",
+            "de": "Mit der U-Bahn geht es schneller.",
+            "fr": "C'est plus rapide en métro.",
+            "uk": "На метро швидше."
+          }
+        }
+      ],
+      "id": "4c71c20d-a7b0-5fa9-9762-a3ed0f0ac269",
+      "translations": {
+        "pl": "metro",
+        "en": "underground",
+        "es": "metro",
+        "de": "U-Bahn",
+        "fr": "métro",
+        "uk": "метро"
+      }
+    },
+    {
+      "term": "o elétrico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O elétrico antigo sobe a encosta muito devagar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 10
+            }
+          ],
+          "id": "a424cd01-597a-5e0e-92fe-3b495a0d64a2",
+          "translations": {
+            "pl": "Stary tramwaj jedzie pod górę bardzo powoli.",
+            "en": "The old tram goes up the hill very slowly.",
+            "es": "El tranvía antiguo sube la cuesta muy despacio.",
+            "de": "Die alte Straßenbahn fährt sehr langsam den Berg hinauf.",
+            "fr": "Le vieux tramway monte la côte très lentement.",
+            "uk": "Старий трамвай дуже повільно їде вгору."
+          }
+        }
+      ],
+      "id": "fe447133-22d3-5cfc-8616-d8cebcb07c86",
+      "translations": {
+        "pl": "tramwaj",
+        "en": "tram",
+        "es": "tranvía",
+        "de": "Straßenbahn",
+        "fr": "tramway",
+        "uk": "трамвай"
+      }
+    },
+    {
+      "term": "o táxi",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O táxi está à espera lá em baixo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 6
+            }
+          ],
+          "id": "0de378bc-3af4-5b13-8caf-6594101e7b05",
+          "translations": {
+            "pl": "Taksówka czeka na dole.",
+            "en": "The taxi is waiting downstairs.",
+            "es": "El taxi está esperando abajo.",
+            "de": "Das Taxi wartet unten.",
+            "fr": "Le taxi attend en bas.",
+            "uk": "Таксі чекає внизу."
+          }
+        }
+      ],
+      "id": "2ece30d2-74e2-5385-8962-7f5dda603693",
+      "translations": {
+        "pl": "taksówka",
+        "en": "taxi",
+        "es": "taxi",
+        "de": "Taxi",
+        "fr": "taxi",
+        "uk": "таксі"
+      }
+    },
+    {
+      "term": "a bicicleta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha bicicleta só tem um travão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 17
+            }
+          ],
+          "id": "dc542f26-7d59-5abc-8556-d023ee6c6aaf",
+          "translations": {
+            "pl": "Mój rower ma tylko jeden hamulec.",
+            "en": "My bicycle has only one brake.",
+            "es": "Mi bicicleta solo tiene un freno.",
+            "de": "Mein Fahrrad hat nur eine Bremse.",
+            "fr": "Mon vélo n'a qu'un seul frein.",
+            "uk": "У мого велосипеда лише одне гальмо."
+          }
+        }
+      ],
+      "id": "104cf81c-03cb-519c-a3c5-ca6a258b934e",
+      "translations": {
+        "pl": "rower",
+        "en": "bicycle",
+        "es": "bicicleta",
+        "de": "Fahrrad",
+        "fr": "vélo",
+        "uk": "велосипед"
+      }
+    },
+    {
+      "term": "a mota",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A mota do vizinho faz muito barulho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 6
+            }
+          ],
+          "id": "53d85f0c-5e63-5b02-8f3b-694af2c47447",
+          "translations": {
+            "pl": "Motocykl sąsiada robi dużo hałasu.",
+            "en": "The neighbour's motorbike makes a lot of noise.",
+            "es": "La moto del vecino hace mucho ruido.",
+            "de": "Das Motorrad des Nachbarn macht viel Lärm.",
+            "fr": "La moto du voisin fait beaucoup de bruit.",
+            "uk": "Мотоцикл сусіда дуже шумить."
+          }
+        }
+      ],
+      "id": "d71c66c0-bc46-52fd-bff1-15b7b1eddc5d",
+      "translations": {
+        "pl": "motocykl",
+        "en": "motorbike",
+        "es": "moto",
+        "de": "Motorrad",
+        "fr": "moto",
+        "uk": "мотоцикл"
+      }
+    },
+    {
+      "term": "o avião",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Adormeço sempre no avião.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 24
+            }
+          ],
+          "id": "329d3f68-fa8f-525b-8b26-79dc949adbe1",
+          "translations": {
+            "pl": "W samolocie zawsze zasypiam.",
+            "en": "I always fall asleep on the plane.",
+            "es": "Siempre me duermo en el avión.",
+            "de": "Im Flugzeug schlafe ich immer ein.",
+            "fr": "Je m'endors toujours dans l'avion.",
+            "uk": "У літаку я завжди засинаю."
+          }
+        }
+      ],
+      "id": "ed52d455-5556-5c6f-ae95-f24e38d5c917",
+      "translations": {
+        "pl": "samolot",
+        "en": "plane",
+        "es": "avión",
+        "de": "Flugzeug",
+        "fr": "avion",
+        "uk": "літак"
+      }
+    },
+    {
+      "term": "o barco",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Vamos para a ilha de barco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "62faf395-91ba-5fb4-9f72-077ce37fd7bc",
+          "translations": {
+            "pl": "Płyniemy na wyspę statkiem.",
+            "en": "We are going to the island by ship.",
+            "es": "Vamos a la isla en barco.",
+            "de": "Wir fahren mit dem Schiff auf die Insel.",
+            "fr": "Nous allons sur l'île en bateau.",
+            "uk": "Ми пливемо на острів кораблем."
+          }
+        }
+      ],
+      "id": "6765af92-dcd5-51bb-a429-b0b1a4e12485",
+      "translations": {
+        "pl": "statek",
+        "en": "ship",
+        "es": "barco",
+        "de": "Schiff",
+        "fr": "bateau",
+        "uk": "корабель"
+      }
+    },
+    {
+      "term": "o camião",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O camião leva móveis.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 8
+            }
+          ],
+          "id": "88b63eb9-d550-5e17-a5f7-02b7ad0d6219",
+          "translations": {
+            "pl": "Ciężarówka wiezie meble.",
+            "en": "The lorry is carrying furniture.",
+            "es": "El camión lleva muebles.",
+            "de": "Der Lastwagen transportiert Möbel.",
+            "fr": "Le camion transporte des meubles.",
+            "uk": "Вантажівка везе меблі."
+          }
+        }
+      ],
+      "id": "6c269a50-64e0-5e93-b80e-793594243176",
+      "translations": {
+        "pl": "ciężarówka",
+        "en": "lorry",
+        "es": "camión",
+        "de": "Lastwagen",
+        "fr": "camion",
+        "uk": "вантажівка"
+      }
+    },
+    {
+      "term": "a estação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Há um café pequeno na estação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 29
+            }
+          ],
+          "id": "96c26e5b-5c1b-55ec-80c5-c19f63bb2c22",
+          "translations": {
+            "pl": "Na dworcu jest mała kawiarnia.",
+            "en": "There is a small café at the station.",
+            "es": "Hay una cafetería pequeña en la estación.",
+            "de": "Am Bahnhof gibt es ein kleines Café.",
+            "fr": "Il y a un petit café à la gare.",
+            "uk": "На вокзалі є маленька кав'ярня."
+          }
+        }
+      ],
+      "id": "a4566cf6-1bc1-5208-90d2-7a20653b86d3",
+      "translations": {
+        "pl": "dworzec",
+        "en": "station",
+        "es": "estación",
+        "de": "Bahnhof",
+        "fr": "gare",
+        "uk": "вокзал"
+      }
+    },
+    {
+      "term": "o aeroporto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O aeroporto fica a trinta quilómetros daqui.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 11
+            }
+          ],
+          "id": "8aa69a7e-85b5-50a5-a45b-0df164fb64af",
+          "translations": {
+            "pl": "Lotnisko jest trzydzieści kilometrów stąd.",
+            "en": "The airport is thirty kilometres from here.",
+            "es": "El aeropuerto está a treinta kilómetros de aquí.",
+            "de": "Der Flughafen ist dreißig Kilometer von hier entfernt.",
+            "fr": "L'aéroport est à trente kilomètres d'ici.",
+            "uk": "Аеропорт за тридцять кілометрів звідси."
+          }
+        }
+      ],
+      "id": "f91b5a56-425d-5a69-94aa-0450c752e774",
+      "translations": {
+        "pl": "lotnisko",
+        "en": "airport",
+        "es": "aeropuerto",
+        "de": "Flughafen",
+        "fr": "aéroport",
+        "uk": "аеропорт"
+      }
+    },
+    {
+      "term": "a paragem",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não há ninguém na paragem.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 25
+            }
+          ],
+          "id": "cd0b1102-4f30-5822-9fb0-d196582cadae",
+          "translations": {
+            "pl": "Na przystanku nikogo nie ma.",
+            "en": "There is nobody at the bus stop.",
+            "es": "No hay nadie en la parada.",
+            "de": "An der Haltestelle ist niemand.",
+            "fr": "Il n'y a personne à l'arrêt.",
+            "uk": "На зупинці нікого немає."
+          }
+        }
+      ],
+      "id": "1a757871-6cef-5f6b-af0d-2e0f5fce6270",
+      "translations": {
+        "pl": "przystanek",
+        "en": "bus stop",
+        "es": "parada",
+        "de": "Haltestelle",
+        "fr": "arrêt",
+        "uk": "зупинка"
+      }
+    },
+    {
+      "term": "a plataforma",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Os passageiros esperam na plataforma.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 36
+            }
+          ],
+          "id": "1c9e1eb9-a753-5576-ad20-2f7ae2443de6",
+          "translations": {
+            "pl": "Pasażerowie czekają na peronie.",
+            "en": "The passengers are waiting on the platform.",
+            "es": "Los pasajeros esperan en el andén.",
+            "de": "Die Fahrgäste warten auf dem Bahnsteig.",
+            "fr": "Les voyageurs attendent sur le quai.",
+            "uk": "Пасажири чекають на платформі."
+          }
+        }
+      ],
+      "id": "46116e81-2d4a-54ab-8497-f009f8c9e2f2",
+      "translations": {
+        "pl": "peron",
+        "en": "platform",
+        "es": "andén",
+        "de": "Bahnsteig",
+        "fr": "quai",
+        "uk": "платформа"
+      }
+    },
+    {
+      "term": "o bilhete",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Compro o bilhete pela internet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "08f7442f-184f-5fca-b024-10d0811bd71c",
+          "translations": {
+            "pl": "Kupuję bilet przez internet.",
+            "en": "I'm buying the ticket online.",
+            "es": "Compro el billete por internet.",
+            "de": "Ich kaufe die Fahrkarte im Internet.",
+            "fr": "J'achète le billet sur Internet.",
+            "uk": "Я купую квиток через інтернет."
+          }
+        }
+      ],
+      "id": "f74c0a87-cc49-5a35-9fbc-97a9c5f088a4",
+      "translations": {
+        "pl": "bilet",
+        "en": "ticket",
+        "es": "billete",
+        "de": "Fahrkarte",
+        "fr": "billet",
+        "uk": "квиток"
+      }
+    },
+    {
+      "term": "o horário",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O horário está na parede.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "a11a97fc-31d0-5b22-820b-3536bf61a36b",
+          "translations": {
+            "pl": "Rozkład jazdy jest na ścianie.",
+            "en": "The timetable is on the wall.",
+            "es": "El horario está en la pared.",
+            "de": "Der Fahrplan hängt an der Wand.",
+            "fr": "Les horaires sont sur le mur.",
+            "uk": "Розклад на стіні."
+          }
+        }
+      ],
+      "id": "388b3d6b-d89d-5662-8c9b-6dbae3d72482",
+      "translations": {
+        "pl": "rozkład jazdy",
+        "en": "timetable",
+        "es": "horario",
+        "de": "Fahrplan",
+        "fr": "horaires",
+        "uk": "розклад"
+      }
+    },
+    {
+      "term": "o atraso",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O nosso voo tem uma hora de atraso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 34
+            }
+          ],
+          "id": "a596d149-e2de-5b34-84a6-9c9cbdbeb560",
+          "translations": {
+            "pl": "Nasz lot ma godzinne opóźnienie.",
+            "en": "Our flight has a one-hour delay.",
+            "es": "Nuestro vuelo tiene una hora de retraso.",
+            "de": "Unser Flug hat eine Stunde Verspätung.",
+            "fr": "Notre vol a une heure de retard.",
+            "uk": "Наш рейс має годинне запізнення."
+          }
+        }
+      ],
+      "id": "e50b54de-686c-5a75-bcab-9b9f349814ac",
+      "translations": {
+        "pl": "opóźnienie",
+        "en": "delay",
+        "es": "retraso",
+        "de": "Verspätung",
+        "fr": "retard",
+        "uk": "запізнення"
+      }
+    },
+    {
+      "term": "a entrada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Encontramo-nos na entrada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 25
+            }
+          ],
+          "id": "bed76d46-c98a-538a-ba8d-8da2138fe18c",
+          "translations": {
+            "pl": "Spotkajmy się przy wejściu.",
+            "en": "Let's meet at the entrance.",
+            "es": "Nos vemos en la entrada.",
+            "de": "Wir treffen uns am Eingang.",
+            "fr": "On se retrouve à l'entrée.",
+            "uk": "Зустріньмося біля входу."
+          }
+        }
+      ],
+      "id": "6cea99ff-b149-5d2a-a8f4-bfdc61dae9b1",
+      "translations": {
+        "pl": "wejście",
+        "en": "entrance",
+        "es": "entrada",
+        "de": "Eingang",
+        "fr": "entrée",
+        "uk": "вхід"
+      }
+    },
+    {
+      "term": "a saída",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desculpe, onde é a saída?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 24
+            }
+          ],
+          "id": "87977d9e-b6ba-5be0-97f7-1dacaf3cb0de",
+          "translations": {
+            "pl": "Przepraszam, gdzie jest wyjście?",
+            "en": "Excuse me, where is the exit?",
+            "es": "Perdone, ¿dónde está la salida?",
+            "de": "Entschuldigung, wo ist der Ausgang?",
+            "fr": "Pardon, où est la sortie ?",
+            "uk": "Вибачте, де вихід?"
+          }
+        }
+      ],
+      "id": "093619f2-fec1-531f-b320-efcdaed9b0d4",
+      "translations": {
+        "pl": "wyjście",
+        "en": "exit",
+        "es": "salida",
+        "de": "Ausgang",
+        "fr": "sortie",
+        "uk": "вихід"
+      }
+    },
+    {
+      "term": "o passageiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Um passageiro não tem bilhete.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 13
+            }
+          ],
+          "id": "f3d54b0a-8353-5ad0-b247-73d1c800c082",
+          "translations": {
+            "pl": "Jeden pasażer nie ma biletu.",
+            "en": "One passenger doesn't have a ticket.",
+            "es": "Un pasajero no tiene billete.",
+            "de": "Ein Fahrgast hat keine Fahrkarte.",
+            "fr": "Un passager n'a pas de billet.",
+            "uk": "Один пасажир не має квитка."
+          }
+        }
+      ],
+      "id": "94c5649e-53ef-5f54-88ed-532091efae0e",
+      "translations": {
+        "pl": "pasażer",
+        "en": "passenger",
+        "es": "pasajero",
+        "de": "Fahrgast",
+        "fr": "passager",
+        "uk": "пасажир"
+      }
+    },
+    {
+      "term": "o lugar",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este lugar está livre?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 10
+            }
+          ],
+          "id": "0b5a9437-3ad2-5485-8608-24471afb6ba6",
+          "translations": {
+            "pl": "Czy to miejsce jest wolne?",
+            "en": "Is this seat free?",
+            "es": "¿Está libre este asiento?",
+            "de": "Ist dieser Sitzplatz frei?",
+            "fr": "Cette place est libre ?",
+            "uk": "Це місце вільне?"
+          }
+        }
+      ],
+      "id": "6df313aa-1d7e-58ba-a2c6-fbe836b52edc",
+      "translations": {
+        "pl": "miejsce",
+        "en": "seat",
+        "es": "asiento",
+        "de": "Sitzplatz",
+        "fr": "place",
+        "uk": "місце"
+      }
+    },
+    {
+      "term": "a estrada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Há uma árvore na estrada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "faeabc26-8914-57d9-a2f5-13f28ad58384",
+          "translations": {
+            "pl": "Na drodze leży drzewo.",
+            "en": "There is a tree on the road.",
+            "es": "Hay un árbol en la carretera.",
+            "de": "Auf der Landstraße liegt ein Baum.",
+            "fr": "Il y a un arbre sur la route.",
+            "uk": "На дорозі лежить дерево."
+          }
+        }
+      ],
+      "id": "1579665d-0f66-53a7-9ac8-31d395421cc1",
+      "translations": {
+        "pl": "droga",
+        "en": "road",
+        "es": "carretera",
+        "de": "Landstraße",
+        "fr": "route",
+        "uk": "дорога"
+      }
+    },
+    {
+      "term": "a autoestrada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pela autoestrada demoramos duas horas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 16
+            }
+          ],
+          "id": "45fa2f08-ea77-51b3-9db3-032ed4462809",
+          "translations": {
+            "pl": "Autostradą dojedziemy w dwie godziny.",
+            "en": "On the motorway it takes two hours.",
+            "es": "Por la autopista tardamos dos horas.",
+            "de": "Über die Autobahn brauchen wir zwei Stunden.",
+            "fr": "Par l'autoroute, on met deux heures.",
+            "uk": "Автострадою ми доїдемо за дві години."
+          }
+        }
+      ],
+      "id": "d45f676b-442e-53f0-85b5-f8e6e6555b9b",
+      "translations": {
+        "pl": "autostrada",
+        "en": "motorway",
+        "es": "autopista",
+        "de": "Autobahn",
+        "fr": "autoroute",
+        "uk": "автострада"
+      }
+    },
+    {
+      "term": "o engarrafamento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Vou chegar atrasado, há um engarrafamento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 41
+            }
+          ],
+          "id": "762250a9-709d-57f0-82e1-36b8dbf35725",
+          "translations": {
+            "pl": "Spóźnię się, jest korek.",
+            "en": "I'll be late, there's a traffic jam.",
+            "es": "Llego tarde, hay un atasco.",
+            "de": "Ich komme später, es gibt einen Stau.",
+            "fr": "Je serai en retard, il y a un embouteillage.",
+            "uk": "Я запізнюся, тут затор."
+          }
+        }
+      ],
+      "id": "c02bf1f1-ed23-5ad6-a6ef-63830b59ed02",
+      "translations": {
+        "pl": "korek",
+        "en": "traffic jam",
+        "es": "atasco",
+        "de": "Stau",
+        "fr": "embouteillage",
+        "uk": "затор"
+      }
+    },
+    {
+      "term": "o semáforo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No semáforo vira à esquerda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "5f8c7dab-4f4e-5bf5-9b02-ae7337d81171",
+          "translations": {
+            "pl": "Skręć w lewo na światłach.",
+            "en": "Turn left at the traffic lights.",
+            "es": "En el semáforo gira a la izquierda.",
+            "de": "Bieg an der Ampel links ab.",
+            "fr": "Au feu, tourne à gauche.",
+            "uk": "На світлофорі поверни ліворуч."
+          }
+        }
+      ],
+      "id": "68b67c86-72ea-59a8-9b41-dd22b683ac44",
+      "translations": {
+        "pl": "sygnalizacja świetlna",
+        "en": "traffic lights",
+        "es": "semáforo",
+        "de": "Ampel",
+        "fr": "feu",
+        "uk": "світлофор"
+      }
+    },
+    {
+      "term": "o parque de estacionamento",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O parque de estacionamento atrás do hotel é grátis.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 26
+            }
+          ],
+          "id": "4e502670-f7f2-594a-8e58-f14b61202bec",
+          "translations": {
+            "pl": "Parking za hotelem jest darmowy.",
+            "en": "The car park behind the hotel is free.",
+            "es": "El aparcamiento de detrás del hotel es gratis.",
+            "de": "Der Parkplatz hinter dem Hotel ist kostenlos.",
+            "fr": "Le parking derrière l'hôtel est gratuit.",
+            "uk": "Стоянка за готелем безкоштовна."
+          }
+        }
+      ],
+      "id": "45113d17-853b-51ab-9e93-6aa898b1f579",
+      "translations": {
+        "pl": "parking",
+        "en": "car park",
+        "es": "aparcamiento",
+        "de": "Parkplatz",
+        "fr": "parking",
+        "uk": "стоянка"
+      }
+    },
+    {
+      "term": "a gasolina",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Temos pouca gasolina.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "6b519f38-853a-586a-969d-61d6f845026f",
+          "translations": {
+            "pl": "Zostało nam mało benzyny.",
+            "en": "We don't have much petrol left.",
+            "es": "Nos queda poca gasolina.",
+            "de": "Wir haben nur noch wenig Benzin.",
+            "fr": "Il nous reste peu d'essence.",
+            "uk": "У нас залишилося мало бензину."
+          }
+        }
+      ],
+      "id": "b6d75bbb-920c-58ba-86c4-c2ae3ed01d9d",
+      "translations": {
+        "pl": "benzyna",
+        "en": "petrol",
+        "es": "gasolina",
+        "de": "Benzin",
+        "fr": "essence",
+        "uk": "бензин"
+      }
+    },
+    {
+      "term": "a roda",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Temos de mudar a roda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "e27f9aa7-6e62-5009-a401-990730d89796",
+          "translations": {
+            "pl": "Musimy zmienić koło.",
+            "en": "We have to change the wheel.",
+            "es": "Tenemos que cambiar la rueda.",
+            "de": "Wir müssen das Rad wechseln.",
+            "fr": "Nous devons changer la roue.",
+            "uk": "Нам треба замінити колесо."
+          }
+        }
+      ],
+      "id": "ba4ada32-dd65-563c-9e44-f2c1ba54b554",
+      "translations": {
+        "pl": "koło",
+        "en": "wheel",
+        "es": "rueda",
+        "de": "Rad",
+        "fr": "roue",
+        "uk": "колесо"
+      }
+    },
+    {
+      "term": "o capacete",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nunca ando de bicicleta sem capacete.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 36
+            }
+          ],
+          "id": "bbdc9682-1d00-55d9-b6b3-386bf71c0e1b",
+          "translations": {
+            "pl": "Nigdy nie jeżdżę na rowerze bez kasku.",
+            "en": "I never ride my bike without a helmet.",
+            "es": "Nunca voy en bici sin casco.",
+            "de": "Ich fahre nie ohne Helm Fahrrad.",
+            "fr": "Je ne fais jamais de vélo sans casque.",
+            "uk": "Я ніколи не їжджу на велосипеді без шолома."
+          }
+        }
+      ],
+      "id": "a29851f6-7de4-5e07-952c-2d22f4d43878",
+      "translations": {
+        "pl": "kask",
+        "en": "helmet",
+        "es": "casco",
+        "de": "Helm",
+        "fr": "casque",
+        "uk": "шолом"
+      }
+    },
+    {
+      "term": "a viagem",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A viagem demora seis horas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 8
+            }
+          ],
+          "id": "d8471d94-0202-591f-8551-8a8320a4e7a0",
+          "translations": {
+            "pl": "Podróż trwa sześć godzin.",
+            "en": "The journey takes six hours.",
+            "es": "El viaje dura seis horas.",
+            "de": "Die Reise dauert sechs Stunden.",
+            "fr": "Le voyage dure six heures.",
+            "uk": "Подорож триває шість годин."
+          }
+        }
+      ],
+      "id": "7220dccd-9ae8-588b-9636-25f1aadf597f",
+      "translations": {
+        "pl": "podróż",
+        "en": "journey",
+        "es": "viaje",
+        "de": "Reise",
+        "fr": "voyage",
+        "uk": "подорож"
+      }
+    },
+    {
+      "term": "a mala",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha mala pesa vinte quilos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 12
+            }
+          ],
+          "id": "4a2be61c-e528-5a48-8c01-eb743b8af293",
+          "translations": {
+            "pl": "Moja walizka waży dwadzieścia kilo.",
+            "en": "My suitcase weighs twenty kilos.",
+            "es": "Mi maleta pesa veinte kilos.",
+            "de": "Mein Koffer wiegt zwanzig Kilo.",
+            "fr": "Ma valise pèse vingt kilos.",
+            "uk": "Моя валіза важить двадцять кілограмів."
+          }
+        }
+      ],
+      "id": "5b515163-7fd4-5984-aec0-45d7530e8060",
+      "translations": {
+        "pl": "walizka",
+        "en": "suitcase",
+        "es": "maleta",
+        "de": "Koffer",
+        "fr": "valise",
+        "uk": "валіза"
+      }
+    },
+    {
+      "term": "o mapa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta rua não aparece no mapa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 28
+            }
+          ],
+          "id": "09db9eae-b4ed-53ce-a0fb-cc853a7cde13",
+          "translations": {
+            "pl": "Na mapie nie ma tej ulicy.",
+            "en": "This street isn't on the map.",
+            "es": "Esta calle no aparece en el mapa.",
+            "de": "Diese Straße ist nicht auf der Karte.",
+            "fr": "Cette rue n'est pas sur la carte.",
+            "uk": "Цієї вулиці немає на карті."
+          }
+        }
+      ],
+      "id": "079fd9d9-562d-5e86-8412-bfe42e9247c1",
+      "translations": {
+        "pl": "mapa",
+        "en": "map",
+        "es": "mapa",
+        "de": "Karte",
+        "fr": "carte",
+        "uk": "карта"
+      }
+    },
+    {
+      "term": "viajar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu sonho é viajar pelo mundo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 20
+            }
+          ],
+          "id": "139731d4-3d76-58e5-a4b0-27c6ad4d069e",
+          "translations": {
+            "pl": "Marzę o tym, by podróżować po świecie.",
+            "en": "My dream is to travel around the world.",
+            "es": "Mi sueño es viajar por el mundo.",
+            "de": "Mein Traum ist es, um die Welt zu reisen.",
+            "fr": "Mon rêve est de voyager à travers le monde.",
+            "uk": "Моя мрія — подорожувати світом."
+          }
+        }
+      ],
+      "id": "4ea6adda-7217-53a1-a724-587e9f4c3504",
+      "translations": {
+        "pl": "podróżować",
+        "en": "travel",
+        "es": "viajar",
+        "de": "reisen",
+        "fr": "voyager",
+        "uk": "подорожувати"
+      }
+    },
+    {
+      "term": "conduzir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha filha está a aprender a conduzir.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 40
+            }
+          ],
+          "id": "3238d2e8-4e9e-5dc4-b105-34de029b5b8d",
+          "translations": {
+            "pl": "Moja córka uczy się prowadzić.",
+            "en": "My daughter is learning to drive.",
+            "es": "Mi hija está aprendiendo a conducir.",
+            "de": "Meine Tochter lernt Auto fahren.",
+            "fr": "Ma fille apprend à conduire.",
+            "uk": "Моя донька вчиться водити."
+          }
+        }
+      ],
+      "id": "530b24ad-a4de-5c66-80d9-42beaa057f56",
+      "translations": {
+        "pl": "prowadzić",
+        "en": "drive",
+        "es": "conducir",
+        "de": "Auto fahren",
+        "fr": "conduire",
+        "uk": "водити"
+      }
+    },
+    {
+      "term": "chegar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Queremos chegar antes da noite.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "861b21d9-c771-589b-b137-5cadbe52cf01",
+          "translations": {
+            "pl": "Chcemy przyjechać przed nocą.",
+            "en": "We want to arrive before night.",
+            "es": "Queremos llegar antes de la noche.",
+            "de": "Wir wollen vor der Nacht ankommen.",
+            "fr": "Nous voulons arriver avant la nuit.",
+            "uk": "Ми хочемо прибути до ночі."
+          }
+        }
+      ],
+      "id": "fb8ad8e0-b414-5dd8-b70b-6ba4ed2f94a6",
+      "translations": {
+        "pl": "przyjeżdżać",
+        "en": "arrive",
+        "es": "llegar",
+        "de": "ankommen",
+        "fr": "arriver",
+        "uk": "прибувати"
+      }
+    },
+    {
+      "term": "sair",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Temos de sair às seis da manhã.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 13
+            }
+          ],
+          "id": "b8a09082-a446-521f-9c2a-6181d80a8b70",
+          "translations": {
+            "pl": "Musimy wyjechać o szóstej rano.",
+            "en": "We have to leave at six in the morning.",
+            "es": "Tenemos que salir a las seis de la mañana.",
+            "de": "Wir müssen um sechs Uhr morgens abfahren.",
+            "fr": "Nous devons partir à six heures du matin.",
+            "uk": "Нам треба виїхати о шостій ранку."
+          }
+        }
+      ],
+      "id": "a99c4895-024c-52cb-bbf9-f6762a48a8a8",
+      "translations": {
+        "pl": "wyjeżdżać",
+        "en": "leave",
+        "es": "salir",
+        "de": "abfahren",
+        "fr": "partir",
+        "uk": "виїжджати"
+      }
+    },
+    {
+      "term": "esperar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Podes esperar um momento?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 13
+            }
+          ],
+          "id": "1834d50a-0ff8-562f-91bb-a9629c19fa52",
+          "translations": {
+            "pl": "Możesz chwilę poczekać?",
+            "en": "Can you wait a moment?",
+            "es": "¿Puedes esperar un momento?",
+            "de": "Kannst du einen Moment warten?",
+            "fr": "Tu peux attendre un instant ?",
+            "uk": "Можеш хвилинку почекати?"
+          }
+        }
+      ],
+      "id": "9cd6a3a0-dc3a-52c5-92cd-69dbfd7732fa",
+      "translations": {
+        "pl": "czekać",
+        "en": "wait",
+        "es": "esperar",
+        "de": "warten",
+        "fr": "attendre",
+        "uk": "чекати"
+      }
+    },
+    {
+      "term": "ir a pé",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Podemos ir a pé para a praia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "1b6e3f6c-443c-526c-aede-8e0aa45d1b90",
+          "translations": {
+            "pl": "Do plaży możemy iść pieszo.",
+            "en": "We can go on foot to the beach.",
+            "es": "Podemos ir a pie a la playa.",
+            "de": "Zum Strand können wir zu Fuß gehen.",
+            "fr": "Nous pouvons aller à pied à la plage.",
+            "uk": "До пляжу ми можемо йти пішки."
+          }
+        }
+      ],
+      "id": "ad4b1c62-0af1-5313-ada8-1b785f5ad83e",
+      "translations": {
+        "pl": "iść pieszo",
+        "en": "go on foot",
+        "es": "ir a pie",
+        "de": "zu Fuß gehen",
+        "fr": "aller à pied",
+        "uk": "іти пішки"
+      }
+    }
+  ]
+}
