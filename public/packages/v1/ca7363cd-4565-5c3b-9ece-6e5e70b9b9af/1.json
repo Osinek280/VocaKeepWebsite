@@ -1,0 +1,1407 @@
+{
+  "packageId": "ca7363cd-4565-5c3b-9ece-6e5e70b9b9af",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "city",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "At night the city is full of lights.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 17
+            }
+          ],
+          "id": "426059b6-66fe-50ea-96ed-da7d112e3111",
+          "translations": {
+            "pl": "Nocą miasto jest pełne świateł.",
+            "es": "De noche la ciudad está llena de luces.",
+            "de": "Nachts ist die Stadt voller Lichter.",
+            "fr": "La nuit, la ville est pleine de lumières.",
+            "uk": "Уночі місто повне вогнів."
+          }
+        }
+      ],
+      "id": "7dae00c4-eb69-5f29-aed0-c7840c59c150",
+      "translations": {
+        "pl": "miasto",
+        "es": "ciudad",
+        "de": "Stadt",
+        "fr": "ville",
+        "uk": "місто"
+      }
+    },
+    {
+      "term": "village",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Everyone knows each other in this village.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 41
+            }
+          ],
+          "id": "365bc293-8489-5296-9346-7d0fbc533836",
+          "translations": {
+            "pl": "W tej wsi wszyscy się znają.",
+            "es": "En este pueblo todos se conocen.",
+            "de": "In diesem Dorf kennen sich alle.",
+            "fr": "Dans ce village, tout le monde se connaît.",
+            "uk": "У цьому селі всі знають одне одного."
+          }
+        }
+      ],
+      "id": "93ef14c1-581e-5a1d-b2df-1674d781d548",
+      "translations": {
+        "pl": "wieś",
+        "es": "pueblo",
+        "de": "Dorf",
+        "fr": "village",
+        "uk": "село"
+      }
+    },
+    {
+      "term": "centre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is nowhere to park in the centre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "35f71430-8393-585d-b4f0-e1b71a6d3ded",
+          "translations": {
+            "pl": "W centrum nie ma gdzie zaparkować.",
+            "es": "No hay sitio para aparcar en el centro.",
+            "de": "Im Zentrum gibt es keinen Parkplatz.",
+            "fr": "Il n'y a pas de place pour se garer dans le centre.",
+            "uk": "У центрі немає де припаркуватися."
+          }
+        }
+      ],
+      "id": "68eebd42-c797-5aad-9b8b-a8ce0b3dd03f",
+      "translations": {
+        "pl": "centrum",
+        "es": "centro",
+        "de": "Zentrum",
+        "fr": "centre",
+        "uk": "центр"
+      }
+    },
+    {
+      "term": "street",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The children are drawing in the street with chalk.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "5c8ee220-7f09-5abd-87ce-3526811eba58",
+          "translations": {
+            "pl": "Dzieci rysują na ulicy kredą.",
+            "es": "Los niños dibujan en la calle con tiza.",
+            "de": "Die Kinder malen mit Kreide auf der Straße.",
+            "fr": "Les enfants dessinent à la craie dans la rue.",
+            "uk": "Діти малюють крейдою на вулиці."
+          }
+        }
+      ],
+      "id": "af8383cc-d3de-5007-aa4a-4358bc511294",
+      "translations": {
+        "pl": "ulica",
+        "es": "calle",
+        "de": "Straße",
+        "fr": "rue",
+        "uk": "вулиця"
+      }
+    },
+    {
+      "term": "square",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We're meeting in the square at seven.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 27
+            }
+          ],
+          "id": "fd4d3d01-2410-5cb3-89bb-3609c7b9e8ca",
+          "translations": {
+            "pl": "Spotykamy się na placu o siódmej.",
+            "es": "Quedamos en la plaza a las siete.",
+            "de": "Wir treffen uns um sieben auf dem Platz.",
+            "fr": "On se retrouve sur la place à sept heures.",
+            "uk": "Ми зустрічаємося на площі о сьомій."
+          }
+        }
+      ],
+      "id": "5f07cd4f-5d21-5e01-9154-c906d5257992",
+      "translations": {
+        "pl": "plac",
+        "es": "plaza",
+        "de": "Platz",
+        "fr": "place",
+        "uk": "площа"
+      }
+    },
+    {
+      "term": "park",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The dog is running in the park.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 30
+            }
+          ],
+          "id": "c32ed965-b97f-5bc7-b281-5d8291d12def",
+          "translations": {
+            "pl": "Pies biega po parku.",
+            "es": "El perro corre por el parque.",
+            "de": "Der Hund läuft durch den Park.",
+            "fr": "Le chien court dans le parc.",
+            "uk": "Собака бігає парком."
+          }
+        }
+      ],
+      "id": "5ade6c93-7b12-50d6-b180-bc611e3977f6",
+      "translations": {
+        "pl": "park",
+        "es": "parque",
+        "de": "Park",
+        "fr": "parc",
+        "uk": "парк"
+      }
+    },
+    {
+      "term": "bridge",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can see the whole river from the bridge.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 43
+            }
+          ],
+          "id": "9c0ec8b6-a378-5215-867f-7f22ee5e4ce1",
+          "translations": {
+            "pl": "Z mostu widać całą rzekę.",
+            "es": "Desde el puente se ve todo el río.",
+            "de": "Von der Brücke sieht man den ganzen Fluss.",
+            "fr": "Du pont, on voit toute la rivière.",
+            "uk": "З мосту видно всю річку."
+          }
+        }
+      ],
+      "id": "30e06d86-fa9b-59ce-bd61-a03c263aca37",
+      "translations": {
+        "pl": "most",
+        "es": "puente",
+        "de": "Brücke",
+        "fr": "pont",
+        "uk": "міст"
+      }
+    },
+    {
+      "term": "building",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I work in a tall glass building.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "34bb653e-5af0-5f5d-aa94-075906a7fcbb",
+          "translations": {
+            "pl": "Pracuję w wysokim budynku ze szkła.",
+            "es": "Trabajo en un edificio alto de cristal.",
+            "de": "Ich arbeite in einem hohen Gebäude aus Glas.",
+            "fr": "Je travaille dans un grand bâtiment en verre.",
+            "uk": "Я працюю у високій скляній будівлі."
+          }
+        }
+      ],
+      "id": "aa781c63-7abd-50e7-aa7c-03908abe106d",
+      "translations": {
+        "pl": "budynek",
+        "es": "edificio",
+        "de": "Gebäude",
+        "fr": "bâtiment",
+        "uk": "будівля"
+      }
+    },
+    {
+      "term": "hospital",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My aunt is in hospital.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "8fd33b42-57e7-5f9b-bd06-0b168610a330",
+          "translations": {
+            "pl": "Moja ciocia leży w szpitalu.",
+            "es": "Mi tía está en el hospital.",
+            "de": "Meine Tante liegt im Krankenhaus.",
+            "fr": "Ma tante est à l'hôpital.",
+            "uk": "Моя тітка лежить у лікарні."
+          }
+        }
+      ],
+      "id": "7af27241-d94a-58ab-aacb-94125243bad9",
+      "translations": {
+        "pl": "szpital",
+        "es": "hospital",
+        "de": "Krankenhaus",
+        "fr": "hôpital",
+        "uk": "лікарня"
+      }
+    },
+    {
+      "term": "pharmacy",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm looking for an open pharmacy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 32
+            }
+          ],
+          "id": "a46b10be-2457-5b27-8b47-409632403a6b",
+          "translations": {
+            "pl": "Szukam otwartej apteki.",
+            "es": "Busco una farmacia abierta.",
+            "de": "Ich suche eine offene Apotheke.",
+            "fr": "Je cherche une pharmacie ouverte.",
+            "uk": "Я шукаю відчинену аптеку."
+          }
+        }
+      ],
+      "id": "117df94d-832c-505e-b78a-d337489f4bea",
+      "translations": {
+        "pl": "apteka",
+        "es": "farmacia",
+        "de": "Apotheke",
+        "fr": "pharmacie",
+        "uk": "аптека"
+      }
+    },
+    {
+      "term": "bank",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The bank is always full of people at noon.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "2b66f44d-c5ef-5d55-b2df-8b8c9471f1a8",
+          "translations": {
+            "pl": "W południe bank jest zawsze pełen ludzi.",
+            "es": "A mediodía el banco siempre está lleno de gente.",
+            "de": "Mittags ist die Bank immer voller Leute.",
+            "fr": "À midi, la banque est toujours pleine de monde.",
+            "uk": "Опівдні в банку завжди повно людей."
+          }
+        }
+      ],
+      "id": "159f9dd6-0578-5a02-ab33-3ffd1226de0d",
+      "translations": {
+        "pl": "bank",
+        "es": "banco",
+        "de": "Bank",
+        "fr": "banque",
+        "uk": "банк"
+      }
+    },
+    {
+      "term": "post office",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I have to collect a parcel from the post office.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 47
+            }
+          ],
+          "id": "a1f0d78c-7049-5814-9e2d-711f2b59033b",
+          "translations": {
+            "pl": "Muszę odebrać paczkę na poczcie.",
+            "es": "Tengo que recoger un paquete en la oficina de correos.",
+            "de": "Ich muss ein Paket bei der Post abholen.",
+            "fr": "Je dois retirer un colis à la poste.",
+            "uk": "Мені треба забрати посилку на пошті."
+          }
+        }
+      ],
+      "id": "6dadf3ee-ec18-59c3-9ee2-2b50c714e186",
+      "translations": {
+        "pl": "poczta",
+        "es": "oficina de correos",
+        "de": "Post",
+        "fr": "poste",
+        "uk": "пошта"
+      }
+    },
+    {
+      "term": "restaurant",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This restaurant doesn't have tables outside.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "22e63710-e0ad-5879-8187-36014e773947",
+          "translations": {
+            "pl": "Ta restauracja nie ma stolików na zewnątrz.",
+            "es": "Este restaurante no tiene mesas fuera.",
+            "de": "Dieses Restaurant hat draußen keine Tische.",
+            "fr": "Ce restaurant n'a pas de tables dehors.",
+            "uk": "У цьому ресторані немає столиків надворі."
+          }
+        }
+      ],
+      "id": "715a4db8-5d95-5306-9e6f-cf4bcc21e5bc",
+      "translations": {
+        "pl": "restauracja",
+        "es": "restaurante",
+        "de": "Restaurant",
+        "fr": "restaurant",
+        "uk": "ресторан"
+      }
+    },
+    {
+      "term": "café",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'll wait for you in the café on the corner.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 29
+            }
+          ],
+          "id": "7bd9e575-027e-59b8-9996-59591390f758",
+          "translations": {
+            "pl": "Czekam na ciebie w kawiarni na rogu.",
+            "es": "Te espero en la cafetería de la esquina.",
+            "de": "Ich warte im Café an der Ecke auf dich.",
+            "fr": "Je t'attends au café du coin.",
+            "uk": "Чекаю на тебе в кав'ярні на розі."
+          }
+        }
+      ],
+      "id": "d065960a-9add-51c2-aec9-367d81d62248",
+      "translations": {
+        "pl": "kawiarnia",
+        "es": "cafetería",
+        "de": "Café",
+        "fr": "café",
+        "uk": "кав'ярня"
+      }
+    },
+    {
+      "term": "hotel",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can see the mountains from the hotel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 40
+            }
+          ],
+          "id": "32d01c49-fc8b-5290-a255-d40bb5dc5d32",
+          "translations": {
+            "pl": "Z okna hotelu widać góry.",
+            "es": "Desde el hotel se ven las montañas.",
+            "de": "Vom Hotel sieht man die Berge.",
+            "fr": "De l'hôtel, on voit les montagnes.",
+            "uk": "З готелю видно гори."
+          }
+        }
+      ],
+      "id": "dacfeede-b594-500e-97f9-bc1f416fd5e4",
+      "translations": {
+        "pl": "hotel",
+        "es": "hotel",
+        "de": "Hotel",
+        "fr": "hôtel",
+        "uk": "готель"
+      }
+    },
+    {
+      "term": "museum",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The museum is free for students.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 10
+            }
+          ],
+          "id": "02799bee-9ec1-5463-8619-5974c14be065",
+          "translations": {
+            "pl": "Dla studentów muzeum jest bezpłatne.",
+            "es": "Para los estudiantes el museo es gratis.",
+            "de": "Für Studenten ist das Museum kostenlos.",
+            "fr": "Pour les étudiants, le musée est gratuit.",
+            "uk": "Для студентів музей безкоштовний."
+          }
+        }
+      ],
+      "id": "adb1d57e-6f8f-5994-98cd-c507a2040b64",
+      "translations": {
+        "pl": "muzeum",
+        "es": "museo",
+        "de": "Museum",
+        "fr": "musée",
+        "uk": "музей"
+      }
+    },
+    {
+      "term": "theatre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We have two tickets for the theatre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 35
+            }
+          ],
+          "id": "5d72348a-a0fa-59a7-824e-fb7bf05873b7",
+          "translations": {
+            "pl": "Mamy dwa bilety do teatru.",
+            "es": "Tenemos dos entradas para el teatro.",
+            "de": "Wir haben zwei Karten für das Theater.",
+            "fr": "Nous avons deux billets pour le théâtre.",
+            "uk": "У нас два квитки до театру."
+          }
+        }
+      ],
+      "id": "93bc3ee8-4a85-5ebc-8ee0-ce9abb7ec480",
+      "translations": {
+        "pl": "teatr",
+        "es": "teatro",
+        "de": "Theater",
+        "fr": "théâtre",
+        "uk": "театр"
+      }
+    },
+    {
+      "term": "church",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is an old tree next to the church.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 39
+            }
+          ],
+          "id": "e94c9089-2f2c-5033-b5e8-72e12aa45301",
+          "translations": {
+            "pl": "Obok kościoła rośnie stare drzewo.",
+            "es": "Junto a la iglesia hay un árbol viejo.",
+            "de": "Neben der Kirche steht ein alter Baum.",
+            "fr": "À côté de l'église, il y a un vieil arbre.",
+            "uk": "Біля церкви росте старе дерево."
+          }
+        }
+      ],
+      "id": "94b71dae-411b-5c32-b50e-bd6143051807",
+      "translations": {
+        "pl": "kościół",
+        "es": "iglesia",
+        "de": "Kirche",
+        "fr": "église",
+        "uk": "церква"
+      }
+    },
+    {
+      "term": "library",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I work best in the library.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 26
+            }
+          ],
+          "id": "8436f39f-5ef6-5877-9829-f027dc5e884a",
+          "translations": {
+            "pl": "W bibliotece pracuję najlepiej.",
+            "es": "Donde mejor trabajo es en la biblioteca.",
+            "de": "In der Bibliothek arbeite ich am besten.",
+            "fr": "C'est à la bibliothèque que je travaille le mieux.",
+            "uk": "Найкраще я працюю в бібліотеці."
+          }
+        }
+      ],
+      "id": "0d7fc17c-f7cc-55ba-86dd-d36aeaa1038d",
+      "translations": {
+        "pl": "biblioteka",
+        "es": "biblioteca",
+        "de": "Bibliothek",
+        "fr": "bibliothèque",
+        "uk": "бібліотека"
+      }
+    },
+    {
+      "term": "shop",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They close the shop at nine.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 19
+            }
+          ],
+          "id": "d7f4d070-97e1-5a6d-b05f-36195c7028e5",
+          "translations": {
+            "pl": "Sklep zamykają o dziewiątej.",
+            "es": "Cierran la tienda a las nueve.",
+            "de": "Sie schließen den Laden um neun.",
+            "fr": "Ils ferment le magasin à neuf heures.",
+            "uk": "Магазин зачиняють о дев'ятій."
+          }
+        }
+      ],
+      "id": "099a426b-2963-55b8-8f12-7c536ac17367",
+      "translations": {
+        "pl": "sklep",
+        "es": "tienda",
+        "de": "Laden",
+        "fr": "magasin",
+        "uk": "магазин"
+      }
+    },
+    {
+      "term": "supermarket",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is a supermarket near my house.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 22
+            }
+          ],
+          "id": "83e2a9f7-2c21-5dff-84f7-9ec5013ced17",
+          "translations": {
+            "pl": "Koło mojego domu jest supermarket.",
+            "es": "Cerca de mi casa hay un supermercado.",
+            "de": "In der Nähe meines Hauses ist ein Supermarkt.",
+            "fr": "Il y a un supermarché près de chez moi.",
+            "uk": "Біля мого дому є супермаркет."
+          }
+        }
+      ],
+      "id": "0d1592e8-e5ed-5f52-aa6a-d15c4997d1a8",
+      "translations": {
+        "pl": "supermarket",
+        "es": "supermercado",
+        "de": "Supermarkt",
+        "fr": "supermarché",
+        "uk": "супермаркет"
+      }
+    },
+    {
+      "term": "market",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There are lots of people at the market on Saturdays.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "8839c7f4-54d2-551d-ae40-9a1ceae2fdda",
+          "translations": {
+            "pl": "W sobotę na targu jest dużo ludzi.",
+            "es": "Los sábados hay mucha gente en el mercado.",
+            "de": "Samstags sind viele Leute auf dem Markt.",
+            "fr": "Le samedi, il y a beaucoup de monde au marché.",
+            "uk": "У суботу на ринку багато людей."
+          }
+        }
+      ],
+      "id": "a143c2f2-637f-55eb-96a4-71d4c662ef02",
+      "translations": {
+        "pl": "targ",
+        "es": "mercado",
+        "de": "Markt",
+        "fr": "marché",
+        "uk": "ринок"
+      }
+    },
+    {
+      "term": "shopping centre",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They are building a new shopping centre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 39
+            }
+          ],
+          "id": "4e2826d5-faff-5431-86d3-bbf4089db192",
+          "translations": {
+            "pl": "Budują nowe centrum handlowe.",
+            "es": "Están construyendo un centro comercial nuevo.",
+            "de": "Sie bauen ein neues Einkaufszentrum.",
+            "fr": "Ils construisent un nouveau centre commercial.",
+            "uk": "Будують новий торговий центр."
+          }
+        }
+      ],
+      "id": "5d565b07-dd15-561c-9f5d-4eb214ec30cf",
+      "translations": {
+        "pl": "centrum handlowe",
+        "es": "centro comercial",
+        "de": "Einkaufszentrum",
+        "fr": "centre commercial",
+        "uk": "торговий центр"
+      }
+    },
+    {
+      "term": "bakery",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I go to the bakery every morning.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "bfb8e8e8-1a4d-5aa4-9b23-fedd95ac7b6d",
+          "translations": {
+            "pl": "Codziennie rano idę do piekarni.",
+            "es": "Todas las mañanas voy a la panadería.",
+            "de": "Jeden Morgen gehe ich zur Bäckerei.",
+            "fr": "Tous les matins, je vais à la boulangerie.",
+            "uk": "Щоранку я ходжу до пекарні."
+          }
+        }
+      ],
+      "id": "8117ea16-1f94-55dc-879a-231bd7222b9e",
+      "translations": {
+        "pl": "piekarnia",
+        "es": "panadería",
+        "de": "Bäckerei",
+        "fr": "boulangerie",
+        "uk": "пекарня"
+      }
+    },
+    {
+      "term": "bookshop",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They also have games in this bookshop.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 37
+            }
+          ],
+          "id": "2af4ff52-21cd-5326-a737-66933b39a619",
+          "translations": {
+            "pl": "W tej księgarni są też gry.",
+            "es": "En esta librería también hay juegos.",
+            "de": "In dieser Buchhandlung gibt es auch Spiele.",
+            "fr": "Dans cette librairie, il y a aussi des jeux.",
+            "uk": "У цій книгарні є також ігри."
+          }
+        }
+      ],
+      "id": "62a586b3-c7ee-5806-b95f-8ad0ea90653d",
+      "translations": {
+        "pl": "księgarnia",
+        "es": "librería",
+        "de": "Buchhandlung",
+        "fr": "librairie",
+        "uk": "книгарня"
+      }
+    },
+    {
+      "term": "money",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I keep my money in the bank.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "a39cfc56-e690-544b-9150-4623e644d7bb",
+          "translations": {
+            "pl": "Pieniądze trzymam w banku.",
+            "es": "Guardo el dinero en el banco.",
+            "de": "Ich habe mein Geld auf der Bank.",
+            "fr": "Je garde mon argent à la banque.",
+            "uk": "Я тримаю гроші в банку."
+          }
+        }
+      ],
+      "id": "3c27c687-fa79-5acb-8d44-27d958765305",
+      "translations": {
+        "pl": "pieniądze",
+        "es": "dinero",
+        "de": "Geld",
+        "fr": "argent",
+        "uk": "гроші"
+      }
+    },
+    {
+      "term": "price",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I can't see the price of this lamp.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "cb945f04-0f36-50ce-b430-116805f1bbc1",
+          "translations": {
+            "pl": "Nie widzę ceny tej lampy.",
+            "es": "No veo el precio de esta lámpara.",
+            "de": "Ich sehe den Preis dieser Lampe nicht.",
+            "fr": "Je ne vois pas le prix de cette lampe.",
+            "uk": "Я не бачу ціни цієї лампи."
+          }
+        }
+      ],
+      "id": "4d35e941-98fa-50a8-ad8d-0c6381fd4ce7",
+      "translations": {
+        "pl": "cena",
+        "es": "precio",
+        "de": "Preis",
+        "fr": "prix",
+        "uk": "ціна"
+      }
+    },
+    {
+      "term": "card",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Can I pay by card?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 17
+            }
+          ],
+          "id": "d79b4e23-4aaf-5c4a-a726-0ac46cde1940",
+          "translations": {
+            "pl": "Mogę zapłacić kartą?",
+            "es": "¿Puedo pagar con tarjeta?",
+            "de": "Kann ich mit Karte zahlen?",
+            "fr": "Je peux payer par carte ?",
+            "uk": "Можна заплатити карткою?"
+          }
+        }
+      ],
+      "id": "8499586f-1b26-5299-86d4-3d238895e1b2",
+      "translations": {
+        "pl": "karta",
+        "es": "tarjeta",
+        "de": "Karte",
+        "fr": "carte",
+        "uk": "картка"
+      }
+    },
+    {
+      "term": "customer",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "What does the customer want?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "0a7528fe-b32c-5333-9877-dc2dd8477e8b",
+          "translations": {
+            "pl": "Czego chce klient?",
+            "es": "¿Qué quiere el cliente?",
+            "de": "Was möchte der Kunde?",
+            "fr": "Que veut le client ?",
+            "uk": "Чого хоче клієнт?"
+          }
+        }
+      ],
+      "id": "71756783-26c2-5eaa-9594-71e210a1b549",
+      "translations": {
+        "pl": "klient",
+        "es": "cliente",
+        "de": "Kunde",
+        "fr": "client",
+        "uk": "клієнт"
+      }
+    },
+    {
+      "term": "buy",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I have to buy a present for my mum.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 13
+            }
+          ],
+          "id": "7ca530cb-c42a-5d7d-99d3-85fd8506e140",
+          "translations": {
+            "pl": "Muszę kupić prezent dla mamy.",
+            "es": "Tengo que comprar un regalo para mi madre.",
+            "de": "Ich muss ein Geschenk für meine Mutter kaufen.",
+            "fr": "Je dois acheter un cadeau pour ma mère.",
+            "uk": "Мені треба купити подарунок для мами."
+          }
+        }
+      ],
+      "id": "d4eedffd-ef86-5331-be69-0a1b24bb329e",
+      "translations": {
+        "pl": "kupować",
+        "es": "comprar",
+        "de": "kaufen",
+        "fr": "acheter",
+        "uk": "купувати"
+      }
+    },
+    {
+      "term": "sell",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We want to sell our old car.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 15
+            }
+          ],
+          "id": "f21e695f-71f5-534f-a996-16d04bbcc817",
+          "translations": {
+            "pl": "Chcemy sprzedać stary samochód.",
+            "es": "Queremos vender el coche viejo.",
+            "de": "Wir wollen das alte Auto verkaufen.",
+            "fr": "Nous voulons vendre la vieille voiture.",
+            "uk": "Ми хочемо продати стару машину."
+          }
+        }
+      ],
+      "id": "da477533-3a50-57ec-9174-f40db3bf7674",
+      "translations": {
+        "pl": "sprzedawać",
+        "es": "vender",
+        "de": "verkaufen",
+        "fr": "vendre",
+        "uk": "продавати"
+      }
+    },
+    {
+      "term": "pay",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Who wants to pay the bill?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 16
+            }
+          ],
+          "id": "f8432209-da5b-551b-bc82-284a8852ef34",
+          "translations": {
+            "pl": "Kto chce zapłacić rachunek?",
+            "es": "¿Quién quiere pagar la cuenta?",
+            "de": "Wer möchte die Rechnung bezahlen?",
+            "fr": "Qui veut payer l'addition ?",
+            "uk": "Хто хоче заплатити за рахунком?"
+          }
+        }
+      ],
+      "id": "6e8fbc1d-087d-5a3a-b98e-216df7be85b2",
+      "translations": {
+        "pl": "płacić",
+        "es": "pagar",
+        "de": "bezahlen",
+        "fr": "payer",
+        "uk": "платити"
+      }
+    },
+    {
+      "term": "go shopping",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I don't like to go shopping on Saturdays.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 27
+            }
+          ],
+          "id": "cf14b344-74e2-54d3-8ebe-d1bb285a69fd",
+          "translations": {
+            "pl": "Nie lubię chodzić na zakupy w sobotę.",
+            "es": "No me gusta ir de compras los sábados.",
+            "de": "Ich mag samstags nicht einkaufen gehen.",
+            "fr": "Je n'aime pas faire les magasins le samedi.",
+            "uk": "Я не люблю ходити по магазинах у суботу."
+          }
+        }
+      ],
+      "id": "2c320ab0-b688-5aaa-a7f2-75b3aa9a6149",
+      "translations": {
+        "pl": "iść na zakupy",
+        "es": "ir de compras",
+        "de": "einkaufen gehen",
+        "fr": "faire les magasins",
+        "uk": "ходити по магазинах"
+      }
+    },
+    {
+      "term": "open",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The bar is open on Sundays.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 15
+            }
+          ],
+          "id": "89901c84-2cd0-50ce-a97e-9f786089034f",
+          "translations": {
+            "pl": "W niedzielę bar jest otwarty.",
+            "es": "El bar está abierto los domingos.",
+            "de": "Die Bar ist sonntags offen.",
+            "fr": "Le bar est ouvert le dimanche.",
+            "uk": "Бар відчинений у неділю."
+          }
+        }
+      ],
+      "id": "a93711d3-d4d6-546a-b010-4f7f0a80aa91",
+      "translations": {
+        "pl": "otwarty",
+        "es": "abierto",
+        "de": "offen",
+        "fr": "ouvert",
+        "uk": "відчинений"
+      }
+    },
+    {
+      "term": "closed",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The hotel is closed in January.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "f862a6e1-7efd-5176-a7cc-9e4b7c7b811a",
+          "translations": {
+            "pl": "W styczniu hotel jest zamknięty.",
+            "es": "En enero el hotel está cerrado.",
+            "de": "Im Januar ist das Hotel geschlossen.",
+            "fr": "En janvier, l'hôtel est fermé.",
+            "uk": "У січні готель зачинений."
+          }
+        }
+      ],
+      "id": "3bad0fb2-a9c6-5641-8ff2-a80447662214",
+      "translations": {
+        "pl": "zamknięty",
+        "es": "cerrado",
+        "de": "geschlossen",
+        "fr": "fermé",
+        "uk": "зачинений"
+      }
+    },
+    {
+      "term": "near",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The beach is very near.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 22
+            }
+          ],
+          "id": "f928cbcf-a51c-5f1a-92a9-2e2cbe2eefd5",
+          "translations": {
+            "pl": "Plaża jest bardzo blisko.",
+            "es": "La playa está muy cerca.",
+            "de": "Der Strand ist ganz nah.",
+            "fr": "La plage est tout près.",
+            "uk": "Пляж дуже близько."
+          }
+        }
+      ],
+      "id": "3ccb3cd9-5373-5de4-8a31-b2844ddbc503",
+      "translations": {
+        "pl": "blisko",
+        "es": "cerca",
+        "de": "nah",
+        "fr": "près",
+        "uk": "близько"
+      }
+    },
+    {
+      "term": "far",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Is it far from here?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 9
+            }
+          ],
+          "id": "59b044d8-3503-50da-911b-2a819019d893",
+          "translations": {
+            "pl": "Czy to daleko stąd?",
+            "es": "¿Está lejos de aquí?",
+            "de": "Ist es weit von hier?",
+            "fr": "C'est loin d'ici ?",
+            "uk": "Це далеко звідси?"
+          }
+        }
+      ],
+      "id": "a47bd197-e0da-566a-8b6d-c15c2a27fe23",
+      "translations": {
+        "pl": "daleko",
+        "es": "lejos",
+        "de": "weit",
+        "fr": "loin",
+        "uk": "далеко"
+      }
+    },
+    {
+      "term": "on the left",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The lift is on the left.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 23
+            }
+          ],
+          "id": "fe97233d-1c1c-5697-ab50-37ddd32f507e",
+          "translations": {
+            "pl": "Winda jest po lewej.",
+            "es": "El ascensor está a la izquierda.",
+            "de": "Der Aufzug ist links.",
+            "fr": "L'ascenseur est à gauche.",
+            "uk": "Ліфт ліворуч."
+          }
+        }
+      ],
+      "id": "2f11c603-dc39-5316-8e62-488eeb8c5390",
+      "translations": {
+        "pl": "po lewej",
+        "es": "a la izquierda",
+        "de": "links",
+        "fr": "à gauche",
+        "uk": "ліворуч"
+      }
+    },
+    {
+      "term": "on the right",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The entrance is on the right.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 28
+            }
+          ],
+          "id": "f740d805-5f12-5285-b455-a03c9fea09cf",
+          "translations": {
+            "pl": "Wejście jest po prawej.",
+            "es": "La entrada está a la derecha.",
+            "de": "Der Eingang ist rechts.",
+            "fr": "L'entrée est à droite.",
+            "uk": "Вхід праворуч."
+          }
+        }
+      ],
+      "id": "14c256e9-bb96-514c-ba4f-f1bb809450fd",
+      "translations": {
+        "pl": "po prawej",
+        "es": "a la derecha",
+        "de": "rechts",
+        "fr": "à droite",
+        "uk": "праворуч"
+      }
+    },
+    {
+      "term": "straight on",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Go straight on until you reach the bridge.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 14
+            }
+          ],
+          "id": "ef6df334-3f89-5b51-91cd-6222b4bd5f6d",
+          "translations": {
+            "pl": "Idź prosto aż do mostu.",
+            "es": "Camina todo recto hasta el puente.",
+            "de": "Geh geradeaus bis zur Brücke.",
+            "fr": "Va tout droit jusqu'au pont.",
+            "uk": "Іди прямо до мосту."
+          }
+        }
+      ],
+      "id": "0075e91a-2245-5121-8278-e961f751d416",
+      "translations": {
+        "pl": "prosto",
+        "es": "todo recto",
+        "de": "geradeaus",
+        "fr": "tout droit",
+        "uk": "прямо"
+      }
+    }
+  ]
+}

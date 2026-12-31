@@ -1,0 +1,1372 @@
+{
+  "packageId": "76b78c1c-7da7-5bc7-8833-cf7d9d599262",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el color",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Me gusta el color de tu coche.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "1178a83e-8497-54c5-9fb5-288b469c5b39",
+          "translations": {
+            "pl": "Podoba mi się kolor twojego samochodu.",
+            "en": "I like the colour of your car.",
+            "de": "Mir gefällt die Farbe deines Autos.",
+            "fr": "J'aime la couleur de ta voiture.",
+            "uk": "Мені подобається колір твоєї машини."
+          }
+        }
+      ],
+      "id": "bc63c148-86a2-5f6a-ab86-d9550bc875e8",
+      "translations": {
+        "pl": "kolor",
+        "en": "colour",
+        "de": "Farbe",
+        "fr": "couleur",
+        "uk": "колір"
+      }
+    },
+    {
+      "term": "rojo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No cruces, el semáforo está rojo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 32
+            }
+          ],
+          "id": "eb9e7330-5f6c-5e7c-ae26-eb455a6bc52d",
+          "translations": {
+            "pl": "Nie przechodź, światło jest czerwone.",
+            "en": "Don't cross, the light is red.",
+            "de": "Geh nicht rüber, die Ampel ist rot.",
+            "fr": "Ne traverse pas, le feu est rouge.",
+            "uk": "Не переходь, світло червоне."
+          }
+        }
+      ],
+      "id": "31ae2eed-e1fd-510f-9dd0-014be31eccb5",
+      "translations": {
+        "pl": "czerwony",
+        "en": "red",
+        "de": "rot",
+        "fr": "rouge",
+        "uk": "червоний"
+      }
+    },
+    {
+      "term": "azul",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi bolígrafo es azul.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "c31cd3a9-803b-5451-8e00-cbb6d2bf5570",
+          "translations": {
+            "pl": "Mój długopis jest niebieski.",
+            "en": "My pen is blue.",
+            "de": "Mein Kugelschreiber ist blau.",
+            "fr": "Mon stylo est bleu.",
+            "uk": "Моя ручка синя."
+          }
+        }
+      ],
+      "id": "0689f759-9e07-5fad-b3f8-2f7197a57e20",
+      "translations": {
+        "pl": "niebieski",
+        "en": "blue",
+        "de": "blau",
+        "fr": "bleu",
+        "uk": "синій"
+      }
+    },
+    {
+      "term": "verde",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este plátano todavía está verde.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 31
+            }
+          ],
+          "id": "07dbea6e-62fb-5c19-a9d3-9668d2fb21c8",
+          "translations": {
+            "pl": "Ten banan jest jeszcze zielony.",
+            "en": "This banana is still green.",
+            "de": "Diese Banane ist noch grün.",
+            "fr": "Cette banane est encore verte.",
+            "uk": "Цей банан ще зелений."
+          }
+        }
+      ],
+      "id": "24ed8c74-757b-552c-ad4a-834296f33ccc",
+      "translations": {
+        "pl": "zielony",
+        "en": "green",
+        "de": "grün",
+        "fr": "vert",
+        "uk": "зелений"
+      }
+    },
+    {
+      "term": "amarillo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Busco un paraguas amarillo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 26
+            }
+          ],
+          "id": "bdf08b20-9c8d-56bb-9a00-a307616623bd",
+          "translations": {
+            "pl": "Szukam żółtego parasola.",
+            "en": "I'm looking for a yellow umbrella.",
+            "de": "Ich suche einen gelben Regenschirm.",
+            "fr": "Je cherche un parapluie jaune.",
+            "uk": "Я шукаю жовту парасольку."
+          }
+        }
+      ],
+      "id": "91fd2812-3631-51d5-813b-fe210391a81c",
+      "translations": {
+        "pl": "żółty",
+        "en": "yellow",
+        "de": "gelb",
+        "fr": "jaune",
+        "uk": "жовтий"
+      }
+    },
+    {
+      "term": "negro",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi perro es negro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "5a881efc-8d8f-5492-b282-19f8a30a81fa",
+          "translations": {
+            "pl": "Mój pies jest czarny.",
+            "en": "My dog is black.",
+            "de": "Mein Hund ist schwarz.",
+            "fr": "Mon chien est noir.",
+            "uk": "Мій собака чорний."
+          }
+        }
+      ],
+      "id": "726bc416-a533-56cf-a691-d50af51fa475",
+      "translations": {
+        "pl": "czarny",
+        "en": "black",
+        "de": "schwarz",
+        "fr": "noir",
+        "uk": "чорний"
+      }
+    },
+    {
+      "term": "blanco",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la mañana todo el jardín está blanco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 40
+            }
+          ],
+          "id": "adf817bc-fe77-5e02-9869-edcd0803a21f",
+          "translations": {
+            "pl": "Rano cały ogród jest biały.",
+            "en": "The whole garden is white in the morning.",
+            "de": "Am Morgen ist der ganze Garten weiß.",
+            "fr": "Le matin, tout le jardin est blanc.",
+            "uk": "Вранці весь сад білий."
+          }
+        }
+      ],
+      "id": "1c0ccd4a-ed87-5270-96e8-c4c09ba5d031",
+      "translations": {
+        "pl": "biały",
+        "en": "white",
+        "de": "weiß",
+        "fr": "blanc",
+        "uk": "білий"
+      }
+    },
+    {
+      "term": "gris",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi abrigo viejo es gris.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 23
+            }
+          ],
+          "id": "6579f157-9f9e-53f2-b8af-2a1fa4b568d1",
+          "translations": {
+            "pl": "Mój stary płaszcz jest szary.",
+            "en": "My old coat is grey.",
+            "de": "Mein alter Mantel ist grau.",
+            "fr": "Mon vieux manteau est gris.",
+            "uk": "Моє старе пальто сіре."
+          }
+        }
+      ],
+      "id": "bd701d61-26ac-5472-ba0b-2b85d87fefad",
+      "translations": {
+        "pl": "szary",
+        "en": "grey",
+        "de": "grau",
+        "fr": "gris",
+        "uk": "сірий"
+      }
+    },
+    {
+      "term": "marrón",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quiero comprar un cinturón marrón.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 33
+            }
+          ],
+          "id": "df413a3f-3cb7-5575-97fd-5f5095c85592",
+          "translations": {
+            "pl": "Chcę kupić brązowy pasek.",
+            "en": "I want to buy a brown belt.",
+            "de": "Ich möchte einen braunen Gürtel kaufen.",
+            "fr": "Je veux acheter une ceinture marron.",
+            "uk": "Я хочу купити коричневий пасок."
+          }
+        }
+      ],
+      "id": "d45360a9-848c-504a-b303-6b1d93d02e4e",
+      "translations": {
+        "pl": "brązowy",
+        "en": "brown",
+        "de": "braun",
+        "fr": "marron",
+        "uk": "коричневий"
+      }
+    },
+    {
+      "term": "rosa",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hija tiene una mochila rosa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 30
+            }
+          ],
+          "id": "1719476a-4b04-56dc-9c5d-09d817f8eb8f",
+          "translations": {
+            "pl": "Moja córka ma różowy plecak.",
+            "en": "My daughter has a pink backpack.",
+            "de": "Meine Tochter hat einen rosa Rucksack.",
+            "fr": "Ma fille a un sac à dos rose.",
+            "uk": "Моя донька має рожевий рюкзак."
+          }
+        }
+      ],
+      "id": "74bbc0f7-2043-567b-85e5-1bb3435dcc67",
+      "translations": {
+        "pl": "różowy",
+        "en": "pink",
+        "de": "rosa",
+        "fr": "rose",
+        "uk": "рожевий"
+      }
+    },
+    {
+      "term": "naranja",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Al atardecer el cielo es naranja.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 32
+            }
+          ],
+          "id": "d69d5f6e-97d6-5c36-8861-92aba7e3dc10",
+          "translations": {
+            "pl": "Wieczorem niebo jest pomarańczowe.",
+            "en": "The sky is orange in the evening.",
+            "de": "Am Abend ist der Himmel orange.",
+            "fr": "Le soir, le ciel est orange.",
+            "uk": "Увечері небо помаранчеве."
+          }
+        }
+      ],
+      "id": "aafd2473-5c1b-538d-b83c-53d22b0a2ca7",
+      "translations": {
+        "pl": "pomarańczowy",
+        "en": "orange",
+        "de": "orange",
+        "fr": "orange",
+        "uk": "помаранчевий"
+      }
+    },
+    {
+      "term": "morado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ese coche es morado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "929d64a7-c411-5182-b3ab-4db08e1f541f",
+          "translations": {
+            "pl": "Ten samochód jest fioletowy.",
+            "en": "That car is purple.",
+            "de": "Das Auto da ist lila.",
+            "fr": "Cette voiture est violette.",
+            "uk": "Та машина фіолетова."
+          }
+        }
+      ],
+      "id": "39bd20ff-b306-5152-b4f3-a3b562c49768",
+      "translations": {
+        "pl": "fioletowy",
+        "en": "purple",
+        "de": "lila",
+        "fr": "violet",
+        "uk": "фіолетовий"
+      }
+    },
+    {
+      "term": "claro",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Prefiero un color claro para la cocina.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "4c3db0f8-2e0d-517f-9ba0-9c5cf0c7e215",
+          "translations": {
+            "pl": "Do kuchni wolę jasny kolor.",
+            "en": "I prefer a light colour for the kitchen.",
+            "de": "Für die Küche möchte ich lieber eine helle Farbe.",
+            "fr": "Je préfère une couleur claire pour la cuisine.",
+            "uk": "Для кухні я віддаю перевагу світлому кольору."
+          }
+        }
+      ],
+      "id": "e04710af-e2b3-56a2-94a0-8bd5a7a1c1ac",
+      "translations": {
+        "pl": "jasny",
+        "en": "light",
+        "de": "hell",
+        "fr": "clair",
+        "uk": "світлий"
+      }
+    },
+    {
+      "term": "oscuro",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El pasillo es largo y oscuro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "2066c2ce-76fe-5bf2-a005-8be80317568f",
+          "translations": {
+            "pl": "Korytarz jest długi i ciemny.",
+            "en": "The corridor is long and dark.",
+            "de": "Der Flur ist lang und dunkel.",
+            "fr": "Le couloir est long et sombre.",
+            "uk": "Коридор довгий і темний."
+          }
+        }
+      ],
+      "id": "ee49877c-862f-59ec-8ab0-a8245fe9d933",
+      "translations": {
+        "pl": "ciemny",
+        "en": "dark",
+        "de": "dunkel",
+        "fr": "sombre",
+        "uk": "темний"
+      }
+    },
+    {
+      "term": "nuevo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi teléfono es nuevo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "b63a3f34-1c11-557f-94e9-3ec5d8ad006d",
+          "translations": {
+            "pl": "Mój telefon jest nowy.",
+            "en": "My phone is new.",
+            "de": "Mein Handy ist neu.",
+            "fr": "Mon téléphone est nouveau.",
+            "uk": "Мій телефон новий."
+          }
+        }
+      ],
+      "id": "1c3c1914-7d4f-5b81-9608-92954f337ffd",
+      "translations": {
+        "pl": "nowy",
+        "en": "new",
+        "de": "neu",
+        "fr": "nouveau",
+        "uk": "новий"
+      }
+    },
+    {
+      "term": "viejo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este barco es muy viejo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "2969fd23-95cd-5a6c-9702-8d506d48daac",
+          "translations": {
+            "pl": "Ta łódź jest bardzo stara.",
+            "en": "This boat is very old.",
+            "de": "Dieses Boot ist sehr alt.",
+            "fr": "Ce bateau est très vieux.",
+            "uk": "Цей човен дуже старий."
+          }
+        }
+      ],
+      "id": "18e7b44c-b1b5-586f-aa16-19e88de73522",
+      "translations": {
+        "pl": "stary",
+        "en": "old",
+        "de": "alt",
+        "fr": "vieux",
+        "uk": "старий"
+      }
+    },
+    {
+      "term": "bonito",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tu vestido es muy bonito.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 24
+            }
+          ],
+          "id": "0e5c6315-979f-5033-b91e-d137f05d646f",
+          "translations": {
+            "pl": "Twoja sukienka jest bardzo ładna.",
+            "en": "Your dress is very pretty.",
+            "de": "Dein Kleid ist sehr hübsch.",
+            "fr": "Ta robe est très jolie.",
+            "uk": "Твоя сукня дуже гарна."
+          }
+        }
+      ],
+      "id": "035edd6f-a6ec-516f-b5d2-30535711da36",
+      "translations": {
+        "pl": "ładny",
+        "en": "pretty",
+        "de": "hübsch",
+        "fr": "joli",
+        "uk": "гарний"
+      }
+    },
+    {
+      "term": "feo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Creo que este cuadro es feo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 27
+            }
+          ],
+          "id": "2614fdd2-08c1-5b00-9670-b508024ceb0e",
+          "translations": {
+            "pl": "Moim zdaniem ten obraz jest brzydki.",
+            "en": "I think this painting is ugly.",
+            "de": "Ich finde dieses Bild hässlich.",
+            "fr": "Je trouve ce tableau laid.",
+            "uk": "Я думаю, що ця картина негарна."
+          }
+        }
+      ],
+      "id": "e53484d3-7473-5351-bfc9-3c12f6c05c88",
+      "translations": {
+        "pl": "brzydki",
+        "en": "ugly",
+        "de": "hässlich",
+        "fr": "laid",
+        "uk": "негарний"
+      }
+    },
+    {
+      "term": "largo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este cable es demasiado largo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "2ce93f95-af42-5e67-9a9f-432d478ab72b",
+          "translations": {
+            "pl": "Ten kabel jest za długi.",
+            "en": "This cable is too long.",
+            "de": "Dieses Kabel ist zu lang.",
+            "fr": "Ce câble est trop long.",
+            "uk": "Цей кабель задовгий."
+          }
+        }
+      ],
+      "id": "90439825-a612-582a-98bd-f76b478b8f49",
+      "translations": {
+        "pl": "długi",
+        "en": "long",
+        "de": "lang",
+        "fr": "long",
+        "uk": "довгий"
+      }
+    },
+    {
+      "term": "pesado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este paquete es muy pesado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 26
+            }
+          ],
+          "id": "c8cfee0f-94d0-5750-809f-4bf32e347303",
+          "translations": {
+            "pl": "Ta paczka jest bardzo ciężka.",
+            "en": "This parcel is very heavy.",
+            "de": "Dieses Paket ist sehr schwer.",
+            "fr": "Ce colis est très lourd.",
+            "uk": "Ця посилка дуже важка."
+          }
+        }
+      ],
+      "id": "1c23ac47-fc7a-5c80-b7ac-d3efdeb8af8c",
+      "translations": {
+        "pl": "ciężki",
+        "en": "heavy",
+        "de": "schwer",
+        "fr": "lourd",
+        "uk": "важкий"
+      }
+    },
+    {
+      "term": "limpio",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Toma este plato, está limpio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "09227ed0-2352-557d-92ca-8494acebd569",
+          "translations": {
+            "pl": "Weź ten talerz, jest czysty.",
+            "en": "Take this plate, it's clean.",
+            "de": "Nimm diesen Teller, er ist sauber.",
+            "fr": "Prends cette assiette, elle est propre.",
+            "uk": "Візьми цю тарілку, вона чиста."
+          }
+        }
+      ],
+      "id": "95b0fc62-3297-550c-a098-a161a213c574",
+      "translations": {
+        "pl": "czysty",
+        "en": "clean",
+        "de": "sauber",
+        "fr": "propre",
+        "uk": "чистий"
+      }
+    },
+    {
+      "term": "sucio",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El coche está sucio después del viaje.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 19
+            }
+          ],
+          "id": "63f25078-fe3b-5b3a-bc5c-864a4bccc811",
+          "translations": {
+            "pl": "Samochód jest brudny po podróży.",
+            "en": "The car is dirty after the trip.",
+            "de": "Das Auto ist nach der Reise schmutzig.",
+            "fr": "La voiture est sale après le voyage.",
+            "uk": "Після подорожі машина брудна."
+          }
+        }
+      ],
+      "id": "9c234f26-6a90-5e13-85e4-613bf3a1df3e",
+      "translations": {
+        "pl": "brudny",
+        "en": "dirty",
+        "de": "schmutzig",
+        "fr": "sale",
+        "uk": "брудний"
+      }
+    },
+    {
+      "term": "lleno",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El cubo de basura está lleno.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 28
+            }
+          ],
+          "id": "375ec2ee-6719-5f3e-b3ad-59b088dd4327",
+          "translations": {
+            "pl": "Kosz na śmieci jest pełny.",
+            "en": "The bin is full.",
+            "de": "Der Mülleimer ist voll.",
+            "fr": "La poubelle est pleine.",
+            "uk": "Смітник повний."
+          }
+        }
+      ],
+      "id": "f48532d3-5af1-51a0-a948-375d3e71378a",
+      "translations": {
+        "pl": "pełny",
+        "en": "full",
+        "de": "voll",
+        "fr": "plein",
+        "uk": "повний"
+      }
+    },
+    {
+      "term": "vacío",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los domingos el aparcamiento está vacío.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 39
+            }
+          ],
+          "id": "b4e774ec-56be-58db-a6a6-8a66c3abe4b3",
+          "translations": {
+            "pl": "W niedzielę parking jest pusty.",
+            "en": "The car park is empty on Sundays.",
+            "de": "Sonntags ist der Parkplatz leer.",
+            "fr": "Le dimanche, le parking est vide.",
+            "uk": "У неділю стоянка порожня."
+          }
+        }
+      ],
+      "id": "a760ff63-3671-504e-8635-2654af30ed8c",
+      "translations": {
+        "pl": "pusty",
+        "en": "empty",
+        "de": "leer",
+        "fr": "vide",
+        "uk": "порожній"
+      }
+    },
+    {
+      "term": "mojado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cuidado, el perro está mojado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 29
+            }
+          ],
+          "id": "4cd24f66-5721-57d6-bd32-93fe9ca5f92d",
+          "translations": {
+            "pl": "Uważaj, pies jest mokry.",
+            "en": "Careful, the dog is wet.",
+            "de": "Vorsicht, der Hund ist nass.",
+            "fr": "Attention, le chien est mouillé.",
+            "uk": "Обережно, собака мокрий."
+          }
+        }
+      ],
+      "id": "2c41a245-e5bf-5fa9-a994-ce2ad802c2fb",
+      "translations": {
+        "pl": "mokry",
+        "en": "wet",
+        "de": "nass",
+        "fr": "mouillé",
+        "uk": "мокрий"
+      }
+    },
+    {
+      "term": "seco",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El suelo ya está seco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "e42758f0-b973-500b-a32e-8072226cf08e",
+          "translations": {
+            "pl": "Podłoga jest już sucha.",
+            "en": "The floor is already dry.",
+            "de": "Der Boden ist schon trocken.",
+            "fr": "Le sol est déjà sec.",
+            "uk": "Підлога вже суха."
+          }
+        }
+      ],
+      "id": "2a1070be-ea44-57e2-ada2-b31a50fe9778",
+      "translations": {
+        "pl": "suchy",
+        "en": "dry",
+        "de": "trocken",
+        "fr": "sec",
+        "uk": "сухий"
+      }
+    },
+    {
+      "term": "caliente",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El té todavía está caliente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 27
+            }
+          ],
+          "id": "a08b0693-7c72-590b-bc59-598c4539325a",
+          "translations": {
+            "pl": "Herbata jest jeszcze gorąca.",
+            "en": "The tea is still hot.",
+            "de": "Der Tee ist noch heiß.",
+            "fr": "Le thé est encore chaud.",
+            "uk": "Чай ще гарячий."
+          }
+        }
+      ],
+      "id": "64a25581-625f-5af7-94a1-2eac7766503e",
+      "translations": {
+        "pl": "gorący",
+        "en": "hot",
+        "de": "heiß",
+        "fr": "chaud",
+        "uk": "гарячий"
+      }
+    },
+    {
+      "term": "frío",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tu café ya está frío.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "7d1ac09d-16f5-5279-b5ba-c85dd25f0f68",
+          "translations": {
+            "pl": "Twoja kawa jest już zimna.",
+            "en": "Your coffee is already cold.",
+            "de": "Dein Kaffee ist schon kalt.",
+            "fr": "Ton café est déjà froid.",
+            "uk": "Твоя кава вже холодна."
+          }
+        }
+      ],
+      "id": "ad7cb992-3f3d-5eb2-ae02-7b1d7a5b8992",
+      "translations": {
+        "pl": "zimny",
+        "en": "cold",
+        "de": "kalt",
+        "fr": "froid",
+        "uk": "холодний"
+      }
+    },
+    {
+      "term": "bueno",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este pan es muy bueno.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "485bb643-412c-53c2-88d4-84b68f983e20",
+          "translations": {
+            "pl": "Ten chleb jest bardzo dobry.",
+            "en": "This bread is very good.",
+            "de": "Dieses Brot ist sehr gut.",
+            "fr": "Ce pain est très bon.",
+            "uk": "Цей хліб дуже добрий."
+          }
+        }
+      ],
+      "id": "133cd7f1-5875-5aaa-902e-ef5734af74df",
+      "translations": {
+        "pl": "dobry",
+        "en": "good",
+        "de": "gut",
+        "fr": "bon",
+        "uk": "добрий"
+      }
+    },
+    {
+      "term": "malo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El plan no es malo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 18
+            }
+          ],
+          "id": "e6f1f706-761c-5dd3-bf52-d34171653824",
+          "translations": {
+            "pl": "Ten plan nie jest zły.",
+            "en": "The plan isn't bad.",
+            "de": "Der Plan ist nicht schlecht.",
+            "fr": "Le plan n'est pas mauvais.",
+            "uk": "План непоганий."
+          }
+        }
+      ],
+      "id": "2008edff-a321-5809-9dae-6f1f975ea499",
+      "translations": {
+        "pl": "zły",
+        "en": "bad",
+        "de": "schlecht",
+        "fr": "mauvais",
+        "uk": "поганий"
+      }
+    },
+    {
+      "term": "fácil",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta receta es fácil.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "4e6235f5-a335-5b5b-9251-ae367e3ac3a1",
+          "translations": {
+            "pl": "Ten przepis jest łatwy.",
+            "en": "This recipe is easy.",
+            "de": "Dieses Rezept ist leicht.",
+            "fr": "Cette recette est facile.",
+            "uk": "Цей рецепт легкий."
+          }
+        }
+      ],
+      "id": "0e0df2c0-fe36-5dee-afff-31a83f08e1cb",
+      "translations": {
+        "pl": "łatwy",
+        "en": "easy",
+        "de": "leicht",
+        "fr": "facile",
+        "uk": "легкий"
+      }
+    },
+    {
+      "term": "difícil",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El examen fue difícil.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "5bf86523-c2c6-5370-8265-24753a65c020",
+          "translations": {
+            "pl": "Egzamin był trudny.",
+            "en": "The exam was difficult.",
+            "de": "Die Prüfung war schwierig.",
+            "fr": "L'examen était difficile.",
+            "uk": "Іспит був складний."
+          }
+        }
+      ],
+      "id": "906f3070-6efd-57e8-a044-654c19c9c4e4",
+      "translations": {
+        "pl": "trudny",
+        "en": "difficult",
+        "de": "schwierig",
+        "fr": "difficile",
+        "uk": "складний"
+      }
+    },
+    {
+      "term": "rápido",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este tren es muy rápido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 23
+            }
+          ],
+          "id": "0e31b434-15f3-557d-9e7d-6314a80ec613",
+          "translations": {
+            "pl": "Ten pociąg jest bardzo szybki.",
+            "en": "This train is very fast.",
+            "de": "Dieser Zug ist sehr schnell.",
+            "fr": "Ce train est très rapide.",
+            "uk": "Цей поїзд дуже швидкий."
+          }
+        }
+      ],
+      "id": "3312f7a6-fab1-5347-af78-0f2fe878223a",
+      "translations": {
+        "pl": "szybki",
+        "en": "fast",
+        "de": "schnell",
+        "fr": "rapide",
+        "uk": "швидкий"
+      }
+    },
+    {
+      "term": "lento",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi ordenador es viejo y lento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "c7925e03-b732-5d51-962f-59195a7a9dae",
+          "translations": {
+            "pl": "Mój komputer jest stary i powolny.",
+            "en": "My computer is old and slow.",
+            "de": "Mein Computer ist alt und langsam.",
+            "fr": "Mon ordinateur est vieux et lent.",
+            "uk": "Мій комп'ютер старий і повільний."
+          }
+        }
+      ],
+      "id": "a66d346f-6a75-5d8e-b399-e1c1b91090ec",
+      "translations": {
+        "pl": "powolny",
+        "en": "slow",
+        "de": "langsam",
+        "fr": "lent",
+        "uk": "повільний"
+      }
+    },
+    {
+      "term": "caro",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este hotel es demasiado caro para nosotros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 28
+            }
+          ],
+          "id": "3accabe9-4a9d-5cf5-9a00-d74e3eebd0af",
+          "translations": {
+            "pl": "Ten hotel jest dla nas za drogi.",
+            "en": "This hotel is too expensive for us.",
+            "de": "Dieses Hotel ist zu teuer für uns.",
+            "fr": "Cet hôtel est trop cher pour nous.",
+            "uk": "Цей готель для нас задорогий."
+          }
+        }
+      ],
+      "id": "9a085d26-492b-55a9-a4a7-0ceb1b5492e4",
+      "translations": {
+        "pl": "drogi",
+        "en": "expensive",
+        "de": "teuer",
+        "fr": "cher",
+        "uk": "дорогий"
+      }
+    },
+    {
+      "term": "barato",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aquí el arroz es barato.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 23
+            }
+          ],
+          "id": "aa07d777-88dd-5f23-93d2-c60d0dd58c70",
+          "translations": {
+            "pl": "Ryż jest tutaj tani.",
+            "en": "Rice is cheap here.",
+            "de": "Reis ist hier billig.",
+            "fr": "Ici, le riz est bon marché.",
+            "uk": "Рис тут дешевий."
+          }
+        }
+      ],
+      "id": "6b27bfd8-307d-5f0c-a63e-9a0e33a88b60",
+      "translations": {
+        "pl": "tani",
+        "en": "cheap",
+        "de": "billig",
+        "fr": "bon marché",
+        "uk": "дешевий"
+      }
+    },
+    {
+      "term": "importante",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este documento es importante.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 28
+            }
+          ],
+          "id": "43fc2f79-7531-5d9a-b235-2828b48bc43e",
+          "translations": {
+            "pl": "Ten dokument jest ważny.",
+            "en": "This document is important.",
+            "de": "Dieses Dokument ist wichtig.",
+            "fr": "Ce document est important.",
+            "uk": "Цей документ важливий."
+          }
+        }
+      ],
+      "id": "3a93b5f8-15d5-56fd-8272-002e8e77e05b",
+      "translations": {
+        "pl": "ważny",
+        "en": "important",
+        "de": "wichtig",
+        "fr": "important",
+        "uk": "важливий"
+      }
+    },
+    {
+      "term": "interesante",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Estoy leyendo un artículo muy interesante.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 41
+            }
+          ],
+          "id": "5cd7a29f-6ec2-5d77-a1bb-bd17a5a005d4",
+          "translations": {
+            "pl": "Czytam bardzo ciekawy artykuł.",
+            "en": "I'm reading a very interesting article.",
+            "de": "Ich lese einen sehr interessanten Artikel.",
+            "fr": "Je lis un article très intéressant.",
+            "uk": "Я читаю дуже цікаву статтю."
+          }
+        }
+      ],
+      "id": "36902b22-b595-5f8f-9140-0a119bf6e204",
+      "translations": {
+        "pl": "ciekawy",
+        "en": "interesting",
+        "de": "interessant",
+        "fr": "intéressant",
+        "uk": "цікавий"
+      }
+    },
+    {
+      "term": "silencioso",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nuestro aspirador nuevo es silencioso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 37
+            }
+          ],
+          "id": "5659e6a6-2fbc-55a8-8cb4-3c44364e9222",
+          "translations": {
+            "pl": "Nasz nowy odkurzacz jest cichy.",
+            "en": "Our new vacuum cleaner is quiet.",
+            "de": "Unser neuer Staubsauger ist leise.",
+            "fr": "Notre nouvel aspirateur est silencieux.",
+            "uk": "Наш новий пилосос тихий."
+          }
+        }
+      ],
+      "id": "6ac8c1e6-5ed1-5742-b914-62122c04960f",
+      "translations": {
+        "pl": "cichy",
+        "en": "quiet",
+        "de": "leise",
+        "fr": "silencieux",
+        "uk": "тихий"
+      }
+    }
+  ]
+}

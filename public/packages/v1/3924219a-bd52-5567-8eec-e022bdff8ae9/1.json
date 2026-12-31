@@ -1,0 +1,1372 @@
+{
+  "packageId": "3924219a-bd52-5567-8eec-e022bdff8ae9",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "la familia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Toda la familia está en la foto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "59790f5e-4e53-5f2a-a942-cf3aea9e10fd",
+          "translations": {
+            "pl": "Cała rodzina jest na zdjęciu.",
+            "en": "The whole family is in the photo.",
+            "de": "Die ganze Familie ist auf dem Foto.",
+            "fr": "Toute la famille est sur la photo.",
+            "uk": "Уся родина на фотографії."
+          }
+        }
+      ],
+      "id": "60a71305-de71-5816-ae4c-9df4f0710a4f",
+      "translations": {
+        "pl": "rodzina",
+        "en": "family",
+        "de": "Familie",
+        "fr": "famille",
+        "uk": "родина"
+      }
+    },
+    {
+      "term": "los padres",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En verano viajo con mis padres.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "d082495d-e7c4-5125-bf45-a0cb2ca0ca2b",
+          "translations": {
+            "pl": "Latem podróżuję z rodzicami.",
+            "en": "In summer I travel with my parents.",
+            "de": "Im Sommer reise ich mit meinen Eltern.",
+            "fr": "En été, je voyage avec mes parents.",
+            "uk": "Улітку я подорожую з батьками."
+          }
+        }
+      ],
+      "id": "9ad9319d-6a56-599f-bd61-3a3e32726023",
+      "translations": {
+        "pl": "rodzice",
+        "en": "parents",
+        "de": "Eltern",
+        "fr": "parents",
+        "uk": "батьки"
+      }
+    },
+    {
+      "term": "la madre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi madre trabaja en un hospital.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "30799916-8b2d-5b71-b359-85543eb8b825",
+          "translations": {
+            "pl": "Moja matka pracuje w szpitalu.",
+            "en": "My mother works in a hospital.",
+            "de": "Meine Mutter arbeitet in einem Krankenhaus.",
+            "fr": "Ma mère travaille dans un hôpital.",
+            "uk": "Моя мати працює в лікарні."
+          }
+        }
+      ],
+      "id": "db0df0fc-b623-50f7-aa29-4b4a59fe318e",
+      "translations": {
+        "pl": "matka",
+        "en": "mother",
+        "de": "Mutter",
+        "fr": "mère",
+        "uk": "мати"
+      }
+    },
+    {
+      "term": "el padre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi padre arregla radios viejas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "68c61635-bc59-5ac1-a8da-082a19784d2f",
+          "translations": {
+            "pl": "Mój ojciec naprawia stare radia.",
+            "en": "My father repairs old radios.",
+            "de": "Mein Vater repariert alte Radios.",
+            "fr": "Mon père répare de vieilles radios.",
+            "uk": "Мій батько ремонтує старі радіоприймачі."
+          }
+        }
+      ],
+      "id": "da7625dc-547d-503e-bf90-3bbf208b478f",
+      "translations": {
+        "pl": "ojciec",
+        "en": "father",
+        "de": "Vater",
+        "fr": "père",
+        "uk": "батько"
+      }
+    },
+    {
+      "term": "el hijo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Su hijo tiene cinco años.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 7
+            }
+          ],
+          "id": "e09360fc-0915-5faf-9164-0e2576b92f23",
+          "translations": {
+            "pl": "Ich syn ma pięć lat.",
+            "en": "Their son is five years old.",
+            "de": "Ihr Sohn ist fünf Jahre alt.",
+            "fr": "Leur fils a cinq ans.",
+            "uk": "Їхньому синові п'ять років."
+          }
+        }
+      ],
+      "id": "9f1f6394-e2da-5a58-80d6-ff5afc9dabf1",
+      "translations": {
+        "pl": "syn",
+        "en": "son",
+        "de": "Sohn",
+        "fr": "fils",
+        "uk": "син"
+      }
+    },
+    {
+      "term": "la hija",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hija colecciona piedras.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 7
+            }
+          ],
+          "id": "7788d717-dc49-5be3-b5e3-36653c24b717",
+          "translations": {
+            "pl": "Moja córka zbiera kamienie.",
+            "en": "My daughter collects stones.",
+            "de": "Meine Tochter sammelt Steine.",
+            "fr": "Ma fille collectionne les pierres.",
+            "uk": "Моя донька збирає камінці."
+          }
+        }
+      ],
+      "id": "6526e6b2-3a18-55d5-a881-6de6dff2a2c9",
+      "translations": {
+        "pl": "córka",
+        "en": "daughter",
+        "de": "Tochter",
+        "fr": "fille",
+        "uk": "донька"
+      }
+    },
+    {
+      "term": "el hermano",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hermano duerme hasta el mediodía.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 10
+            }
+          ],
+          "id": "2ac6f64b-08e4-5493-9361-a4ea69e9c721",
+          "translations": {
+            "pl": "Mój brat śpi do południa.",
+            "en": "My brother sleeps until noon.",
+            "de": "Mein Bruder schläft bis mittags.",
+            "fr": "Mon frère dort jusqu'à midi.",
+            "uk": "Мій брат спить до полудня."
+          }
+        }
+      ],
+      "id": "be02810c-2725-555d-8f6e-99fc7141c92f",
+      "translations": {
+        "pl": "brat",
+        "en": "brother",
+        "de": "Bruder",
+        "fr": "frère",
+        "uk": "брат"
+      }
+    },
+    {
+      "term": "la hermana",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hermana tiene dos gatos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 10
+            }
+          ],
+          "id": "f08bf1b5-4d09-5f85-b2a7-b5ee14cfa0af",
+          "translations": {
+            "pl": "Moja siostra ma dwa koty.",
+            "en": "My sister has two cats.",
+            "de": "Meine Schwester hat zwei Katzen.",
+            "fr": "Ma sœur a deux chats.",
+            "uk": "Моя сестра має двох котів."
+          }
+        }
+      ],
+      "id": "210ca480-438b-5d17-8786-85b7ab0ce1e6",
+      "translations": {
+        "pl": "siostra",
+        "en": "sister",
+        "de": "Schwester",
+        "fr": "sœur",
+        "uk": "сестра"
+      }
+    },
+    {
+      "term": "el abuelo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi abuelo lee el periódico sin gafas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 9
+            }
+          ],
+          "id": "a54d3a80-168c-59b7-8177-317eacad6986",
+          "translations": {
+            "pl": "Mój dziadek czyta gazetę bez okularów.",
+            "en": "My grandfather reads the paper without glasses.",
+            "de": "Mein Großvater liest die Zeitung ohne Brille.",
+            "fr": "Mon grand-père lit le journal sans lunettes.",
+            "uk": "Мій дідусь читає газету без окулярів."
+          }
+        }
+      ],
+      "id": "84e466d2-a46a-556b-a0a5-ba6bbc8457a4",
+      "translations": {
+        "pl": "dziadek",
+        "en": "grandfather",
+        "de": "Großvater",
+        "fr": "grand-père",
+        "uk": "дідусь"
+      }
+    },
+    {
+      "term": "la abuela",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi abuela baila muy bien.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 9
+            }
+          ],
+          "id": "624bd16b-7d39-5d1c-a903-838f10da3f66",
+          "translations": {
+            "pl": "Moja babcia tańczy bardzo dobrze.",
+            "en": "My grandmother dances very well.",
+            "de": "Meine Großmutter tanzt sehr gut.",
+            "fr": "Ma grand-mère danse très bien.",
+            "uk": "Моя бабуся дуже добре танцює."
+          }
+        }
+      ],
+      "id": "25bc5727-6a37-5160-879e-a71c610ff417",
+      "translations": {
+        "pl": "babcia",
+        "en": "grandmother",
+        "de": "Großmutter",
+        "fr": "grand-mère",
+        "uk": "бабуся"
+      }
+    },
+    {
+      "term": "el nieto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Su nieto vive en el extranjero.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "3feae280-2ff2-530a-a3f7-d1ff477c3054",
+          "translations": {
+            "pl": "Jej wnuk mieszka za granicą.",
+            "en": "Her grandson lives abroad.",
+            "de": "Ihr Enkel lebt im Ausland.",
+            "fr": "Son petit-fils vit à l'étranger.",
+            "uk": "Її онук живе за кордоном."
+          }
+        }
+      ],
+      "id": "4c7b58ea-3c73-56da-9476-70cbc5a200e5",
+      "translations": {
+        "pl": "wnuk",
+        "en": "grandson",
+        "de": "Enkel",
+        "fr": "petit-fils",
+        "uk": "онук"
+      }
+    },
+    {
+      "term": "el tío",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi tío tiene una granja.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 6
+            }
+          ],
+          "id": "041aa581-4607-525b-81e6-8f989dc810ef",
+          "translations": {
+            "pl": "Mój wujek ma farmę.",
+            "en": "My uncle has a farm.",
+            "de": "Mein Onkel hat einen Bauernhof.",
+            "fr": "Mon oncle a une ferme.",
+            "uk": "Мій дядько має ферму."
+          }
+        }
+      ],
+      "id": "356af574-7dc6-5e2e-abd0-e4ed6bb4730b",
+      "translations": {
+        "pl": "wujek",
+        "en": "uncle",
+        "de": "Onkel",
+        "fr": "oncle",
+        "uk": "дядько"
+      }
+    },
+    {
+      "term": "la tía",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi tía siempre trae galletas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 6
+            }
+          ],
+          "id": "26ddcf0c-417f-569d-a7a9-70532fbaa909",
+          "translations": {
+            "pl": "Moja ciocia zawsze przynosi ciastka.",
+            "en": "My aunt always brings biscuits.",
+            "de": "Meine Tante bringt immer Kekse mit.",
+            "fr": "Ma tante apporte toujours des biscuits.",
+            "uk": "Моя тітка завжди приносить печиво."
+          }
+        }
+      ],
+      "id": "4a8d2e90-2ab2-573b-96bd-949e89995e94",
+      "translations": {
+        "pl": "ciocia",
+        "en": "aunt",
+        "de": "Tante",
+        "fr": "tante",
+        "uk": "тітка"
+      }
+    },
+    {
+      "term": "el primo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi primo toca la batería.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "ab3d60b7-002b-5c91-9be7-13ac12ce1900",
+          "translations": {
+            "pl": "Mój kuzyn gra na perkusji.",
+            "en": "My cousin plays the drums.",
+            "de": "Mein Cousin spielt Schlagzeug.",
+            "fr": "Mon cousin joue de la batterie.",
+            "uk": "Мій двоюрідний брат грає на барабанах."
+          }
+        }
+      ],
+      "id": "11a0a8f4-106e-52a3-85db-809e70c8160d",
+      "translations": {
+        "pl": "kuzyn",
+        "en": "cousin",
+        "de": "Cousin",
+        "fr": "cousin",
+        "uk": "двоюрідний брат"
+      }
+    },
+    {
+      "term": "el marido",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Su marido es actor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 9
+            }
+          ],
+          "id": "4803909e-ab1e-5c85-a04d-5e451bb40f18",
+          "translations": {
+            "pl": "Jej mąż jest aktorem.",
+            "en": "Her husband is an actor.",
+            "de": "Ihr Ehemann ist Schauspieler.",
+            "fr": "Son mari est acteur.",
+            "uk": "Її чоловік — актор."
+          }
+        }
+      ],
+      "id": "8749695d-c04c-5b35-9624-e55ceace32d6",
+      "translations": {
+        "pl": "mąż",
+        "en": "husband",
+        "de": "Ehemann",
+        "fr": "mari",
+        "uk": "чоловік"
+      }
+    },
+    {
+      "term": "la esposa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Su esposa habla cuatro idiomas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 9
+            }
+          ],
+          "id": "07327c33-19b7-5aee-bda4-b66f385fe909",
+          "translations": {
+            "pl": "Jego żona zna cztery języki.",
+            "en": "His wife speaks four languages.",
+            "de": "Seine Ehefrau spricht vier Sprachen.",
+            "fr": "Son épouse parle quatre langues.",
+            "uk": "Його дружина розмовляє чотирма мовами."
+          }
+        }
+      ],
+      "id": "dd105aa3-d4ac-5dee-bf51-f8eca3a94b47",
+      "translations": {
+        "pl": "żona",
+        "en": "wife",
+        "de": "Ehefrau",
+        "fr": "épouse",
+        "uk": "дружина"
+      }
+    },
+    {
+      "term": "el hombre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Quién es el hombre del sombrero?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 19
+            }
+          ],
+          "id": "e6477397-39cc-5f06-bb37-339e47ed1cbd",
+          "translations": {
+            "pl": "Kim jest ten mężczyzna w kapeluszu?",
+            "en": "Who is the man in the hat?",
+            "de": "Wer ist der Mann mit dem Hut?",
+            "fr": "Qui est l'homme au chapeau ?",
+            "uk": "Хто цей чоловік у капелюсі?"
+          }
+        }
+      ],
+      "id": "4ebaf308-0e34-5b5b-b68c-91d04ffc2d2b",
+      "translations": {
+        "pl": "mężczyzna",
+        "en": "man",
+        "de": "Mann",
+        "fr": "homme",
+        "uk": "чоловік"
+      }
+    },
+    {
+      "term": "la mujer",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No conozco a la mujer del abrigo verde.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 21
+            }
+          ],
+          "id": "d2296009-be79-53e6-8022-68b58fd813f0",
+          "translations": {
+            "pl": "Nie znam kobiety w zielonym płaszczu.",
+            "en": "I don't know the woman in the green coat.",
+            "de": "Ich kenne die Frau im grünen Mantel nicht.",
+            "fr": "Je ne connais pas la femme au manteau vert.",
+            "uk": "Я не знаю жінку в зеленому пальті."
+          }
+        }
+      ],
+      "id": "c08453d6-e782-5bd2-8a1a-7a6610c27a75",
+      "translations": {
+        "pl": "kobieta",
+        "en": "woman",
+        "de": "Frau",
+        "fr": "femme",
+        "uk": "жінка"
+      }
+    },
+    {
+      "term": "el niño",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el parque el niño juega con la arena.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 20
+            }
+          ],
+          "id": "ab28fedb-a9fd-5e19-91b5-4a56eb9ff6b5",
+          "translations": {
+            "pl": "W parku dziecko bawi się piaskiem.",
+            "en": "The child is playing with sand in the park.",
+            "de": "Im Park spielt das Kind mit Sand.",
+            "fr": "Dans le parc, l'enfant joue avec du sable.",
+            "uk": "У парку дитина грається піском."
+          }
+        }
+      ],
+      "id": "33ea5624-2e53-5be0-a651-791f4b0920e8",
+      "translations": {
+        "pl": "dziecko",
+        "en": "child",
+        "de": "Kind",
+        "fr": "enfant",
+        "uk": "дитина"
+      }
+    },
+    {
+      "term": "el chico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Conoces al chico de la guitarra?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "d5b5c73b-72ba-55ed-8dcf-3ee839d55cdd",
+          "translations": {
+            "pl": "Znasz chłopca z gitarą?",
+            "en": "Do you know the boy with the guitar?",
+            "de": "Kennst du den Jungen mit der Gitarre?",
+            "fr": "Tu connais le garçon à la guitare ?",
+            "uk": "Ти знаєш хлопця з гітарою?"
+          }
+        }
+      ],
+      "id": "fffc9c08-7cbd-5a0d-b4e8-343a7a78abe9",
+      "translations": {
+        "pl": "chłopiec",
+        "en": "boy",
+        "de": "Junge",
+        "fr": "garçon",
+        "uk": "хлопець"
+      }
+    },
+    {
+      "term": "la chica",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Quién es la chica de la ventana?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 18
+            }
+          ],
+          "id": "d70bdd9f-ade5-5bac-9c1a-1623761b7487",
+          "translations": {
+            "pl": "Kim jest ta dziewczyna przy oknie?",
+            "en": "Who is the girl by the window?",
+            "de": "Wer ist das Mädchen am Fenster?",
+            "fr": "Qui est la jeune fille près de la fenêtre ?",
+            "uk": "Хто ця дівчина біля вікна?"
+          }
+        }
+      ],
+      "id": "65605dd6-a27e-54b6-b193-9a9417aa1e91",
+      "translations": {
+        "pl": "dziewczyna",
+        "en": "girl",
+        "de": "Mädchen",
+        "fr": "jeune fille",
+        "uk": "дівчина"
+      }
+    },
+    {
+      "term": "el amigo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi amigo siempre dice la verdad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "0baef82f-1614-58c9-9bc3-9fe8b3bd56ec",
+          "translations": {
+            "pl": "Mój przyjaciel zawsze mówi prawdę.",
+            "en": "My friend always tells the truth.",
+            "de": "Mein Freund sagt immer die Wahrheit.",
+            "fr": "Mon ami dit toujours la vérité.",
+            "uk": "Мій друг завжди каже правду."
+          }
+        }
+      ],
+      "id": "86f06217-bf72-5959-860d-09e8f94ae2db",
+      "translations": {
+        "pl": "przyjaciel",
+        "en": "friend",
+        "de": "Freund",
+        "fr": "ami",
+        "uk": "друг"
+      }
+    },
+    {
+      "term": "el nombre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Cuál es el nombre de tu perro?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 18
+            }
+          ],
+          "id": "0c41fdaa-c6a2-5762-9bb9-c6cf2cd94980",
+          "translations": {
+            "pl": "Jak ma na imię twój pies?",
+            "en": "What is your dog's name?",
+            "de": "Wie ist der Name deines Hundes?",
+            "fr": "Quel est le nom de ton chien ?",
+            "uk": "Яке ім'я у твого собаки?"
+          }
+        }
+      ],
+      "id": "72210afd-543e-5009-869c-59f65c4ec503",
+      "translations": {
+        "pl": "imię",
+        "en": "name",
+        "de": "Name",
+        "fr": "prénom",
+        "uk": "ім'я"
+      }
+    },
+    {
+      "term": "alto",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hijo ya es muy alto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 22
+            }
+          ],
+          "id": "d53da41a-b10a-5664-b515-e74a78a93a49",
+          "translations": {
+            "pl": "Mój syn jest już bardzo wysoki.",
+            "en": "My son is already very tall.",
+            "de": "Mein Sohn ist schon sehr groß.",
+            "fr": "Mon fils est déjà très grand.",
+            "uk": "Мій син уже дуже високий."
+          }
+        }
+      ],
+      "id": "f269a508-2b3b-5515-8ecb-174182b90fa2",
+      "translations": {
+        "pl": "wysoki",
+        "en": "tall",
+        "de": "groß",
+        "fr": "grand",
+        "uk": "високий"
+      }
+    },
+    {
+      "term": "bajo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El actor es bajo, pero tiene una voz fuerte.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "3fbe0129-f87b-5b2f-a6e8-a81e33a61ac7",
+          "translations": {
+            "pl": "Aktor jest niski, ale ma mocny głos.",
+            "en": "The actor is short, but he has a strong voice.",
+            "de": "Der Schauspieler ist klein, hat aber eine kräftige Stimme.",
+            "fr": "L'acteur est petit, mais il a une voix forte.",
+            "uk": "Актор низький, але має сильний голос."
+          }
+        }
+      ],
+      "id": "616f7616-e0cb-529b-a2c4-0bd52d967461",
+      "translations": {
+        "pl": "niski",
+        "en": "short",
+        "de": "klein",
+        "fr": "petit",
+        "uk": "низький"
+      }
+    },
+    {
+      "term": "delgado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi tío es alto y delgado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "77d44ca2-6767-5c45-9779-0b5d93a1c096",
+          "translations": {
+            "pl": "Mój wujek jest wysoki i szczupły.",
+            "en": "My uncle is tall and slim.",
+            "de": "Mein Onkel ist groß und schlank.",
+            "fr": "Mon oncle est grand et mince.",
+            "uk": "Мій дядько високий і стрункий."
+          }
+        }
+      ],
+      "id": "078b4e37-8a51-5018-8630-18245580942e",
+      "translations": {
+        "pl": "szczupły",
+        "en": "slim",
+        "de": "schlank",
+        "fr": "mince",
+        "uk": "стрункий"
+      }
+    },
+    {
+      "term": "joven",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nuestro director es muy joven.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "450eee69-6c50-5004-9e60-f8dd6ddda862",
+          "translations": {
+            "pl": "Nasz dyrektor jest bardzo młody.",
+            "en": "Our director is very young.",
+            "de": "Unser Direktor ist sehr jung.",
+            "fr": "Notre directeur est très jeune.",
+            "uk": "Наш директор дуже молодий."
+          }
+        }
+      ],
+      "id": "a4135b8b-67ca-57f4-b1fd-d2abd17d42d1",
+      "translations": {
+        "pl": "młody",
+        "en": "young",
+        "de": "jung",
+        "fr": "jeune",
+        "uk": "молодий"
+      }
+    },
+    {
+      "term": "guapo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tu primo es muy guapo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "42b54ccf-bcfa-5bd7-ad3d-0073d2ca8479",
+          "translations": {
+            "pl": "Twój kuzyn jest bardzo przystojny.",
+            "en": "Your cousin is very handsome.",
+            "de": "Dein Cousin sieht sehr gut aus.",
+            "fr": "Ton cousin est très beau.",
+            "uk": "Твій двоюрідний брат дуже вродливий."
+          }
+        }
+      ],
+      "id": "09e45cec-4541-5bfe-8693-64433ea62a93",
+      "translations": {
+        "pl": "przystojny",
+        "en": "handsome",
+        "de": "gut aussehend",
+        "fr": "beau",
+        "uk": "вродливий"
+      }
+    },
+    {
+      "term": "rubio",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De niño mi padre era rubio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "865dcc89-d8e8-5d19-b8d8-ffd5425834d5",
+          "translations": {
+            "pl": "Jako dziecko mój tata był blondynem.",
+            "en": "My dad was blond as a child.",
+            "de": "Als Kind war mein Vater blond.",
+            "fr": "Enfant, mon père était blond.",
+            "uk": "У дитинстві мій тато був світловолосим."
+          }
+        }
+      ],
+      "id": "aecf2f9f-33a9-59ef-b799-0ed886c5ad8a",
+      "translations": {
+        "pl": "blond",
+        "en": "blond",
+        "de": "blond",
+        "fr": "blond",
+        "uk": "світловолосий"
+      }
+    },
+    {
+      "term": "fuerte",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tú eres fuerte, ayúdame con esta caja.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "c8a0b029-55cb-5d46-bc9a-a8d78aee74e5",
+          "translations": {
+            "pl": "Jesteś silny, pomóż mi z tym pudłem.",
+            "en": "You're strong, help me with this box.",
+            "de": "Du bist stark, hilf mir mit dieser Kiste.",
+            "fr": "Tu es fort, aide-moi avec cette caisse.",
+            "uk": "Ти сильний, допоможи мені з цією коробкою."
+          }
+        }
+      ],
+      "id": "f9902c7e-3475-5108-b19e-9522e486e73b",
+      "translations": {
+        "pl": "silny",
+        "en": "strong",
+        "de": "stark",
+        "fr": "fort",
+        "uk": "сильний"
+      }
+    },
+    {
+      "term": "la barba",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con barba pareces serio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "6ad0fb84-b7a4-5da4-a1f3-0b8786480d8f",
+          "translations": {
+            "pl": "Z brodą wyglądasz poważnie.",
+            "en": "You look serious with a beard.",
+            "de": "Mit Bart siehst du ernst aus.",
+            "fr": "Avec une barbe, tu as l'air sérieux.",
+            "uk": "З бородою ти виглядаєш серйозно."
+          }
+        }
+      ],
+      "id": "69d58749-90f3-5da6-9d42-02bc8eb120e4",
+      "translations": {
+        "pl": "broda",
+        "en": "beard",
+        "de": "Bart",
+        "fr": "barbe",
+        "uk": "борода"
+      }
+    },
+    {
+      "term": "el bigote",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El barbero corta el bigote del cliente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 26
+            }
+          ],
+          "id": "8b1fdee7-3374-5566-8d78-b1307d125978",
+          "translations": {
+            "pl": "Fryzjer przycina wąsy klienta.",
+            "en": "The barber is trimming the customer's moustache.",
+            "de": "Der Friseur schneidet den Schnurrbart des Kunden.",
+            "fr": "Le barbier coupe la moustache du client.",
+            "uk": "Перукар підстригає вуса клієнта."
+          }
+        }
+      ],
+      "id": "bf2c7d71-f014-5c1e-b240-1e42b5f61187",
+      "translations": {
+        "pl": "wąsy",
+        "en": "moustache",
+        "de": "Schnurrbart",
+        "fr": "moustache",
+        "uk": "вуса"
+      }
+    },
+    {
+      "term": "simpático",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El nuevo vecino es simpático.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 28
+            }
+          ],
+          "id": "aaaa773e-82a1-5809-af5d-0b59ca5223fc",
+          "translations": {
+            "pl": "Nowy sąsiad jest miły.",
+            "en": "The new neighbour is nice.",
+            "de": "Der neue Nachbar ist nett.",
+            "fr": "Le nouveau voisin est sympa.",
+            "uk": "Новий сусід приємний."
+          }
+        }
+      ],
+      "id": "b0ca7766-c9ec-58ca-8d55-c4eecc8d4c81",
+      "translations": {
+        "pl": "miły",
+        "en": "nice",
+        "de": "nett",
+        "fr": "sympa",
+        "uk": "приємний"
+      }
+    },
+    {
+      "term": "alegre",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoy el cartero está muy alegre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "bbb2e5a8-b021-5533-bcea-2f70d0f3aa81",
+          "translations": {
+            "pl": "Listonosz jest dziś bardzo wesoły.",
+            "en": "The postman is very happy today.",
+            "de": "Der Briefträger ist heute sehr fröhlich.",
+            "fr": "Le facteur est très joyeux aujourd'hui.",
+            "uk": "Листоноша сьогодні дуже веселий."
+          }
+        }
+      ],
+      "id": "432b43be-2f2d-5edb-8dac-cfee02b10b5e",
+      "translations": {
+        "pl": "wesoły",
+        "en": "happy",
+        "de": "fröhlich",
+        "fr": "joyeux",
+        "uk": "веселий"
+      }
+    },
+    {
+      "term": "triste",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Por qué estás triste?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "663b5c02-d2a2-5892-8cb3-e13fa7231a31",
+          "translations": {
+            "pl": "Dlaczego jesteś smutny?",
+            "en": "Why are you sad?",
+            "de": "Warum bist du traurig?",
+            "fr": "Pourquoi es-tu triste ?",
+            "uk": "Чому ти сумний?"
+          }
+        }
+      ],
+      "id": "afae8460-0f5d-5f2f-b4d4-bc9821b3ff07",
+      "translations": {
+        "pl": "smutny",
+        "en": "sad",
+        "de": "traurig",
+        "fr": "triste",
+        "uk": "сумний"
+      }
+    },
+    {
+      "term": "cansado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Después del trabajo estoy cansado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "ad6ebbb2-1503-5559-aedf-2621b7d2820c",
+          "translations": {
+            "pl": "Po pracy jestem zmęczony.",
+            "en": "I'm tired after work.",
+            "de": "Nach der Arbeit bin ich müde.",
+            "fr": "Après le travail, je suis fatigué.",
+            "uk": "Після роботи я втомлений."
+          }
+        }
+      ],
+      "id": "fa979d8b-424c-56f0-b304-da90bbc5dd0b",
+      "translations": {
+        "pl": "zmęczony",
+        "en": "tired",
+        "de": "müde",
+        "fr": "fatigué",
+        "uk": "втомлений"
+      }
+    },
+    {
+      "term": "inteligente",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este perro es muy inteligente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 29
+            }
+          ],
+          "id": "5be23865-b7cc-51ab-837f-e41e5f5e5bcf",
+          "translations": {
+            "pl": "Ten pies jest bardzo inteligentny.",
+            "en": "This dog is very intelligent.",
+            "de": "Dieser Hund ist sehr intelligent.",
+            "fr": "Ce chien est très intelligent.",
+            "uk": "Цей собака дуже розумний."
+          }
+        }
+      ],
+      "id": "55ced540-7fd7-5e2c-a1e6-9d2473ab4f67",
+      "translations": {
+        "pl": "inteligentny",
+        "en": "intelligent",
+        "de": "intelligent",
+        "fr": "intelligent",
+        "uk": "розумний"
+      }
+    },
+    {
+      "term": "tímido",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hermano es tímido y habla poco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 20
+            }
+          ],
+          "id": "103546f1-762f-503b-a8a5-618146f28be5",
+          "translations": {
+            "pl": "Mój brat jest nieśmiały i mało mówi.",
+            "en": "My brother is shy and doesn't talk much.",
+            "de": "Mein Bruder ist schüchtern und redet wenig.",
+            "fr": "Mon frère est timide et parle peu.",
+            "uk": "Мій брат сором'язливий і мало говорить."
+          }
+        }
+      ],
+      "id": "03f4b0e2-8eba-5205-81e5-97f1201a64a2",
+      "translations": {
+        "pl": "nieśmiały",
+        "en": "shy",
+        "de": "schüchtern",
+        "fr": "timide",
+        "uk": "сором'язливий"
+      }
+    },
+    {
+      "term": "casado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi mejor amigo ya está casado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 29
+            }
+          ],
+          "id": "03a9443d-ea73-5083-9865-52f28a96f656",
+          "translations": {
+            "pl": "Mój najlepszy przyjaciel jest już żonaty.",
+            "en": "My best friend is already married.",
+            "de": "Mein bester Freund ist schon verheiratet.",
+            "fr": "Mon meilleur ami est déjà marié.",
+            "uk": "Мій найкращий друг уже одружений."
+          }
+        }
+      ],
+      "id": "ba19be2b-d7d7-5a9d-a5a6-9ef8e9d626a0",
+      "translations": {
+        "pl": "żonaty",
+        "en": "married",
+        "de": "verheiratet",
+        "fr": "marié",
+        "uk": "одружений"
+      }
+    }
+  ]
+}

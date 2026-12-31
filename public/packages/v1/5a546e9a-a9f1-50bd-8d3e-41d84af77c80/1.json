@@ -1,0 +1,1407 @@
+{
+  "packageId": "5a546e9a-a9f1-50bd-8d3e-41d84af77c80",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "la casa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El sábado limpiamos la casa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "f97fcefb-5431-5032-99ac-eb5d41f14aae",
+          "translations": {
+            "pl": "W sobotę sprzątamy dom.",
+            "en": "On Saturday we clean the house.",
+            "de": "Am Samstag putzen wir das Haus.",
+            "fr": "Samedi, nous nettoyons la maison.",
+            "uk": "У суботу ми прибираємо будинок."
+          }
+        }
+      ],
+      "id": "28c6181a-8a57-5def-9959-5966523843c7",
+      "translations": {
+        "pl": "dom",
+        "en": "house",
+        "de": "Haus",
+        "fr": "maison",
+        "uk": "будинок"
+      }
+    },
+    {
+      "term": "el piso",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En verano alquilamos el piso a turistas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "8b2a42ad-0a82-53cf-8cc2-95a4a5af701b",
+          "translations": {
+            "pl": "Latem wynajmujemy mieszkanie turystom.",
+            "en": "In summer we rent the flat to tourists.",
+            "de": "Im Sommer vermieten wir die Wohnung an Touristen.",
+            "fr": "En été, nous louons l'appartement à des touristes.",
+            "uk": "Улітку ми здаємо квартиру туристам."
+          }
+        }
+      ],
+      "id": "80514128-b316-5c5c-8a7b-d3be33a0d753",
+      "translations": {
+        "pl": "mieszkanie",
+        "en": "flat",
+        "de": "Wohnung",
+        "fr": "appartement",
+        "uk": "квартира"
+      }
+    },
+    {
+      "term": "la cocina",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la mañana la cocina huele a café.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 23
+            }
+          ],
+          "id": "cb0652b4-392c-51bf-9da0-2f9d5c101d13",
+          "translations": {
+            "pl": "Rano kuchnia pachnie kawą.",
+            "en": "In the morning the kitchen smells of coffee.",
+            "de": "Morgens riecht die Küche nach Kaffee.",
+            "fr": "Le matin, la cuisine sent le café.",
+            "uk": "Вранці кухня пахне кавою."
+          }
+        }
+      ],
+      "id": "1b75c663-fb72-57cb-b6ea-54bf11edce41",
+      "translations": {
+        "pl": "kuchnia",
+        "en": "kitchen",
+        "de": "Küche",
+        "fr": "cuisine",
+        "uk": "кухня"
+      }
+    },
+    {
+      "term": "el salón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los niños juegan en el salón.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "306893fd-6aa5-53ef-8646-87b228c23000",
+          "translations": {
+            "pl": "Dzieci bawią się w salonie.",
+            "en": "The children are playing in the living room.",
+            "de": "Die Kinder spielen im Wohnzimmer.",
+            "fr": "Les enfants jouent dans le salon.",
+            "uk": "Діти граються у вітальні."
+          }
+        }
+      ],
+      "id": "1b316bb1-2a51-5a67-b538-21e069229e8e",
+      "translations": {
+        "pl": "salon",
+        "en": "living room",
+        "de": "Wohnzimmer",
+        "fr": "salon",
+        "uk": "вітальня"
+      }
+    },
+    {
+      "term": "el dormitorio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pintamos el dormitorio de azul.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 22
+            }
+          ],
+          "id": "46e70b0d-ef5e-5688-913f-68d83393f61e",
+          "translations": {
+            "pl": "Malujemy sypialnię na niebiesko.",
+            "en": "We are painting the bedroom blue.",
+            "de": "Wir streichen das Schlafzimmer blau.",
+            "fr": "Nous peignons la chambre en bleu.",
+            "uk": "Ми фарбуємо спальню в синій колір."
+          }
+        }
+      ],
+      "id": "b73ec2b4-1665-5e1c-a172-769797055a9e",
+      "translations": {
+        "pl": "sypialnia",
+        "en": "bedroom",
+        "de": "Schlafzimmer",
+        "fr": "chambre",
+        "uk": "спальня"
+      }
+    },
+    {
+      "term": "el baño",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Perdona, ¿dónde está el baño?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "2b1c9be7-260f-593e-8e98-4e9e34be855b",
+          "translations": {
+            "pl": "Przepraszam, gdzie jest łazienka?",
+            "en": "Excuse me, where is the bathroom?",
+            "de": "Entschuldige, wo ist das Badezimmer?",
+            "fr": "Excuse-moi, où est la salle de bains ?",
+            "uk": "Вибач, де ванна кімната?"
+          }
+        }
+      ],
+      "id": "b8b7bb9c-3a3a-530f-8423-04d74613d189",
+      "translations": {
+        "pl": "łazienka",
+        "en": "bathroom",
+        "de": "Badezimmer",
+        "fr": "salle de bains",
+        "uk": "ванна кімната"
+      }
+    },
+    {
+      "term": "el jardín",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En verano cenamos en el jardín.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "61c3a2ab-32a0-52ae-8a11-0ec12791a18c",
+          "translations": {
+            "pl": "Latem jemy kolację w ogrodzie.",
+            "en": "In summer we have dinner in the garden.",
+            "de": "Im Sommer essen wir im Garten zu Abend.",
+            "fr": "En été, nous dînons dans le jardin.",
+            "uk": "Улітку ми вечеряємо в саду."
+          }
+        }
+      ],
+      "id": "bac25528-2069-5605-8e00-0946a32dd057",
+      "translations": {
+        "pl": "ogród",
+        "en": "garden",
+        "de": "Garten",
+        "fr": "jardin",
+        "uk": "сад"
+      }
+    },
+    {
+      "term": "el balcón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi tío toma té en el balcón.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "eb476e6d-2657-5282-b8b2-9f8c9ad67246",
+          "translations": {
+            "pl": "Mój wujek pije herbatę na balkonie.",
+            "en": "My uncle drinks tea on the balcony.",
+            "de": "Mein Onkel trinkt Tee auf dem Balkon.",
+            "fr": "Mon oncle boit du thé sur le balcon.",
+            "uk": "Мій дядько п’є чай на балконі."
+          }
+        }
+      ],
+      "id": "a5c1bf7d-a20c-5948-afe8-99f41cf22b72",
+      "translations": {
+        "pl": "balkon",
+        "en": "balcony",
+        "de": "Balkon",
+        "fr": "balcon",
+        "uk": "балкон"
+      }
+    },
+    {
+      "term": "la puerta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Alguien llama a la puerta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 25
+            }
+          ],
+          "id": "b951945c-9b16-5125-adf6-d195549f2e70",
+          "translations": {
+            "pl": "Ktoś puka do drzwi.",
+            "en": "Someone is knocking at the door.",
+            "de": "Jemand klopft an die Tür.",
+            "fr": "Quelqu'un frappe à la porte.",
+            "uk": "Хтось стукає у двері."
+          }
+        }
+      ],
+      "id": "1251dfab-4e5b-554f-b6eb-293165aecaca",
+      "translations": {
+        "pl": "drzwi",
+        "en": "door",
+        "de": "Tür",
+        "fr": "porte",
+        "uk": "двері"
+      }
+    },
+    {
+      "term": "la ventana",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hace calor, abre la ventana.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 27
+            }
+          ],
+          "id": "08024701-56c8-56e2-a85b-1bf29449ffac",
+          "translations": {
+            "pl": "Jest gorąco, otwórz okno.",
+            "en": "It's hot, open the window.",
+            "de": "Es ist heiß, mach das Fenster auf.",
+            "fr": "Il fait chaud, ouvre la fenêtre.",
+            "uk": "Спекотно, відчини вікно."
+          }
+        }
+      ],
+      "id": "87ab8950-10c8-50a1-a28f-1c3464a87604",
+      "translations": {
+        "pl": "okno",
+        "en": "window",
+        "de": "Fenster",
+        "fr": "fenêtre",
+        "uk": "вікно"
+      }
+    },
+    {
+      "term": "la pared",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hay un mapa antiguo en la pared.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "4b30f0fa-ea91-5bba-8db8-13ac93ec271d",
+          "translations": {
+            "pl": "Na ścianie wisi stara mapa.",
+            "en": "There is an old map on the wall.",
+            "de": "An der Wand hängt eine alte Landkarte.",
+            "fr": "Il y a une vieille carte au mur.",
+            "uk": "На стіні висить стара карта."
+          }
+        }
+      ],
+      "id": "fffa21d4-ddca-5628-a9f3-32885541e529",
+      "translations": {
+        "pl": "ściana",
+        "en": "wall",
+        "de": "Wand",
+        "fr": "mur",
+        "uk": "стіна"
+      }
+    },
+    {
+      "term": "el suelo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tus calcetines están en el suelo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 32
+            }
+          ],
+          "id": "efdfd5d4-c491-5cc3-8c21-6593b8b8bc79",
+          "translations": {
+            "pl": "Twoje skarpetki leżą na podłodze.",
+            "en": "Your socks are on the floor.",
+            "de": "Deine Socken liegen auf dem Boden.",
+            "fr": "Tes chaussettes sont sur le sol.",
+            "uk": "Твої шкарпетки лежать на підлозі."
+          }
+        }
+      ],
+      "id": "8e8c3d0f-fc74-5b38-ab4c-c5f9c1a3988f",
+      "translations": {
+        "pl": "podłoga",
+        "en": "floor",
+        "de": "Boden",
+        "fr": "sol",
+        "uk": "підлога"
+      }
+    },
+    {
+      "term": "el techo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hay una araña en el techo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 25
+            }
+          ],
+          "id": "a84de111-ab96-5633-9093-05dc70d5b56a",
+          "translations": {
+            "pl": "Na suficie jest pająk.",
+            "en": "There is a spider on the ceiling.",
+            "de": "An der Decke ist eine Spinne.",
+            "fr": "Il y a une araignée au plafond.",
+            "uk": "На стелі павук."
+          }
+        }
+      ],
+      "id": "e01731a3-ddae-5004-8d9b-e5faecacbd9f",
+      "translations": {
+        "pl": "sufit",
+        "en": "ceiling",
+        "de": "Decke",
+        "fr": "plafond",
+        "uk": "стеля"
+      }
+    },
+    {
+      "term": "las escaleras",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cuidado, las escaleras están mojadas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 22
+            }
+          ],
+          "id": "995ff89d-e6a3-571c-862d-8990d2a78e64",
+          "translations": {
+            "pl": "Uważaj, schody są mokre.",
+            "en": "Be careful, the stairs are wet.",
+            "de": "Vorsicht, die Treppe ist nass.",
+            "fr": "Attention, l'escalier est mouillé.",
+            "uk": "Обережно, сходи мокрі."
+          }
+        }
+      ],
+      "id": "fe390e64-0971-5054-819f-9e4eefb6f635",
+      "translations": {
+        "pl": "schody",
+        "en": "stairs",
+        "de": "Treppe",
+        "fr": "escalier",
+        "uk": "сходи"
+      }
+    },
+    {
+      "term": "el ascensor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoy el ascensor no funciona.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 15
+            }
+          ],
+          "id": "38431cf8-9145-52f4-87b4-15b7699acbb6",
+          "translations": {
+            "pl": "Winda dziś nie działa.",
+            "en": "The lift isn't working today.",
+            "de": "Der Aufzug funktioniert heute nicht.",
+            "fr": "L'ascenseur ne marche pas aujourd'hui.",
+            "uk": "Ліфт сьогодні не працює."
+          }
+        }
+      ],
+      "id": "c74498f4-1d5f-5f6f-87aa-3486f228ce71",
+      "translations": {
+        "pl": "winda",
+        "en": "lift",
+        "de": "Aufzug",
+        "fr": "ascenseur",
+        "uk": "ліфт"
+      }
+    },
+    {
+      "term": "la llave",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nunca encuentro la llave del garaje.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 24
+            }
+          ],
+          "id": "c67310b6-f1c6-5408-a6bf-69b500d633a4",
+          "translations": {
+            "pl": "Nigdy nie mogę znaleźć klucza do garażu.",
+            "en": "I can never find the garage key.",
+            "de": "Ich finde nie den Schlüssel für die Garage.",
+            "fr": "Je ne trouve jamais la clé du garage.",
+            "uk": "Я ніколи не можу знайти ключ від гаража."
+          }
+        }
+      ],
+      "id": "6f2f1105-5908-5084-80da-6398ffbcecd9",
+      "translations": {
+        "pl": "klucz",
+        "en": "key",
+        "de": "Schlüssel",
+        "fr": "clé",
+        "uk": "ключ"
+      }
+    },
+    {
+      "term": "la mesa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los niños dibujan en la mesa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "26d89d57-f355-5f2e-ac90-c6ad99f5add8",
+          "translations": {
+            "pl": "Dzieci rysują przy stole.",
+            "en": "The children are drawing at the table.",
+            "de": "Die Kinder malen am Tisch.",
+            "fr": "Les enfants dessinent sur la table.",
+            "uk": "Діти малюють за столом."
+          }
+        }
+      ],
+      "id": "c4c22987-b6c0-54da-90fe-51638633077b",
+      "translations": {
+        "pl": "stół",
+        "en": "table",
+        "de": "Tisch",
+        "fr": "table",
+        "uk": "стіл"
+      }
+    },
+    {
+      "term": "la silla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No uses la silla verde, está rota.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 16
+            }
+          ],
+          "id": "a6d8a776-c813-57a8-888f-065a68a19fc5",
+          "translations": {
+            "pl": "Nie używaj zielonego krzesła, jest zepsute.",
+            "en": "Don't use the green chair, it's broken.",
+            "de": "Benutz den grünen Stuhl nicht, er ist kaputt.",
+            "fr": "N'utilise pas la chaise verte, elle est cassée.",
+            "uk": "Не бери зелений стілець, він зламаний."
+          }
+        }
+      ],
+      "id": "d9ff7684-186a-5037-bddb-527d6dd6e297",
+      "translations": {
+        "pl": "krzesło",
+        "en": "chair",
+        "de": "Stuhl",
+        "fr": "chaise",
+        "uk": "стілець"
+      }
+    },
+    {
+      "term": "la cama",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El gato duerme en la cama de mi hermano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 25
+            }
+          ],
+          "id": "44cf5c7a-81bc-5377-91dd-a5fa199710f2",
+          "translations": {
+            "pl": "Kot śpi na łóżku mojego brata.",
+            "en": "The cat sleeps on my brother's bed.",
+            "de": "Die Katze schläft auf dem Bett meines Bruders.",
+            "fr": "Le chat dort sur le lit de mon frère.",
+            "uk": "Кіт спить на ліжку мого брата."
+          }
+        }
+      ],
+      "id": "d834fbda-4fb9-5c01-a3bc-8c68931e6b5a",
+      "translations": {
+        "pl": "łóżko",
+        "en": "bed",
+        "de": "Bett",
+        "fr": "lit",
+        "uk": "ліжко"
+      }
+    },
+    {
+      "term": "el sofá",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la noche papá lee en el sofá.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 32
+            }
+          ],
+          "id": "0b4e05f7-9c62-533d-ab27-920b16758a4c",
+          "translations": {
+            "pl": "Wieczorem tata czyta na sofie.",
+            "en": "In the evening Dad reads on the sofa.",
+            "de": "Abends liest Papa auf dem Sofa.",
+            "fr": "Le soir, papa lit sur le canapé.",
+            "uk": "Увечері тато читає на дивані."
+          }
+        }
+      ],
+      "id": "8903e597-5450-51e8-90af-25a931f0a633",
+      "translations": {
+        "pl": "sofa",
+        "en": "sofa",
+        "de": "Sofa",
+        "fr": "canapé",
+        "uk": "диван"
+      }
+    },
+    {
+      "term": "el armario",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tu chaqueta está en el armario.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 30
+            }
+          ],
+          "id": "be9cedb7-611e-5963-b65a-83a33726cc85",
+          "translations": {
+            "pl": "Twoja kurtka jest w szafie.",
+            "en": "Your jacket is in the wardrobe.",
+            "de": "Deine Jacke ist im Kleiderschrank.",
+            "fr": "Ta veste est dans l'armoire.",
+            "uk": "Твоя куртка в шафі."
+          }
+        }
+      ],
+      "id": "b0cb78cf-9b20-586a-afc7-a77abc68b3dc",
+      "translations": {
+        "pl": "szafa",
+        "en": "wardrobe",
+        "de": "Kleiderschrank",
+        "fr": "armoire",
+        "uk": "шафа"
+      }
+    },
+    {
+      "term": "la estantería",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pon los libros en la estantería.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 31
+            }
+          ],
+          "id": "38fb665c-146f-5d84-bb0d-4c359b57cf50",
+          "translations": {
+            "pl": "Odłóż książki na regał.",
+            "en": "Put the books in the bookcase.",
+            "de": "Stell die Bücher ins Bücherregal.",
+            "fr": "Mets les livres dans la bibliothèque.",
+            "uk": "Постав книжки в книжкову шафу."
+          }
+        }
+      ],
+      "id": "6fc92217-ff1e-508b-afb8-b5645ad07549",
+      "translations": {
+        "pl": "regał",
+        "en": "bookcase",
+        "de": "Bücherregal",
+        "fr": "bibliothèque",
+        "uk": "книжкова шафа"
+      }
+    },
+    {
+      "term": "la lámpara",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Apaga la lámpara, por favor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 16
+            }
+          ],
+          "id": "dc77796f-d465-5024-b95b-8b9c52dd090c",
+          "translations": {
+            "pl": "Zgaś lampę, proszę.",
+            "en": "Turn off the lamp, please.",
+            "de": "Mach bitte die Lampe aus.",
+            "fr": "Éteins la lampe, s'il te plaît.",
+            "uk": "Вимкни лампу, будь ласка."
+          }
+        }
+      ],
+      "id": "d6a47b15-cd50-5496-9f61-71384d9c5e50",
+      "translations": {
+        "pl": "lampa",
+        "en": "lamp",
+        "de": "Lampe",
+        "fr": "lampe",
+        "uk": "лампа"
+      }
+    },
+    {
+      "term": "el espejo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Estoy limpiando el espejo con un paño.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 25
+            }
+          ],
+          "id": "30e2ca08-64c0-5339-86fa-3be1739aba7d",
+          "translations": {
+            "pl": "Czyszczę lustro ściereczką.",
+            "en": "I'm cleaning the mirror with a cloth.",
+            "de": "Ich putze den Spiegel mit einem Tuch.",
+            "fr": "Je nettoie le miroir avec un chiffon.",
+            "uk": "Я мию дзеркало ганчіркою."
+          }
+        }
+      ],
+      "id": "226ec24f-476d-5d4a-95d3-f75361fdc960",
+      "translations": {
+        "pl": "lustro",
+        "en": "mirror",
+        "de": "Spiegel",
+        "fr": "miroir",
+        "uk": "дзеркало"
+      }
+    },
+    {
+      "term": "la alfombra",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Me gusta la alfombra roja, es muy suave.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 20
+            }
+          ],
+          "id": "aca66cfb-2590-52a2-93c2-e705d3c5d42c",
+          "translations": {
+            "pl": "Podoba mi się czerwony dywan, jest bardzo miękki.",
+            "en": "I like the red carpet, it's very soft.",
+            "de": "Mir gefällt der rote Teppich, er ist sehr weich.",
+            "fr": "J'aime le tapis rouge, il est très doux.",
+            "uk": "Мені подобається червоний килим, він дуже м’який."
+          }
+        }
+      ],
+      "id": "2b0d1658-1033-5103-8ea3-08463f76a4d5",
+      "translations": {
+        "pl": "dywan",
+        "en": "carpet",
+        "de": "Teppich",
+        "fr": "tapis",
+        "uk": "килим"
+      }
+    },
+    {
+      "term": "la nevera",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No hay leche en la nevera.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 25
+            }
+          ],
+          "id": "cfbe575a-9dff-591c-841d-913d94768c3a",
+          "translations": {
+            "pl": "W lodówce nie ma mleka.",
+            "en": "There is no milk in the fridge.",
+            "de": "Im Kühlschrank ist keine Milch.",
+            "fr": "Il n'y a pas de lait dans le frigo.",
+            "uk": "У холодильнику немає молока."
+          }
+        }
+      ],
+      "id": "5c230286-87e0-5693-ab67-8764f95a878e",
+      "translations": {
+        "pl": "lodówka",
+        "en": "fridge",
+        "de": "Kühlschrank",
+        "fr": "frigo",
+        "uk": "холодильник"
+      }
+    },
+    {
+      "term": "el horno",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El pastel todavía está en el horno.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 34
+            }
+          ],
+          "id": "6e7ada4d-5829-5b7b-a854-a34929d1b165",
+          "translations": {
+            "pl": "Ciasto jest jeszcze w piekarniku.",
+            "en": "The cake is still in the oven.",
+            "de": "Der Kuchen ist noch im Backofen.",
+            "fr": "Le gâteau est encore dans le four.",
+            "uk": "Пиріг ще в духовці."
+          }
+        }
+      ],
+      "id": "ade43b5a-3f5a-539a-897c-a4b2fc23f49e",
+      "translations": {
+        "pl": "piekarnik",
+        "en": "oven",
+        "de": "Backofen",
+        "fr": "four",
+        "uk": "духовка"
+      }
+    },
+    {
+      "term": "la ducha",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Papá canta en la ducha.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "3944a681-7896-50b5-a80c-60a9a77e83e1",
+          "translations": {
+            "pl": "Tata śpiewa pod prysznicem.",
+            "en": "Dad sings in the shower.",
+            "de": "Papa singt unter der Dusche.",
+            "fr": "Papa chante sous la douche.",
+            "uk": "Тато співає в душі."
+          }
+        }
+      ],
+      "id": "a275955f-e49b-55bb-969e-822e867ae180",
+      "translations": {
+        "pl": "prysznic",
+        "en": "shower",
+        "de": "Dusche",
+        "fr": "douche",
+        "uk": "душ"
+      }
+    },
+    {
+      "term": "la toalla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pásame la toalla azul.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 16
+            }
+          ],
+          "id": "8f73f451-0382-5b38-b900-ffdb49cd9202",
+          "translations": {
+            "pl": "Podaj mi niebieski ręcznik.",
+            "en": "Pass me the blue towel.",
+            "de": "Gib mir das blaue Handtuch.",
+            "fr": "Passe-moi la serviette bleue.",
+            "uk": "Подай мені синій рушник."
+          }
+        }
+      ],
+      "id": "c7ed2ab2-2126-596a-ae26-dc63aa9ae371",
+      "translations": {
+        "pl": "ręcznik",
+        "en": "towel",
+        "de": "Handtuch",
+        "fr": "serviette",
+        "uk": "рушник"
+      }
+    },
+    {
+      "term": "la almohada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pongo la almohada en la cama.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 17
+            }
+          ],
+          "id": "f83a7862-2c4a-534c-8f54-a80c57f567bb",
+          "translations": {
+            "pl": "Kładę poduszkę na łóżku.",
+            "en": "I'm putting the pillow on the bed.",
+            "de": "Ich lege das Kopfkissen auf das Bett.",
+            "fr": "Je pose l'oreiller sur le lit.",
+            "uk": "Я кладу подушку на ліжко."
+          }
+        }
+      ],
+      "id": "f18e85a5-7ae5-52d8-b732-50efc97ac471",
+      "translations": {
+        "pl": "poduszka",
+        "en": "pillow",
+        "de": "Kopfkissen",
+        "fr": "oreiller",
+        "uk": "подушка"
+      }
+    },
+    {
+      "term": "el vecino",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoy el vecino de arriba toca el piano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "8d50ea4a-c151-5852-8a96-383585bf25e8",
+          "translations": {
+            "pl": "Sąsiad z góry gra dziś na pianinie.",
+            "en": "The neighbour upstairs is playing the piano today.",
+            "de": "Der Nachbar von oben spielt heute Klavier.",
+            "fr": "Le voisin du dessus joue du piano aujourd'hui.",
+            "uk": "Сусід згори сьогодні грає на піаніно."
+          }
+        }
+      ],
+      "id": "96c9f5ce-e5b9-5e52-95a2-8d7fe1ab8518",
+      "translations": {
+        "pl": "sąsiad",
+        "en": "neighbour",
+        "de": "Nachbar",
+        "fr": "voisin",
+        "uk": "сусід"
+      }
+    },
+    {
+      "term": "vivir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quiero vivir cerca del mar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "2148b24c-f6e7-5c2b-a1fd-c9ed97ae358e",
+          "translations": {
+            "pl": "Chcę mieszkać blisko morza.",
+            "en": "I want to live near the sea.",
+            "de": "Ich möchte in der Nähe des Meeres wohnen.",
+            "fr": "Je veux habiter près de la mer.",
+            "uk": "Я хочу жити біля моря."
+          }
+        }
+      ],
+      "id": "23ce71aa-68bd-57d2-a918-0a74ec5c45ef",
+      "translations": {
+        "pl": "mieszkać",
+        "en": "live",
+        "de": "wohnen",
+        "fr": "habiter",
+        "uk": "жити"
+      }
+    },
+    {
+      "term": "limpiar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El sábado tenemos que limpiar el garaje.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 29
+            }
+          ],
+          "id": "f16f4150-c958-561a-ba4d-6caf042a5b13",
+          "translations": {
+            "pl": "W sobotę musimy sprzątać garaż.",
+            "en": "On Saturday we have to clean the garage.",
+            "de": "Am Samstag müssen wir die Garage putzen.",
+            "fr": "Samedi, nous devons nettoyer le garage.",
+            "uk": "У суботу нам треба прибирати гараж."
+          }
+        }
+      ],
+      "id": "f3a47013-3ecf-565b-bb21-fe26d726f795",
+      "translations": {
+        "pl": "sprzątać",
+        "en": "clean",
+        "de": "putzen",
+        "fr": "nettoyer",
+        "uk": "прибирати"
+      }
+    },
+    {
+      "term": "cocinar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hermano no sabe cocinar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 26
+            }
+          ],
+          "id": "e543d3ea-6e7e-546c-9899-9cf23a472fa3",
+          "translations": {
+            "pl": "Mój brat nie umie gotować.",
+            "en": "My brother can't cook.",
+            "de": "Mein Bruder kann nicht kochen.",
+            "fr": "Mon frère ne sait pas cuisiner.",
+            "uk": "Мій брат не вміє готувати."
+          }
+        }
+      ],
+      "id": "5a00b5c5-68e1-58a1-a614-aca883a83019",
+      "translations": {
+        "pl": "gotować",
+        "en": "cook",
+        "de": "kochen",
+        "fr": "cuisiner",
+        "uk": "готувати"
+      }
+    },
+    {
+      "term": "dormir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No puedo dormir con la luz encendida.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "242e1f11-e02e-5872-8b93-fcc751bfd56d",
+          "translations": {
+            "pl": "Nie mogę spać przy zapalonym świetle.",
+            "en": "I can't sleep with the light on.",
+            "de": "Ich kann bei Licht nicht schlafen.",
+            "fr": "Je ne peux pas dormir avec la lumière allumée.",
+            "uk": "Я не можу спати при ввімкненому світлі."
+          }
+        }
+      ],
+      "id": "27ed9380-5d26-5c66-9896-413cf92b7581",
+      "translations": {
+        "pl": "spać",
+        "en": "sleep",
+        "de": "schlafen",
+        "fr": "dormir",
+        "uk": "спати"
+      }
+    },
+    {
+      "term": "grande",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nuestro garaje es muy grande.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "57dd34b3-e443-5ec1-835d-f844c280b2f4",
+          "translations": {
+            "pl": "Nasz garaż jest bardzo duży.",
+            "en": "Our garage is very big.",
+            "de": "Unsere Garage ist sehr groß.",
+            "fr": "Notre garage est très grand.",
+            "uk": "Наш гараж дуже великий."
+          }
+        }
+      ],
+      "id": "92ca7b18-2707-5d68-ad37-82112c1fe79f",
+      "translations": {
+        "pl": "duży",
+        "en": "big",
+        "de": "groß",
+        "fr": "grand",
+        "uk": "великий"
+      }
+    },
+    {
+      "term": "pequeño",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El balcón es pequeño, pero tiene mucho sol.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 20
+            }
+          ],
+          "id": "87726567-3e46-582d-a576-dc5e6320aa49",
+          "translations": {
+            "pl": "Balkon jest mały, ale słoneczny.",
+            "en": "The balcony is small but sunny.",
+            "de": "Der Balkon ist klein, aber sonnig.",
+            "fr": "Le balcon est petit, mais ensoleillé.",
+            "uk": "Балкон маленький, але сонячний."
+          }
+        }
+      ],
+      "id": "31c46605-44dd-5da8-8036-fedefbd76172",
+      "translations": {
+        "pl": "mały",
+        "en": "small",
+        "de": "klein",
+        "fr": "petit",
+        "uk": "маленький"
+      }
+    },
+    {
+      "term": "cómodo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este sillón es viejo, pero muy cómodo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 37
+            }
+          ],
+          "id": "906f6ef1-1c80-58dc-aa1b-b61a74d678e1",
+          "translations": {
+            "pl": "Ten fotel jest stary, ale bardzo wygodny.",
+            "en": "This armchair is old but very comfortable.",
+            "de": "Dieser Sessel ist alt, aber sehr bequem.",
+            "fr": "Ce fauteuil est vieux, mais très confortable.",
+            "uk": "Це крісло старе, але дуже зручне."
+          }
+        }
+      ],
+      "id": "5207aaad-5afe-5f49-8e2a-e2e52e453ed5",
+      "translations": {
+        "pl": "wygodny",
+        "en": "comfortable",
+        "de": "bequem",
+        "fr": "confortable",
+        "uk": "зручний"
+      }
+    },
+    {
+      "term": "poner la mesa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoy te toca poner la mesa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 25
+            }
+          ],
+          "id": "e0bfb6f4-9f70-5759-a28c-d9cbf1033d86",
+          "translations": {
+            "pl": "Dziś twoja kolej nakrywać do stołu.",
+            "en": "It's your turn to set the table today.",
+            "de": "Heute bist du dran, den Tisch zu decken.",
+            "fr": "Aujourd'hui, c'est ton tour de mettre la table.",
+            "uk": "Сьогодні твоя черга накривати на стіл."
+          }
+        }
+      ],
+      "id": "06f6b2ef-0f52-5d3c-b402-8ed992730a86",
+      "translations": {
+        "pl": "nakrywać do stołu",
+        "en": "set the table",
+        "de": "den Tisch decken",
+        "fr": "mettre la table",
+        "uk": "накривати на стіл"
+      }
+    },
+    {
+      "term": "en casa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El domingo nos quedamos en casa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "1a6afa17-f2db-50c4-a2bd-7c8101f59703",
+          "translations": {
+            "pl": "W niedzielę zostajemy w domu.",
+            "en": "On Sunday we are staying at home.",
+            "de": "Am Sonntag bleiben wir zu Hause.",
+            "fr": "Dimanche, nous restons à la maison.",
+            "uk": "У неділю ми залишаємося вдома."
+          }
+        }
+      ],
+      "id": "3341ea1a-b6b8-5050-8cc8-4d8b523755e8",
+      "translations": {
+        "pl": "w domu",
+        "en": "at home",
+        "de": "zu Hause",
+        "fr": "à la maison",
+        "uk": "вдома"
+      }
+    }
+  ]
+}
