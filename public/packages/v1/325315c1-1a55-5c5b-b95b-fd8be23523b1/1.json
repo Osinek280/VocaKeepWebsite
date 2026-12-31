@@ -1,0 +1,1487 @@
+{
+  "packageId": "325315c1-1a55-5c5b-b95b-fd8be23523b1",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a cabeça",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dói-me a cabeça.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "3324a6df-f4ec-50a5-94e4-9b3243e7a8c1",
+          "translations": {
+            "pl": "Boli mnie głowa.",
+            "en": "My head hurts.",
+            "es": "Me duele la cabeza.",
+            "de": "Mir tut der Kopf weh.",
+            "fr": "J'ai mal à la tête.",
+            "uk": "У мене болить голова."
+          }
+        }
+      ],
+      "id": "36bd0c18-2d7d-5337-ae16-5cfaa39983a3",
+      "translations": {
+        "pl": "głowa",
+        "en": "head",
+        "es": "cabeza",
+        "de": "Kopf",
+        "fr": "tête",
+        "uk": "голова"
+      }
+    },
+    {
+      "term": "a cara",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Lavo a cara com água fria.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 11
+            }
+          ],
+          "id": "e451e961-9b1a-5b16-9dff-b55c288791b6",
+          "translations": {
+            "pl": "Myję twarz zimną wodą.",
+            "en": "I wash my face with cold water.",
+            "es": "Me lavo la cara con agua fría.",
+            "de": "Ich wasche mir das Gesicht mit kaltem Wasser.",
+            "fr": "Je me lave le visage à l'eau froide.",
+            "uk": "Я вмиваю обличчя холодною водою."
+          }
+        }
+      ],
+      "id": "be1bf020-89d5-53b4-bc8a-0b082e7a520a",
+      "translations": {
+        "pl": "twarz",
+        "en": "face",
+        "es": "cara",
+        "de": "Gesicht",
+        "fr": "visage",
+        "uk": "обличчя"
+      }
+    },
+    {
+      "term": "o cabelo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha irmã pinta o cabelo de vermelho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 27
+            }
+          ],
+          "id": "b8ddf1aa-5b25-592b-82e7-51e6875ff8fb",
+          "translations": {
+            "pl": "Moja siostra farbuje włosy na czerwono.",
+            "en": "My sister dyes her hair red.",
+            "es": "Mi hermana se tiñe el pelo de rojo.",
+            "de": "Meine Schwester färbt sich die Haare rot.",
+            "fr": "Ma sœur se teint les cheveux en rouge.",
+            "uk": "Моя сестра фарбує волосся в червоний колір."
+          }
+        }
+      ],
+      "id": "5fc9b938-e0a4-51db-8fb4-b64756cddd11",
+      "translations": {
+        "pl": "włosy",
+        "en": "hair",
+        "es": "pelo",
+        "de": "Haare",
+        "fr": "cheveux",
+        "uk": "волосся"
+      }
+    },
+    {
+      "term": "o olho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho uma coisa no olho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 23
+            }
+          ],
+          "id": "d9c18c9a-1d32-50a9-bd08-8be89b054c04",
+          "translations": {
+            "pl": "Mam coś w oku.",
+            "en": "I have something in my eye.",
+            "es": "Tengo algo en el ojo.",
+            "de": "Ich habe etwas im Auge.",
+            "fr": "J'ai quelque chose dans l'œil.",
+            "uk": "Мені щось потрапило в око."
+          }
+        }
+      ],
+      "id": "3ab8a762-8e28-5f12-86f4-635add972a5d",
+      "translations": {
+        "pl": "oko",
+        "en": "eye",
+        "es": "ojo",
+        "de": "Auge",
+        "fr": "œil",
+        "uk": "око"
+      }
+    },
+    {
+      "term": "a orelha",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O gato tem uma orelha preta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "a83964d5-4ff7-5b1f-ad63-a5ae8ce805ac",
+          "translations": {
+            "pl": "Kot ma czarne ucho.",
+            "en": "The cat has a black ear.",
+            "es": "El gato tiene una oreja negra.",
+            "de": "Die Katze hat ein schwarzes Ohr.",
+            "fr": "Le chat a une oreille noire.",
+            "uk": "Кіт має чорне вухо."
+          }
+        }
+      ],
+      "id": "61547d78-28e2-5639-9c2b-eacd780a7886",
+      "translations": {
+        "pl": "ucho",
+        "en": "ear",
+        "es": "oreja",
+        "de": "Ohr",
+        "fr": "oreille",
+        "uk": "вухо"
+      }
+    },
+    {
+      "term": "o nariz",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O palhaço tem o nariz vermelho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "e5d9a031-2cc9-51f9-a606-a333e1e1bca5",
+          "translations": {
+            "pl": "Klaun ma czerwony nos.",
+            "en": "The clown has a red nose.",
+            "es": "El payaso tiene la nariz roja.",
+            "de": "Der Clown hat eine rote Nase.",
+            "fr": "Le clown a le nez rouge.",
+            "uk": "Клоун має червоний ніс."
+          }
+        }
+      ],
+      "id": "8cf34e3f-742a-5192-82bb-ce35b75c4d40",
+      "translations": {
+        "pl": "nos",
+        "en": "nose",
+        "es": "nariz",
+        "de": "Nase",
+        "fr": "nez",
+        "uk": "ніс"
+      }
+    },
+    {
+      "term": "a boca",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Abra a boca, por favor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 11
+            }
+          ],
+          "id": "1a964b3d-32f1-5778-ae47-8379bb7abab8",
+          "translations": {
+            "pl": "Proszę otworzyć usta.",
+            "en": "Open your mouth, please.",
+            "es": "Abra la boca, por favor.",
+            "de": "Öffnen Sie bitte den Mund.",
+            "fr": "Ouvrez la bouche, s'il vous plaît.",
+            "uk": "Відкрийте рот, будь ласка."
+          }
+        }
+      ],
+      "id": "f6ddccfb-16ce-5a17-b7c9-2fbcf4fb153f",
+      "translations": {
+        "pl": "usta",
+        "en": "mouth",
+        "es": "boca",
+        "de": "Mund",
+        "fr": "bouche",
+        "uk": "рот"
+      }
+    },
+    {
+      "term": "o dente",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Caiu um dente à minha filha.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "664e5631-2b95-5765-888f-da3eea1b28cf",
+          "translations": {
+            "pl": "Moja córka straciła ząb.",
+            "en": "My daughter has lost a tooth.",
+            "es": "A mi hija se le ha caído un diente.",
+            "de": "Meine Tochter hat einen Zahn verloren.",
+            "fr": "Ma fille a perdu une dent.",
+            "uk": "У моєї доньки випав зуб."
+          }
+        }
+      ],
+      "id": "abc20476-b753-5a79-b29c-0d6647ceae0a",
+      "translations": {
+        "pl": "ząb",
+        "en": "tooth",
+        "es": "diente",
+        "de": "Zahn",
+        "fr": "dent",
+        "uk": "зуб"
+      }
+    },
+    {
+      "term": "o pescoço",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A girafa tem o pescoço muito comprido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 22
+            }
+          ],
+          "id": "a262948b-7b8b-570f-afc9-6543531769ba",
+          "translations": {
+            "pl": "Żyrafa ma bardzo długą szyję.",
+            "en": "The giraffe has a very long neck.",
+            "es": "La jirafa tiene el cuello muy largo.",
+            "de": "Die Giraffe hat einen sehr langen Hals.",
+            "fr": "La girafe a un très long cou.",
+            "uk": "Жирафа має дуже довгу шию."
+          }
+        }
+      ],
+      "id": "0b3607ab-068d-5d5b-bf20-0eeabd60bc6b",
+      "translations": {
+        "pl": "szyja",
+        "en": "neck",
+        "es": "cuello",
+        "de": "Hals",
+        "fr": "cou",
+        "uk": "шия"
+      }
+    },
+    {
+      "term": "o braço",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Levanta o braço direito.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "4c2e7865-023c-561e-a04f-ad10d4a33720",
+          "translations": {
+            "pl": "Podnieś prawe ramię.",
+            "en": "Lift your right arm.",
+            "es": "Levanta el brazo derecho.",
+            "de": "Heb den rechten Arm.",
+            "fr": "Lève le bras droit.",
+            "uk": "Підніми праву руку."
+          }
+        }
+      ],
+      "id": "b53807e0-98f1-5d18-81bc-6618f8d9c59f",
+      "translations": {
+        "pl": "ramię; ręka",
+        "en": "arm",
+        "es": "brazo",
+        "de": "Arm",
+        "fr": "bras",
+        "uk": "рука"
+      }
+    },
+    {
+      "term": "a mão",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dá-me a mão e atravessamos a rua.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 11
+            }
+          ],
+          "id": "aa6998b7-bae6-58ce-92f4-57fb3187d53b",
+          "translations": {
+            "pl": "Daj mi rękę i przejdziemy przez ulicę.",
+            "en": "Give me your hand and we'll cross the street.",
+            "es": "Dame la mano y cruzamos la calle.",
+            "de": "Gib mir die Hand und wir gehen über die Straße.",
+            "fr": "Donne-moi la main et on traverse la rue.",
+            "uk": "Дай мені руку, і ми перейдемо вулицю."
+          }
+        }
+      ],
+      "id": "380c7122-f89b-55cd-8745-dc4f74370375",
+      "translations": {
+        "pl": "dłoń; ręka",
+        "en": "hand",
+        "es": "mano",
+        "de": "Hand",
+        "fr": "main",
+        "uk": "кисть"
+      }
+    },
+    {
+      "term": "o dedo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cortei o dedo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 13
+            }
+          ],
+          "id": "4c75b3f9-667e-5860-a3b7-435d3cc059a4",
+          "translations": {
+            "pl": "Skaleczyłem się w palec.",
+            "en": "I've cut my finger.",
+            "es": "Me he cortado el dedo.",
+            "de": "Ich habe mir in den Finger geschnitten.",
+            "fr": "Je me suis coupé le doigt.",
+            "uk": "Я порізав палець."
+          }
+        }
+      ],
+      "id": "2ff76dff-3637-5a2c-ba2a-f07d6107e64e",
+      "translations": {
+        "pl": "palec",
+        "en": "finger",
+        "es": "dedo",
+        "de": "Finger",
+        "fr": "doigt",
+        "uk": "палець"
+      }
+    },
+    {
+      "term": "as costas",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu pai tem problemas de costas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 33
+            }
+          ],
+          "id": "509ee8b0-f4e4-502f-9782-3925b8a58959",
+          "translations": {
+            "pl": "Mój ojciec ma problemy z plecami.",
+            "en": "My father has problems with his back.",
+            "es": "Mi padre tiene problemas de espalda.",
+            "de": "Mein Vater hat Probleme mit dem Rücken.",
+            "fr": "Mon père a des problèmes de dos.",
+            "uk": "Мій батько має проблеми зі спиною."
+          }
+        }
+      ],
+      "id": "e2c7fa0c-852c-58c2-b460-198251935403",
+      "translations": {
+        "pl": "plecy",
+        "en": "back",
+        "es": "espalda",
+        "de": "Rücken",
+        "fr": "dos",
+        "uk": "спина"
+      }
+    },
+    {
+      "term": "a barriga",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O cão dorme de barriga para baixo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 22
+            }
+          ],
+          "id": "e3dff6e8-db4b-5a76-a0d6-d2224a8dc063",
+          "translations": {
+            "pl": "Pies śpi na brzuchu.",
+            "en": "The dog sleeps on its stomach.",
+            "es": "El perro duerme sobre la barriga.",
+            "de": "Der Hund schläft auf dem Bauch.",
+            "fr": "Le chien dort sur le ventre.",
+            "uk": "Собака спить на животі."
+          }
+        }
+      ],
+      "id": "a89e7917-fb1e-56d9-9d07-0edfe51c0ad1",
+      "translations": {
+        "pl": "brzuch",
+        "en": "stomach",
+        "es": "barriga",
+        "de": "Bauch",
+        "fr": "ventre",
+        "uk": "живіт"
+      }
+    },
+    {
+      "term": "a perna",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O futebolista partiu a perna.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 28
+            }
+          ],
+          "id": "5685ffc3-2428-59eb-94a3-58c3f16f1509",
+          "translations": {
+            "pl": "Piłkarz złamał nogę.",
+            "en": "The footballer has broken his leg.",
+            "es": "El futbolista se ha roto la pierna.",
+            "de": "Der Fußballer hat sich das Bein gebrochen.",
+            "fr": "Le footballeur s'est cassé la jambe.",
+            "uk": "Футболіст зламав ногу."
+          }
+        }
+      ],
+      "id": "c660919d-3ced-56e4-bf41-9f660cd75d08",
+      "translations": {
+        "pl": "noga",
+        "en": "leg",
+        "es": "pierna",
+        "de": "Bein",
+        "fr": "jambe",
+        "uk": "нога"
+      }
+    },
+    {
+      "term": "o joelho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "As calças estão rasgadas no joelho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 34
+            }
+          ],
+          "id": "3b6d1077-bfaa-532a-a97f-b4e6f6607d5a",
+          "translations": {
+            "pl": "Spodnie są podarte na kolanie.",
+            "en": "The trousers are torn at the knee.",
+            "es": "El pantalón está roto por la rodilla.",
+            "de": "Die Hose ist am Knie zerrissen.",
+            "fr": "Le pantalon est déchiré au genou.",
+            "uk": "Штани порвані на коліні."
+          }
+        }
+      ],
+      "id": "6b7faba1-f20e-5e5a-b930-a1de1cadb59a",
+      "translations": {
+        "pl": "kolano",
+        "en": "knee",
+        "es": "rodilla",
+        "de": "Knie",
+        "fr": "genou",
+        "uk": "коліно"
+      }
+    },
+    {
+      "term": "o pé",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho uma pedra no sapato e dói-me o pé.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 39
+            }
+          ],
+          "id": "7c1d6be9-1803-54b9-8aa6-ccb308aa340b",
+          "translations": {
+            "pl": "Mam kamień w bucie i boli mnie stopa.",
+            "en": "I have a stone in my shoe and my foot hurts.",
+            "es": "Tengo una piedra en el zapato y me duele el pie.",
+            "de": "Ich habe einen Stein im Schuh und mir tut der Fuß weh.",
+            "fr": "J'ai un caillou dans ma chaussure et j'ai mal au pied.",
+            "uk": "У мене камінець у черевику, і болить ступня."
+          }
+        }
+      ],
+      "id": "d258f8b2-796c-556d-99d2-e11010648964",
+      "translations": {
+        "pl": "stopa",
+        "en": "foot",
+        "es": "pie",
+        "de": "Fuß",
+        "fr": "pied",
+        "uk": "ступня"
+      }
+    },
+    {
+      "term": "o coração",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Depois de correr o coração bate depressa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 26
+            }
+          ],
+          "id": "3f17fd89-413d-5b4e-bf4a-286f0cc9233a",
+          "translations": {
+            "pl": "Po biegu serce bije szybko.",
+            "en": "After a run the heart beats fast.",
+            "es": "Después de correr el corazón late rápido.",
+            "de": "Nach dem Laufen schlägt das Herz schnell.",
+            "fr": "Après la course, le cœur bat vite.",
+            "uk": "Після бігу серце б'ється швидко."
+          }
+        }
+      ],
+      "id": "ba3476a7-06f5-5372-9097-25a2ae5dce64",
+      "translations": {
+        "pl": "serce",
+        "en": "heart",
+        "es": "corazón",
+        "de": "Herz",
+        "fr": "cœur",
+        "uk": "серце"
+      }
+    },
+    {
+      "term": "a camisa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Passo a camisa a ferro antes do trabalho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "f10ca8a5-0253-5076-b802-bd29a3a89c40",
+          "translations": {
+            "pl": "Prasuję koszulę przed pracą.",
+            "en": "I iron my shirt before work.",
+            "es": "Plancho la camisa antes del trabajo.",
+            "de": "Ich bügle das Hemd vor der Arbeit.",
+            "fr": "Je repasse ma chemise avant le travail.",
+            "uk": "Я прасую сорочку перед роботою."
+          }
+        }
+      ],
+      "id": "7cdeb4e6-1940-513b-8240-62001567c2e8",
+      "translations": {
+        "pl": "koszula",
+        "en": "shirt",
+        "es": "camisa",
+        "de": "Hemd",
+        "fr": "chemise",
+        "uk": "сорочка"
+      }
+    },
+    {
+      "term": "a T-shirt",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta T-shirt é de algodão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "b226b6e4-339a-50cb-b029-a52eb1f35190",
+          "translations": {
+            "pl": "Ta koszulka jest z bawełny.",
+            "en": "This T-shirt is made of cotton.",
+            "es": "Esta camiseta es de algodón.",
+            "de": "Dieses T-Shirt ist aus Baumwolle.",
+            "fr": "Ce tee-shirt est en coton.",
+            "uk": "Ця футболка з бавовни."
+          }
+        }
+      ],
+      "id": "018a2ea0-f38f-55de-b78b-24bd85118a88",
+      "translations": {
+        "pl": "koszulka",
+        "en": "T-shirt",
+        "es": "camiseta",
+        "de": "T-Shirt",
+        "fr": "tee-shirt",
+        "uk": "футболка"
+      }
+    },
+    {
+      "term": "as calças",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Gostas das calças pretas?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "922a66d7-b4bc-5691-8fa3-794cdd8b39bf",
+          "translations": {
+            "pl": "Podobają ci się te czarne spodnie?",
+            "en": "Do you like the black trousers?",
+            "es": "¿Te gustan los pantalones negros?",
+            "de": "Gefällt dir die schwarze Hose?",
+            "fr": "Tu aimes le pantalon noir ?",
+            "uk": "Тобі подобаються чорні штани?"
+          }
+        }
+      ],
+      "id": "58f023f7-2e25-56be-bf85-85ed7d262508",
+      "translations": {
+        "pl": "spodnie",
+        "en": "trousers",
+        "es": "pantalones",
+        "de": "Hose",
+        "fr": "pantalon",
+        "uk": "штани"
+      }
+    },
+    {
+      "term": "a saia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Procuro uma saia com bolsos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "de17db3e-86e0-588b-9b7a-d8becb5a7642",
+          "translations": {
+            "pl": "Szukam spódnicy z kieszeniami.",
+            "en": "I'm looking for a skirt with pockets.",
+            "es": "Busco una falda con bolsillos.",
+            "de": "Ich suche einen Rock mit Taschen.",
+            "fr": "Je cherche une jupe avec des poches.",
+            "uk": "Я шукаю спідницю з кишенями."
+          }
+        }
+      ],
+      "id": "ad2db64a-122d-52bc-abf6-f8cdd38ba9ce",
+      "translations": {
+        "pl": "spódnica",
+        "en": "skirt",
+        "es": "falda",
+        "de": "Rock",
+        "fr": "jupe",
+        "uk": "спідниця"
+      }
+    },
+    {
+      "term": "o vestido",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não sei se compro o vestido da montra.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "6f931645-ecd5-5f9e-ac38-ade4b6ec71a7",
+          "translations": {
+            "pl": "Nie wiem, czy kupić sukienkę z wystawy.",
+            "en": "I don't know if I should buy the dress in the window.",
+            "es": "No sé si comprar el vestido del escaparate.",
+            "de": "Ich weiß nicht, ob ich das Kleid im Schaufenster kaufe.",
+            "fr": "Je ne sais pas si j'achète la robe de la vitrine.",
+            "uk": "Не знаю, чи купувати сукню з вітрини."
+          }
+        }
+      ],
+      "id": "be3290a7-9b0d-56d7-87b5-11cebe31b910",
+      "translations": {
+        "pl": "sukienka",
+        "en": "dress",
+        "es": "vestido",
+        "de": "Kleid",
+        "fr": "robe",
+        "uk": "сукня"
+      }
+    },
+    {
+      "term": "a camisola",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Leva a camisola, à noite está fresco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 15
+            }
+          ],
+          "id": "97df4197-f687-5022-80a3-ae64e56d8787",
+          "translations": {
+            "pl": "Weź sweter, wieczorem jest chłodno.",
+            "en": "Take a jumper, it's cool in the evening.",
+            "es": "Coge el jersey, por la noche refresca.",
+            "de": "Nimm den Pullover mit, abends ist es kühl.",
+            "fr": "Prends ton pull, il fait frais le soir.",
+            "uk": "Візьми светр, увечері прохолодно."
+          }
+        }
+      ],
+      "id": "fbde47c5-29a4-573c-a968-26b14a69efd7",
+      "translations": {
+        "pl": "sweter",
+        "en": "jumper",
+        "es": "jersey",
+        "de": "Pullover",
+        "fr": "pull",
+        "uk": "светр"
+      }
+    },
+    {
+      "term": "o casaco",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Deixei o casaco no autocarro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "cfdf4045-119c-501e-a0a6-694356b31559",
+          "translations": {
+            "pl": "Zostawiłem kurtkę w autobusie.",
+            "en": "I left my jacket on the bus.",
+            "es": "Me dejé la chaqueta en el autobús.",
+            "de": "Ich habe meine Jacke im Bus vergessen.",
+            "fr": "J'ai oublié ma veste dans le bus.",
+            "uk": "Я забув куртку в автобусі."
+          }
+        }
+      ],
+      "id": "c5a6cbd3-a545-5658-a102-28f787f87c47",
+      "translations": {
+        "pl": "kurtka",
+        "en": "jacket",
+        "es": "chaqueta",
+        "de": "Jacke",
+        "fr": "veste",
+        "uk": "куртка"
+      }
+    },
+    {
+      "term": "o sobretudo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No inverno uso um sobretudo comprido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "1c07f50d-d63f-5b25-b3ed-0560c74934eb",
+          "translations": {
+            "pl": "Zimą noszę długi płaszcz.",
+            "en": "I wear a long coat in winter.",
+            "es": "En invierno llevo un abrigo largo.",
+            "de": "Im Winter trage ich einen langen Mantel.",
+            "fr": "En hiver, je porte un long manteau.",
+            "uk": "Узимку я ношу довге пальто."
+          }
+        }
+      ],
+      "id": "c1bd734a-9c6a-5419-a52d-496cc2dc171a",
+      "translations": {
+        "pl": "płaszcz",
+        "en": "coat",
+        "es": "abrigo",
+        "de": "Mantel",
+        "fr": "manteau",
+        "uk": "пальто"
+      }
+    },
+    {
+      "term": "o pijama",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aos domingos as crianças tomam o pequeno-almoço de pijama.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 51,
+              "endExclusive": 57
+            }
+          ],
+          "id": "a55a3f67-0709-57a2-ab3c-fc393f5e9f14",
+          "translations": {
+            "pl": "W niedzielę dzieci jedzą śniadanie w piżamie.",
+            "en": "On Sundays the children have breakfast in their pyjamas.",
+            "es": "Los domingos los niños desayunan en pijama.",
+            "de": "Sonntags frühstücken die Kinder im Schlafanzug.",
+            "fr": "Le dimanche, les enfants prennent le petit-déjeuner en pyjama.",
+            "uk": "У неділю діти снідають у піжамі."
+          }
+        }
+      ],
+      "id": "a2f3e73a-17ad-5e27-8b65-1d84b52de403",
+      "translations": {
+        "pl": "piżama",
+        "en": "pyjamas",
+        "es": "pijama",
+        "de": "Schlafanzug",
+        "fr": "pyjama",
+        "uk": "піжама"
+      }
+    },
+    {
+      "term": "os sapatos",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tira os sapatos à entrada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "31bfa663-966b-5faa-b468-4e496bb0ed54",
+          "translations": {
+            "pl": "Zdejmij buty przy wejściu.",
+            "en": "Take off your shoes at the entrance.",
+            "es": "Quítate los zapatos en la entrada.",
+            "de": "Zieh die Schuhe am Eingang aus.",
+            "fr": "Enlève tes chaussures à l'entrée.",
+            "uk": "Зніми взуття біля входу."
+          }
+        }
+      ],
+      "id": "234f3874-c637-5570-92b4-151cc820f2e7",
+      "translations": {
+        "pl": "buty",
+        "en": "shoes",
+        "es": "zapatos",
+        "de": "Schuhe",
+        "fr": "chaussures",
+        "uk": "взуття"
+      }
+    },
+    {
+      "term": "as botas",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Para a neve precisas de umas botas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 34
+            }
+          ],
+          "id": "eb8b2c65-2a16-59ec-9873-23ef9e33e30f",
+          "translations": {
+            "pl": "Na śnieg potrzebujesz kozaków.",
+            "en": "You need boots for the snow.",
+            "es": "Para la nieve necesitas unas botas.",
+            "de": "Für den Schnee brauchst du Stiefel.",
+            "fr": "Pour la neige, il te faut des bottes.",
+            "uk": "Для снігу тобі потрібні чоботи."
+          }
+        }
+      ],
+      "id": "9b022082-93e0-5fe1-98c7-0b318c50b1fc",
+      "translations": {
+        "pl": "kozaki",
+        "en": "boots",
+        "es": "botas",
+        "de": "Stiefel",
+        "fr": "bottes",
+        "uk": "чоботи"
+      }
+    },
+    {
+      "term": "as meias",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não encontro as meias às riscas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "9abb8202-ea42-50ec-a367-32c3d08bbe45",
+          "translations": {
+            "pl": "Nie mogę znaleźć skarpetek w paski.",
+            "en": "I can't find the striped socks.",
+            "es": "No encuentro los calcetines de rayas.",
+            "de": "Ich finde die gestreiften Socken nicht.",
+            "fr": "Je ne trouve pas les chaussettes à rayures.",
+            "uk": "Я не можу знайти смугасті шкарпетки."
+          }
+        }
+      ],
+      "id": "777ea591-980f-5c46-84ab-82352d5c98c3",
+      "translations": {
+        "pl": "skarpetki",
+        "en": "socks",
+        "es": "calcetines",
+        "de": "Socken",
+        "fr": "chaussettes",
+        "uk": "шкарпетки"
+      }
+    },
+    {
+      "term": "o boné",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O motorista usa um boné azul.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 23
+            }
+          ],
+          "id": "022645e9-8b26-5d6f-83de-19843bcbda91",
+          "translations": {
+            "pl": "Kierowca nosi niebieską czapkę z daszkiem.",
+            "en": "The driver wears a blue cap.",
+            "es": "El conductor lleva una gorra azul.",
+            "de": "Der Fahrer trägt eine blaue Schirmmütze.",
+            "fr": "Le chauffeur porte une casquette bleue.",
+            "uk": "Водій носить синю кепку."
+          }
+        }
+      ],
+      "id": "f563c4e3-6ece-5d25-bf1d-b53b2896eadc",
+      "translations": {
+        "pl": "czapka z daszkiem",
+        "en": "cap",
+        "es": "gorra",
+        "de": "Schirmmütze",
+        "fr": "casquette",
+        "uk": "кепка"
+      }
+    },
+    {
+      "term": "o chapéu",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ao sol uso sempre chapéu.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 24
+            }
+          ],
+          "id": "eb6e2178-02cc-5694-a295-e607573dfed4",
+          "translations": {
+            "pl": "Na słońcu zawsze noszę kapelusz.",
+            "en": "I always wear a hat in the sun.",
+            "es": "Al sol siempre llevo sombrero.",
+            "de": "In der Sonne trage ich immer einen Hut.",
+            "fr": "Au soleil, je porte toujours un chapeau.",
+            "uk": "На сонці я завжди ношу капелюх."
+          }
+        }
+      ],
+      "id": "b0a54d1f-aacb-5dc3-bd7d-22623c977c8d",
+      "translations": {
+        "pl": "kapelusz",
+        "en": "hat",
+        "es": "sombrero",
+        "de": "Hut",
+        "fr": "chapeau",
+        "uk": "капелюх"
+      }
+    },
+    {
+      "term": "o cachecol",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha avó está a fazer-me um cachecol.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 39
+            }
+          ],
+          "id": "11fe4e37-b631-5002-9990-ceb97f7e8084",
+          "translations": {
+            "pl": "Babcia robi mi szalik na drutach.",
+            "en": "Grandma is knitting me a scarf.",
+            "es": "Mi abuela me está haciendo una bufanda.",
+            "de": "Oma strickt mir einen Schal.",
+            "fr": "Mamie me tricote une écharpe.",
+            "uk": "Бабуся в'яже мені шарф."
+          }
+        }
+      ],
+      "id": "b5af80d1-54c7-54dd-a0f7-1f0d95790365",
+      "translations": {
+        "pl": "szalik",
+        "en": "scarf",
+        "es": "bufanda",
+        "de": "Schal",
+        "fr": "écharpe",
+        "uk": "шарф"
+      }
+    },
+    {
+      "term": "as luvas",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Põe as luvas, está um gelo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "7e5b9c57-a36c-50a5-bb61-92bfd240f0de",
+          "translations": {
+            "pl": "Załóż rękawiczki, jest mróz.",
+            "en": "Put on your gloves, it's freezing.",
+            "es": "Ponte los guantes, está helando.",
+            "de": "Zieh die Handschuhe an, es friert.",
+            "fr": "Mets tes gants, il gèle.",
+            "uk": "Одягни рукавички, на вулиці мороз."
+          }
+        }
+      ],
+      "id": "196e0e1e-f3a7-590c-ad38-11fad77bdc1d",
+      "translations": {
+        "pl": "rękawiczki",
+        "en": "gloves",
+        "es": "guantes",
+        "de": "Handschuhe",
+        "fr": "gants",
+        "uk": "рукавички"
+      }
+    },
+    {
+      "term": "os óculos",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sem os óculos não vejo nada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 13
+            }
+          ],
+          "id": "5a090184-7ba9-50c5-998d-010ee51aad07",
+          "translations": {
+            "pl": "Bez okularów nic nie widzę.",
+            "en": "I can't see anything without my glasses.",
+            "es": "No veo nada sin las gafas.",
+            "de": "Ohne Brille sehe ich nichts.",
+            "fr": "Sans mes lunettes, je ne vois rien.",
+            "uk": "Без окулярів я нічого не бачу."
+          }
+        }
+      ],
+      "id": "4384f351-2bb1-5b03-b41d-a692fe499556",
+      "translations": {
+        "pl": "okulary",
+        "en": "glasses",
+        "es": "gafas",
+        "de": "Brille",
+        "fr": "lunettes",
+        "uk": "окуляри"
+      }
+    },
+    {
+      "term": "o cinto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com estas calças precisas de um cinto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 37
+            }
+          ],
+          "id": "a8afdf30-4357-593c-8b9f-47d341c92f25",
+          "translations": {
+            "pl": "Te spodnie potrzebują paska.",
+            "en": "You need a belt with these trousers.",
+            "es": "Con estos pantalones necesitas un cinturón.",
+            "de": "Zu dieser Hose brauchst du einen Gürtel.",
+            "fr": "Avec ce pantalon, il te faut une ceinture.",
+            "uk": "До цих штанів тобі потрібен пасок."
+          }
+        }
+      ],
+      "id": "8ca2f069-fc4e-5559-b311-e73818a16e47",
+      "translations": {
+        "pl": "pasek",
+        "en": "belt",
+        "es": "cinturón",
+        "de": "Gürtel",
+        "fr": "ceinture",
+        "uk": "пасок"
+      }
+    },
+    {
+      "term": "a carteira",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho o telemóvel na carteira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 29
+            }
+          ],
+          "id": "3d2b8a66-4bf0-50a1-a0fc-b7f5eb8f07b1",
+          "translations": {
+            "pl": "Telefon mam w torebce.",
+            "en": "My phone is in my handbag.",
+            "es": "Llevo el móvil en el bolso.",
+            "de": "Mein Handy ist in der Handtasche.",
+            "fr": "Mon téléphone est dans mon sac à main.",
+            "uk": "Телефон у мене в сумочці."
+          }
+        }
+      ],
+      "id": "e111f227-269d-51cd-a39e-6e721e1476f5",
+      "translations": {
+        "pl": "torebka",
+        "en": "handbag",
+        "es": "bolso",
+        "de": "Handtasche",
+        "fr": "sac à main",
+        "uk": "сумочка"
+      }
+    },
+    {
+      "term": "o guarda-chuva",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Está a chover e não tenho guarda-chuva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 38
+            }
+          ],
+          "id": "937dd56d-ae5d-540e-8650-da774598526f",
+          "translations": {
+            "pl": "Pada, a ja nie mam parasola.",
+            "en": "It's raining and I don't have an umbrella.",
+            "es": "Está lloviendo y no tengo paraguas.",
+            "de": "Es regnet und ich habe keinen Regenschirm.",
+            "fr": "Il pleut et je n'ai pas de parapluie.",
+            "uk": "Іде дощ, а в мене немає парасольки."
+          }
+        }
+      ],
+      "id": "45d7d61b-d0fb-5a9d-842a-868ebc6d8e45",
+      "translations": {
+        "pl": "parasol",
+        "en": "umbrella",
+        "es": "paraguas",
+        "de": "Regenschirm",
+        "fr": "parapluie",
+        "uk": "парасолька"
+      }
+    },
+    {
+      "term": "o tamanho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Têm um tamanho maior?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 14
+            }
+          ],
+          "id": "4d25ea4e-d798-5ed6-8b98-1368ebc6ca47",
+          "translations": {
+            "pl": "Czy jest większy rozmiar?",
+            "en": "Do you have a bigger size?",
+            "es": "¿Tienen una talla más grande?",
+            "de": "Haben Sie eine größere Größe?",
+            "fr": "Vous avez une taille plus grande ?",
+            "uk": "У вас є більший розмір?"
+          }
+        }
+      ],
+      "id": "a4cfde1f-ac9c-5a35-aaec-ff69ee6035f2",
+      "translations": {
+        "pl": "rozmiar",
+        "en": "size",
+        "es": "talla",
+        "de": "Größe",
+        "fr": "taille",
+        "uk": "розмір"
+      }
+    },
+    {
+      "term": "vestir-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu filho pequeno já sabe vestir-se sozinho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 37
+            }
+          ],
+          "id": "4da01584-796c-57b6-9198-05db7de0531d",
+          "translations": {
+            "pl": "Mój synek umie już sam się ubierać.",
+            "en": "My little boy can get dressed on his own now.",
+            "es": "Mi hijo pequeño ya sabe vestirse solo.",
+            "de": "Mein kleiner Sohn kann sich schon allein anziehen.",
+            "fr": "Mon petit garçon sait déjà s'habiller tout seul.",
+            "uk": "Мій синочок уже вміє сам одягатися."
+          }
+        }
+      ],
+      "id": "49f59083-fd71-5f39-b074-826875f5b967",
+      "translations": {
+        "pl": "ubierać się",
+        "en": "get dressed",
+        "es": "vestirse",
+        "de": "sich anziehen",
+        "fr": "s'habiller",
+        "uk": "одягатися"
+      }
+    }
+  ]
+}
