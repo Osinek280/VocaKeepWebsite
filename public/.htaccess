@@ -1,0 +1,8 @@
+# Serve the site from one hostname so search engines do not index a www copy.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Keep certificate renewal for www working without a redirect.
+    RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+    RewriteCond %{HTTP_HOST} ^www\.vocakeep\.com$ [NC]
+    RewriteRule ^ https://vocakeep.com%{REQUEST_URI} [R=301,L]
+</IfModule>
