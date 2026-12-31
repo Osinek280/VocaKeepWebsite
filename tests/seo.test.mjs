@@ -241,3 +241,12 @@ test("robots allows reading noindex and advertises a sitemap only on production"
     assert.doesNotMatch(robots, /Sitemap:/);
   }
 });
+
+test("the build publishes the www to apex redirect", () => {
+  const rules = readFileSync(resolve(dist, ".htaccess"), "utf8");
+  assert.match(rules, /RewriteCond %\{HTTP_HOST\} \^www\\\.vocakeep\\\.com\$/);
+  assert.match(
+    rules,
+    /RewriteRule \^ https:\/\/vocakeep\.com%\{REQUEST_URI\} \[R=301,L\]/,
+  );
+});

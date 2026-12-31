@@ -206,7 +206,8 @@ deployment. Manual workflow dispatch follows the same branch rules.
 
 The deployment jobs publish the exact `dist/` produced by the check job, including
 `packages/`; they do not rebuild. Production artifacts include hidden `.htaccess`
-files. Separate deployment queues prevent overlapping uploads to either target.
+files, such as `public/.htaccess`, which redirects `www.vocakeep.com` to
+`vocakeep.com`. Separate deployment queues prevent overlapping uploads to either target.
 
 GitHub Pages must use **Settings > Pages > Build and deployment > Source > GitHub
 Actions**. Its `github-pages` environment allows the `dev` branch. The `production`
