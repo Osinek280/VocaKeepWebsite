@@ -1,0 +1,1407 @@
+{
+  "packageId": "55152afa-d0ec-521d-ad2a-1b62efe24239",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "sport",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "What is your favourite sport?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 28
+            }
+          ],
+          "id": "6e0951af-14bf-5745-a860-57422f186410",
+          "translations": {
+            "pl": "Jaki jest twój ulubiony sport?",
+            "es": "¿Cuál es tu deporte favorito?",
+            "de": "Was ist dein Lieblingssport?",
+            "fr": "Quel est ton sport préféré ?",
+            "uk": "Який твій улюблений вид спорту?"
+          }
+        }
+      ],
+      "id": "3883758c-ad5d-52cb-be76-f54963d6ef5a",
+      "translations": {
+        "pl": "sport",
+        "es": "deporte",
+        "de": "Sport",
+        "fr": "sport",
+        "uk": "спорт"
+      }
+    },
+    {
+      "term": "football",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Everyone in my family likes football.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 36
+            }
+          ],
+          "id": "d82dcee2-d914-56df-86db-2cb590c09326",
+          "translations": {
+            "pl": "W mojej rodzinie wszyscy lubią piłkę nożną.",
+            "es": "En mi familia a todos les gusta el fútbol.",
+            "de": "In meiner Familie mögen alle Fußball.",
+            "fr": "Dans ma famille, tout le monde aime le football.",
+            "uk": "У моїй родині всі люблять футбол."
+          }
+        }
+      ],
+      "id": "8c434f23-bcdd-588b-b2c4-d7cde532c698",
+      "translations": {
+        "pl": "piłka nożna",
+        "es": "fútbol",
+        "de": "Fußball",
+        "fr": "football",
+        "uk": "футбол"
+      }
+    },
+    {
+      "term": "basketball",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A basketball team has five players.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 12
+            }
+          ],
+          "id": "7afd52f5-da0b-5504-b8ed-bba5f1010bfd",
+          "translations": {
+            "pl": "Drużyna koszykówki ma pięciu zawodników.",
+            "es": "Un equipo de baloncesto tiene cinco jugadores.",
+            "de": "Eine Basketballmannschaft hat fünf Spieler.",
+            "fr": "Une équipe de basket a cinq joueurs.",
+            "uk": "Баскетбольна команда має п'ять гравців."
+          }
+        }
+      ],
+      "id": "b5fb9703-2005-5058-94f5-c092de2eca27",
+      "translations": {
+        "pl": "koszykówka",
+        "es": "baloncesto",
+        "de": "Basketball",
+        "fr": "basket",
+        "uk": "баскетбол"
+      }
+    },
+    {
+      "term": "volleyball",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In summer we play volleyball on the sand.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 28
+            }
+          ],
+          "id": "412de15b-10c6-58d8-bd77-5bb980ba180e",
+          "translations": {
+            "pl": "Latem gramy w siatkówkę na piasku.",
+            "es": "En verano jugamos al voleibol en la arena.",
+            "de": "Im Sommer spielen wir Volleyball im Sand.",
+            "fr": "En été, nous jouons au volley sur le sable.",
+            "uk": "Улітку ми граємо у волейбол на піску."
+          }
+        }
+      ],
+      "id": "b34a2e8a-10db-5cbc-b5bb-7e7502c8c5ef",
+      "translations": {
+        "pl": "siatkówka",
+        "es": "voleibol",
+        "de": "Volleyball",
+        "fr": "volley",
+        "uk": "волейбол"
+      }
+    },
+    {
+      "term": "tennis",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My parents play tennis on Fridays.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 22
+            }
+          ],
+          "id": "d68cffa0-d0b4-5987-8ec3-af98d65ef52d",
+          "translations": {
+            "pl": "Moi rodzice grają w tenisa w piątki.",
+            "es": "Mis padres juegan al tenis los viernes.",
+            "de": "Meine Eltern spielen freitags Tennis.",
+            "fr": "Mes parents jouent au tennis le vendredi.",
+            "uk": "Мої батьки грають у теніс щоп'ятниці."
+          }
+        }
+      ],
+      "id": "384475c0-cd51-5aba-b2dc-6e52d5421a35",
+      "translations": {
+        "pl": "tenis",
+        "es": "tenis",
+        "de": "Tennis",
+        "fr": "tennis",
+        "uk": "теніс"
+      }
+    },
+    {
+      "term": "swimming",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Swimming is good for your back.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 8
+            }
+          ],
+          "id": "3e0b4017-67e0-50cb-bc78-c1c89add7f05",
+          "translations": {
+            "pl": "Pływanie jest dobre na plecy.",
+            "es": "La natación es buena para la espalda.",
+            "de": "Schwimmen ist gut für den Rücken.",
+            "fr": "La natation est bonne pour le dos.",
+            "uk": "Плавання корисне для спини."
+          }
+        }
+      ],
+      "id": "50501f9d-5165-5bba-847a-acd69b830ca2",
+      "translations": {
+        "pl": "pływanie",
+        "es": "natación",
+        "de": "Schwimmen",
+        "fr": "natation",
+        "uk": "плавання"
+      }
+    },
+    {
+      "term": "ball",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The ball has fallen into the river.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "0adc13c2-5ff1-5f14-ab7e-81129c7da383",
+          "translations": {
+            "pl": "Piłka wpadła do rzeki.",
+            "es": "La pelota se ha caído al río.",
+            "de": "Der Ball ist in den Fluss gefallen.",
+            "fr": "Le ballon est tombé dans la rivière.",
+            "uk": "М'яч упав у річку."
+          }
+        }
+      ],
+      "id": "f6b3a705-a6f0-5914-9895-6d538075501f",
+      "translations": {
+        "pl": "piłka",
+        "es": "pelota",
+        "de": "Ball",
+        "fr": "ballon",
+        "uk": "м'яч"
+      }
+    },
+    {
+      "term": "team",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My team wears green shirts.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 7
+            }
+          ],
+          "id": "4560d711-89b1-557b-84ce-4b2ee4494be1",
+          "translations": {
+            "pl": "Moja drużyna nosi zielone koszulki.",
+            "es": "Mi equipo lleva camisetas verdes.",
+            "de": "Meine Mannschaft trägt grüne Trikots.",
+            "fr": "Mon équipe porte des maillots verts.",
+            "uk": "Моя команда носить зелені футболки."
+          }
+        }
+      ],
+      "id": "c4c1c0c9-a430-5cfd-a4b4-b1a3f19fe464",
+      "translations": {
+        "pl": "drużyna",
+        "es": "equipo",
+        "de": "Mannschaft",
+        "fr": "équipe",
+        "uk": "команда"
+      }
+    },
+    {
+      "term": "match",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The match starts at nine.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "51a03ede-d907-561d-bf6f-bcb9d88fc710",
+          "translations": {
+            "pl": "Mecz zaczyna się o dziewiątej.",
+            "es": "El partido empieza a las nueve.",
+            "de": "Das Spiel beginnt um neun.",
+            "fr": "Le match commence à neuf heures.",
+            "uk": "Матч починається о дев'ятій."
+          }
+        }
+      ],
+      "id": "4df81542-baaa-5518-b238-6cbca230b9e3",
+      "translations": {
+        "pl": "mecz",
+        "es": "partido",
+        "de": "Spiel",
+        "fr": "match",
+        "uk": "матч"
+      }
+    },
+    {
+      "term": "player",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The oldest player is forty.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "bf061c3c-2816-5722-8a91-f4e0cd9cae6c",
+          "translations": {
+            "pl": "Najstarszy zawodnik ma czterdzieści lat.",
+            "es": "El jugador más viejo tiene cuarenta años.",
+            "de": "Der älteste Spieler ist vierzig.",
+            "fr": "Le joueur le plus âgé a quarante ans.",
+            "uk": "Найстаршому гравцеві сорок років."
+          }
+        }
+      ],
+      "id": "af97e56d-2bb6-5fc7-9ee0-ff5f842c915b",
+      "translations": {
+        "pl": "zawodnik",
+        "es": "jugador",
+        "de": "Spieler",
+        "fr": "joueur",
+        "uk": "гравець"
+      }
+    },
+    {
+      "term": "coach",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The coach is shouting from the bench.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "99dddc1e-5605-5ecc-99e2-af15c1e8715e",
+          "translations": {
+            "pl": "Trener krzyczy z ławki.",
+            "es": "El entrenador grita desde el banquillo.",
+            "de": "Der Trainer schreit von der Bank.",
+            "fr": "L'entraîneur crie depuis le banc.",
+            "uk": "Тренер кричить із лавки."
+          }
+        }
+      ],
+      "id": "bdc92dc5-3d84-534a-92c2-8220dee11390",
+      "translations": {
+        "pl": "trener",
+        "es": "entrenador",
+        "de": "Trainer",
+        "fr": "entraîneur",
+        "uk": "тренер"
+      }
+    },
+    {
+      "term": "stadium",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can hear the fans singing in the stadium.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 44
+            }
+          ],
+          "id": "99617cd4-becf-5c14-89da-994f751296fb",
+          "translations": {
+            "pl": "Na stadionie słychać śpiew kibiców.",
+            "es": "Se oye cantar a los aficionados en el estadio.",
+            "de": "Im Stadion hört man die Fans singen.",
+            "fr": "On entend les supporters chanter dans le stade.",
+            "uk": "На стадіоні чути спів уболівальників."
+          }
+        }
+      ],
+      "id": "c29c9bf4-bc47-5762-b24c-1382fdb0fa75",
+      "translations": {
+        "pl": "stadion",
+        "es": "estadio",
+        "de": "Stadion",
+        "fr": "stade",
+        "uk": "стадіон"
+      }
+    },
+    {
+      "term": "gym",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I go to the gym twice a week.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 15
+            }
+          ],
+          "id": "8d757298-156b-58b4-929c-145f6a18a0c9",
+          "translations": {
+            "pl": "Chodzę na siłownię dwa razy w tygodniu.",
+            "es": "Voy al gimnasio dos veces por semana.",
+            "de": "Ich gehe zweimal pro Woche ins Fitnessstudio.",
+            "fr": "Je vais à la salle de sport deux fois par semaine.",
+            "uk": "Я ходжу до спортзалу двічі на тиждень."
+          }
+        }
+      ],
+      "id": "d9200199-5746-5599-a3a6-04da76b4475d",
+      "translations": {
+        "pl": "siłownia",
+        "es": "gimnasio",
+        "de": "Fitnessstudio",
+        "fr": "salle de sport",
+        "uk": "спортзал"
+      }
+    },
+    {
+      "term": "swimming pool",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The swimming pool is closed until May.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 17
+            }
+          ],
+          "id": "3ee9ea82-1ca7-5f24-97d7-011ca34bc7eb",
+          "translations": {
+            "pl": "Basen jest zamknięty do maja.",
+            "es": "La piscina está cerrada hasta mayo.",
+            "de": "Das Schwimmbad ist bis Mai geschlossen.",
+            "fr": "La piscine est fermée jusqu'en mai.",
+            "uk": "Басейн зачинений до травня."
+          }
+        }
+      ],
+      "id": "89c6290b-7d41-5904-bf3b-92493a8a19aa",
+      "translations": {
+        "pl": "basen",
+        "es": "piscina",
+        "de": "Schwimmbad",
+        "fr": "piscine",
+        "uk": "басейн"
+      }
+    },
+    {
+      "term": "run",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I can't run in these shoes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 11
+            }
+          ],
+          "id": "932804f9-d85c-52c5-8d38-b68a803700f2",
+          "translations": {
+            "pl": "Nie mogę biegać w tych butach.",
+            "es": "No puedo correr con estos zapatos.",
+            "de": "In diesen Schuhen kann ich nicht laufen.",
+            "fr": "Je ne peux pas courir avec ces chaussures.",
+            "uk": "Я не можу бігати в цьому взутті."
+          }
+        }
+      ],
+      "id": "14ede6ab-662c-5a22-9e38-543223a33720",
+      "translations": {
+        "pl": "biegać",
+        "es": "correr",
+        "de": "laufen",
+        "fr": "courir",
+        "uk": "бігати"
+      }
+    },
+    {
+      "term": "swim",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can swim in the lake.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 12
+            }
+          ],
+          "id": "934cc74d-b96f-5b25-a27e-f53842131f03",
+          "translations": {
+            "pl": "W jeziorze można pływać.",
+            "es": "En el lago se puede nadar.",
+            "de": "Im See kann man schwimmen.",
+            "fr": "On peut nager dans le lac.",
+            "uk": "В озері можна плавати."
+          }
+        }
+      ],
+      "id": "d5385e3f-8265-5f4e-b343-ec1d2ca2dc95",
+      "translations": {
+        "pl": "pływać",
+        "es": "nadar",
+        "de": "schwimmen",
+        "fr": "nager",
+        "uk": "плавати"
+      }
+    },
+    {
+      "term": "play",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Do you want to play with us?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 19
+            }
+          ],
+          "id": "16caba78-d8da-5f46-8121-d85c0949244f",
+          "translations": {
+            "pl": "Chcesz zagrać z nami?",
+            "es": "¿Quieres jugar con nosotros?",
+            "de": "Möchtest du mit uns spielen?",
+            "fr": "Tu veux jouer avec nous ?",
+            "uk": "Хочеш пограти з нами?"
+          }
+        }
+      ],
+      "id": "bbb9dbad-a3e6-51af-936f-a0de15a44876",
+      "translations": {
+        "pl": "grać",
+        "es": "jugar",
+        "de": "spielen",
+        "fr": "jouer",
+        "uk": "грати"
+      }
+    },
+    {
+      "term": "win",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We have to win today.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 14
+            }
+          ],
+          "id": "eea14875-e0aa-56eb-9a12-d09b0c479b41",
+          "translations": {
+            "pl": "Dziś musimy wygrać.",
+            "es": "Hoy tenemos que ganar.",
+            "de": "Heute müssen wir gewinnen.",
+            "fr": "Aujourd'hui, nous devons gagner.",
+            "uk": "Сьогодні ми мусимо виграти."
+          }
+        }
+      ],
+      "id": "1ae60785-c091-57b3-8b1b-787cac11b194",
+      "translations": {
+        "pl": "wygrywać",
+        "es": "ganar",
+        "de": "gewinnen",
+        "fr": "gagner",
+        "uk": "вигравати"
+      }
+    },
+    {
+      "term": "lose",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My brother doesn't know how to lose.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 35
+            }
+          ],
+          "id": "20a11ea0-88c2-56ea-8375-0472e706bc16",
+          "translations": {
+            "pl": "Mój brat nie umie przegrywać.",
+            "es": "Mi hermano no sabe perder.",
+            "de": "Mein Bruder kann nicht verlieren.",
+            "fr": "Mon frère ne sait pas perdre.",
+            "uk": "Мій брат не вміє програвати."
+          }
+        }
+      ],
+      "id": "899088a9-85d1-5926-9c1d-8a5a190ffdc0",
+      "translations": {
+        "pl": "przegrywać",
+        "es": "perder",
+        "de": "verlieren",
+        "fr": "perdre",
+        "uk": "програвати"
+      }
+    },
+    {
+      "term": "music",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The music is too loud.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "40c4aaf7-ce8c-50ce-8adb-a0c2b210ffd8",
+          "translations": {
+            "pl": "Muzyka jest za głośna.",
+            "es": "La música está demasiado alta.",
+            "de": "Die Musik ist zu laut.",
+            "fr": "La musique est trop forte.",
+            "uk": "Музика занадто гучна."
+          }
+        }
+      ],
+      "id": "fbca7f3c-1a52-5915-beda-067a6146364d",
+      "translations": {
+        "pl": "muzyka",
+        "es": "música",
+        "de": "Musik",
+        "fr": "musique",
+        "uk": "музика"
+      }
+    },
+    {
+      "term": "film",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The film is three hours long.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "549bcc48-c48b-5d1c-97f1-959f463ea959",
+          "translations": {
+            "pl": "Film trwa trzy godziny.",
+            "es": "La película dura tres horas.",
+            "de": "Der Film dauert drei Stunden.",
+            "fr": "Le film dure trois heures.",
+            "uk": "Фільм триває три години."
+          }
+        }
+      ],
+      "id": "b1416b45-c556-5fac-a46a-4754db146fe5",
+      "translations": {
+        "pl": "film",
+        "es": "película",
+        "de": "Film",
+        "fr": "film",
+        "uk": "фільм"
+      }
+    },
+    {
+      "term": "cinema",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The cinema is cheaper on Mondays.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 10
+            }
+          ],
+          "id": "6cfe205b-5a48-50b9-a1f8-f60517c823f2",
+          "translations": {
+            "pl": "W poniedziałki kino jest tańsze.",
+            "es": "Los lunes el cine es más barato.",
+            "de": "Montags ist das Kino billiger.",
+            "fr": "Le lundi, le cinéma est moins cher.",
+            "uk": "У понеділок кіно дешевше."
+          }
+        }
+      ],
+      "id": "dd8f0d93-79b6-5256-802c-62fe3d22b821",
+      "translations": {
+        "pl": "kino",
+        "es": "cine",
+        "de": "Kino",
+        "fr": "cinéma",
+        "uk": "кіно"
+      }
+    },
+    {
+      "term": "concert",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The concert is outdoors.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "9faf9bc1-a63c-5797-8a88-b3bda7bd663e",
+          "translations": {
+            "pl": "Koncert jest na świeżym powietrzu.",
+            "es": "El concierto es al aire libre.",
+            "de": "Das Konzert ist im Freien.",
+            "fr": "Le concert est en plein air.",
+            "uk": "Концерт просто неба."
+          }
+        }
+      ],
+      "id": "721273cf-ac43-55a5-8b99-03999cfd33eb",
+      "translations": {
+        "pl": "koncert",
+        "es": "concierto",
+        "de": "Konzert",
+        "fr": "concert",
+        "uk": "концерт"
+      }
+    },
+    {
+      "term": "television",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is nothing interesting on television.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 42
+            }
+          ],
+          "id": "71431668-cd5d-5464-ac6e-c5b1a08e69a7",
+          "translations": {
+            "pl": "W telewizji nie ma nic ciekawego.",
+            "es": "No hay nada interesante en la televisión.",
+            "de": "Im Fernsehen kommt nichts Interessantes.",
+            "fr": "Il n'y a rien d'intéressant à la télévision.",
+            "uk": "По телебаченню немає нічого цікавого."
+          }
+        }
+      ],
+      "id": "8017d655-fd1f-56b0-bc4d-478f7ac6ed6e",
+      "translations": {
+        "pl": "telewizja",
+        "es": "televisión",
+        "de": "Fernsehen",
+        "fr": "télévision",
+        "uk": "телебачення"
+      }
+    },
+    {
+      "term": "guitar",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This guitar has five strings instead of six.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 11
+            }
+          ],
+          "id": "9e3f33c1-bc23-5a7d-93ad-a680e5311c3c",
+          "translations": {
+            "pl": "Ta gitara ma pięć strun zamiast sześciu.",
+            "es": "Esta guitarra tiene cinco cuerdas en vez de seis.",
+            "de": "Diese Gitarre hat fünf statt sechs Saiten.",
+            "fr": "Cette guitare a cinq cordes au lieu de six.",
+            "uk": "Ця гітара має п'ять струн замість шести."
+          }
+        }
+      ],
+      "id": "23031aec-cdf2-502a-8c5b-1dab1d4e57f3",
+      "translations": {
+        "pl": "gitara",
+        "es": "guitarra",
+        "de": "Gitarre",
+        "fr": "guitare",
+        "uk": "гітара"
+      }
+    },
+    {
+      "term": "photo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm four years old in this photo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 32
+            }
+          ],
+          "id": "4402491b-c6db-54a0-ae2a-8ae059f915a4",
+          "translations": {
+            "pl": "Na tym zdjęciu mam cztery lata.",
+            "es": "En esta foto tengo cuatro años.",
+            "de": "Auf diesem Foto bin ich vier Jahre alt.",
+            "fr": "Sur cette photo, j'ai quatre ans.",
+            "uk": "На цьому фото мені чотири роки."
+          }
+        }
+      ],
+      "id": "8b43ccf7-2bd0-51de-a09f-884961067335",
+      "translations": {
+        "pl": "zdjęcie",
+        "es": "foto",
+        "de": "Foto",
+        "fr": "photo",
+        "uk": "фото"
+      }
+    },
+    {
+      "term": "party",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Who is coming to the party?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "cb559e05-3532-5991-a162-a05d4072829a",
+          "translations": {
+            "pl": "Kto przyjdzie na imprezę?",
+            "es": "¿Quién viene a la fiesta?",
+            "de": "Wer kommt zur Party?",
+            "fr": "Qui vient à la fête ?",
+            "uk": "Хто прийде на вечірку?"
+          }
+        }
+      ],
+      "id": "bff9f982-b35d-5cd9-8529-7f15d7384243",
+      "translations": {
+        "pl": "impreza",
+        "es": "fiesta",
+        "de": "Party",
+        "fr": "fête",
+        "uk": "вечірка"
+      }
+    },
+    {
+      "term": "dance",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She wants to dance all night.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 18
+            }
+          ],
+          "id": "df951e03-e33e-5270-ace8-931c0ab2a502",
+          "translations": {
+            "pl": "Ona chce tańczyć całą noc.",
+            "es": "Ella quiere bailar toda la noche.",
+            "de": "Sie will die ganze Nacht tanzen.",
+            "fr": "Elle veut danser toute la nuit.",
+            "uk": "Вона хоче танцювати всю ніч."
+          }
+        }
+      ],
+      "id": "cb726fd3-5689-5665-828c-ad8cf66147fc",
+      "translations": {
+        "pl": "tańczyć",
+        "es": "bailar",
+        "de": "tanzen",
+        "fr": "danser",
+        "uk": "танцювати"
+      }
+    },
+    {
+      "term": "sing",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm embarrassed to sing in front of people.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 23
+            }
+          ],
+          "id": "ace9dc04-3df4-586c-aab5-b07253bebeee",
+          "translations": {
+            "pl": "Wstydzę się śpiewać przy ludziach.",
+            "es": "Me da vergüenza cantar delante de la gente.",
+            "de": "Es ist mir peinlich, vor Leuten zu singen.",
+            "fr": "J'ai honte de chanter devant les gens.",
+            "uk": "Мені соромно співати перед людьми."
+          }
+        }
+      ],
+      "id": "e5184639-5e54-599c-945d-9bf6b19ee9b6",
+      "translations": {
+        "pl": "śpiewać",
+        "es": "cantar",
+        "de": "singen",
+        "fr": "chanter",
+        "uk": "співати"
+      }
+    },
+    {
+      "term": "draw",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My son likes to draw dragons.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "49688a09-0c34-5c8d-ae36-6465465888e2",
+          "translations": {
+            "pl": "Mój syn lubi rysować smoki.",
+            "es": "A mi hijo le gusta dibujar dragones.",
+            "de": "Mein Sohn zeichnet gern Drachen.",
+            "fr": "Mon fils aime dessiner des dragons.",
+            "uk": "Мій син любить малювати драконів."
+          }
+        }
+      ],
+      "id": "c7516a68-2c04-5be7-95d3-f2876ede94b8",
+      "translations": {
+        "pl": "rysować",
+        "es": "dibujar",
+        "de": "zeichnen",
+        "fr": "dessiner",
+        "uk": "малювати"
+      }
+    },
+    {
+      "term": "rest",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You look pale, you need to rest.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 31
+            }
+          ],
+          "id": "4dcfc8fd-1e35-5ca8-ada7-870804bd2bb8",
+          "translations": {
+            "pl": "Jesteś blady, musisz odpocząć.",
+            "es": "Estás pálido, tienes que descansar.",
+            "de": "Du bist blass, du musst dich ausruhen.",
+            "fr": "Tu es pâle, tu dois te reposer.",
+            "uk": "Ти блідий, тобі треба відпочити."
+          }
+        }
+      ],
+      "id": "c3721d80-4e47-5602-a6ad-e042037b9a64",
+      "translations": {
+        "pl": "odpoczywać",
+        "es": "descansar",
+        "de": "sich ausruhen",
+        "fr": "se reposer",
+        "uk": "відпочивати"
+      }
+    },
+    {
+      "term": "listen to music",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I like to listen to music on the bus.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 25
+            }
+          ],
+          "id": "2a9e5ea4-c343-5252-a671-2afc0a5c79bd",
+          "translations": {
+            "pl": "Lubię słuchać muzyki w autobusie.",
+            "es": "Me gusta escuchar música en el autobús.",
+            "de": "Ich höre gern Musik im Bus.",
+            "fr": "J'aime écouter de la musique dans le bus.",
+            "uk": "Я люблю слухати музику в автобусі."
+          }
+        }
+      ],
+      "id": "81f9db6a-3a1d-5533-b6f8-ebb0d1249e44",
+      "translations": {
+        "pl": "słuchać muzyki",
+        "es": "escuchar música",
+        "de": "Musik hören",
+        "fr": "écouter de la musique",
+        "uk": "слухати музику"
+      }
+    },
+    {
+      "term": "watch TV",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My grandparents prefer to watch TV at home.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 34
+            }
+          ],
+          "id": "9471eae4-94a6-5fa3-9396-aa8cdc725d50",
+          "translations": {
+            "pl": "Dziadkowie wolą oglądać telewizję w domu.",
+            "es": "Mis abuelos prefieren ver la tele en casa.",
+            "de": "Meine Großeltern wollen lieber zu Hause fernsehen.",
+            "fr": "Mes grands-parents préfèrent regarder la télé à la maison.",
+            "uk": "Мої дідусь і бабуся воліють дивитися телевізор удома."
+          }
+        }
+      ],
+      "id": "cada97ed-c4f8-5d1b-ad79-391718b18342",
+      "translations": {
+        "pl": "oglądać telewizję",
+        "es": "ver la tele",
+        "de": "fernsehen",
+        "fr": "regarder la télé",
+        "uk": "дивитися телевізор"
+      }
+    },
+    {
+      "term": "go for a walk",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I want to go for a walk after lunch.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 23
+            }
+          ],
+          "id": "69e277fc-933a-5417-805b-9c49ba9c76f5",
+          "translations": {
+            "pl": "Po obiedzie chcę iść na spacer.",
+            "es": "Después de comer quiero dar un paseo.",
+            "de": "Nach dem Mittagessen möchte ich spazieren gehen.",
+            "fr": "Après le déjeuner, je veux me promener.",
+            "uk": "Після обіду я хочу піти на прогулянку."
+          }
+        }
+      ],
+      "id": "9c50c632-8d4d-5269-beeb-83af7cf639bc",
+      "translations": {
+        "pl": "iść na spacer",
+        "es": "dar un paseo",
+        "de": "spazieren gehen",
+        "fr": "se promener",
+        "uk": "іти на прогулянку"
+      }
+    },
+    {
+      "term": "take photos",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can't take photos in the museum.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 21
+            }
+          ],
+          "id": "4bffa39c-8e7b-5982-8e08-9da19aee46bc",
+          "translations": {
+            "pl": "W muzeum nie wolno robić zdjęć.",
+            "es": "En el museo no se puede hacer fotos.",
+            "de": "Im Museum darf man nicht fotografieren.",
+            "fr": "Au musée, on ne peut pas prendre de photos.",
+            "uk": "У музеї не можна фотографувати."
+          }
+        }
+      ],
+      "id": "e4692aff-3085-5997-8781-7de47b26b31a",
+      "translations": {
+        "pl": "robić zdjęcia",
+        "es": "hacer fotos",
+        "de": "fotografieren",
+        "fr": "prendre des photos",
+        "uk": "фотографувати"
+      }
+    },
+    {
+      "term": "holiday",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Where are you going on holiday?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 30
+            }
+          ],
+          "id": "8991fc94-600e-59e9-bdd1-62b4b2348fb1",
+          "translations": {
+            "pl": "Gdzie spędzasz wakacje?",
+            "es": "¿Dónde pasas las vacaciones?",
+            "de": "Wo verbringst du deinen Urlaub?",
+            "fr": "Où passes-tu tes vacances ?",
+            "uk": "Де ти проводиш відпустку?"
+          }
+        }
+      ],
+      "id": "61a114ff-f410-5ad9-958d-10f600915228",
+      "translations": {
+        "pl": "wakacje",
+        "es": "vacaciones",
+        "de": "Urlaub",
+        "fr": "vacances",
+        "uk": "відпустка"
+      }
+    },
+    {
+      "term": "beach",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There are few people on the beach.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 33
+            }
+          ],
+          "id": "324de30c-4ddb-529e-be1d-2950b8c73fa9",
+          "translations": {
+            "pl": "Na plaży jest mało ludzi.",
+            "es": "Hay poca gente en la playa.",
+            "de": "Am Strand sind wenige Leute.",
+            "fr": "Il y a peu de monde sur la plage.",
+            "uk": "На пляжі мало людей."
+          }
+        }
+      ],
+      "id": "1dde9134-b05f-5f51-82cc-84bfff58d2e8",
+      "translations": {
+        "pl": "plaża",
+        "es": "playa",
+        "de": "Strand",
+        "fr": "plage",
+        "uk": "пляж"
+      }
+    },
+    {
+      "term": "sea",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We can see the sea from the balcony.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 18
+            }
+          ],
+          "id": "63b6fc4c-e5e4-561c-b836-856a6c7bdedd",
+          "translations": {
+            "pl": "Z balkonu widzimy morze.",
+            "es": "Desde el balcón vemos el mar.",
+            "de": "Vom Balkon sehen wir das Meer.",
+            "fr": "Du balcon, nous voyons la mer.",
+            "uk": "З балкона ми бачимо море."
+          }
+        }
+      ],
+      "id": "c799f50f-9e42-5ace-b6a3-2366f260a56d",
+      "translations": {
+        "pl": "morze",
+        "es": "mar",
+        "de": "Meer",
+        "fr": "mer",
+        "uk": "море"
+      }
+    },
+    {
+      "term": "mountain",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is always snow on this mountain.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 37
+            }
+          ],
+          "id": "d401b0dc-2bf1-5771-b392-459b0dd7addc",
+          "translations": {
+            "pl": "Na tej górze zawsze leży śnieg.",
+            "es": "En esta montaña siempre hay nieve.",
+            "de": "Auf diesem Berg liegt immer Schnee.",
+            "fr": "Sur cette montagne, il y a toujours de la neige.",
+            "uk": "На цій горі завжди лежить сніг."
+          }
+        }
+      ],
+      "id": "03497056-1aa9-55a8-a21b-60f32de9330c",
+      "translations": {
+        "pl": "góra",
+        "es": "montaña",
+        "de": "Berg",
+        "fr": "montagne",
+        "uk": "гора"
+      }
+    },
+    {
+      "term": "trip",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "On Saturday we're going on a trip to the mountains.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 33
+            }
+          ],
+          "id": "1b6a6821-11b0-5fd6-bcbe-3fdf6e6c55a1",
+          "translations": {
+            "pl": "W sobotę jedziemy na wycieczkę w góry.",
+            "es": "El sábado hacemos una excursión a la montaña.",
+            "de": "Am Samstag machen wir einen Ausflug in die Berge.",
+            "fr": "Samedi, nous faisons une excursion à la montagne.",
+            "uk": "У суботу ми їдемо на екскурсію в гори."
+          }
+        }
+      ],
+      "id": "a3866707-a0a5-519d-a526-4f0213367f40",
+      "translations": {
+        "pl": "wycieczka",
+        "es": "excursión",
+        "de": "Ausflug",
+        "fr": "excursion",
+        "uk": "екскурсія"
+      }
+    }
+  ]
+}

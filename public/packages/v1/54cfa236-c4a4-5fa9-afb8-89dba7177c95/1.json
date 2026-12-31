@@ -1,0 +1,1487 @@
+{
+  "packageId": "54cfa236-c4a4-5fa9-afb8-89dba7177c95",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a escola",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Vou para a escola a pé.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "89536bad-a9c3-5375-936d-2e0e976ab0fa",
+          "translations": {
+            "pl": "Do szkoły chodzę pieszo.",
+            "en": "I walk to school.",
+            "es": "Voy a la escuela a pie.",
+            "de": "Ich gehe zu Fuß zur Schule.",
+            "fr": "Je vais à l'école à pied.",
+            "uk": "Я ходжу до школи пішки."
+          }
+        }
+      ],
+      "id": "a58645ed-5531-5fab-9b5c-32ac90ed9019",
+      "translations": {
+        "pl": "szkoła",
+        "en": "school",
+        "es": "escuela",
+        "de": "Schule",
+        "fr": "école",
+        "uk": "школа"
+      }
+    },
+    {
+      "term": "a sala de aula",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Há vinte cadeiras na sala de aula.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 33
+            }
+          ],
+          "id": "0a7531fc-3afa-5a23-be10-b2a500e65b19",
+          "translations": {
+            "pl": "W sali lekcyjnej jest dwadzieścia krzeseł.",
+            "en": "There are twenty chairs in the classroom.",
+            "es": "Hay veinte sillas en el aula.",
+            "de": "Im Klassenzimmer stehen zwanzig Stühle.",
+            "fr": "Il y a vingt chaises dans la salle de classe.",
+            "uk": "У класній кімнаті двадцять стільців."
+          }
+        }
+      ],
+      "id": "cce87185-0eac-534e-888b-097c4f776a0e",
+      "translations": {
+        "pl": "sala lekcyjna",
+        "en": "classroom",
+        "es": "aula",
+        "de": "Klassenzimmer",
+        "fr": "salle de classe",
+        "uk": "класна кімната"
+      }
+    },
+    {
+      "term": "o professor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O professor não ouve a campainha.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 11
+            }
+          ],
+          "id": "6b321baa-4f58-5713-a47c-76cf1c55b619",
+          "translations": {
+            "pl": "Nauczyciel nie słyszy dzwonka.",
+            "en": "The teacher can't hear the bell.",
+            "es": "El profesor no oye el timbre.",
+            "de": "Der Lehrer hört die Klingel nicht.",
+            "fr": "Le professeur n'entend pas la sonnerie.",
+            "uk": "Учитель не чує дзвінка."
+          }
+        }
+      ],
+      "id": "3c0e56ae-cf66-5e0b-ad8e-19987177b748",
+      "translations": {
+        "pl": "nauczyciel",
+        "en": "teacher",
+        "es": "profesor",
+        "de": "Lehrer",
+        "fr": "professeur",
+        "uk": "учитель"
+      }
+    },
+    {
+      "term": "o aluno",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O aluno novo senta-se ao meu lado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 7
+            }
+          ],
+          "id": "69cf0472-a6b4-5ec6-bb25-87ffdc63a98c",
+          "translations": {
+            "pl": "Nowy uczeń siedzi obok mnie.",
+            "en": "The new pupil sits next to me.",
+            "es": "El alumno nuevo se sienta a mi lado.",
+            "de": "Der neue Schüler sitzt neben mir.",
+            "fr": "Le nouvel élève est assis à côté de moi.",
+            "uk": "Новий учень сидить поруч зі мною."
+          }
+        }
+      ],
+      "id": "8868d8f4-c8e6-52e6-8854-9f98c509c669",
+      "translations": {
+        "pl": "uczeń",
+        "en": "pupil",
+        "es": "alumno",
+        "de": "Schüler",
+        "fr": "élève",
+        "uk": "учень"
+      }
+    },
+    {
+      "term": "a aula",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Depois da aula vamos comer um gelado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 14
+            }
+          ],
+          "id": "7d7c5bf2-370b-52a1-a4f6-643db1f9acd7",
+          "translations": {
+            "pl": "Po lekcji idziemy na lody.",
+            "en": "After the lesson we're going for an ice cream.",
+            "es": "Después de la clase vamos a tomar un helado.",
+            "de": "Nach der Unterrichtsstunde gehen wir Eis essen.",
+            "fr": "Après le cours, on va manger une glace.",
+            "uk": "Після уроку ми йдемо їсти морозиво."
+          }
+        }
+      ],
+      "id": "ee92bcab-3233-5d30-909e-c0391d6fa038",
+      "translations": {
+        "pl": "lekcja",
+        "en": "lesson",
+        "es": "clase",
+        "de": "Unterrichtsstunde",
+        "fr": "cours",
+        "uk": "урок"
+      }
+    },
+    {
+      "term": "os trabalhos de casa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Faço os trabalhos de casa antes do jantar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 25
+            }
+          ],
+          "id": "9e9ce273-4be9-5592-be29-3aa32c490eed",
+          "translations": {
+            "pl": "Robię pracę domową przed kolacją.",
+            "en": "I do my homework before dinner.",
+            "es": "Hago los deberes antes de cenar.",
+            "de": "Ich mache die Hausaufgaben vor dem Abendessen.",
+            "fr": "Je fais mes devoirs avant le dîner.",
+            "uk": "Я роблю домашнє завдання перед вечерею."
+          }
+        }
+      ],
+      "id": "0cab08a9-d9b6-59cb-8563-8499eb2512ad",
+      "translations": {
+        "pl": "praca domowa",
+        "en": "homework",
+        "es": "deberes",
+        "de": "Hausaufgaben",
+        "fr": "devoirs",
+        "uk": "домашнє завдання"
+      }
+    },
+    {
+      "term": "o exame",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Amanhã tenho um exame difícil de química.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "91f44d31-1422-50c2-8141-f589362d5bfd",
+          "translations": {
+            "pl": "Jutro mam trudny egzamin z chemii.",
+            "en": "I have a difficult chemistry exam tomorrow.",
+            "es": "Mañana tengo un examen difícil de química.",
+            "de": "Morgen habe ich eine schwierige Prüfung in Chemie.",
+            "fr": "Demain, j'ai un examen de chimie difficile.",
+            "uk": "Завтра в мене складний іспит з хімії."
+          }
+        }
+      ],
+      "id": "e32d4d46-8013-5fac-9af5-dcd237ae4cb0",
+      "translations": {
+        "pl": "egzamin",
+        "en": "exam",
+        "es": "examen",
+        "de": "Prüfung",
+        "fr": "examen",
+        "uk": "іспит"
+      }
+    },
+    {
+      "term": "a pergunta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não percebo a pergunta três.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "832a3385-9a10-54e6-83ed-71071dc7ea49",
+          "translations": {
+            "pl": "Nie rozumiem trzeciego pytania.",
+            "en": "I don't understand the third question.",
+            "es": "No entiendo la pregunta tres.",
+            "de": "Ich verstehe die dritte Frage nicht.",
+            "fr": "Je ne comprends pas la troisième question.",
+            "uk": "Я не розумію третього запитання."
+          }
+        }
+      ],
+      "id": "58495ba9-531a-5f66-9f42-f56ecab2510f",
+      "translations": {
+        "pl": "pytanie",
+        "en": "question",
+        "es": "pregunta",
+        "de": "Frage",
+        "fr": "question",
+        "uk": "запитання"
+      }
+    },
+    {
+      "term": "a resposta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quem sabe a resposta?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "458cc9c6-0339-55ee-91d2-4ce50fc56345",
+          "translations": {
+            "pl": "Kto zna odpowiedź?",
+            "en": "Who knows the answer?",
+            "es": "¿Quién sabe la respuesta?",
+            "de": "Wer weiß die Antwort?",
+            "fr": "Qui connaît la réponse ?",
+            "uk": "Хто знає відповідь?"
+          }
+        }
+      ],
+      "id": "959688d8-65e1-5f17-8fd3-a6549978472c",
+      "translations": {
+        "pl": "odpowiedź",
+        "en": "answer",
+        "es": "respuesta",
+        "de": "Antwort",
+        "fr": "réponse",
+        "uk": "відповідь"
+      }
+    },
+    {
+      "term": "a palavra",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O que significa esta palavra?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "cc863b95-b45a-5e65-85b3-44bcb730a83b",
+          "translations": {
+            "pl": "Co znaczy to słowo?",
+            "en": "What does this word mean?",
+            "es": "¿Qué significa esta palabra?",
+            "de": "Was bedeutet dieses Wort?",
+            "fr": "Que signifie ce mot ?",
+            "uk": "Що означає це слово?"
+          }
+        }
+      ],
+      "id": "fe565603-e7c5-5482-8b35-4226277af178",
+      "translations": {
+        "pl": "słowo",
+        "en": "word",
+        "es": "palabra",
+        "de": "Wort",
+        "fr": "mot",
+        "uk": "слово"
+      }
+    },
+    {
+      "term": "o livro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Abram o livro na página dez.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "94f1b8a3-8a36-52d3-bea7-c8275f681644",
+          "translations": {
+            "pl": "Otwórzcie książkę na stronie dziesiątej.",
+            "en": "Open the book at page ten.",
+            "es": "Abrid el libro por la página diez.",
+            "de": "Öffnet das Buch auf Seite zehn.",
+            "fr": "Ouvrez le livre à la page dix.",
+            "uk": "Відкрийте книгу на десятій сторінці."
+          }
+        }
+      ],
+      "id": "bd0e6da7-3acc-59ae-b48c-5a423fae2d94",
+      "translations": {
+        "pl": "książka",
+        "en": "book",
+        "es": "libro",
+        "de": "Buch",
+        "fr": "livre",
+        "uk": "книга"
+      }
+    },
+    {
+      "term": "o caderno",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Escrevo as palavras novas no caderno.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 36
+            }
+          ],
+          "id": "b183db8b-b297-575c-ae3f-e0682411cb5c",
+          "translations": {
+            "pl": "Zapisuję nowe słowa w zeszycie.",
+            "en": "I write new words in my notebook.",
+            "es": "Escribo las palabras nuevas en el cuaderno.",
+            "de": "Ich schreibe neue Wörter ins Heft.",
+            "fr": "J'écris les mots nouveaux dans mon cahier.",
+            "uk": "Я записую нові слова в зошит."
+          }
+        }
+      ],
+      "id": "269d3558-b429-5450-988e-9631edd084ea",
+      "translations": {
+        "pl": "zeszyt",
+        "en": "notebook",
+        "es": "cuaderno",
+        "de": "Heft",
+        "fr": "cahier",
+        "uk": "зошит"
+      }
+    },
+    {
+      "term": "a caneta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tens uma caneta preta?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "1d6a916b-1847-5f18-88a4-cf61af5dd186",
+          "translations": {
+            "pl": "Masz czarny długopis?",
+            "en": "Do you have a black pen?",
+            "es": "¿Tienes un bolígrafo negro?",
+            "de": "Hast du einen schwarzen Kugelschreiber?",
+            "fr": "Tu as un stylo noir ?",
+            "uk": "У тебе є чорна ручка?"
+          }
+        }
+      ],
+      "id": "d7636b39-813f-5c24-b2d7-0d05eb32f041",
+      "translations": {
+        "pl": "długopis",
+        "en": "pen",
+        "es": "bolígrafo",
+        "de": "Kugelschreiber",
+        "fr": "stylo",
+        "uk": "ручка"
+      }
+    },
+    {
+      "term": "o lápis",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O arquiteto desenha com um lápis.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 32
+            }
+          ],
+          "id": "064255c1-08e2-5df5-8706-eff24d84f1da",
+          "translations": {
+            "pl": "Architekt rysuje ołówkiem.",
+            "en": "The architect draws with a pencil.",
+            "es": "El arquitecto dibuja con un lápiz.",
+            "de": "Der Architekt zeichnet mit einem Bleistift.",
+            "fr": "L'architecte dessine avec un crayon.",
+            "uk": "Архітектор малює олівцем."
+          }
+        }
+      ],
+      "id": "1c12fde5-ca8d-568d-a750-abce9613893a",
+      "translations": {
+        "pl": "ołówek",
+        "en": "pencil",
+        "es": "lápiz",
+        "de": "Bleistift",
+        "fr": "crayon",
+        "uk": "олівець"
+      }
+    },
+    {
+      "term": "a mochila",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A mochila pesa mais do que eu!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "7f66f78e-6e45-5820-91e7-c12d501e1b2b",
+          "translations": {
+            "pl": "Plecak jest cięższy ode mnie!",
+            "en": "The backpack is heavier than me!",
+            "es": "¡La mochila pesa más que yo!",
+            "de": "Der Rucksack ist schwerer als ich!",
+            "fr": "Le sac à dos est plus lourd que moi !",
+            "uk": "Рюкзак важчий за мене!"
+          }
+        }
+      ],
+      "id": "7ce120bf-aedc-596b-a22d-1e881c85be72",
+      "translations": {
+        "pl": "plecak",
+        "en": "backpack",
+        "es": "mochila",
+        "de": "Rucksack",
+        "fr": "sac à dos",
+        "uk": "рюкзак"
+      }
+    },
+    {
+      "term": "o quadro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não vejo bem o quadro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "e8476713-a42f-51b4-9d19-0f4ed9119766",
+          "translations": {
+            "pl": "Nie widzę dobrze tablicy.",
+            "en": "I can't see the board well.",
+            "es": "No veo bien la pizarra.",
+            "de": "Ich sehe die Tafel nicht gut.",
+            "fr": "Je ne vois pas bien le tableau.",
+            "uk": "Я погано бачу дошку."
+          }
+        }
+      ],
+      "id": "bce35183-89d7-5fc7-b5ae-753a5e18bf53",
+      "translations": {
+        "pl": "tablica",
+        "en": "board",
+        "es": "pizarra",
+        "de": "Tafel",
+        "fr": "tableau",
+        "uk": "дошка"
+      }
+    },
+    {
+      "term": "ler",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Gosto de ler na banheira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 12
+            }
+          ],
+          "id": "1ceb12ec-7208-51e2-a66c-d2aa86525cb3",
+          "translations": {
+            "pl": "Lubię czytać w wannie.",
+            "en": "I like to read in the bath.",
+            "es": "Me gusta leer en la bañera.",
+            "de": "Ich lese gern in der Badewanne.",
+            "fr": "J'aime lire dans la baignoire.",
+            "uk": "Я люблю читати у ванні."
+          }
+        }
+      ],
+      "id": "0b561bac-1e80-532e-8eeb-044adb4cab44",
+      "translations": {
+        "pl": "czytać",
+        "en": "read",
+        "es": "leer",
+        "de": "lesen",
+        "fr": "lire",
+        "uk": "читати"
+      }
+    },
+    {
+      "term": "escrever",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho de escrever um e-mail ao meu chefe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "891ecb70-2b28-5c5d-9ecb-432da2d8408b",
+          "translations": {
+            "pl": "Muszę napisać mejla do szefa.",
+            "en": "I have to write an email to my boss.",
+            "es": "Tengo que escribir un correo a mi jefe.",
+            "de": "Ich muss meinem Chef eine E-Mail schreiben.",
+            "fr": "Je dois écrire un e-mail à mon chef.",
+            "uk": "Мені треба написати листа начальнику."
+          }
+        }
+      ],
+      "id": "49795a72-4600-5de1-b243-55aea137721e",
+      "translations": {
+        "pl": "pisać",
+        "en": "write",
+        "es": "escribir",
+        "de": "schreiben",
+        "fr": "écrire",
+        "uk": "писати"
+      }
+    },
+    {
+      "term": "estudar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoje à noite tenho de estudar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 29
+            }
+          ],
+          "id": "02b58f10-f19b-5cd6-b964-05ab7d7d21b4",
+          "translations": {
+            "pl": "Dziś wieczorem muszę się uczyć.",
+            "en": "I have to study tonight.",
+            "es": "Esta noche tengo que estudiar.",
+            "de": "Heute Abend muss ich lernen.",
+            "fr": "Ce soir, je dois étudier.",
+            "uk": "Сьогодні ввечері мені треба вчитися."
+          }
+        }
+      ],
+      "id": "dbd4a104-960a-5f0a-8bdf-06cd7ab78eb0",
+      "translations": {
+        "pl": "uczyć się",
+        "en": "study",
+        "es": "estudiar",
+        "de": "lernen",
+        "fr": "étudier",
+        "uk": "вчитися"
+      }
+    },
+    {
+      "term": "compreender",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta canção é difícil de compreender.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 36
+            }
+          ],
+          "id": "3e7e445f-828b-5d83-b6b4-33559361487a",
+          "translations": {
+            "pl": "Trudno jest zrozumieć tę piosenkę.",
+            "en": "This song is difficult to understand.",
+            "es": "Esta canción es difícil de entender.",
+            "de": "Dieses Lied ist schwer zu verstehen.",
+            "fr": "Cette chanson est difficile à comprendre.",
+            "uk": "Цю пісню важко зрозуміти."
+          }
+        }
+      ],
+      "id": "2d5e4d63-649f-5867-b2d2-b396c33d7dc6",
+      "translations": {
+        "pl": "rozumieć",
+        "en": "understand",
+        "es": "entender",
+        "de": "verstehen",
+        "fr": "comprendre",
+        "uk": "розуміти"
+      }
+    },
+    {
+      "term": "o médico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O médico diz que não é nada grave.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 8
+            }
+          ],
+          "id": "1c3fbd67-c07e-53bb-9b04-117a969333f4",
+          "translations": {
+            "pl": "Lekarz mówi, że to nic poważnego.",
+            "en": "The doctor says it's nothing serious.",
+            "es": "El médico dice que no es nada grave.",
+            "de": "Der Arzt sagt, es ist nichts Ernstes.",
+            "fr": "Le médecin dit que ce n'est rien de grave.",
+            "uk": "Лікар каже, що нічого серйозного."
+          }
+        }
+      ],
+      "id": "4db09612-dc75-59ec-9637-fd9d0d4bc8ef",
+      "translations": {
+        "pl": "lekarz",
+        "en": "doctor",
+        "es": "médico",
+        "de": "Arzt",
+        "fr": "médecin",
+        "uk": "лікар"
+      }
+    },
+    {
+      "term": "a enfermeira",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta noite a enfermeira está a trabalhar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 23
+            }
+          ],
+          "id": "1800eca0-8f80-502b-bd56-ffbcff26f37b",
+          "translations": {
+            "pl": "Pielęgniarka pracuje dziś w nocy.",
+            "en": "The nurse is working tonight.",
+            "es": "La enfermera trabaja esta noche.",
+            "de": "Die Krankenschwester arbeitet heute Nacht.",
+            "fr": "L'infirmière travaille cette nuit.",
+            "uk": "Медсестра працює сьогодні вночі."
+          }
+        }
+      ],
+      "id": "e00aebdd-4952-54ed-9307-2455c138b913",
+      "translations": {
+        "pl": "pielęgniarka",
+        "en": "nurse",
+        "es": "enfermera",
+        "de": "Krankenschwester",
+        "fr": "infirmière",
+        "uk": "медсестра"
+      }
+    },
+    {
+      "term": "o dentista",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu dentista ouve sempre jazz.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "08bee243-131c-599a-abae-ad3af3d8716f",
+          "translations": {
+            "pl": "Mój dentysta zawsze słucha jazzu.",
+            "en": "My dentist always listens to jazz.",
+            "es": "Mi dentista siempre escucha jazz.",
+            "de": "Mein Zahnarzt hört immer Jazz.",
+            "fr": "Mon dentiste écoute toujours du jazz.",
+            "uk": "Мій стоматолог завжди слухає джаз."
+          }
+        }
+      ],
+      "id": "e4256f5f-8eab-5fd9-936d-bd79beabbf45",
+      "translations": {
+        "pl": "dentysta",
+        "en": "dentist",
+        "es": "dentista",
+        "de": "Zahnarzt",
+        "fr": "dentiste",
+        "uk": "стоматолог"
+      }
+    },
+    {
+      "term": "o cozinheiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O cozinheiro está a provar o molho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 12
+            }
+          ],
+          "id": "27f2d1cc-f5de-57df-959d-f098cb73ef8b",
+          "translations": {
+            "pl": "Kucharz próbuje sosu.",
+            "en": "The chef is tasting the sauce.",
+            "es": "El cocinero prueba la salsa.",
+            "de": "Der Koch probiert die Soße.",
+            "fr": "Le cuisinier goûte la sauce.",
+            "uk": "Кухар куштує соус."
+          }
+        }
+      ],
+      "id": "9b31c531-8eb3-5dd1-b6ee-0d686462d49b",
+      "translations": {
+        "pl": "kucharz",
+        "en": "chef",
+        "es": "cocinero",
+        "de": "Koch",
+        "fr": "cuisinier",
+        "uk": "кухар"
+      }
+    },
+    {
+      "term": "o empregado de mesa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O empregado de mesa já traz a conta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 19
+            }
+          ],
+          "id": "9966d98c-abe7-5cfd-b507-d499b99cc60e",
+          "translations": {
+            "pl": "Kelner zaraz przyniesie rachunek.",
+            "en": "The waiter is bringing the bill now.",
+            "es": "El camarero trae la cuenta enseguida.",
+            "de": "Der Kellner bringt gleich die Rechnung.",
+            "fr": "Le serveur apporte l'addition tout de suite.",
+            "uk": "Офіціант зараз принесе рахунок."
+          }
+        }
+      ],
+      "id": "4a32c0b9-dcd7-598b-aedf-3200e771252e",
+      "translations": {
+        "pl": "kelner",
+        "en": "waiter",
+        "es": "camarero",
+        "de": "Kellner",
+        "fr": "serveur",
+        "uk": "офіціант"
+      }
+    },
+    {
+      "term": "o vendedor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pergunta o preço ao vendedor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "37ff2f2d-bd72-5356-835f-0e137467b1fd",
+          "translations": {
+            "pl": "Zapytaj sprzedawcę o cenę.",
+            "en": "Ask the shop assistant about the price.",
+            "es": "Pregunta el precio al vendedor.",
+            "de": "Frag den Verkäufer nach dem Preis.",
+            "fr": "Demande le prix au vendeur.",
+            "uk": "Запитай у продавця про ціну."
+          }
+        }
+      ],
+      "id": "f8128f2e-27ad-5437-ad58-167a148b0a4e",
+      "translations": {
+        "pl": "sprzedawca",
+        "en": "shop assistant",
+        "es": "vendedor",
+        "de": "Verkäufer",
+        "fr": "vendeur",
+        "uk": "продавець"
+      }
+    },
+    {
+      "term": "o polícia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O polícia está a ajudar uma senhora idosa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "e8f975f9-f5e9-55f5-9c6f-50c6a7b2a886",
+          "translations": {
+            "pl": "Policjant pomaga starszej pani.",
+            "en": "The police officer is helping an old lady.",
+            "es": "El policía ayuda a una señora mayor.",
+            "de": "Der Polizist hilft einer alten Dame.",
+            "fr": "Le policier aide une vieille dame.",
+            "uk": "Поліцейський допомагає літній жінці."
+          }
+        }
+      ],
+      "id": "12ec8e94-e849-5b7f-95e7-d2a2f843c9ee",
+      "translations": {
+        "pl": "policjant",
+        "en": "police officer",
+        "es": "policía",
+        "de": "Polizist",
+        "fr": "policier",
+        "uk": "поліцейський"
+      }
+    },
+    {
+      "term": "o bombeiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu filho quer ser bombeiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 29
+            }
+          ],
+          "id": "06fcb337-d93d-5c96-9b89-2a39c93d054d",
+          "translations": {
+            "pl": "Mój syn chce być strażakiem.",
+            "en": "My son wants to be a firefighter.",
+            "es": "Mi hijo quiere ser bombero.",
+            "de": "Mein Sohn möchte Feuerwehrmann werden.",
+            "fr": "Mon fils veut être pompier.",
+            "uk": "Мій син хоче бути пожежником."
+          }
+        }
+      ],
+      "id": "e6802c6b-6a06-5e20-873e-3f5feb513dee",
+      "translations": {
+        "pl": "strażak",
+        "en": "firefighter",
+        "es": "bombero",
+        "de": "Feuerwehrmann",
+        "fr": "pompier",
+        "uk": "пожежник"
+      }
+    },
+    {
+      "term": "o cabeleireiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoje à tarde vou ao cabeleireiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 32
+            }
+          ],
+          "id": "b2c02153-f82f-596d-a68e-dd61ff5fb90c",
+          "translations": {
+            "pl": "Dziś po południu idę do fryzjera.",
+            "en": "I'm going to the hairdresser this afternoon.",
+            "es": "Esta tarde voy al peluquero.",
+            "de": "Heute Nachmittag gehe ich zum Friseur.",
+            "fr": "Cet après-midi, je vais chez le coiffeur.",
+            "uk": "Сьогодні після обіду я йду до перукаря."
+          }
+        }
+      ],
+      "id": "a5c618b2-da4b-5b63-8ab0-3b958d5d1f83",
+      "translations": {
+        "pl": "fryzjer",
+        "en": "hairdresser",
+        "es": "peluquero",
+        "de": "Friseur",
+        "fr": "coiffeur",
+        "uk": "перукар"
+      }
+    },
+    {
+      "term": "o mecânico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O mecânico está a arranjar a minha mota.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 10
+            }
+          ],
+          "id": "f93c2ba6-54e2-57c9-ab8f-12b0c5c545a1",
+          "translations": {
+            "pl": "Mechanik naprawia mój motocykl.",
+            "en": "The mechanic is repairing my motorbike.",
+            "es": "El mecánico me arregla la moto.",
+            "de": "Der Mechaniker repariert mein Motorrad.",
+            "fr": "Le mécanicien répare ma moto.",
+            "uk": "Механік ремонтує мій мотоцикл."
+          }
+        }
+      ],
+      "id": "cc3e7aea-5188-53e1-bc20-26b73cd5c21d",
+      "translations": {
+        "pl": "mechanik",
+        "en": "mechanic",
+        "es": "mecánico",
+        "de": "Mechaniker",
+        "fr": "mécanicien",
+        "uk": "механік"
+      }
+    },
+    {
+      "term": "o agricultor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O agricultor levanta-se antes do sol.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 12
+            }
+          ],
+          "id": "c4dd18be-37fe-5dd1-b6a9-e35c339e5ddc",
+          "translations": {
+            "pl": "Rolnik wstaje przed słońcem.",
+            "en": "The farmer gets up before the sun.",
+            "es": "El agricultor se levanta antes que el sol.",
+            "de": "Der Landwirt steht vor der Sonne auf.",
+            "fr": "L'agriculteur se lève avant le soleil.",
+            "uk": "Фермер встає раніше за сонце."
+          }
+        }
+      ],
+      "id": "a4daeb70-c093-55f7-9d02-9f6aff94d250",
+      "translations": {
+        "pl": "rolnik",
+        "en": "farmer",
+        "es": "agricultor",
+        "de": "Landwirt",
+        "fr": "agriculteur",
+        "uk": "фермер"
+      }
+    },
+    {
+      "term": "o advogado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Precisamos de um bom advogado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 29
+            }
+          ],
+          "id": "fb44a2a0-8aa6-5fa9-b4ac-2526254dc7ea",
+          "translations": {
+            "pl": "Potrzebujemy dobrego prawnika.",
+            "en": "We need a good lawyer.",
+            "es": "Necesitamos un buen abogado.",
+            "de": "Wir brauchen einen guten Anwalt.",
+            "fr": "Nous avons besoin d'un bon avocat.",
+            "uk": "Нам потрібен добрий юрист."
+          }
+        }
+      ],
+      "id": "63e44cc7-cf82-5deb-b141-44324d1e8e8f",
+      "translations": {
+        "pl": "prawnik",
+        "en": "lawyer",
+        "es": "abogado",
+        "de": "Anwalt",
+        "fr": "avocat",
+        "uk": "юрист"
+      }
+    },
+    {
+      "term": "o engenheiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O irmão dela é engenheiro e constrói pontes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 25
+            }
+          ],
+          "id": "27f267d4-2962-511d-89ee-a9a4100c1648",
+          "translations": {
+            "pl": "Jej brat jest inżynierem i buduje mosty.",
+            "en": "Her brother is an engineer and builds bridges.",
+            "es": "Su hermano es ingeniero y construye puentes.",
+            "de": "Ihr Bruder ist Ingenieur und baut Brücken.",
+            "fr": "Son frère est ingénieur et construit des ponts.",
+            "uk": "Її брат — інженер і будує мости."
+          }
+        }
+      ],
+      "id": "bf03e2c6-db12-5c5d-bc00-3bd4363faada",
+      "translations": {
+        "pl": "inżynier",
+        "en": "engineer",
+        "es": "ingeniero",
+        "de": "Ingenieur",
+        "fr": "ingénieur",
+        "uk": "інженер"
+      }
+    },
+    {
+      "term": "o ator",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Como se chama o ator deste filme?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "2bd44f9c-56ef-55a6-8c2b-c0ef027c4ede",
+          "translations": {
+            "pl": "Jak nazywa się aktor z tego filmu?",
+            "en": "What is the name of the actor in this film?",
+            "es": "¿Cómo se llama el actor de esta película?",
+            "de": "Wie heißt der Schauspieler in diesem Film?",
+            "fr": "Comment s'appelle l'acteur de ce film ?",
+            "uk": "Як звати актора з цього фільму?"
+          }
+        }
+      ],
+      "id": "3e3c1470-16e5-54af-ab37-1376ee0b92c9",
+      "translations": {
+        "pl": "aktor",
+        "en": "actor",
+        "es": "actor",
+        "de": "Schauspieler",
+        "fr": "acteur",
+        "uk": "актор"
+      }
+    },
+    {
+      "term": "o músico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O músico toca na estação de metro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 8
+            }
+          ],
+          "id": "614887f1-57e9-52e6-99ec-2efa3c8a8f88",
+          "translations": {
+            "pl": "Muzyk gra na stacji metra.",
+            "en": "The musician plays in the metro station.",
+            "es": "El músico toca en la estación de metro.",
+            "de": "Der Musiker spielt in der U-Bahn-Station.",
+            "fr": "Le musicien joue dans la station de métro.",
+            "uk": "Музикант грає на станції метро."
+          }
+        }
+      ],
+      "id": "7ab2a7c1-207c-521a-8bc0-c9476894ca07",
+      "translations": {
+        "pl": "muzyk",
+        "en": "musician",
+        "es": "músico",
+        "de": "Musiker",
+        "fr": "musicien",
+        "uk": "музикант"
+      }
+    },
+    {
+      "term": "o trabalho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Procuro trabalho na área do turismo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 16
+            }
+          ],
+          "id": "e0c88348-5fe8-56e0-bcbd-6f770e85f983",
+          "translations": {
+            "pl": "Szukam pracy w turystyce.",
+            "en": "I'm looking for a job in tourism.",
+            "es": "Busco trabajo en el sector del turismo.",
+            "de": "Ich suche Arbeit im Tourismus.",
+            "fr": "Je cherche du travail dans le tourisme.",
+            "uk": "Я шукаю роботу в туризмі."
+          }
+        }
+      ],
+      "id": "cc716754-1103-5491-a9cb-f1f6a75377b6",
+      "translations": {
+        "pl": "praca",
+        "en": "job",
+        "es": "trabajo",
+        "de": "Arbeit",
+        "fr": "travail",
+        "uk": "робота"
+      }
+    },
+    {
+      "term": "o escritório",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho uma planta pequena no escritório.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 38
+            }
+          ],
+          "id": "0fe8ea87-d1ac-5f92-a012-d67f17603916",
+          "translations": {
+            "pl": "Mam w biurze małą roślinę.",
+            "en": "I have a small plant in the office.",
+            "es": "Tengo una planta pequeña en la oficina.",
+            "de": "Ich habe eine kleine Pflanze im Büro.",
+            "fr": "J'ai une petite plante au bureau.",
+            "uk": "У мене в офісі є маленька рослина."
+          }
+        }
+      ],
+      "id": "71183167-39a0-519b-9356-e10665f6f575",
+      "translations": {
+        "pl": "biuro",
+        "en": "office",
+        "es": "oficina",
+        "de": "Büro",
+        "fr": "bureau",
+        "uk": "офіс"
+      }
+    },
+    {
+      "term": "a empresa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A nossa empresa fabrica brinquedos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "917d7f52-f0cf-5db5-b485-a3b23d1c944a",
+          "translations": {
+            "pl": "Nasza firma produkuje zabawki.",
+            "en": "Our company makes toys.",
+            "es": "Nuestra empresa fabrica juguetes.",
+            "de": "Unsere Firma stellt Spielzeug her.",
+            "fr": "Notre entreprise fabrique des jouets.",
+            "uk": "Наша фірма виробляє іграшки."
+          }
+        }
+      ],
+      "id": "c6dd04bb-34f0-57a6-a8cf-690840826615",
+      "translations": {
+        "pl": "firma",
+        "en": "company",
+        "es": "empresa",
+        "de": "Firma",
+        "fr": "entreprise",
+        "uk": "фірма"
+      }
+    },
+    {
+      "term": "o chefe",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoje o chefe está de bom humor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "96f89333-86b3-50c3-a771-d439226b54e1",
+          "translations": {
+            "pl": "Szef jest dziś w dobrym humorze.",
+            "en": "The boss is in a good mood today.",
+            "es": "Hoy el jefe está de buen humor.",
+            "de": "Der Chef hat heute gute Laune.",
+            "fr": "Le patron est de bonne humeur aujourd'hui.",
+            "uk": "Начальник сьогодні в гарному настрої."
+          }
+        }
+      ],
+      "id": "56414964-0e57-5fc5-b71d-ee90f64a4993",
+      "translations": {
+        "pl": "szef",
+        "en": "boss",
+        "es": "jefe",
+        "de": "Chef",
+        "fr": "patron",
+        "uk": "начальник"
+      }
+    },
+    {
+      "term": "trabalhar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Prefiro trabalhar de manhã.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 17
+            }
+          ],
+          "id": "274b1918-94d8-55b4-aff1-cfceaeb5a4aa",
+          "translations": {
+            "pl": "Wolę pracować rano.",
+            "en": "I prefer to work in the morning.",
+            "es": "Prefiero trabajar por la mañana.",
+            "de": "Ich arbeite lieber am Vormittag.",
+            "fr": "Je préfère travailler le matin.",
+            "uk": "Я волію працювати вранці."
+          }
+        }
+      ],
+      "id": "912d2597-aa28-5262-8a4c-302117987a03",
+      "translations": {
+        "pl": "pracować",
+        "en": "work",
+        "es": "trabajar",
+        "de": "arbeiten",
+        "fr": "travailler",
+        "uk": "працювати"
+      }
+    }
+  ]
+}

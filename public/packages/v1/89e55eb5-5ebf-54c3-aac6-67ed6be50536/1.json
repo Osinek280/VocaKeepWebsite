@@ -1,0 +1,1477 @@
+{
+  "packageId": "89e55eb5-5ebf-54c3-aac6-67ed6be50536",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "Poland",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My family lives in Poland.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 25
+            }
+          ],
+          "id": "278be734-0bd8-531b-b7d7-554a543eb915",
+          "translations": {
+            "pl": "Moja rodzina mieszka w Polsce.",
+            "es": "Mi familia vive en Polonia.",
+            "de": "Meine Familie lebt in Polen.",
+            "fr": "Ma famille vit en Pologne.",
+            "uk": "Моя родина живе в Польщі."
+          }
+        }
+      ],
+      "id": "b520c428-205f-51eb-a369-3a80423c34a4",
+      "translations": {
+        "pl": "Polska",
+        "es": "Polonia",
+        "de": "Polen",
+        "fr": "Pologne",
+        "uk": "Польща"
+      }
+    },
+    {
+      "term": "Spain",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We are going to Spain in summer.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "6fdbdecf-3d5a-54ab-b940-e5be6572a523",
+          "translations": {
+            "pl": "Latem jedziemy do Hiszpanii.",
+            "es": "En verano vamos a España.",
+            "de": "Im Sommer fahren wir nach Spanien.",
+            "fr": "En été, nous allons en Espagne.",
+            "uk": "Улітку ми їдемо до Іспанії."
+          }
+        }
+      ],
+      "id": "207c44d5-7873-5a06-87ca-bda2cf9227dc",
+      "translations": {
+        "pl": "Hiszpania",
+        "es": "España",
+        "de": "Spanien",
+        "fr": "Espagne",
+        "uk": "Іспанія"
+      }
+    },
+    {
+      "term": "Portugal",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Lisbon is the capital of Portugal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 33
+            }
+          ],
+          "id": "01497e0f-aa9e-51cc-972f-96b623aca1aa",
+          "translations": {
+            "pl": "Lizbona jest stolicą Portugalii.",
+            "es": "Lisboa es la capital de Portugal.",
+            "de": "Lissabon ist die Hauptstadt von Portugal.",
+            "fr": "Lisbonne est la capitale du Portugal.",
+            "uk": "Лісабон — столиця Португалії."
+          }
+        }
+      ],
+      "id": "633fa521-2fc5-5671-a6cd-44244bd518b8",
+      "translations": {
+        "pl": "Portugalia",
+        "es": "Portugal",
+        "de": "Portugal",
+        "fr": "Portugal",
+        "uk": "Португалія"
+      }
+    },
+    {
+      "term": "England",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My aunt works in England.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "8911226a-f5cb-570a-84e3-79c7c3722130",
+          "translations": {
+            "pl": "Moja ciocia pracuje w Anglii.",
+            "es": "Mi tía trabaja en Inglaterra.",
+            "de": "Meine Tante arbeitet in England.",
+            "fr": "Ma tante travaille en Angleterre.",
+            "uk": "Моя тітка працює в Англії."
+          }
+        }
+      ],
+      "id": "158eb3a2-5167-56ba-b82e-ee9622a936d8",
+      "translations": {
+        "pl": "Anglia",
+        "es": "Inglaterra",
+        "de": "England",
+        "fr": "Angleterre",
+        "uk": "Англія"
+      }
+    },
+    {
+      "term": "Ireland",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It often rains in Ireland.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 25
+            }
+          ],
+          "id": "5c60d3bd-57b8-5e53-a28c-05a335fc4e26",
+          "translations": {
+            "pl": "W Irlandii często pada deszcz.",
+            "es": "Llueve a menudo en Irlanda.",
+            "de": "In Irland regnet es oft.",
+            "fr": "Il pleut souvent en Irlande.",
+            "uk": "В Ірландії часто йде дощ."
+          }
+        }
+      ],
+      "id": "514cfc1c-a816-5998-abb8-ef186b6f7e38",
+      "translations": {
+        "pl": "Irlandia",
+        "es": "Irlanda",
+        "de": "Irland",
+        "fr": "Irlande",
+        "uk": "Ірландія"
+      }
+    },
+    {
+      "term": "France",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This cheese is from France.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 26
+            }
+          ],
+          "id": "11974324-73a8-5ade-985a-fae85f81a396",
+          "translations": {
+            "pl": "Ten ser jest z Francji.",
+            "es": "Este queso es de Francia.",
+            "de": "Dieser Käse kommt aus Frankreich.",
+            "fr": "Ce fromage vient de France.",
+            "uk": "Цей сир із Франції."
+          }
+        }
+      ],
+      "id": "cdb4f430-1fbc-57ab-89f3-6700a65af4a3",
+      "translations": {
+        "pl": "Francja",
+        "es": "Francia",
+        "de": "Frankreich",
+        "fr": "France",
+        "uk": "Франція"
+      }
+    },
+    {
+      "term": "Germany",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My brother is studying in Germany.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "2682f609-12db-5583-8ac0-e6af3da72713",
+          "translations": {
+            "pl": "Mój brat studiuje w Niemczech.",
+            "es": "Mi hermano estudia en Alemania.",
+            "de": "Mein Bruder studiert in Deutschland.",
+            "fr": "Mon frère fait ses études en Allemagne.",
+            "uk": "Мій брат навчається в Німеччині."
+          }
+        }
+      ],
+      "id": "d7f4e2e6-d324-598a-88fb-78860b580ce8",
+      "translations": {
+        "pl": "Niemcy",
+        "es": "Alemania",
+        "de": "Deutschland",
+        "fr": "Allemagne",
+        "uk": "Німеччина"
+      }
+    },
+    {
+      "term": "Italy",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I want to see Italy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 19
+            }
+          ],
+          "id": "6020cf36-c7dc-53d0-b339-de99aa3bbcc6",
+          "translations": {
+            "pl": "Chcę zobaczyć Włochy.",
+            "es": "Quiero conocer Italia.",
+            "de": "Ich möchte Italien kennenlernen.",
+            "fr": "Je veux découvrir l'Italie.",
+            "uk": "Я хочу побачити Італію."
+          }
+        }
+      ],
+      "id": "19762b7e-f503-5437-b7a0-989e7d4feaf9",
+      "translations": {
+        "pl": "Włochy",
+        "es": "Italia",
+        "de": "Italien",
+        "fr": "Italie",
+        "uk": "Італія"
+      }
+    },
+    {
+      "term": "Switzerland",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There are high mountains in Switzerland.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 39
+            }
+          ],
+          "id": "f2e68275-6d06-5b4e-9233-c42d0f69ab4b",
+          "translations": {
+            "pl": "W Szwajcarii są wysokie góry.",
+            "es": "En Suiza hay montañas muy altas.",
+            "de": "In der Schweiz gibt es hohe Berge.",
+            "fr": "En Suisse, il y a de hautes montagnes.",
+            "uk": "У Швейцарії є високі гори."
+          }
+        }
+      ],
+      "id": "c2903772-324e-515f-b672-77ec19290b30",
+      "translations": {
+        "pl": "Szwajcaria",
+        "es": "Suiza",
+        "de": "Schweiz",
+        "fr": "Suisse",
+        "uk": "Швейцарія"
+      }
+    },
+    {
+      "term": "Greece",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There are many islands in Greece.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "da863c0d-8308-59a3-92f7-331ad5afc96f",
+          "translations": {
+            "pl": "W Grecji jest wiele wysp.",
+            "es": "En Grecia hay muchas islas.",
+            "de": "In Griechenland gibt es viele Inseln.",
+            "fr": "En Grèce, il y a beaucoup d'îles.",
+            "uk": "У Греції багато островів."
+          }
+        }
+      ],
+      "id": "ac1a40b7-b432-5cb1-a47e-51fe36d55c12",
+      "translations": {
+        "pl": "Grecja",
+        "es": "Grecia",
+        "de": "Griechenland",
+        "fr": "Grèce",
+        "uk": "Греція"
+      }
+    },
+    {
+      "term": "Ukraine",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Our neighbours are from Ukraine.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "a8a67ec1-52ad-5dd9-a086-2d465a052f89",
+          "translations": {
+            "pl": "Nasi sąsiedzi są z Ukrainy.",
+            "es": "Nuestros vecinos son de Ucrania.",
+            "de": "Unsere Nachbarn kommen aus der Ukraine.",
+            "fr": "Nos voisins viennent d'Ukraine.",
+            "uk": "Наші сусіди з України."
+          }
+        }
+      ],
+      "id": "5aefedde-c47a-571e-ba97-8d1918a9c293",
+      "translations": {
+        "pl": "Ukraina",
+        "es": "Ucrania",
+        "de": "Ukraine",
+        "fr": "Ukraine",
+        "uk": "Україна"
+      }
+    },
+    {
+      "term": "United States",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My boss is flying to the United States.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 38
+            }
+          ],
+          "id": "d0514afc-b63c-5499-9c78-ed9c73b50b04",
+          "translations": {
+            "pl": "Mój szef leci do Stanów Zjednoczonych.",
+            "es": "Mi jefe viaja a Estados Unidos.",
+            "de": "Mein Chef fliegt in die Vereinigten Staaten.",
+            "fr": "Mon chef part aux États-Unis.",
+            "uk": "Мій начальник летить до Сполучених Штатів."
+          }
+        }
+      ],
+      "id": "e84168bd-34a8-52b0-964f-539eb33d07b9",
+      "translations": {
+        "pl": "Stany Zjednoczone",
+        "es": "Estados Unidos",
+        "de": "Vereinigte Staaten",
+        "fr": "États-Unis",
+        "uk": "Сполучені Штати"
+      }
+    },
+    {
+      "term": "Mexico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Her grandparents are from Mexico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "52709b72-7704-5f0d-a8bb-018911e5c6e7",
+          "translations": {
+            "pl": "Jej dziadkowie są z Meksyku.",
+            "es": "Sus abuelos son de México.",
+            "de": "Ihre Großeltern kommen aus Mexiko.",
+            "fr": "Ses grands-parents viennent du Mexique.",
+            "uk": "Її дідусь і бабуся з Мексики."
+          }
+        }
+      ],
+      "id": "0f42dc6c-467b-5688-b56c-50d949724d61",
+      "translations": {
+        "pl": "Meksyk",
+        "es": "México",
+        "de": "Mexiko",
+        "fr": "Mexique",
+        "uk": "Мексика"
+      }
+    },
+    {
+      "term": "Brazil",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They speak Portuguese in Brazil.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 31
+            }
+          ],
+          "id": "dc4255c2-121b-5212-b36f-5f822eb4c709",
+          "translations": {
+            "pl": "W Brazylii mówi się po portugalsku.",
+            "es": "En Brasil se habla portugués.",
+            "de": "In Brasilien spricht man Portugiesisch.",
+            "fr": "Au Brésil, on parle portugais.",
+            "uk": "У Бразилії розмовляють португальською."
+          }
+        }
+      ],
+      "id": "2f662aee-9e02-58b5-829f-4134165ef956",
+      "translations": {
+        "pl": "Brazylia",
+        "es": "Brasil",
+        "de": "Brasilien",
+        "fr": "Brésil",
+        "uk": "Бразилія"
+      }
+    },
+    {
+      "term": "Argentina",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Argentina is very far away.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 9
+            }
+          ],
+          "id": "4c1949ba-e223-5df2-b375-c8bd275f6ff1",
+          "translations": {
+            "pl": "Argentyna jest bardzo daleko.",
+            "es": "Argentina está muy lejos.",
+            "de": "Argentinien ist sehr weit weg.",
+            "fr": "L'Argentine est très loin.",
+            "uk": "Аргентина дуже далеко."
+          }
+        }
+      ],
+      "id": "19efe37b-dcdf-5a7e-ac78-71826949e470",
+      "translations": {
+        "pl": "Argentyna",
+        "es": "Argentina",
+        "de": "Argentinien",
+        "fr": "Argentine",
+        "uk": "Аргентина"
+      }
+    },
+    {
+      "term": "China",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This tea is from China.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "64f6ab35-e43d-5fcd-8c1d-5f564016c01e",
+          "translations": {
+            "pl": "Ta herbata jest z Chin.",
+            "es": "Este té es de China.",
+            "de": "Dieser Tee kommt aus China.",
+            "fr": "Ce thé vient de Chine.",
+            "uk": "Цей чай із Китаю."
+          }
+        }
+      ],
+      "id": "5497bd54-5c12-5884-a697-948220e5efcf",
+      "translations": {
+        "pl": "Chiny",
+        "es": "China",
+        "de": "China",
+        "fr": "Chine",
+        "uk": "Китай"
+      }
+    },
+    {
+      "term": "Japan",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Japan is beautiful in spring.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 5
+            }
+          ],
+          "id": "688a2132-e455-5037-9291-ca9255a6b195",
+          "translations": {
+            "pl": "Japonia jest piękna wiosną.",
+            "es": "Japón es precioso en primavera.",
+            "de": "Japan ist im Frühling wunderschön.",
+            "fr": "Le Japon est magnifique au printemps.",
+            "uk": "Японія навесні дуже гарна."
+          }
+        }
+      ],
+      "id": "e2bad660-becb-5db5-86eb-915234071764",
+      "translations": {
+        "pl": "Japonia",
+        "es": "Japón",
+        "de": "Japan",
+        "fr": "Japon",
+        "uk": "Японія"
+      }
+    },
+    {
+      "term": "Polish",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My favourite writer is Polish.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 29
+            }
+          ],
+          "id": "c1cb4d00-9f7f-5c9e-baa6-b35e6a56f221",
+          "translations": {
+            "pl": "Mój ulubiony pisarz jest Polakiem.",
+            "es": "Mi escritor favorito es polaco.",
+            "de": "Mein Lieblingsschriftsteller ist Pole.",
+            "fr": "Mon écrivain préféré est polonais.",
+            "uk": "Мій улюблений письменник — поляк."
+          }
+        }
+      ],
+      "id": "785b7519-501c-5123-9292-1cd6a92413cd",
+      "translations": {
+        "pl": "polski",
+        "es": "polaco",
+        "de": "polnisch",
+        "fr": "polonais",
+        "uk": "польський"
+      }
+    },
+    {
+      "term": "Spanish",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I like Spanish wine.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 14
+            }
+          ],
+          "id": "b5a7c353-c88d-5c91-a8c3-fee1606412e2",
+          "translations": {
+            "pl": "Lubię hiszpańskie wino.",
+            "es": "Me gusta el vino español.",
+            "de": "Ich mag spanischen Wein.",
+            "fr": "J'aime le vin espagnol.",
+            "uk": "Я люблю іспанське вино."
+          }
+        }
+      ],
+      "id": "80f32497-d790-5553-98ec-c143a012ccdd",
+      "translations": {
+        "pl": "hiszpański",
+        "es": "español",
+        "de": "spanisch",
+        "fr": "espagnol",
+        "uk": "іспанський"
+      }
+    },
+    {
+      "term": "Portuguese",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Our waiter is Portuguese.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 24
+            }
+          ],
+          "id": "04446dd0-4adc-50b4-8f7c-8b20d89becb0",
+          "translations": {
+            "pl": "Nasz kelner jest Portugalczykiem.",
+            "es": "Nuestro camarero es portugués.",
+            "de": "Unser Kellner ist Portugiese.",
+            "fr": "Notre serveur est portugais.",
+            "uk": "Наш офіціант — португалець."
+          }
+        }
+      ],
+      "id": "c835f97e-ee59-5d06-ad5c-8816c067ca59",
+      "translations": {
+        "pl": "portugalski",
+        "es": "portugués",
+        "de": "portugiesisch",
+        "fr": "portugais",
+        "uk": "португальський"
+      }
+    },
+    {
+      "term": "English",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm watching an English programme.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "b11795f5-11e6-5345-8675-486c6b93f66c",
+          "translations": {
+            "pl": "Oglądam angielski program.",
+            "es": "Estoy viendo un programa inglés.",
+            "de": "Ich sehe eine englische Sendung.",
+            "fr": "Je regarde une émission anglaise.",
+            "uk": "Я дивлюся англійську передачу."
+          }
+        }
+      ],
+      "id": "ae619260-6c0a-5f8d-b1c5-add1725de348",
+      "translations": {
+        "pl": "angielski",
+        "es": "inglés",
+        "de": "englisch",
+        "fr": "anglais",
+        "uk": "англійський"
+      }
+    },
+    {
+      "term": "Irish",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My neighbour is Irish.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "7daa68d8-789d-5f42-9e22-c60f33fedb27",
+          "translations": {
+            "pl": "Mój sąsiad jest Irlandczykiem.",
+            "es": "Mi vecino es irlandés.",
+            "de": "Mein Nachbar ist Ire.",
+            "fr": "Mon voisin est irlandais.",
+            "uk": "Мій сусід — ірландець."
+          }
+        }
+      ],
+      "id": "bf07988f-c537-5aa5-a6cb-263805b386f5",
+      "translations": {
+        "pl": "irlandzki",
+        "es": "irlandés",
+        "de": "irisch",
+        "fr": "irlandais",
+        "uk": "ірландський"
+      }
+    },
+    {
+      "term": "French",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This is a French car.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 16
+            }
+          ],
+          "id": "3512a582-a9fd-5f13-9500-45f6e9b6d164",
+          "translations": {
+            "pl": "To jest francuski samochód.",
+            "es": "Este es un coche francés.",
+            "de": "Das ist ein französisches Auto.",
+            "fr": "C'est une voiture française.",
+            "uk": "Це французька машина."
+          }
+        }
+      ],
+      "id": "fbed1b73-1828-5e4b-90b7-34a0e68f9593",
+      "translations": {
+        "pl": "francuski",
+        "es": "francés",
+        "de": "französisch",
+        "fr": "français",
+        "uk": "французький"
+      }
+    },
+    {
+      "term": "German",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My doctor is German.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "cfa1c332-eae0-5db2-8932-04f2e526d05f",
+          "translations": {
+            "pl": "Mój lekarz jest Niemcem.",
+            "es": "Mi médico es alemán.",
+            "de": "Mein Arzt ist Deutscher.",
+            "fr": "Mon médecin est allemand.",
+            "uk": "Мій лікар — німець."
+          }
+        }
+      ],
+      "id": "0d0dbfad-42e3-55f6-be8b-bd139d3608f7",
+      "translations": {
+        "pl": "niemiecki",
+        "es": "alemán",
+        "de": "deutsch",
+        "fr": "allemand",
+        "uk": "німецький"
+      }
+    },
+    {
+      "term": "Italian",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I know a good Italian restaurant.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "c3812d5d-0d43-5a6d-b0b4-0c7358d77aa6",
+          "translations": {
+            "pl": "Znam dobrą włoską restaurację.",
+            "es": "Conozco un buen restaurante italiano.",
+            "de": "Ich kenne ein gutes italienisches Restaurant.",
+            "fr": "Je connais un bon restaurant italien.",
+            "uk": "Я знаю хороший італійський ресторан."
+          }
+        }
+      ],
+      "id": "60b72fae-46cc-5bbc-9b24-7f4eb9670315",
+      "translations": {
+        "pl": "włoski",
+        "es": "italiano",
+        "de": "italienisch",
+        "fr": "italien",
+        "uk": "італійський"
+      }
+    },
+    {
+      "term": "Swiss",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I got a Swiss watch.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "cecd358f-317f-552f-9513-042e57d20305",
+          "translations": {
+            "pl": "Dostałem szwajcarski zegarek.",
+            "es": "Me han regalado un reloj suizo.",
+            "de": "Ich habe eine Schweizer Uhr bekommen.",
+            "fr": "J'ai reçu une montre suisse.",
+            "uk": "Мені подарували швейцарський годинник."
+          }
+        }
+      ],
+      "id": "0829a55c-4739-556c-afa7-4914517ba073",
+      "translations": {
+        "pl": "szwajcarski",
+        "es": "suizo",
+        "de": "schweizerisch",
+        "fr": "suisse",
+        "uk": "швейцарський"
+      }
+    },
+    {
+      "term": "Greek",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I like Greek yoghurt with honey.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "d97048cd-cf25-5596-b4ab-f57fdc770e6d",
+          "translations": {
+            "pl": "Lubię jogurt grecki z miodem.",
+            "es": "Me gusta el yogur griego con miel.",
+            "de": "Ich mag griechischen Joghurt mit Honig.",
+            "fr": "J'aime le yaourt grec avec du miel.",
+            "uk": "Я люблю грецький йогурт із медом."
+          }
+        }
+      ],
+      "id": "d32f49b0-9d1e-5d44-8fdb-be7e7e889464",
+      "translations": {
+        "pl": "grecki",
+        "es": "griego",
+        "de": "griechisch",
+        "fr": "grec",
+        "uk": "грецький"
+      }
+    },
+    {
+      "term": "Ukrainian",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This is a Ukrainian band.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 19
+            }
+          ],
+          "id": "5f83bcfb-44b6-52d4-88b6-057c262ae48c",
+          "translations": {
+            "pl": "To jest ukraiński zespół.",
+            "es": "Este es un grupo ucraniano.",
+            "de": "Das ist eine ukrainische Band.",
+            "fr": "C'est un groupe ukrainien.",
+            "uk": "Це український гурт."
+          }
+        }
+      ],
+      "id": "a91b094f-aa61-573a-b364-187d4cc1c075",
+      "translations": {
+        "pl": "ukraiński",
+        "es": "ucraniano",
+        "de": "ukrainisch",
+        "fr": "ukrainien",
+        "uk": "український"
+      }
+    },
+    {
+      "term": "American",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Her husband is American.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 23
+            }
+          ],
+          "id": "34811b5f-0394-53d2-8d43-68d96c836810",
+          "translations": {
+            "pl": "Jej mąż jest Amerykaninem.",
+            "es": "Su marido es estadounidense.",
+            "de": "Ihr Mann ist Amerikaner.",
+            "fr": "Son mari est américain.",
+            "uk": "Її чоловік — американець."
+          }
+        }
+      ],
+      "id": "e35b3583-6570-5e15-bfd7-982638a68aeb",
+      "translations": {
+        "pl": "amerykański",
+        "es": "estadounidense",
+        "de": "amerikanisch",
+        "fr": "américain",
+        "uk": "американський"
+      }
+    },
+    {
+      "term": "Mexican",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This hat is Mexican.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "2740652d-4923-5044-844e-3b1a00270082",
+          "translations": {
+            "pl": "Ten kapelusz jest meksykański.",
+            "es": "Este sombrero es mexicano.",
+            "de": "Dieser Hut ist mexikanisch.",
+            "fr": "Ce chapeau est mexicain.",
+            "uk": "Цей капелюх мексиканський."
+          }
+        }
+      ],
+      "id": "4ffd761b-b3e5-5327-8de0-c446b0755f26",
+      "translations": {
+        "pl": "meksykański",
+        "es": "mexicano",
+        "de": "mexikanisch",
+        "fr": "mexicain",
+        "uk": "мексиканський"
+      }
+    },
+    {
+      "term": "Brazilian",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Our new player is Brazilian.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "0f8607d2-c6d3-5246-afb8-bc4c9bbf5bc9",
+          "translations": {
+            "pl": "Nasz nowy zawodnik jest Brazylijczykiem.",
+            "es": "Nuestro nuevo jugador es brasileño.",
+            "de": "Unser neuer Spieler ist Brasilianer.",
+            "fr": "Notre nouveau joueur est brésilien.",
+            "uk": "Наш новий гравець — бразилець."
+          }
+        }
+      ],
+      "id": "ebf32838-a7bc-5565-9a35-bad666d10afe",
+      "translations": {
+        "pl": "brazylijski",
+        "es": "brasileño",
+        "de": "brasilianisch",
+        "fr": "brésilien",
+        "uk": "бразильський"
+      }
+    },
+    {
+      "term": "Argentinian",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My dance teacher is Argentinian.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 31
+            }
+          ],
+          "id": "68aabb79-4c10-58d5-8669-9abd9d093eca",
+          "translations": {
+            "pl": "Mój nauczyciel tańca jest Argentyńczykiem.",
+            "es": "Mi profesor de baile es argentino.",
+            "de": "Mein Tanzlehrer ist Argentinier.",
+            "fr": "Mon professeur de danse est argentin.",
+            "uk": "Мій учитель танців — аргентинець."
+          }
+        }
+      ],
+      "id": "2d08c8a5-f9c2-5090-bb23-328ec30af30c",
+      "translations": {
+        "pl": "argentyński",
+        "es": "argentino",
+        "de": "argentinisch",
+        "fr": "argentin",
+        "uk": "аргентинський"
+      }
+    },
+    {
+      "term": "Chinese",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is a Chinese supermarket in the centre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 18
+            }
+          ],
+          "id": "cbcd00fb-4481-5d10-b147-8bc8a69144d4",
+          "translations": {
+            "pl": "W centrum jest chiński supermarket.",
+            "es": "En el centro hay un supermercado chino.",
+            "de": "Im Zentrum gibt es einen chinesischen Supermarkt.",
+            "fr": "Dans le centre, il y a un supermarché chinois.",
+            "uk": "У центрі є китайський супермаркет."
+          }
+        }
+      ],
+      "id": "2df27aab-1eef-5e9a-ada1-662a96c39748",
+      "translations": {
+        "pl": "chiński",
+        "es": "chino",
+        "de": "chinesisch",
+        "fr": "chinois",
+        "uk": "китайський"
+      }
+    },
+    {
+      "term": "Japanese",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm reading a Japanese book.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "7a671c78-ac4b-5897-bf77-bfba654962af",
+          "translations": {
+            "pl": "Czytam japońską książkę.",
+            "es": "Leo un libro japonés.",
+            "de": "Ich lese ein japanisches Buch.",
+            "fr": "Je lis un livre japonais.",
+            "uk": "Я читаю японську книжку."
+          }
+        }
+      ],
+      "id": "1984c2cb-9079-5b7f-af59-a7a8ba4859bf",
+      "translations": {
+        "pl": "japoński",
+        "es": "japonés",
+        "de": "japanisch",
+        "fr": "japonais",
+        "uk": "японський"
+      }
+    },
+    {
+      "term": "country",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The country is small but beautiful.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "dd466f57-1729-562d-91f5-ca7996240322",
+          "translations": {
+            "pl": "Kraj jest mały, ale piękny.",
+            "es": "El país es pequeño, pero bonito.",
+            "de": "Das Land ist klein, aber schön.",
+            "fr": "Le pays est petit, mais beau.",
+            "uk": "Країна маленька, але гарна."
+          }
+        }
+      ],
+      "id": "7a0130da-00df-54bc-9b6b-5c54fe9b75b2",
+      "translations": {
+        "pl": "kraj",
+        "es": "país",
+        "de": "Land",
+        "fr": "pays",
+        "uk": "країна"
+      }
+    },
+    {
+      "term": "capital",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Rome is the capital of Italy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "1c40b7d9-4b25-5326-a15b-f147501e080d",
+          "translations": {
+            "pl": "Rzym jest stolicą Włoch.",
+            "es": "Roma es la capital de Italia.",
+            "de": "Rom ist die Hauptstadt von Italien.",
+            "fr": "Rome est la capitale de l'Italie.",
+            "uk": "Рим — столиця Італії."
+          }
+        }
+      ],
+      "id": "b16f4699-d071-5bed-ac1a-6f002349b042",
+      "translations": {
+        "pl": "stolica",
+        "es": "capital",
+        "de": "Hauptstadt",
+        "fr": "capitale",
+        "uk": "столиця"
+      }
+    },
+    {
+      "term": "Europe",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We are travelling around Europe by train.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 31
+            }
+          ],
+          "id": "76cfebfb-604e-5481-952a-e45b055738dc",
+          "translations": {
+            "pl": "Podróżujemy pociągiem po Europie.",
+            "es": "Viajamos por Europa en tren.",
+            "de": "Wir reisen mit dem Zug durch Europa.",
+            "fr": "Nous voyageons en train à travers l'Europe.",
+            "uk": "Ми подорожуємо Європою на поїзді."
+          }
+        }
+      ],
+      "id": "35419542-d822-5927-84f5-aa5ad254d2f1",
+      "translations": {
+        "pl": "Europa",
+        "es": "Europa",
+        "de": "Europa",
+        "fr": "Europe",
+        "uk": "Європа"
+      }
+    },
+    {
+      "term": "language",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Which language is the easiest?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "ac672934-0e16-5eb2-b653-159f4b4b26ce",
+          "translations": {
+            "pl": "Jaki język jest najłatwiejszy?",
+            "es": "¿Cuál es el idioma más fácil?",
+            "de": "Welche Sprache ist am einfachsten?",
+            "fr": "Quelle est la langue la plus facile ?",
+            "uk": "Яка мова найлегша?"
+          }
+        }
+      ],
+      "id": "90e02b2a-3858-5b3c-ada2-8c9edea31e82",
+      "translations": {
+        "pl": "język",
+        "es": "idioma",
+        "de": "Sprache",
+        "fr": "langue",
+        "uk": "мова"
+      }
+    },
+    {
+      "term": "passport",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Don't forget your passport.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 26
+            }
+          ],
+          "id": "3f2ae7d9-7ff6-58b8-b04e-cc9b364fc601",
+          "translations": {
+            "pl": "Nie zapomnij paszportu.",
+            "es": "No olvides el pasaporte.",
+            "de": "Vergiss deinen Pass nicht.",
+            "fr": "N'oublie pas ton passeport.",
+            "uk": "Не забудь паспорт."
+          }
+        }
+      ],
+      "id": "4e524f7c-740b-50a4-9ce6-c2fa49d42210",
+      "translations": {
+        "pl": "paszport",
+        "es": "pasaporte",
+        "de": "Pass",
+        "fr": "passeport",
+        "uk": "паспорт"
+      }
+    },
+    {
+      "term": "border",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The hotel is near the border.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "060b3df6-f25d-5333-8eb1-634408913139",
+          "translations": {
+            "pl": "Hotel jest blisko granicy.",
+            "es": "El hotel está cerca de la frontera.",
+            "de": "Das Hotel liegt nahe der Grenze.",
+            "fr": "L'hôtel est près de la frontière.",
+            "uk": "Готель біля кордону."
+          }
+        }
+      ],
+      "id": "eee3c329-1fb5-5d8c-a799-f19fe31dc8d6",
+      "translations": {
+        "pl": "granica",
+        "es": "frontera",
+        "de": "Grenze",
+        "fr": "frontière",
+        "uk": "кордон"
+      }
+    },
+    {
+      "term": "foreigner",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The foreigner is asking the way to the hotel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "8970c23b-5c0e-53d8-b2a5-d887644de549",
+          "translations": {
+            "pl": "Cudzoziemiec pyta o drogę do hotelu.",
+            "es": "El extranjero pregunta cómo llegar al hotel.",
+            "de": "Der Ausländer fragt nach dem Weg zum Hotel.",
+            "fr": "L'étranger demande le chemin de l'hôtel.",
+            "uk": "Іноземець питає дорогу до готелю."
+          }
+        }
+      ],
+      "id": "3bd6c5d5-aa95-531d-9888-eb0c96ba7573",
+      "translations": {
+        "pl": "cudzoziemiec",
+        "es": "extranjero",
+        "de": "Ausländer",
+        "fr": "étranger",
+        "uk": "іноземець"
+      }
+    },
+    {
+      "term": "speak",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I want to speak English well.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "b82a7cec-feaa-5807-8f8b-25e20bb3cc8c",
+          "translations": {
+            "pl": "Chcę dobrze mówić po angielsku.",
+            "es": "Quiero hablar inglés bien.",
+            "de": "Ich möchte gut Englisch sprechen.",
+            "fr": "Je veux bien parler anglais.",
+            "uk": "Я хочу добре розмовляти англійською."
+          }
+        }
+      ],
+      "id": "40564baa-1068-5b7b-8459-2531832423b2",
+      "translations": {
+        "pl": "mówić",
+        "es": "hablar",
+        "de": "sprechen",
+        "fr": "parler",
+        "uk": "розмовляти"
+      }
+    }
+  ]
+}

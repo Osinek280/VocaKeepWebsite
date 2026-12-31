@@ -1,0 +1,1477 @@
+{
+  "packageId": "48dfd16d-e3ea-58dd-9dab-f72bc8d87821",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "bread",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The bread smells so good!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "3f86eae0-dbbc-53fb-88bd-0f8f992f9de7",
+          "translations": {
+            "pl": "Jak ładnie pachnie chleb!",
+            "es": "¡Qué bien huele el pan!",
+            "de": "Das Brot riecht so gut!",
+            "fr": "Le pain sent si bon !",
+            "uk": "Хліб так гарно пахне!"
+          }
+        }
+      ],
+      "id": "49ac53be-451c-5650-9e97-332f68ffbfeb",
+      "translations": {
+        "pl": "chleb",
+        "es": "pan",
+        "de": "Brot",
+        "fr": "pain",
+        "uk": "хліб"
+      }
+    },
+    {
+      "term": "cheese",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The cat wants to eat the cheese.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 31
+            }
+          ],
+          "id": "b931c52c-0f7b-5454-a81c-8003f87d9549",
+          "translations": {
+            "pl": "Kot chce zjeść ser.",
+            "es": "El gato quiere comerse el queso.",
+            "de": "Die Katze will den Käse essen.",
+            "fr": "Le chat veut manger le fromage.",
+            "uk": "Кіт хоче з'їсти сир."
+          }
+        }
+      ],
+      "id": "09dded3a-eb84-5455-a41c-dd5f5d89f931",
+      "translations": {
+        "pl": "ser",
+        "es": "queso",
+        "de": "Käse",
+        "fr": "fromage",
+        "uk": "сир"
+      }
+    },
+    {
+      "term": "egg",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I break the egg into the pan.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 15
+            }
+          ],
+          "id": "4c6becef-24e5-556c-b80f-354917c33072",
+          "translations": {
+            "pl": "Rozbijam jajko na patelnię.",
+            "es": "Rompo el huevo en la sartén.",
+            "de": "Ich schlage das Ei in die Pfanne.",
+            "fr": "Je casse l'œuf dans la poêle.",
+            "uk": "Я розбиваю яйце на сковорідку."
+          }
+        }
+      ],
+      "id": "b5f2854a-994a-5fab-a5a7-bda407da1c8b",
+      "translations": {
+        "pl": "jajko",
+        "es": "huevo",
+        "de": "Ei",
+        "fr": "œuf",
+        "uk": "яйце"
+      }
+    },
+    {
+      "term": "butter",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Where do I put the butter?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 25
+            }
+          ],
+          "id": "354b2377-fad9-5997-acf6-55eea085d35f",
+          "translations": {
+            "pl": "Gdzie mam położyć masło?",
+            "es": "¿Dónde pongo la mantequilla?",
+            "de": "Wohin stelle ich die Butter?",
+            "fr": "Où est-ce que je mets le beurre ?",
+            "uk": "Куди мені покласти масло?"
+          }
+        }
+      ],
+      "id": "46f5bd89-231f-5585-9a7c-8a8313460b58",
+      "translations": {
+        "pl": "masło",
+        "es": "mantequilla",
+        "de": "Butter",
+        "fr": "beurre",
+        "uk": "масло"
+      }
+    },
+    {
+      "term": "meat",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My sister doesn't eat meat.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 26
+            }
+          ],
+          "id": "a89be90a-e8be-5462-86d6-afbb3c8baf0a",
+          "translations": {
+            "pl": "Moja siostra nie je mięsa.",
+            "es": "Mi hermana no come carne.",
+            "de": "Meine Schwester isst kein Fleisch.",
+            "fr": "Ma sœur ne mange pas de viande.",
+            "uk": "Моя сестра не їсть м'яса."
+          }
+        }
+      ],
+      "id": "a3303b9a-0465-5df7-8a34-363313d139df",
+      "translations": {
+        "pl": "mięso",
+        "es": "carne",
+        "de": "Fleisch",
+        "fr": "viande",
+        "uk": "м'ясо"
+      }
+    },
+    {
+      "term": "chicken",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm making the chicken with lemon.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 22
+            }
+          ],
+          "id": "17873346-94df-565b-8e89-be7d2844876d",
+          "translations": {
+            "pl": "Robię kurczaka z cytryną.",
+            "es": "Preparo el pollo con limón.",
+            "de": "Ich bereite das Hähnchen mit Zitrone zu.",
+            "fr": "Je prépare le poulet au citron.",
+            "uk": "Я готую курку з лимоном."
+          }
+        }
+      ],
+      "id": "a00f704a-97f8-51cd-a521-c1ddfee7d1f7",
+      "translations": {
+        "pl": "kurczak",
+        "es": "pollo",
+        "de": "Hähnchen",
+        "fr": "poulet",
+        "uk": "курка"
+      }
+    },
+    {
+      "term": "fish",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The fish is fresh today.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "4ac16d18-cf4a-594b-8399-1438c1e7e78d",
+          "translations": {
+            "pl": "Ryba jest dziś świeża.",
+            "es": "Hoy el pescado está fresco.",
+            "de": "Der Fisch ist heute frisch.",
+            "fr": "Le poisson est frais aujourd'hui.",
+            "uk": "Риба сьогодні свіжа."
+          }
+        }
+      ],
+      "id": "c1cf2713-63c0-5a05-b99e-3f7c531f2512",
+      "translations": {
+        "pl": "ryba",
+        "es": "pescado",
+        "de": "Fisch",
+        "fr": "poisson",
+        "uk": "риба"
+      }
+    },
+    {
+      "term": "rice",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm cooking the rice for everyone.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "d7b8da6e-6181-5f5f-9d30-b9d756c2ee41",
+          "translations": {
+            "pl": "Gotuję ryż dla wszystkich.",
+            "es": "Preparo el arroz para todos.",
+            "de": "Ich koche den Reis für alle.",
+            "fr": "Je prépare le riz pour tout le monde.",
+            "uk": "Я варю рис для всіх."
+          }
+        }
+      ],
+      "id": "652a4adf-546f-59b9-a059-4e32c2e91fab",
+      "translations": {
+        "pl": "ryż",
+        "es": "arroz",
+        "de": "Reis",
+        "fr": "riz",
+        "uk": "рис"
+      }
+    },
+    {
+      "term": "pasta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The children love pasta with cheese.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "3eb5c2c3-1e26-57bb-9b80-07a0009cc652",
+          "translations": {
+            "pl": "Dzieci uwielbiają makaron z serem.",
+            "es": "A los niños les encanta la pasta con queso.",
+            "de": "Die Kinder lieben Nudeln mit Käse.",
+            "fr": "Les enfants adorent les pâtes au fromage.",
+            "uk": "Діти обожнюють макарони із сиром."
+          }
+        }
+      ],
+      "id": "a851038b-8af9-5ce1-a774-0b3b0465482a",
+      "translations": {
+        "pl": "makaron",
+        "es": "pasta",
+        "de": "Nudeln",
+        "fr": "pâtes",
+        "uk": "макарони"
+      }
+    },
+    {
+      "term": "soup",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is too much salt in the soup.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 34
+            }
+          ],
+          "id": "224a1b86-edb3-54fd-8660-4bfde19ea286",
+          "translations": {
+            "pl": "W zupie jest za dużo soli.",
+            "es": "Hay demasiada sal en la sopa.",
+            "de": "In der Suppe ist zu viel Salz.",
+            "fr": "Il y a trop de sel dans la soupe.",
+            "uk": "У супі забагато солі."
+          }
+        }
+      ],
+      "id": "ab62a86c-c6b9-5e39-b2ab-76027848f5b4",
+      "translations": {
+        "pl": "zupa",
+        "es": "sopa",
+        "de": "Suppe",
+        "fr": "soupe",
+        "uk": "суп"
+      }
+    },
+    {
+      "term": "salad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm making the salad with three tomatoes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "dce01701-6dbc-5b60-b831-06798f004027",
+          "translations": {
+            "pl": "Robię sałatkę z trzech pomidorów.",
+            "es": "Hago la ensalada con tres tomates.",
+            "de": "Ich mache den Salat mit drei Tomaten.",
+            "fr": "Je fais la salade avec trois tomates.",
+            "uk": "Я роблю салат із трьох помідорів."
+          }
+        }
+      ],
+      "id": "100c2755-947c-528b-8be0-9b84272f2af9",
+      "translations": {
+        "pl": "sałatka",
+        "es": "ensalada",
+        "de": "Salat",
+        "fr": "salade",
+        "uk": "салат"
+      }
+    },
+    {
+      "term": "sandwich",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'll eat the sandwich on the train.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 21
+            }
+          ],
+          "id": "7763d23f-a2d3-5f85-b844-b25ec9a24cb8",
+          "translations": {
+            "pl": "Zjem kanapkę w pociągu.",
+            "es": "Me como el bocadillo en el tren.",
+            "de": "Ich esse das Sandwich im Zug.",
+            "fr": "Je mange le sandwich dans le train.",
+            "uk": "Я з'їм бутерброд у поїзді."
+          }
+        }
+      ],
+      "id": "2664f40d-c5f6-5a21-a08a-cd15f2a9c791",
+      "translations": {
+        "pl": "kanapka",
+        "es": "bocadillo",
+        "de": "Sandwich",
+        "fr": "sandwich",
+        "uk": "бутерброд"
+      }
+    },
+    {
+      "term": "sugar",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Where is the sugar?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 18
+            }
+          ],
+          "id": "e0f167fc-4c33-50ab-9e77-6421cae4d97e",
+          "translations": {
+            "pl": "Gdzie jest cukier?",
+            "es": "¿Dónde está el azúcar?",
+            "de": "Wo ist der Zucker?",
+            "fr": "Où est le sucre ?",
+            "uk": "Де цукор?"
+          }
+        }
+      ],
+      "id": "e32c31ec-b06c-50a3-9ace-eb934cb43898",
+      "translations": {
+        "pl": "cukier",
+        "es": "azúcar",
+        "de": "Zucker",
+        "fr": "sucre",
+        "uk": "цукор"
+      }
+    },
+    {
+      "term": "salt",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Can you pass me the salt, please?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 24
+            }
+          ],
+          "id": "8fcae332-130e-5ab2-a666-f273a011d669",
+          "translations": {
+            "pl": "Podasz mi sól, proszę?",
+            "es": "¿Me pasas la sal, por favor?",
+            "de": "Gibst du mir bitte das Salz?",
+            "fr": "Tu me passes le sel, s'il te plaît ?",
+            "uk": "Передаси мені сіль, будь ласка?"
+          }
+        }
+      ],
+      "id": "4b386395-d2cf-536c-8134-971de3d7522e",
+      "translations": {
+        "pl": "sól",
+        "es": "sal",
+        "de": "Salz",
+        "fr": "sel",
+        "uk": "сіль"
+      }
+    },
+    {
+      "term": "olive oil",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We buy the olive oil in the village.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 20
+            }
+          ],
+          "id": "2e4415ad-a165-5075-9eed-5663883713ba",
+          "translations": {
+            "pl": "Kupujemy oliwę na wsi.",
+            "es": "Compramos el aceite de oliva en el pueblo.",
+            "de": "Wir kaufen das Olivenöl im Dorf.",
+            "fr": "Nous achetons l'huile d'olive au village.",
+            "uk": "Ми купуємо оливкову олію в селі."
+          }
+        }
+      ],
+      "id": "c70c2f15-0c20-59f6-b360-0f6db0c5af48",
+      "translations": {
+        "pl": "oliwa",
+        "es": "aceite de oliva",
+        "de": "Olivenöl",
+        "fr": "huile d'olive",
+        "uk": "оливкова олія"
+      }
+    },
+    {
+      "term": "cake",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Who made the cake?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 17
+            }
+          ],
+          "id": "fc8748ae-ca29-52a9-b24e-4e56ad32bf61",
+          "translations": {
+            "pl": "Kto zrobił tort?",
+            "es": "¿Quién ha hecho la tarta?",
+            "de": "Wer hat die Torte gemacht?",
+            "fr": "Qui a fait le gâteau ?",
+            "uk": "Хто зробив торт?"
+          }
+        }
+      ],
+      "id": "cbb0bede-5b15-593b-b81d-925fa507211d",
+      "translations": {
+        "pl": "tort",
+        "es": "tarta",
+        "de": "Torte",
+        "fr": "gâteau",
+        "uk": "торт"
+      }
+    },
+    {
+      "term": "chocolate",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Grandpa hides the chocolate in a drawer.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "10ea94b9-4a4b-5997-a67c-ac8f3dc5a1f2",
+          "translations": {
+            "pl": "Dziadek chowa czekoladę w szufladzie.",
+            "es": "El abuelo esconde el chocolate en un cajón.",
+            "de": "Opa versteckt die Schokolade in einer Schublade.",
+            "fr": "Papi cache le chocolat dans un tiroir.",
+            "uk": "Дідусь ховає шоколад у шухляді."
+          }
+        }
+      ],
+      "id": "681a2e7a-96a0-5420-81ca-b5c5d95525e4",
+      "translations": {
+        "pl": "czekolada",
+        "es": "chocolate",
+        "de": "Schokolade",
+        "fr": "chocolat",
+        "uk": "шоколад"
+      }
+    },
+    {
+      "term": "ice cream",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm eating ice cream on the beach.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 20
+            }
+          ],
+          "id": "86a3b1b7-4b0d-574d-8150-a4c05f74923e",
+          "translations": {
+            "pl": "Jem lody na plaży.",
+            "es": "Como un helado en la playa.",
+            "de": "Ich esse ein Eis am Strand.",
+            "fr": "Je mange une glace à la plage.",
+            "uk": "Я їм морозиво на пляжі."
+          }
+        }
+      ],
+      "id": "e1c5c943-0b24-5713-8f83-d4cfaf73d88e",
+      "translations": {
+        "pl": "lody",
+        "es": "helado",
+        "de": "Eis",
+        "fr": "glace",
+        "uk": "морозиво"
+      }
+    },
+    {
+      "term": "fruit",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I buy fruit at the market.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 11
+            }
+          ],
+          "id": "f1f84986-9cc8-506a-8039-bea035d88785",
+          "translations": {
+            "pl": "Kupuję owoce na targu.",
+            "es": "Compro la fruta en el mercado.",
+            "de": "Ich kaufe Obst auf dem Markt.",
+            "fr": "J'achète les fruits au marché.",
+            "uk": "Я купую фрукти на ринку."
+          }
+        }
+      ],
+      "id": "61d14a30-7fa4-559e-b031-e1a03945cdfe",
+      "translations": {
+        "pl": "owoce",
+        "es": "fruta",
+        "de": "Obst",
+        "fr": "fruits",
+        "uk": "фрукти"
+      }
+    },
+    {
+      "term": "vegetables",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "First I wash the vegetables.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 27
+            }
+          ],
+          "id": "440c6cc7-51ab-554f-8374-238aece06d8c",
+          "translations": {
+            "pl": "Najpierw myję warzywa.",
+            "es": "Primero lavo las verduras.",
+            "de": "Zuerst wasche ich das Gemüse.",
+            "fr": "D'abord, je lave les légumes.",
+            "uk": "Спочатку я мию овочі."
+          }
+        }
+      ],
+      "id": "2452f0ce-e119-5565-9a46-8e8571d74fb3",
+      "translations": {
+        "pl": "warzywa",
+        "es": "verduras",
+        "de": "Gemüse",
+        "fr": "légumes",
+        "uk": "овочі"
+      }
+    },
+    {
+      "term": "apple",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The girl gives the horse an apple.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 33
+            }
+          ],
+          "id": "61256a4e-fdbc-5a83-aa1d-fa488c507af9",
+          "translations": {
+            "pl": "Dziewczynka daje jabłko koniowi.",
+            "es": "La niña le da una manzana al caballo.",
+            "de": "Das Mädchen gibt dem Pferd einen Apfel.",
+            "fr": "La petite fille donne une pomme au cheval.",
+            "uk": "Дівчинка дає коневі яблуко."
+          }
+        }
+      ],
+      "id": "69559847-a41e-5037-9d92-f4ad28c67938",
+      "translations": {
+        "pl": "jabłko",
+        "es": "manzana",
+        "de": "Apfel",
+        "fr": "pomme",
+        "uk": "яблуко"
+      }
+    },
+    {
+      "term": "banana",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I eat a banana after training.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "3bcc2cd3-b552-5bab-805d-aca8b9a36205",
+          "translations": {
+            "pl": "Po treningu jem banana.",
+            "es": "Después de entrenar como un plátano.",
+            "de": "Nach dem Training esse ich eine Banane.",
+            "fr": "Après l'entraînement, je mange une banane.",
+            "uk": "Після тренування я їм банан."
+          }
+        }
+      ],
+      "id": "da8e367a-b38a-5be3-8cbc-41bf65a67f36",
+      "translations": {
+        "pl": "banan",
+        "es": "plátano",
+        "de": "Banane",
+        "fr": "banane",
+        "uk": "банан"
+      }
+    },
+    {
+      "term": "lemon",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I add the lemon at the end.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "dc225a57-46a4-51b0-b709-b08fa3d34834",
+          "translations": {
+            "pl": "Dodaję cytrynę na końcu.",
+            "es": "Añado el limón al final.",
+            "de": "Ich gebe die Zitrone am Ende dazu.",
+            "fr": "J'ajoute le citron à la fin.",
+            "uk": "Я додаю лимон наприкінці."
+          }
+        }
+      ],
+      "id": "59040527-09ab-5622-b52f-a7f7d2da3cac",
+      "translations": {
+        "pl": "cytryna",
+        "es": "limón",
+        "de": "Zitrone",
+        "fr": "citron",
+        "uk": "лимон"
+      }
+    },
+    {
+      "term": "strawberry",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is one strawberry on the cake.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 23
+            }
+          ],
+          "id": "05dc8f32-f5a3-580c-8882-f9c0734734e4",
+          "translations": {
+            "pl": "Na torcie jest jedna truskawka.",
+            "es": "En la tarta hay una fresa.",
+            "de": "Auf der Torte ist eine Erdbeere.",
+            "fr": "Il y a une fraise sur le gâteau.",
+            "uk": "На торті одна полуниця."
+          }
+        }
+      ],
+      "id": "3a183ea6-4b9f-5490-b58f-a633a500db4e",
+      "translations": {
+        "pl": "truskawka",
+        "es": "fresa",
+        "de": "Erdbeere",
+        "fr": "fraise",
+        "uk": "полуниця"
+      }
+    },
+    {
+      "term": "tomato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm cutting the tomato for the sandwich.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 22
+            }
+          ],
+          "id": "e3aae871-889a-57b9-83fd-badfc6466262",
+          "translations": {
+            "pl": "Kroję pomidora do kanapki.",
+            "es": "Corto el tomate para el bocadillo.",
+            "de": "Ich schneide die Tomate für das Sandwich.",
+            "fr": "Je coupe la tomate pour le sandwich.",
+            "uk": "Я ріжу помідор для бутерброда."
+          }
+        }
+      ],
+      "id": "9016fc1a-bda8-564e-9e79-2552b9b9236b",
+      "translations": {
+        "pl": "pomidor",
+        "es": "tomate",
+        "de": "Tomate",
+        "fr": "tomate",
+        "uk": "помідор"
+      }
+    },
+    {
+      "term": "potato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This potato is huge.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 11
+            }
+          ],
+          "id": "ac38c6cd-70d8-5578-ae68-45b4dea1ab9d",
+          "translations": {
+            "pl": "Ten ziemniak jest ogromny.",
+            "es": "Esta patata es enorme.",
+            "de": "Diese Kartoffel ist riesig.",
+            "fr": "Cette pomme de terre est énorme.",
+            "uk": "Ця картоплина величезна."
+          }
+        }
+      ],
+      "id": "f67d1d33-1841-521d-8018-4501876cebc1",
+      "translations": {
+        "pl": "ziemniak",
+        "es": "patata",
+        "de": "Kartoffel",
+        "fr": "pomme de terre",
+        "uk": "картопля"
+      }
+    },
+    {
+      "term": "onion",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I always cry when I cut an onion.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 32
+            }
+          ],
+          "id": "4b513e28-cbf1-54ba-88ee-615146a18214",
+          "translations": {
+            "pl": "Zawsze płaczę, gdy kroję cebulę.",
+            "es": "Siempre lloro cuando corto una cebolla.",
+            "de": "Ich weine immer, wenn ich eine Zwiebel schneide.",
+            "fr": "Je pleure toujours quand je coupe un oignon.",
+            "uk": "Я завжди плачу, коли ріжу цибулю."
+          }
+        }
+      ],
+      "id": "ea7d8a29-7a63-51b6-addb-f970e63414aa",
+      "translations": {
+        "pl": "cebula",
+        "es": "cebolla",
+        "de": "Zwiebel",
+        "fr": "oignon",
+        "uk": "цибуля"
+      }
+    },
+    {
+      "term": "water",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The water in the sea is cold.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "bff372d0-dd0c-56ac-b2fb-3568e459d1e6",
+          "translations": {
+            "pl": "Woda w morzu jest zimna.",
+            "es": "En el mar el agua está fría.",
+            "de": "Das Wasser im Meer ist kalt.",
+            "fr": "L'eau de la mer est froide.",
+            "uk": "Вода в морі холодна."
+          }
+        }
+      ],
+      "id": "623c81cb-940f-5be0-815a-a0649aa4d2ed",
+      "translations": {
+        "pl": "woda",
+        "es": "agua",
+        "de": "Wasser",
+        "fr": "eau",
+        "uk": "вода"
+      }
+    },
+    {
+      "term": "milk",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The dog drank the cat's milk.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 28
+            }
+          ],
+          "id": "511d698b-deb9-5426-87bc-7f6eb7720cbd",
+          "translations": {
+            "pl": "Pies wypił mleko kota.",
+            "es": "El perro se bebió la leche del gato.",
+            "de": "Der Hund hat die Milch der Katze getrunken.",
+            "fr": "Le chien a bu le lait du chat.",
+            "uk": "Собака випив молоко кота."
+          }
+        }
+      ],
+      "id": "16ca40c9-9922-57aa-a4a7-42840d33cd88",
+      "translations": {
+        "pl": "mleko",
+        "es": "leche",
+        "de": "Milch",
+        "fr": "lait",
+        "uk": "молоко"
+      }
+    },
+    {
+      "term": "coffee",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I drink coffee without sugar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "8f14786b-a3f6-5d67-a969-0bc729396420",
+          "translations": {
+            "pl": "Piję kawę bez cukru.",
+            "es": "Tomo el café sin azúcar.",
+            "de": "Ich trinke Kaffee ohne Zucker.",
+            "fr": "Je bois le café sans sucre.",
+            "uk": "Я п'ю каву без цукру."
+          }
+        }
+      ],
+      "id": "32115313-b512-57f0-ba2c-8ef6215294cf",
+      "translations": {
+        "pl": "kawa",
+        "es": "café",
+        "de": "Kaffee",
+        "fr": "café",
+        "uk": "кава"
+      }
+    },
+    {
+      "term": "tea",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My grandmother drinks tea with honey.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 25
+            }
+          ],
+          "id": "9ad41f12-048b-58dc-be93-4e2351bd5844",
+          "translations": {
+            "pl": "Moja babcia pije herbatę z miodem.",
+            "es": "Mi abuela toma el té con miel.",
+            "de": "Meine Oma trinkt Tee mit Honig.",
+            "fr": "Ma grand-mère boit le thé avec du miel.",
+            "uk": "Моя бабуся п'є чай з медом."
+          }
+        }
+      ],
+      "id": "2a681e9b-25a7-5bff-a2c8-565b740ccafb",
+      "translations": {
+        "pl": "herbata",
+        "es": "té",
+        "de": "Tee",
+        "fr": "thé",
+        "uk": "чай"
+      }
+    },
+    {
+      "term": "juice",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Who is the juice for?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 16
+            }
+          ],
+          "id": "c7c94f2a-489d-577d-94c6-062152959966",
+          "translations": {
+            "pl": "Dla kogo jest sok?",
+            "es": "¿Para quién es el zumo?",
+            "de": "Für wen ist der Saft?",
+            "fr": "Pour qui est le jus ?",
+            "uk": "Для кого сік?"
+          }
+        }
+      ],
+      "id": "1c0bb300-f41a-5bd7-896d-86c3907d5dd6",
+      "translations": {
+        "pl": "sok",
+        "es": "zumo",
+        "de": "Saft",
+        "fr": "jus",
+        "uk": "сік"
+      }
+    },
+    {
+      "term": "beer",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "An alcohol-free beer for me, please.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "db2fab10-52ef-5693-9936-cd22e961d413",
+          "translations": {
+            "pl": "Dla mnie piwo bezalkoholowe, proszę.",
+            "es": "Para mí una cerveza sin alcohol, por favor.",
+            "de": "Für mich bitte ein alkoholfreies Bier.",
+            "fr": "Pour moi, une bière sans alcool, s'il vous plaît.",
+            "uk": "Для мене безалкогольне пиво, будь ласка."
+          }
+        }
+      ],
+      "id": "55484417-87d0-52c6-9572-ba27ad3ae185",
+      "translations": {
+        "pl": "piwo",
+        "es": "cerveza",
+        "de": "Bier",
+        "fr": "bière",
+        "uk": "пиво"
+      }
+    },
+    {
+      "term": "wine",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The guests are bringing the wine.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 32
+            }
+          ],
+          "id": "b6bc0a06-4339-577d-8ad5-fd94fa18acda",
+          "translations": {
+            "pl": "Goście przynoszą wino.",
+            "es": "Los invitados traen el vino.",
+            "de": "Die Gäste bringen den Wein mit.",
+            "fr": "Les invités apportent le vin.",
+            "uk": "Гості приносять вино."
+          }
+        }
+      ],
+      "id": "c6b04728-5388-5df6-bf70-c5a61ad7d5ce",
+      "translations": {
+        "pl": "wino",
+        "es": "vino",
+        "de": "Wein",
+        "fr": "vin",
+        "uk": "вино"
+      }
+    },
+    {
+      "term": "breakfast",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Breakfast is at eight in this hotel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 9
+            }
+          ],
+          "id": "c6e231cd-7faf-557d-874b-89d1828dc049",
+          "translations": {
+            "pl": "W tym hotelu śniadanie jest o ósmej.",
+            "es": "En este hotel el desayuno es a las ocho.",
+            "de": "In diesem Hotel gibt es um acht Frühstück.",
+            "fr": "Dans cet hôtel, le petit-déjeuner est à huit heures.",
+            "uk": "У цьому готелі сніданок о восьмій."
+          }
+        }
+      ],
+      "id": "b219f2e8-b374-52ef-96c7-68cff8bb1b7d",
+      "translations": {
+        "pl": "śniadanie",
+        "es": "desayuno",
+        "de": "Frühstück",
+        "fr": "petit-déjeuner",
+        "uk": "сніданок"
+      }
+    },
+    {
+      "term": "lunch",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dad is making lunch today.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 19
+            }
+          ],
+          "id": "467c7324-a5cd-523c-ad6f-a36380488162",
+          "translations": {
+            "pl": "Dziś tata robi obiad.",
+            "es": "Hoy papá prepara el almuerzo.",
+            "de": "Heute macht Papa das Mittagessen.",
+            "fr": "Aujourd'hui, papa prépare le déjeuner.",
+            "uk": "Сьогодні тато готує обід."
+          }
+        }
+      ],
+      "id": "ee90a4a1-a15f-5501-8a3b-3209a9e8a87d",
+      "translations": {
+        "pl": "obiad",
+        "es": "almuerzo",
+        "de": "Mittagessen",
+        "fr": "déjeuner",
+        "uk": "обід"
+      }
+    },
+    {
+      "term": "dinner",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We wash the dishes after dinner.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 31
+            }
+          ],
+          "id": "8f6361ec-aab6-5f06-b171-d584ac0fdb87",
+          "translations": {
+            "pl": "Po kolacji myjemy talerze.",
+            "es": "Después de la cena lavamos los platos.",
+            "de": "Nach dem Abendessen spülen wir das Geschirr.",
+            "fr": "Après le dîner, nous faisons la vaisselle.",
+            "uk": "Після вечері ми миємо посуд."
+          }
+        }
+      ],
+      "id": "bb0f81fe-aaad-5443-88cb-182839678611",
+      "translations": {
+        "pl": "kolacja",
+        "es": "cena",
+        "de": "Abendessen",
+        "fr": "dîner",
+        "uk": "вечеря"
+      }
+    },
+    {
+      "term": "eat",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can't eat in the library.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 13
+            }
+          ],
+          "id": "919ee1ab-8152-5bdf-b1b3-08c296eb4de0",
+          "translations": {
+            "pl": "Nie wolno jeść w bibliotece.",
+            "es": "No se puede comer en la biblioteca.",
+            "de": "In der Bibliothek darf man nicht essen.",
+            "fr": "On ne peut pas manger dans la bibliothèque.",
+            "uk": "У бібліотеці не можна їсти."
+          }
+        }
+      ],
+      "id": "7029bd90-5457-5dc0-b95f-01840101a512",
+      "translations": {
+        "pl": "jeść",
+        "es": "comer",
+        "de": "essen",
+        "fr": "manger",
+        "uk": "їсти"
+      }
+    },
+    {
+      "term": "drink",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You need to drink more water.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "b37f8f2a-aaca-5a0e-83b8-23f776696bd5",
+          "translations": {
+            "pl": "Musisz pić więcej wody.",
+            "es": "Tienes que beber más agua.",
+            "de": "Du musst mehr Wasser trinken.",
+            "fr": "Tu dois boire plus d'eau.",
+            "uk": "Тобі треба пити більше води."
+          }
+        }
+      ],
+      "id": "39967e7c-8f66-500b-881e-b2bdb0eeb1e4",
+      "translations": {
+        "pl": "pić",
+        "es": "beber",
+        "de": "trinken",
+        "fr": "boire",
+        "uk": "пити"
+      }
+    },
+    {
+      "term": "delicious",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This rice is delicious.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 22
+            }
+          ],
+          "id": "935dad34-9d3d-5a94-a2c6-7e1bfa6d05a2",
+          "translations": {
+            "pl": "Ten ryż jest pyszny.",
+            "es": "Este arroz está delicioso.",
+            "de": "Dieser Reis ist köstlich.",
+            "fr": "Ce riz est délicieux.",
+            "uk": "Цей рис дуже смачний."
+          }
+        }
+      ],
+      "id": "3195ffd3-90a9-5dc9-a07c-b9dd7ba8b731",
+      "translations": {
+        "pl": "pyszny",
+        "es": "delicioso",
+        "de": "köstlich",
+        "fr": "délicieux",
+        "uk": "дуже смачний"
+      }
+    },
+    {
+      "term": "be hungry",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You must be hungry after the trip.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 18
+            }
+          ],
+          "id": "6398f7a5-8c63-54a1-9dff-565721dabca8",
+          "translations": {
+            "pl": "Na pewno jesteś głodny po podróży.",
+            "es": "Debes de tener hambre después del viaje.",
+            "de": "Du musst nach der Reise Hunger haben.",
+            "fr": "Tu dois avoir faim après le voyage.",
+            "uk": "Ти, мабуть, голодний після подорожі."
+          }
+        }
+      ],
+      "id": "9fde8ead-760c-50f6-86e4-f9f73f46ee65",
+      "translations": {
+        "pl": "być głodnym",
+        "es": "tener hambre",
+        "de": "Hunger haben",
+        "fr": "avoir faim",
+        "uk": "бути голодним"
+      }
+    },
+    {
+      "term": "be thirsty",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The dog must be thirsty in this heat.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 23
+            }
+          ],
+          "id": "c5e4744c-35da-5e95-afaa-928a0db8a296",
+          "translations": {
+            "pl": "W tym upale pies na pewno chce pić.",
+            "es": "Con este calor el perro debe de tener sed.",
+            "de": "Bei dieser Hitze muss der Hund Durst haben.",
+            "fr": "Avec cette chaleur, le chien doit avoir soif.",
+            "uk": "У таку спеку собака, мабуть, хоче пити."
+          }
+        }
+      ],
+      "id": "0322550f-2892-5d75-8478-726614a2183d",
+      "translations": {
+        "pl": "chcieć pić",
+        "es": "tener sed",
+        "de": "Durst haben",
+        "fr": "avoir soif",
+        "uk": "хотіти пити"
+      }
+    }
+  ]
+}
