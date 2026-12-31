@@ -1,0 +1,1487 @@
+{
+  "packageId": "e9546f57-e96e-5389-8ff9-d636a99d06f9",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a infância",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na infância passava todos os verões na aldeia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "ca920aa7-d1b0-54ae-9c6c-eccf8c5e97f8",
+          "translations": {
+            "pl": "W dzieciństwie spędzałem każde lato na wsi.",
+            "en": "I spent every summer of my childhood in the country.",
+            "es": "En la infancia pasaba todos los veranos en el pueblo.",
+            "de": "In meiner Kindheit verbrachte ich jeden Sommer auf dem Dorf.",
+            "fr": "Dans mon enfance, je passais tous les étés au village.",
+            "uk": "У дитинстві я щоліта жив у селі."
+          }
+        }
+      ],
+      "id": "b73e9e7c-d54b-5253-86de-6da26602c05a",
+      "translations": {
+        "pl": "dzieciństwo",
+        "en": "childhood",
+        "es": "infancia",
+        "de": "Kindheit",
+        "fr": "enfance",
+        "uk": "дитинство"
+      }
+    },
+    {
+      "term": "a juventude",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na juventude a mãe dançava flamenco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "c7e14811-83be-5166-90af-89e670ade30f",
+          "translations": {
+            "pl": "W młodości mama tańczyła flamenco.",
+            "en": "In her youth, Mum danced flamenco.",
+            "es": "En su juventud mamá bailaba flamenco.",
+            "de": "In ihrer Jugend tanzte Mama Flamenco.",
+            "fr": "Dans sa jeunesse, maman dansait le flamenco.",
+            "uk": "У молодості мама танцювала фламенко."
+          }
+        }
+      ],
+      "id": "e610d99c-bd26-59fd-87c5-733acbac9ed0",
+      "translations": {
+        "pl": "młodość",
+        "en": "youth",
+        "es": "juventud",
+        "de": "Jugend",
+        "fr": "jeunesse",
+        "uk": "молодість"
+      }
+    },
+    {
+      "term": "a velhice",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na velhice foram viver para junto de um lago.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 10
+            }
+          ],
+          "id": "7e83a2cb-d331-5058-a432-32e92ca5b9e3",
+          "translations": {
+            "pl": "Na starość zamieszkali nad jeziorem.",
+            "en": "In their old age they moved to a lake.",
+            "es": "En la vejez se fueron a vivir junto a un lago.",
+            "de": "Im Alter zogen sie an einen See.",
+            "fr": "Dans leur vieillesse, ils sont allés vivre au bord d'un lac.",
+            "uk": "На старість вони оселилися біля озера."
+          }
+        }
+      ],
+      "id": "c49657dc-73ab-595c-ab26-f76b64e100cf",
+      "translations": {
+        "pl": "starość",
+        "en": "old age",
+        "es": "vejez",
+        "de": "Alter",
+        "fr": "vieillesse",
+        "uk": "старість"
+      }
+    },
+    {
+      "term": "o adolescente",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Um adolescente precisa de dormir mais do que um adulto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 14
+            }
+          ],
+          "id": "3a1eae12-6ad0-528d-8b9f-6f15c373ad70",
+          "translations": {
+            "pl": "Nastolatek potrzebuje więcej snu niż dorosły.",
+            "en": "A teenager needs more sleep than an adult.",
+            "es": "Un adolescente necesita dormir más que un adulto.",
+            "de": "Ein Teenager braucht mehr Schlaf als ein Erwachsener.",
+            "fr": "Un adolescent a besoin de plus de sommeil qu'un adulte.",
+            "uk": "Підліток потребує більше сну, ніж дорослий."
+          }
+        }
+      ],
+      "id": "2ec03b0f-292f-53ac-a116-50d770e4ed3d",
+      "translations": {
+        "pl": "nastolatek",
+        "en": "teenager",
+        "es": "adolescente",
+        "de": "Teenager",
+        "fr": "adolescent",
+        "uk": "підліток"
+      }
+    },
+    {
+      "term": "o adulto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada criança deve entrar com um adulto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "5dda0e4f-b48f-5df8-ac55-b4cda09e8e13",
+          "translations": {
+            "pl": "Każde dziecko musi wejść z dorosłym.",
+            "en": "Every child must be with an adult.",
+            "es": "Cada niño debe entrar con un adulto.",
+            "de": "Ein Erwachsener muss jedes Kind begleiten.",
+            "fr": "Chaque enfant doit être accompagné d'un adulte.",
+            "uk": "Кожну дитину має супроводжувати дорослий."
+          }
+        }
+      ],
+      "id": "91596971-c0c8-5b31-8fef-b81b979f3516",
+      "translations": {
+        "pl": "dorosły",
+        "en": "adult",
+        "es": "adulto",
+        "de": "Erwachsener",
+        "fr": "adulte",
+        "uk": "дорослий"
+      }
+    },
+    {
+      "term": "o reformado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Um reformado do prédio aprende japonês.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "a50263d5-8347-5a15-b0be-3e2df32dd096",
+          "translations": {
+            "pl": "Emeryt z parteru uczy się japońskiego.",
+            "en": "The pensioner on the ground floor is learning Japanese.",
+            "es": "Un jubilado del edificio aprende japonés.",
+            "de": "Ein Rentner aus dem Haus lernt Japanisch.",
+            "fr": "Un retraité de l'immeuble apprend le japonais.",
+            "uk": "Пенсіонер із нашого будинку вчить японську."
+          }
+        }
+      ],
+      "id": "9abfeecd-aaa6-5502-8279-e5c669bca9b3",
+      "translations": {
+        "pl": "emeryt",
+        "en": "pensioner",
+        "es": "jubilado",
+        "de": "Rentner",
+        "fr": "retraité",
+        "uk": "пенсіонер"
+      }
+    },
+    {
+      "term": "a geração",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha geração cresceu sem telemóveis.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "cb7ef1e7-4cc2-5863-99e2-08da8e27fae2",
+          "translations": {
+            "pl": "Moje pokolenie dorastało bez komórek.",
+            "en": "My generation grew up without mobile phones.",
+            "es": "Mi generación creció sin móviles.",
+            "de": "Meine Generation ist ohne Handys aufgewachsen.",
+            "fr": "Ma génération a grandi sans téléphones portables.",
+            "uk": "Моє покоління зростало без мобільних."
+          }
+        }
+      ],
+      "id": "968a1fdd-7783-599b-842f-4a93da453421",
+      "translations": {
+        "pl": "pokolenie",
+        "en": "generation",
+        "es": "generación",
+        "de": "Generation",
+        "fr": "génération",
+        "uk": "покоління"
+      }
+    },
+    {
+      "term": "os antepassados",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Da Ucrânia vieram os meus antepassados.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 38
+            }
+          ],
+          "id": "9aa886f3-033d-5618-96d5-8d01206ed4bc",
+          "translations": {
+            "pl": "Moi przodkowie przyjechali tu z Ukrainy.",
+            "en": "My ancestors came here from Ukraine.",
+            "es": "De Ucrania vinieron mis antepasados.",
+            "de": "Meine Vorfahren kamen aus der Ukraine.",
+            "fr": "Mes ancêtres sont venus d'Ukraine.",
+            "uk": "Мої предки приїхали сюди з України."
+          }
+        }
+      ],
+      "id": "55a3d203-686f-5050-b65e-4c285d7be2fb",
+      "translations": {
+        "pl": "przodkowie",
+        "en": "ancestors",
+        "es": "antepasados",
+        "de": "Vorfahren",
+        "fr": "ancêtres",
+        "uk": "предки"
+      }
+    },
+    {
+      "term": "o divórcio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Continuam amigos depois do divórcio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 35
+            }
+          ],
+          "id": "0df5c627-7c79-5230-a3fe-2d1daf9c770f",
+          "translations": {
+            "pl": "Po rozwodzie nadal są przyjaciółmi.",
+            "en": "They're still friends after the divorce.",
+            "es": "Siguen siendo amigos después del divorcio.",
+            "de": "Nach der Scheidung sind sie noch immer befreundet.",
+            "fr": "Ils sont restés amis après le divorce.",
+            "uk": "Після розлучення вони лишилися друзями."
+          }
+        }
+      ],
+      "id": "234850a7-1a57-5072-98c5-4b3f2c74c211",
+      "translations": {
+        "pl": "rozwód",
+        "en": "divorce",
+        "es": "divorcio",
+        "de": "Scheidung",
+        "fr": "divorce",
+        "uk": "розлучення"
+      }
+    },
+    {
+      "term": "a morte",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Depois da morte do avô vendemos a casa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "7afb44f4-aafd-54f0-868d-a28e70db0c92",
+          "translations": {
+            "pl": "Po śmierci dziadka sprzedaliśmy dom.",
+            "en": "After my grandfather's death we sold the house.",
+            "es": "Tras la muerte del abuelo vendimos la casa.",
+            "de": "Nach dem Tod meines Opas verkauften wir das Haus.",
+            "fr": "Après la mort de grand-père, nous avons vendu la maison.",
+            "uk": "Після смерті дідуся ми продали будинок."
+          }
+        }
+      ],
+      "id": "181cfda6-18fb-5651-84bc-7d34c1c9e213",
+      "translations": {
+        "pl": "śmierć",
+        "en": "death",
+        "es": "muerte",
+        "de": "Tod",
+        "fr": "mort",
+        "uk": "смерть"
+      }
+    },
+    {
+      "term": "a memória",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho boa memória para caras.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 17
+            }
+          ],
+          "id": "f9d53087-1e7d-5ba3-a9aa-f0811799962a",
+          "translations": {
+            "pl": "Mam dobrą pamięć do twarzy.",
+            "en": "I have a good memory for faces.",
+            "es": "Tengo buena memoria para las caras.",
+            "de": "Ich habe ein gutes Gedächtnis für Gesichter.",
+            "fr": "J'ai une bonne mémoire des visages.",
+            "uk": "У мене добра пам'ять на обличчя."
+          }
+        }
+      ],
+      "id": "ee06c404-3e30-5800-875e-13949d8d0a42",
+      "translations": {
+        "pl": "pamięć",
+        "en": "memory",
+        "es": "memoria",
+        "de": "Gedächtnis",
+        "fr": "mémoire",
+        "uk": "пам'ять"
+      }
+    },
+    {
+      "term": "nascer",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O primeiro filho deles vai nascer em maio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 33
+            }
+          ],
+          "id": "c3ef0ffe-b940-5573-a67b-2041c5eff481",
+          "translations": {
+            "pl": "Ich pierwsze dziecko ma się urodzić w maju.",
+            "en": "Their first child is due to be born in May.",
+            "es": "Su primer hijo va a nacer en mayo.",
+            "de": "Ihr erstes Kind soll im Mai geboren werden.",
+            "fr": "Leur premier enfant va naître en mai.",
+            "uk": "Їхня перша дитина має народитися в травні."
+          }
+        }
+      ],
+      "id": "27def88d-8bf2-5273-8448-e60a9f0b8076",
+      "translations": {
+        "pl": "rodzić się",
+        "en": "be born",
+        "es": "nacer",
+        "de": "geboren werden",
+        "fr": "naître",
+        "uk": "народжуватися"
+      }
+    },
+    {
+      "term": "crescer",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É bom crescer com irmãos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 13
+            }
+          ],
+          "id": "6f9485cd-dc76-5792-9729-468f972f690b",
+          "translations": {
+            "pl": "Dobrze jest dorastać z rodzeństwem.",
+            "en": "It's nice to grow up with brothers and sisters.",
+            "es": "Es bonito crecer con hermanos.",
+            "de": "Es ist schön, mit Geschwistern aufzuwachsen.",
+            "fr": "C'est bien de grandir avec des frères et sœurs.",
+            "uk": "Добре зростати з братами й сестрами."
+          }
+        }
+      ],
+      "id": "3fd61aea-091f-555c-9949-79b20bf73e48",
+      "translations": {
+        "pl": "dorastać",
+        "en": "grow up",
+        "es": "crecer",
+        "de": "aufwachsen",
+        "fr": "grandir",
+        "uk": "зростати"
+      }
+    },
+    {
+      "term": "morrer",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ninguém quer morrer sozinho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "66b4bad3-69e6-56dd-91f6-8ccc751623ef",
+          "translations": {
+            "pl": "Nikt nie chce umrzeć w samotności.",
+            "en": "Nobody wants to die alone.",
+            "es": "Nadie quiere morir solo.",
+            "de": "Niemand will allein sterben.",
+            "fr": "Personne ne veut mourir seul.",
+            "uk": "Ніхто не хоче помирати на самоті."
+          }
+        }
+      ],
+      "id": "6d691a1e-c1c8-55f8-bddc-081163151c96",
+      "translations": {
+        "pl": "umierać",
+        "en": "die",
+        "es": "morir",
+        "de": "sterben",
+        "fr": "mourir",
+        "uk": "помирати"
+      }
+    },
+    {
+      "term": "reformar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ele gostava de reformar-se antes dos sessenta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 26
+            }
+          ],
+          "id": "5b561e9a-bb75-5c0d-942f-9f9364d84e1c",
+          "translations": {
+            "pl": "Chciałby przejść na emeryturę przed sześćdziesiątką.",
+            "en": "He'd like to retire before he's sixty.",
+            "es": "Le gustaría jubilarse antes de los sesenta.",
+            "de": "Er möchte vor sechzig in Rente gehen.",
+            "fr": "Il aimerait prendre sa retraite avant soixante ans.",
+            "uk": "Він хотів би вийти на пенсію до шістдесяти."
+          }
+        }
+      ],
+      "id": "c5a27c52-db8e-5ade-b279-6da36b0500e8",
+      "translations": {
+        "pl": "przechodzić na emeryturę",
+        "en": "retire",
+        "es": "jubilarse",
+        "de": "in Rente gehen",
+        "fr": "prendre sa retraite",
+        "uk": "виходити на пенсію"
+      }
+    },
+    {
+      "term": "apaixonar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nunca é tarde para apaixonar-se.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 31
+            }
+          ],
+          "id": "2ee28718-e6cd-505c-816c-cd5ecfd9c043",
+          "translations": {
+            "pl": "Nigdy nie jest za późno, żeby się zakochać.",
+            "en": "It's never too late to fall in love.",
+            "es": "Nunca es tarde para enamorarse.",
+            "de": "Es ist nie zu spät, sich zu verlieben.",
+            "fr": "Il n'est jamais trop tard pour tomber amoureux.",
+            "uk": "Ніколи не пізно закохатися."
+          }
+        }
+      ],
+      "id": "acf88831-f59a-5a15-955b-36f9be66a4dd",
+      "translations": {
+        "pl": "zakochać się",
+        "en": "fall in love",
+        "es": "enamorarse",
+        "de": "sich verlieben",
+        "fr": "tomber amoureux",
+        "uk": "закохатися"
+      }
+    },
+    {
+      "term": "mudar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tiveram de mudar-se por causa do trabalho dela.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 19
+            }
+          ],
+          "id": "eceabe63-bd38-5656-9e78-2b11b4f845db",
+          "translations": {
+            "pl": "Musieli przeprowadzić się ze względu na jej pracę.",
+            "en": "They had to move house because of her job.",
+            "es": "Tuvieron que mudarse por el trabajo de ella.",
+            "de": "Sie mussten wegen ihrer Arbeit umziehen.",
+            "fr": "Ils ont dû déménager pour son travail.",
+            "uk": "Їм довелося переїжджати через її роботу."
+          }
+        }
+      ],
+      "id": "65616cf5-a870-535f-a779-d5ea2df2bb65",
+      "translations": {
+        "pl": "przeprowadzać się",
+        "en": "move house",
+        "es": "mudarse",
+        "de": "umziehen",
+        "fr": "déménager",
+        "uk": "переїжджати"
+      }
+    },
+    {
+      "term": "o passado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não se pode mudar o passado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "88efffa5-07cb-51b6-8bea-c5dcaeb31b1a",
+          "translations": {
+            "pl": "Nie da się zmienić przeszłości.",
+            "en": "You can't change the past.",
+            "es": "No se puede cambiar el pasado.",
+            "de": "Die Vergangenheit kann man nicht ändern.",
+            "fr": "On ne peut pas changer le passé.",
+            "uk": "Минуле змінити неможливо."
+          }
+        }
+      ],
+      "id": "8b0d28fe-57f5-5b7a-83a3-3aa157aa4fb9",
+      "translations": {
+        "pl": "przeszłość",
+        "en": "the past",
+        "es": "pasado",
+        "de": "Vergangenheit",
+        "fr": "passé",
+        "uk": "минуле"
+      }
+    },
+    {
+      "term": "o futuro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O que gostavas de fazer no futuro?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 33
+            }
+          ],
+          "id": "102bfb41-0d1c-5799-9d06-3065ebc61f40",
+          "translations": {
+            "pl": "Co chciałbyś robić w przyszłości?",
+            "en": "What would you like to do in the future?",
+            "es": "¿Qué te gustaría hacer en el futuro?",
+            "de": "Was möchtest du in Zukunft machen?",
+            "fr": "Qu'aimerais-tu faire à l'avenir ?",
+            "uk": "Що б ти хотів робити в майбутньому?"
+          }
+        }
+      ],
+      "id": "26b4a7d6-3015-584f-9b6e-f1bb6a79d710",
+      "translations": {
+        "pl": "przyszłość",
+        "en": "the future",
+        "es": "futuro",
+        "de": "Zukunft",
+        "fr": "avenir",
+        "uk": "майбутнє"
+      }
+    },
+    {
+      "term": "o século",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta casa foi construída no século passado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 34
+            }
+          ],
+          "id": "8695bdd3-76e2-5982-b06c-f25e18e4df6d",
+          "translations": {
+            "pl": "Ten dom zbudowano w ubiegłym wieku.",
+            "en": "This house was built in the last century.",
+            "es": "Esta casa se construyó el siglo pasado.",
+            "de": "Dieses Haus wurde im letzten Jahrhundert gebaut.",
+            "fr": "Cette maison a été construite au siècle dernier.",
+            "uk": "Цей будинок збудували в минулому столітті."
+          }
+        }
+      ],
+      "id": "f4cda25e-cb04-5a86-8c6c-58258e64f5f2",
+      "translations": {
+        "pl": "wiek (stulecie)",
+        "en": "century",
+        "es": "siglo",
+        "de": "Jahrhundert",
+        "fr": "siècle",
+        "uk": "століття"
+      }
+    },
+    {
+      "term": "a mudança",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ter um filho é uma mudança enorme.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 26
+            }
+          ],
+          "id": "eeed525c-e228-5966-9055-62941aa54581",
+          "translations": {
+            "pl": "Narodziny dziecka to duża zmiana.",
+            "en": "Having a baby is a major change.",
+            "es": "Tener un hijo es un gran cambio.",
+            "de": "Ein Kind zu bekommen ist eine große Veränderung.",
+            "fr": "Avoir un enfant, c'est un grand changement.",
+            "uk": "Народження дитини — це велика зміна."
+          }
+        }
+      ],
+      "id": "b0574a26-4948-58d3-9105-2db998619869",
+      "translations": {
+        "pl": "zmiana",
+        "en": "major change",
+        "es": "gran cambio",
+        "de": "Veränderung",
+        "fr": "changement",
+        "uk": "зміна"
+      }
+    },
+    {
+      "term": "o progresso",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nem sempre traz uma vida melhor o progresso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 43
+            }
+          ],
+          "id": "5e2f4393-a2fa-5f72-8b21-6a642261b50e",
+          "translations": {
+            "pl": "Postęp nie zawsze oznacza lepsze życie.",
+            "en": "Progress doesn't always mean a better life.",
+            "es": "No siempre trae una vida mejor el progreso.",
+            "de": "Fortschritt bedeutet nicht immer ein besseres Leben.",
+            "fr": "Le progrès n'apporte pas toujours une vie meilleure.",
+            "uk": "Прогрес не завжди приносить краще життя."
+          }
+        }
+      ],
+      "id": "43bdf350-4e4b-5657-b393-71d9a2974ea2",
+      "translations": {
+        "pl": "postęp",
+        "en": "progress",
+        "es": "progreso",
+        "de": "Fortschritt",
+        "fr": "progrès",
+        "uk": "прогрес"
+      }
+    },
+    {
+      "term": "a invenção",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Que invenção mudou mais o mundo?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 12
+            }
+          ],
+          "id": "4f62319b-1447-56cd-97d7-b4c172ce35d6",
+          "translations": {
+            "pl": "Jaki wynalazek zmienił świat najbardziej?",
+            "en": "Which invention has changed the world the most?",
+            "es": "¿Qué invento ha cambiado más el mundo?",
+            "de": "Welche Erfindung hat die Welt am meisten verändert?",
+            "fr": "Quelle invention a le plus changé le monde ?",
+            "uk": "Який винахід найбільше змінив світ?"
+          }
+        }
+      ],
+      "id": "b93c245a-45ef-5723-92d9-32d2a1b8044c",
+      "translations": {
+        "pl": "wynalazek",
+        "en": "invention",
+        "es": "invento",
+        "de": "Erfindung",
+        "fr": "invention",
+        "uk": "винахід"
+      }
+    },
+    {
+      "term": "o costume",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Perdeu-se o costume de escrever cartas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "02a68c37-6259-5843-a8e0-195c217fd2ee",
+          "translations": {
+            "pl": "Zniknął zwyczaj pisania listów.",
+            "en": "The custom of writing letters has disappeared.",
+            "es": "Se ha perdido la costumbre de escribir cartas.",
+            "de": "Der Brauch, Briefe zu schreiben, ist verschwunden.",
+            "fr": "La coutume d'écrire des lettres a disparu.",
+            "uk": "Зник звичай писати листи."
+          }
+        }
+      ],
+      "id": "4c685925-73bd-5101-8e28-c299e9e8befe",
+      "translations": {
+        "pl": "zwyczaj",
+        "en": "custom",
+        "es": "costumbre",
+        "de": "Brauch",
+        "fr": "coutume",
+        "uk": "звичай"
+      }
+    },
+    {
+      "term": "o brinquedo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu brinquedo preferido era um cavalo de madeira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 15
+            }
+          ],
+          "id": "0d6cf626-49eb-5ecc-8fa5-50da042980e4",
+          "translations": {
+            "pl": "Moją ulubioną zabawką był drewniany konik.",
+            "en": "My favourite toy was a wooden horse.",
+            "es": "Mi juguete preferido era un caballo de madera.",
+            "de": "Mein liebstes Spielzeug war ein Holzpferd.",
+            "fr": "Mon jouet préféré était un cheval en bois.",
+            "uk": "Моєю улюбленою іграшкою був дерев'яний коник."
+          }
+        }
+      ],
+      "id": "7cc46642-a3e3-53c1-a822-67f8361f04c4",
+      "translations": {
+        "pl": "zabawka",
+        "en": "toy",
+        "es": "juguete",
+        "de": "Spielzeug",
+        "fr": "jouet",
+        "uk": "іграшка"
+      }
+    },
+    {
+      "term": "a boneca",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta boneca era da minha bisavó.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 11
+            }
+          ],
+          "id": "7e14eaf4-5255-5bdf-b560-fcafbd5f8083",
+          "translations": {
+            "pl": "Ta lalka należała do mojej prababci.",
+            "en": "This doll belonged to my great-grandmother.",
+            "es": "Esta muñeca era de mi bisabuela.",
+            "de": "Diese Puppe gehörte meiner Urgroßmutter.",
+            "fr": "Cette poupée était à mon arrière-grand-mère.",
+            "uk": "Ця лялька належала моїй прабабусі."
+          }
+        }
+      ],
+      "id": "5513b5c4-7153-5528-a59c-5af6a409b7d9",
+      "translations": {
+        "pl": "lalka",
+        "en": "doll",
+        "es": "muñeca",
+        "de": "Puppe",
+        "fr": "poupée",
+        "uk": "лялька"
+      }
+    },
+    {
+      "term": "a carta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Encontrei no sótão uma carta de amor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 28
+            }
+          ],
+          "id": "887a127c-6f2f-5d67-a81f-802d006d2a25",
+          "translations": {
+            "pl": "Znalazłam na strychu list miłosny.",
+            "en": "I found a love letter in the attic.",
+            "es": "Encontré en el desván una carta de amor.",
+            "de": "Auf dem Dachboden fand ich einen Brief voller Liebe.",
+            "fr": "J'ai trouvé une lettre d'amour au grenier.",
+            "uk": "На горищі я знайшла любовний лист."
+          }
+        }
+      ],
+      "id": "d69fdfb7-d125-5439-9335-af1d3d6a0900",
+      "translations": {
+        "pl": "list",
+        "en": "letter",
+        "es": "carta de amor",
+        "de": "Brief",
+        "fr": "lettre",
+        "uk": "лист"
+      }
+    },
+    {
+      "term": "antiquado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu tio é um pouco antiquado e escreve à mão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "2e9b73eb-d82d-5137-a056-5699551fc00f",
+          "translations": {
+            "pl": "Mój wujek jest trochę staroświecki i pisze ręcznie.",
+            "en": "My uncle is a bit old-fashioned and writes by hand.",
+            "es": "Mi tío es algo anticuado y escribe a mano.",
+            "de": "Mein Onkel ist etwas altmodisch und schreibt mit der Hand.",
+            "fr": "Mon oncle est un peu démodé et écrit à la main.",
+            "uk": "Мій дядько трохи старомодний і пише від руки."
+          }
+        }
+      ],
+      "id": "e4ae99d8-c79c-59c4-a80c-c28448f2a889",
+      "translations": {
+        "pl": "staroświecki",
+        "en": "old-fashioned",
+        "es": "anticuado",
+        "de": "altmodisch",
+        "fr": "démodé",
+        "uk": "старомодний"
+      }
+    },
+    {
+      "term": "pobre",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O lugar era pobre até chegar o comboio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "e71a35f9-5ab8-5afe-a342-1c2c5c4eb7b8",
+          "translations": {
+            "pl": "Region był biedny, dopóki nie zbudowano kolei.",
+            "en": "The region was poor until the railway was built.",
+            "es": "El pueblo era pobre hasta que llegó el tren.",
+            "de": "Das Dorf war arm, bis die Eisenbahn kam.",
+            "fr": "Le village était pauvre avant l'arrivée du train.",
+            "uk": "Край був бідний, доки не збудували залізницю."
+          }
+        }
+      ],
+      "id": "26229111-73c9-5e6c-b583-838886b5276c",
+      "translations": {
+        "pl": "biedny",
+        "en": "poor",
+        "es": "pobre",
+        "de": "arm",
+        "fr": "pauvre",
+        "uk": "бідний"
+      }
+    },
+    {
+      "term": "rico",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sonhava ser rico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "ab014b18-8dfe-52f2-baf0-59cd1df3e075",
+          "translations": {
+            "pl": "Marzył, żeby zostać bogaty i sławny.",
+            "en": "He dreamed of being rich.",
+            "es": "Soñaba con ser rico.",
+            "de": "Er träumte davon, reich zu sein.",
+            "fr": "Il rêvait d'être riche.",
+            "uk": "Він мріяв стати багатий."
+          }
+        }
+      ],
+      "id": "a6508b34-e16b-5667-acab-a706c825a162",
+      "translations": {
+        "pl": "bogaty",
+        "en": "rich",
+        "es": "rico",
+        "de": "reich",
+        "fr": "riche",
+        "uk": "багатий"
+      }
+    },
+    {
+      "term": "antigamente",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nesta casa antigamente viviam três famílias.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 22
+            }
+          ],
+          "id": "a8d348ad-91ff-5901-9db2-1a969709cf19",
+          "translations": {
+            "pl": "Dawniej w tym domu mieszkały trzy rodziny.",
+            "en": "In the old days three families lived in this house.",
+            "es": "En esta casa antiguamente vivían tres familias.",
+            "de": "In diesem Haus wohnten früher drei Familien.",
+            "fr": "Autrefois, trois familles vivaient dans cette maison.",
+            "uk": "Колись у цьому будинку жили три родини."
+          }
+        }
+      ],
+      "id": "43049885-61cc-5a56-b37a-41a3949f6cd7",
+      "translations": {
+        "pl": "dawniej",
+        "en": "in the old days",
+        "es": "antiguamente",
+        "de": "früher",
+        "fr": "autrefois",
+        "uk": "колись"
+      }
+    },
+    {
+      "term": "atualmente",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quase ninguém usa relógio atualmente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 36
+            }
+          ],
+          "id": "249ec69c-7750-53a7-b79b-52331edcbe88",
+          "translations": {
+            "pl": "Obecnie prawie nikt nie nosi zegarka.",
+            "en": "Nowadays hardly anyone wears a watch.",
+            "es": "Casi nadie lleva reloj actualmente.",
+            "de": "Heutzutage trägt kaum jemand eine Uhr.",
+            "fr": "De nos jours, presque personne ne porte de montre.",
+            "uk": "Нині майже ніхто не носить годинника."
+          }
+        }
+      ],
+      "id": "f5b5349e-375b-5371-b2e8-e9068bd4aad8",
+      "translations": {
+        "pl": "obecnie",
+        "en": "nowadays",
+        "es": "actualmente",
+        "de": "heutzutage",
+        "fr": "de nos jours",
+        "uk": "нині"
+      }
+    },
+    {
+      "term": "o desejo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se tivesses um desejo, o que pedias?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "b44ecf67-d5e1-5e37-a239-ae6b12c3dcd9",
+          "translations": {
+            "pl": "Gdybyś miał jedno życzenie, o co byś poprosił?",
+            "en": "If you had one wish, what would you ask for?",
+            "es": "Si tuvieras un deseo, ¿qué pedirías?",
+            "de": "Wenn du einen Wunsch frei hättest, was würdest du dir wünschen?",
+            "fr": "Si tu avais un souhait, que demanderais-tu ?",
+            "uk": "Якби ти мав одне бажання, про що б попросив?"
+          }
+        }
+      ],
+      "id": "cb8eafd2-a5b6-5f46-85ca-e6b6697bfc69",
+      "translations": {
+        "pl": "marzenie; życzenie",
+        "en": "wish",
+        "es": "deseo",
+        "de": "Wunsch",
+        "fr": "souhait",
+        "uk": "бажання"
+      }
+    },
+    {
+      "term": "o objetivo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu objetivo é correr uma maratona.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "8998981b-2b5e-5530-b655-1491fc56cc40",
+          "translations": {
+            "pl": "Moim życiowym celem jest przebiec maraton.",
+            "en": "My goal in life is to run a marathon.",
+            "es": "Mi meta es correr un maratón.",
+            "de": "Mein Ziel ist es, einen Marathon zu laufen.",
+            "fr": "Mon but est de courir un marathon.",
+            "uk": "Моя мета — пробігти марафон."
+          }
+        }
+      ],
+      "id": "d64c653e-a93c-57f0-bc1e-4fd56084936b",
+      "translations": {
+        "pl": "cel",
+        "en": "goal in life",
+        "es": "meta",
+        "de": "Ziel",
+        "fr": "but",
+        "uk": "мета"
+      }
+    },
+    {
+      "term": "o conselho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dou-te um conselho: não tenhas pressa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 18
+            }
+          ],
+          "id": "7ac9e23d-5c67-53ec-8cd2-c6bb5f02d602",
+          "translations": {
+            "pl": "Dam ci jedną radę: nie śpiesz się.",
+            "en": "I'll give you one piece of advice: take your time.",
+            "es": "Te doy un consejo: no tengas prisa.",
+            "de": "Ich gebe dir einen Ratschlag: Lass dir Zeit.",
+            "fr": "Je te donne un conseil : prends ton temps.",
+            "uk": "Дам тобі одну пораду: не поспішай."
+          }
+        }
+      ],
+      "id": "3f640248-b25a-5c12-a471-895c0f844429",
+      "translations": {
+        "pl": "rada",
+        "en": "piece of advice",
+        "es": "consejo",
+        "de": "Ratschlag",
+        "fr": "conseil",
+        "uk": "порада"
+      }
+    },
+    {
+      "term": "a superstição",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É só uma superstição, os gatos pretos não trazem nada de mau.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 20
+            }
+          ],
+          "id": "df85d6dd-acbd-55dd-b622-b64c74eb76b2",
+          "translations": {
+            "pl": "To tylko przesąd, czarny kot nie przynosi pecha.",
+            "en": "It's just a superstition, black cats don't bring bad luck.",
+            "es": "Es solo una superstición, los gatos negros no traen nada malo.",
+            "de": "Das ist nur Aberglaube, schwarze Katzen bringen kein Unglück.",
+            "fr": "Ce n'est qu'une superstition, les chats noirs ne portent pas malheur.",
+            "uk": "Це лише забобон, чорні коти не приносять нещастя."
+          }
+        }
+      ],
+      "id": "a5e985ff-08f0-51f6-8cab-33a54747af13",
+      "translations": {
+        "pl": "przesąd",
+        "en": "superstition",
+        "es": "superstición",
+        "de": "Aberglaube",
+        "fr": "superstition",
+        "uk": "забобон"
+      }
+    },
+    {
+      "term": "o azar",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Que azar, perdemos o autocarro outra vez!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "a522ef72-4405-5164-bf41-55066f06d77c",
+          "translations": {
+            "pl": "Co za pech, znowu przegapiliśmy autobus!",
+            "en": "What bad luck, we've missed the bus again!",
+            "es": "¡Qué mala suerte, hemos perdido otra vez el autobús!",
+            "de": "So ein Pech, wir haben den Bus schon wieder verpasst!",
+            "fr": "Quelle malchance, on a encore raté le bus !",
+            "uk": "Яка невдача, ми знову запізнилися на автобус!"
+          }
+        }
+      ],
+      "id": "61925c42-9535-5a22-a3c0-622555d3ceb8",
+      "translations": {
+        "pl": "pech",
+        "en": "bad luck",
+        "es": "mala suerte",
+        "de": "Pech",
+        "fr": "malchance",
+        "uk": "невдача"
+      }
+    },
+    {
+      "term": "sonhar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É normal sonhar com viver junto ao mar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "b63abe77-73e1-509d-8b07-1e22596989eb",
+          "translations": {
+            "pl": "To normalne marzyć o życiu nad morzem.",
+            "en": "It's normal to dream of living by the sea.",
+            "es": "Es normal soñar con vivir junto al mar.",
+            "de": "Es ist normal, von einem Leben am Meer zu träumen.",
+            "fr": "C'est normal de rêver de vivre au bord de la mer.",
+            "uk": "Це нормально — мріяти про життя біля моря."
+          }
+        }
+      ],
+      "id": "c81c4b54-e9f7-554c-a8ad-cc61f63d356f",
+      "translations": {
+        "pl": "marzyć",
+        "en": "dream of",
+        "es": "soñar",
+        "de": "träumen",
+        "fr": "rêver",
+        "uk": "мріяти"
+      }
+    },
+    {
+      "term": "prometer",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não posso prometer nada, mas vou tentar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 18
+            }
+          ],
+          "id": "55640568-2673-5cfa-8770-654bab609489",
+          "translations": {
+            "pl": "Nie mogę niczego obiecać, ale spróbuję.",
+            "en": "I can't promise anything, but I'll try.",
+            "es": "No puedo prometer nada, pero lo intentaré.",
+            "de": "Ich kann nichts versprechen, aber ich versuche es.",
+            "fr": "Je ne peux rien promettre, mais j'essaierai.",
+            "uk": "Я не можу нічого обіцяти, але спробую."
+          }
+        }
+      ],
+      "id": "c35c219f-dae2-56b5-8ef5-6a941941556a",
+      "translations": {
+        "pl": "obiecywać",
+        "en": "promise",
+        "es": "prometer",
+        "de": "versprechen",
+        "fr": "promettre",
+        "uk": "обіцяти"
+      }
+    },
+    {
+      "term": "decidir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tens de decidir antes de sexta-feira.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "864f6093-87e4-5061-868c-acaa4d22c5c4",
+          "translations": {
+            "pl": "Musisz zdecydować przed piątkiem.",
+            "en": "You have to decide before Friday.",
+            "es": "Tienes que decidir antes del viernes.",
+            "de": "Du musst vor Freitag entscheiden.",
+            "fr": "Tu dois décider avant vendredi.",
+            "uk": "Ти маєш вирішити до п'ятниці."
+          }
+        }
+      ],
+      "id": "f03bf742-01ea-5ac5-b2b2-d0db6725d43e",
+      "translations": {
+        "pl": "decydować",
+        "en": "decide",
+        "es": "decidir",
+        "de": "entscheiden",
+        "fr": "décider",
+        "uk": "вирішувати"
+      }
+    }
+  ]
+}

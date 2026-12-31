@@ -1,0 +1,1302 @@
+{
+  "packageId": "cde36307-5060-51f8-8eaf-5e8fbe7e3b23",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "la arena",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quemaba tanto la arena que no se podía andar descalzo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "fda0321f-2455-5f80-8a86-002584a1a4fc",
+          "translations": {
+            "pl": "Piasek był tak gorący, że nie dało się iść boso.",
+            "en": "The sand was so hot that we couldn't walk barefoot.",
+            "de": "Der Sand war so heiß, dass man nicht barfuß gehen konnte.",
+            "fr": "Le sable était si chaud qu'on ne pouvait pas marcher pieds nus.",
+            "uk": "Пісок був такий гарячий, що годі було йти босоніж."
+          }
+        }
+      ],
+      "id": "c33232e5-f4bd-556f-a04e-af900b10dcb1",
+      "translations": {
+        "pl": "piasek",
+        "en": "sand",
+        "de": "Sand",
+        "fr": "sable",
+        "uk": "пісок"
+      }
+    },
+    {
+      "term": "la ola",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una ola enorme tiró a mi hermano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 7
+            }
+          ],
+          "id": "edd163e7-c2d9-5b4c-aa91-22987632b205",
+          "translations": {
+            "pl": "Wielka fala przewróciła mojego brata.",
+            "en": "A huge wave knocked my brother over.",
+            "de": "Eine riesige Welle hat meinen Bruder umgeworfen.",
+            "fr": "Une énorme vague a renversé mon frère.",
+            "uk": "Величезна хвиля збила мого брата з ніг."
+          }
+        }
+      ],
+      "id": "838068d0-fa3b-5e35-b39d-870983aeb9c5",
+      "translations": {
+        "pl": "fala",
+        "en": "wave",
+        "de": "Welle",
+        "fr": "vague",
+        "uk": "хвиля"
+      }
+    },
+    {
+      "term": "la orilla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Paseamos por la orilla hasta que se hizo de noche.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 22
+            }
+          ],
+          "id": "9f91f048-7db7-5c3f-b1ef-7495c8641914",
+          "translations": {
+            "pl": "Spacerowaliśmy brzegiem, aż zrobiło się ciemno.",
+            "en": "We walked along the shore until it got dark.",
+            "de": "Wir gingen am Ufer spazieren, bis es dunkel wurde.",
+            "fr": "Nous nous sommes promenés sur le rivage jusqu'à la nuit.",
+            "uk": "Ми гуляли берегом, доки не стемніло."
+          }
+        }
+      ],
+      "id": "ef6e7ba6-fbbe-5812-af68-ab277ff32a73",
+      "translations": {
+        "pl": "brzeg",
+        "en": "shore",
+        "de": "Ufer",
+        "fr": "rivage",
+        "uk": "берег"
+      }
+    },
+    {
+      "term": "la costa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde el faro se ve toda la costa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 33
+            }
+          ],
+          "id": "2e096a07-eae1-50e0-b0d0-e682d6d39123",
+          "translations": {
+            "pl": "Całe wybrzeże widać z latarni morskiej.",
+            "en": "You can see the whole coast from the lighthouse.",
+            "de": "Vom Leuchtturm sieht man die ganze Küste.",
+            "fr": "Du phare, on voit toute la côte.",
+            "uk": "З маяка видно все узбережжя."
+          }
+        }
+      ],
+      "id": "337cc86e-894a-5f48-b290-de15786f249d",
+      "translations": {
+        "pl": "wybrzeże",
+        "en": "coast",
+        "de": "Küste",
+        "fr": "côte",
+        "uk": "узбережжя"
+      }
+    },
+    {
+      "term": "la sombrilla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se nos llevó el viento la sombrilla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 35
+            }
+          ],
+          "id": "98d1468d-3693-5cd2-b3f1-72324f982c94",
+          "translations": {
+            "pl": "Wiatr porwał nasz parasol.",
+            "en": "The wind carried off our beach umbrella.",
+            "de": "Der Wind hat unseren Sonnenschirm weggetragen.",
+            "fr": "Le vent a emporté notre parasol.",
+            "uk": "Вітер поніс нашу пляжну парасольку."
+          }
+        }
+      ],
+      "id": "f1cfaabe-b2af-5ba6-8d5e-bbd46508dd0e",
+      "translations": {
+        "pl": "parasol plażowy",
+        "en": "beach umbrella",
+        "de": "Sonnenschirm",
+        "fr": "parasol",
+        "uk": "пляжна парасолька"
+      }
+    },
+    {
+      "term": "la tumbona",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Cuánto cuesta alquilar una tumbona todo el día?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 35
+            }
+          ],
+          "id": "d84395a0-4fb6-516b-88e0-b693a7468383",
+          "translations": {
+            "pl": "Ile kosztuje wypożyczenie leżaka na cały dzień?",
+            "en": "How much is it to hire a deckchair for the day?",
+            "de": "Was kostet es, einen Liegestuhl für den ganzen Tag zu mieten?",
+            "fr": "Combien coûte la location d'une chaise longue à la journée ?",
+            "uk": "Скільки коштує взяти шезлонг на цілий день?"
+          }
+        }
+      ],
+      "id": "d20ffd97-8ad5-5eb2-8a9c-502215edda4c",
+      "translations": {
+        "pl": "leżak",
+        "en": "deckchair",
+        "de": "Liegestuhl",
+        "fr": "chaise longue",
+        "uk": "шезлонг"
+      }
+    },
+    {
+      "term": "la crema solar",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ponte crema solar antes de salir.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 17
+            }
+          ],
+          "id": "64aabd9c-2ea1-57a4-bb79-5844130679f5",
+          "translations": {
+            "pl": "Nałóż krem z filtrem, zanim wyjdziesz na słońce.",
+            "en": "Put on sun cream before you go out.",
+            "de": "Trag Sonnencreme auf, bevor du rausgehst.",
+            "fr": "Mets de la crème solaire avant de sortir.",
+            "uk": "Нанеси сонцезахисний крем, перш ніж виходити."
+          }
+        }
+      ],
+      "id": "79b23bd0-f454-5658-8808-d8b09b58c4bc",
+      "translations": {
+        "pl": "krem z filtrem",
+        "en": "sun cream",
+        "de": "Sonnencreme",
+        "fr": "crème solaire",
+        "uk": "сонцезахисний крем"
+      }
+    },
+    {
+      "term": "las gafas de sol",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Buscaba las gafas de sol y las llevaba en la cabeza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 24
+            }
+          ],
+          "id": "6b089fd5-0377-5463-8453-4359b594d8e5",
+          "translations": {
+            "pl": "Szukał okularów przeciwsłonecznych, a miał je na głowie.",
+            "en": "He was looking for his sunglasses, and they were on his head.",
+            "de": "Er suchte seine Sonnenbrille, dabei hatte er sie auf dem Kopf.",
+            "fr": "Il cherchait ses lunettes de soleil, elles étaient sur sa tête.",
+            "uk": "Він шукав сонцезахисні окуляри, а вони були в нього на голові."
+          }
+        }
+      ],
+      "id": "2237a4b3-07aa-5ddb-9f0a-842c3ec6d8b1",
+      "translations": {
+        "pl": "okulary przeciwsłoneczne",
+        "en": "sunglasses",
+        "de": "Sonnenbrille",
+        "fr": "lunettes de soleil",
+        "uk": "сонцезахисні окуляри"
+      }
+    },
+    {
+      "term": "el bañador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Deja en el balcón el bañador mojado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 28
+            }
+          ],
+          "id": "a938825f-71e9-5db8-92cc-29b2e8f13fe6",
+          "translations": {
+            "pl": "Mokry strój kąpielowy zostaw na balkonie.",
+            "en": "Leave your wet swimsuit on the balcony.",
+            "de": "Lass den nassen Badeanzug auf dem Balkon.",
+            "fr": "Laisse ton maillot de bain mouillé sur le balcon.",
+            "uk": "Залиш мокрий купальник на балконі."
+          }
+        }
+      ],
+      "id": "43d587e8-5d8e-556d-9406-e42dc2297e16",
+      "translations": {
+        "pl": "strój kąpielowy",
+        "en": "swimsuit",
+        "de": "Badeanzug",
+        "fr": "maillot de bain",
+        "uk": "купальник"
+      }
+    },
+    {
+      "term": "las chanclas",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con chanclas no te dejan entrar en el restaurante.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 12
+            }
+          ],
+          "id": "6e5145bc-7ed5-5912-a74f-beec58da4785",
+          "translations": {
+            "pl": "W klapkach nie wpuszczą cię do restauracji.",
+            "en": "They won't let you into the restaurant in flip-flops.",
+            "de": "In Flipflops lassen sie dich nicht ins Restaurant.",
+            "fr": "En tongs, on ne te laissera pas entrer au restaurant.",
+            "uk": "У шльопанцях тебе не пустять до ресторану."
+          }
+        }
+      ],
+      "id": "524a10c0-b570-5e4e-ab95-009f2442855e",
+      "translations": {
+        "pl": "klapki",
+        "en": "flip-flops",
+        "de": "Flipflops",
+        "fr": "tongs",
+        "uk": "шльопанці"
+      }
+    },
+    {
+      "term": "el castillo de arena",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los niños pasaron la tarde haciendo un castillo de arena.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 56
+            }
+          ],
+          "id": "2db37dff-33ed-5fb7-bc50-9a0defdfcd63",
+          "translations": {
+            "pl": "Dzieci budowały zamek z piasku przez całe popołudnie.",
+            "en": "The children spent the whole afternoon building a sandcastle.",
+            "de": "Die Kinder bauten den ganzen Nachmittag an einer Sandburg.",
+            "fr": "Les enfants ont passé l'après-midi à faire un château de sable.",
+            "uk": "Діти пів дня будували замок з піску."
+          }
+        }
+      ],
+      "id": "fd6d441b-30b5-5e96-8fb6-3fe8256ba1b8",
+      "translations": {
+        "pl": "zamek z piasku",
+        "en": "sandcastle",
+        "de": "Sandburg",
+        "fr": "château de sable",
+        "uk": "замок з піску"
+      }
+    },
+    {
+      "term": "la concha",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Si te pones la concha en la oreja, oirás el mar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 21
+            }
+          ],
+          "id": "d64624fa-1edd-5797-895b-890ad4f10982",
+          "translations": {
+            "pl": "Przyłóż muszlę do ucha, a usłyszysz morze.",
+            "en": "Put the seashell to your ear and you'll hear the sea.",
+            "de": "Halt dir die Muschel ans Ohr, dann hörst du das Meer.",
+            "fr": "Mets le coquillage à ton oreille et tu entendras la mer.",
+            "uk": "Приклади мушлю до вуха — і почуєш море."
+          }
+        }
+      ],
+      "id": "f595c8f7-a41e-5d0a-8106-a7cd3c3ae9c2",
+      "translations": {
+        "pl": "muszla",
+        "en": "seashell",
+        "de": "Muschel",
+        "fr": "coquillage",
+        "uk": "мушля"
+      }
+    },
+    {
+      "term": "el socorrista",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nos mandó salir del agua el socorrista.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 38
+            }
+          ],
+          "id": "beecaa1a-7147-50cb-8ecf-3e94f2d8d608",
+          "translations": {
+            "pl": "Ratownik kazał nam wyjść z wody.",
+            "en": "The lifeguard told us to get out of the water.",
+            "de": "Der Rettungsschwimmer schickte uns aus dem Wasser.",
+            "fr": "Le maître-nageur nous a demandé de sortir de l'eau.",
+            "uk": "Рятувальник наказав нам вийти з води."
+          }
+        }
+      ],
+      "id": "ed63023c-9064-57e4-b4df-4de37e034532",
+      "translations": {
+        "pl": "ratownik",
+        "en": "lifeguard",
+        "de": "Rettungsschwimmer",
+        "fr": "maître-nageur",
+        "uk": "рятувальник"
+      }
+    },
+    {
+      "term": "la medusa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Le picó una medusa y tuvo que pedir ayuda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "9807794d-8a8c-5902-9f87-3cc12642b849",
+          "translations": {
+            "pl": "Sparzyła ją meduza i musiała iść do ratownika.",
+            "en": "A jellyfish stung her and she needed help.",
+            "de": "Eine Qualle hat sie verbrannt und sie musste Hilfe holen.",
+            "fr": "Une méduse l'a piquée et elle a dû demander de l'aide.",
+            "uk": "Її обпекла медуза, і вона мусила просити допомоги."
+          }
+        }
+      ],
+      "id": "0cdadd6f-2022-5522-9e2a-a2f01e05af99",
+      "translations": {
+        "pl": "meduza",
+        "en": "jellyfish",
+        "de": "Qualle",
+        "fr": "méduse",
+        "uk": "медуза"
+      }
+    },
+    {
+      "term": "bucear",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Algún día me gustaría bucear entre corales.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "4481b658-1edd-55f2-b8f0-11c64058fde1",
+          "translations": {
+            "pl": "Chciałabym kiedyś ponurkować wśród raf.",
+            "en": "One day I'd like to dive near a coral reef.",
+            "de": "Eines Tages würde ich gern zwischen Korallen tauchen.",
+            "fr": "Un jour, j'aimerais plonger au milieu des coraux.",
+            "uk": "Колись я хотіла б пірнати серед коралів."
+          }
+        }
+      ],
+      "id": "b96060c6-a07d-527c-82cb-478539bd0f8d",
+      "translations": {
+        "pl": "nurkować",
+        "en": "dive",
+        "de": "tauchen",
+        "fr": "plonger",
+        "uk": "пірнати"
+      }
+    },
+    {
+      "term": "ahogarse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Salvaron a un chico que estaba a punto de ahogarse.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 42,
+              "endExclusive": 50
+            }
+          ],
+          "id": "acb51b79-5243-5919-9c09-1bb2e86a0322",
+          "translations": {
+            "pl": "Uratowali chłopca, zanim zaczął tonąć.",
+            "en": "They saved a boy who was about to drown.",
+            "de": "Sie retteten einen Jungen, der zu ertrinken drohte.",
+            "fr": "Ils ont sauvé un garçon qui allait se noyer.",
+            "uk": "Вони врятували хлопця, який почав тонути."
+          }
+        }
+      ],
+      "id": "1bd38576-59de-5055-8634-bb7e781b86cc",
+      "translations": {
+        "pl": "tonąć",
+        "en": "drown",
+        "de": "ertrinken",
+        "fr": "se noyer",
+        "uk": "тонути"
+      }
+    },
+    {
+      "term": "broncearse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No es bueno broncearse al mediodía.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 22
+            }
+          ],
+          "id": "c93bb43c-d276-59d0-95d3-a97537243b2d",
+          "translations": {
+            "pl": "Nie powinno się opalać w południe.",
+            "en": "You shouldn't sunbathe at midday.",
+            "de": "Man sollte sich mittags nicht sonnen.",
+            "fr": "Il vaut mieux ne pas se bronzer à midi.",
+            "uk": "Не варто засмагати опівдні."
+          }
+        }
+      ],
+      "id": "89f7b8f7-01f0-5520-bfeb-3a301dc57715",
+      "translations": {
+        "pl": "opalać się",
+        "en": "sunbathe",
+        "de": "sich sonnen",
+        "fr": "se bronzer",
+        "uk": "засмагати"
+      }
+    },
+    {
+      "term": "pescar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi abuelo me enseñó a pescar truchas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "eedf5087-ab39-5a09-8dc7-eeb97ef24258",
+          "translations": {
+            "pl": "Dziadek nauczył mnie łowić pstrągi.",
+            "en": "My grandfather taught me to fish for trout.",
+            "de": "Mein Opa hat mir beigebracht, Forellen zu angeln.",
+            "fr": "Mon grand-père m'a appris à pêcher la truite.",
+            "uk": "Дідусь навчив мене рибалити на форель."
+          }
+        }
+      ],
+      "id": "e6a42dc3-c2d8-57df-9534-6e588a9a38de",
+      "translations": {
+        "pl": "łowić ryby",
+        "en": "fish for",
+        "de": "angeln",
+        "fr": "pêcher",
+        "uk": "рибалити"
+      }
+    },
+    {
+      "term": "flotar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aprende primero a flotar y luego a nadar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 24
+            }
+          ],
+          "id": "631e0d27-bda3-5ccb-8e74-404a47a3c651",
+          "translations": {
+            "pl": "Najpierw naucz się unosić na wodzie, potem pływać.",
+            "en": "Learn to float first, then to swim.",
+            "de": "Zuerst lernt man, sich treiben zu lassen, dann zu schwimmen.",
+            "fr": "Apprends d'abord à flotter, puis à nager.",
+            "uk": "Спочатку навчися триматися на воді, а потім плавати."
+          }
+        }
+      ],
+      "id": "c69ff563-1039-5c6e-97f1-f9d71d67d4b0",
+      "translations": {
+        "pl": "unosić się na wodzie",
+        "en": "float",
+        "de": "sich treiben lassen",
+        "fr": "flotter",
+        "uk": "триматися на воді"
+      }
+    },
+    {
+      "term": "la barca",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Alquilamos una barca para dar la vuelta a la isla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "f0d4ee09-e31a-5566-816e-8855778bf55c",
+          "translations": {
+            "pl": "Wynajęliśmy łódkę, żeby opłynąć wyspę.",
+            "en": "We hired a small boat to go round the island.",
+            "de": "Wir mieteten ein Boot, um die Insel zu umrunden.",
+            "fr": "Nous avons loué une barque pour faire le tour de l'île.",
+            "uk": "Ми винайняли човен, щоб обплисти острів."
+          }
+        }
+      ],
+      "id": "3a45a1dc-03c4-572e-ba06-87486f8ab886",
+      "translations": {
+        "pl": "łódka",
+        "en": "small boat",
+        "de": "Boot",
+        "fr": "barque",
+        "uk": "човен"
+      }
+    },
+    {
+      "term": "el velero",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sin viento un velero no se mueve.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 20
+            }
+          ],
+          "id": "c5eac0b3-29d1-5c8f-9168-05216caf76ce",
+          "translations": {
+            "pl": "Bez wiatru żaglówka nie ruszy z miejsca.",
+            "en": "Without wind a sailing boat won't move.",
+            "de": "Ohne Wind kommt ein Segelboot nicht voran.",
+            "fr": "Sans vent, un voilier n'avance pas.",
+            "uk": "Без вітру вітрильник не зрушить із місця."
+          }
+        }
+      ],
+      "id": "3ada08db-4218-57f8-884f-bc6649bf5bd2",
+      "translations": {
+        "pl": "żaglówka",
+        "en": "sailing boat",
+        "de": "Segelboot",
+        "fr": "voilier",
+        "uk": "вітрильник"
+      }
+    },
+    {
+      "term": "el puerto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los pescadores vuelven al amanecer al puerto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 44
+            }
+          ],
+          "id": "dbd37bbf-1e55-53aa-ac09-dc20aa144940",
+          "translations": {
+            "pl": "O świcie rybacy wracają do portu.",
+            "en": "The fishermen return to the harbour at dawn.",
+            "de": "Im Morgengrauen kehren die Fischer in den Hafen zurück.",
+            "fr": "Les pêcheurs rentrent au port à l'aube.",
+            "uk": "На світанку рибалки повертаються до порту."
+          }
+        }
+      ],
+      "id": "94efb269-7557-51b7-bf71-75911cfccdaf",
+      "translations": {
+        "pl": "port",
+        "en": "harbour",
+        "de": "Hafen",
+        "fr": "port",
+        "uk": "порт"
+      }
+    },
+    {
+      "term": "el pescador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El padre de Marta era pescador y conocía cada roca.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 30
+            }
+          ],
+          "id": "956b833b-a294-5ec5-ac5e-166420990f81",
+          "translations": {
+            "pl": "Ojciec Marty był rybakiem i znał każdą skałę.",
+            "en": "Marta's father was a fisherman and knew every rock.",
+            "de": "Martas Vater war Fischer und kannte jeden Felsen.",
+            "fr": "Le père de Marta était pêcheur et connaissait chaque rocher.",
+            "uk": "Батько Марти був рибалка й знав кожну скелю."
+          }
+        }
+      ],
+      "id": "0b2d379b-b932-579d-b10a-c3061309cfa7",
+      "translations": {
+        "pl": "rybak",
+        "en": "fisherman",
+        "de": "Fischer",
+        "fr": "pêcheur",
+        "uk": "рибалка"
+      }
+    },
+    {
+      "term": "el faro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Han convertido en hotel el faro antiguo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "40f4eb40-352a-576d-b125-0c887760aa15",
+          "translations": {
+            "pl": "W starej latarni morskiej jest teraz hotel.",
+            "en": "The old lighthouse is now a hotel.",
+            "de": "Aus dem alten Leuchtturm wurde ein Hotel.",
+            "fr": "On a transformé le vieux phare en hôtel.",
+            "uk": "У старому маяку тепер готель."
+          }
+        }
+      ],
+      "id": "61c09228-3631-5141-9588-08eadb897acf",
+      "translations": {
+        "pl": "latarnia morska",
+        "en": "lighthouse",
+        "de": "Leuchtturm",
+        "fr": "phare",
+        "uk": "маяк"
+      }
+    },
+    {
+      "term": "los deportes acuáticos",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este sitio es ideal para los deportes acuáticos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 47
+            }
+          ],
+          "id": "31d13d1f-d9e8-5768-bc92-42d2e0d0ab41",
+          "translations": {
+            "pl": "To miejsce jest idealne na sporty wodne.",
+            "en": "This place is ideal for water sports.",
+            "de": "Dieser Ort ist ideal für Wassersport.",
+            "fr": "Cet endroit est idéal pour les sports nautiques.",
+            "uk": "Це місце ідеальне для водних видів спорту."
+          }
+        }
+      ],
+      "id": "ca041388-c887-5037-b284-23be7a03b63f",
+      "translations": {
+        "pl": "sporty wodne",
+        "en": "water sports",
+        "de": "Wassersport",
+        "fr": "sports nautiques",
+        "uk": "водні види спорту"
+      }
+    },
+    {
+      "term": "la profundidad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿A qué profundidad está el barco hundido?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 18
+            }
+          ],
+          "id": "7eb124e2-6653-5ba1-adaa-7c156b8a0e85",
+          "translations": {
+            "pl": "Na jakiej głębokości leży wrak?",
+            "en": "At what depth does the wreck lie?",
+            "de": "In welcher Tiefe liegt das Wrack?",
+            "fr": "À quelle profondeur se trouve l'épave ?",
+            "uk": "На якій глибині лежить затонулий корабель?"
+          }
+        }
+      ],
+      "id": "aaf6f83f-36d7-514f-97a2-50a9ee60212c",
+      "translations": {
+        "pl": "głębokość",
+        "en": "depth",
+        "de": "Tiefe",
+        "fr": "profondeur",
+        "uk": "глибина"
+      }
+    },
+    {
+      "term": "la casa de vacaciones",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Alquilamos una casa de vacaciones a doscientos metros del mar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 33
+            }
+          ],
+          "id": "c14f46cc-e3fe-594f-9e28-900a12027acf",
+          "translations": {
+            "pl": "Wynajęliśmy dom wakacyjny dwieście metrów od morza.",
+            "en": "We rented a holiday home two hundred metres from the sea.",
+            "de": "Wir haben ein Ferienhaus zweihundert Meter vom Meer gemietet.",
+            "fr": "Nous avons loué une maison de vacances à deux cents mètres de la mer.",
+            "uk": "Ми винайняли будинок для відпочинку за двісті метрів від моря."
+          }
+        }
+      ],
+      "id": "513b1232-f352-5c44-8a6d-5be521525c13",
+      "translations": {
+        "pl": "dom wakacyjny",
+        "en": "holiday home",
+        "de": "Ferienhaus",
+        "fr": "maison de vacances",
+        "uk": "будинок для відпочинку"
+      }
+    },
+    {
+      "term": "la agencia de viajes",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nos devolvió el dinero la agencia de viajes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 43
+            }
+          ],
+          "id": "e905e8c5-56cd-5443-8a8e-6351b1dca113",
+          "translations": {
+            "pl": "Biuro podróży zwróciło nam pieniądze.",
+            "en": "The travel agency gave us our money back.",
+            "de": "Das Reisebüro hat uns das Geld zurückgezahlt.",
+            "fr": "L'agence de voyages nous a remboursés.",
+            "uk": "Турагенція повернула нам гроші."
+          }
+        }
+      ],
+      "id": "02fd940d-ab12-50eb-bc0e-f059f206e068",
+      "translations": {
+        "pl": "biuro podróży",
+        "en": "travel agency",
+        "de": "Reisebüro",
+        "fr": "agence de voyages",
+        "uk": "турагенція"
+      }
+    },
+    {
+      "term": "la escapada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En marzo haremos una escapada a la costa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 29
+            }
+          ],
+          "id": "a77a2a9c-c712-5db7-8d1a-6501398a7ca7",
+          "translations": {
+            "pl": "W marcu robimy sobie krótki wyjazd na wybrzeże.",
+            "en": "In March we're taking a short break on the coast.",
+            "de": "Im März machen wir einen Kurzurlaub an der Küste.",
+            "fr": "En mars, nous ferons une escapade sur la côte.",
+            "uk": "У березні ми влаштуємо коротку поїздку на узбережжя."
+          }
+        }
+      ],
+      "id": "5230e478-629a-591c-86b5-71c78f34f19b",
+      "translations": {
+        "pl": "krótki wyjazd",
+        "en": "short break",
+        "de": "Kurzurlaub",
+        "fr": "escapade",
+        "uk": "коротка поїздка"
+      }
+    },
+    {
+      "term": "las vistas al mar",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Son más caras las habitaciones con vistas al mar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 48
+            }
+          ],
+          "id": "ead4a6a3-1d4f-5035-83d7-3b51ba02c4c4",
+          "translations": {
+            "pl": "Pokoje z widokiem na morze są droższe.",
+            "en": "Rooms with a sea view are more expensive.",
+            "de": "Zimmer mit Meerblick sind teurer.",
+            "fr": "Les chambres avec vue sur la mer coûtent plus cher.",
+            "uk": "Номери з видом на море дорожчі."
+          }
+        }
+      ],
+      "id": "a2216fc8-18f5-5a63-9c24-ae1906eedc52",
+      "translations": {
+        "pl": "widok na morze",
+        "en": "sea view",
+        "de": "Meerblick",
+        "fr": "vue sur la mer",
+        "uk": "вид на море"
+      }
+    },
+    {
+      "term": "la temporada alta",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En temporada alta todo cuesta el doble.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 17
+            }
+          ],
+          "id": "04516b11-bba7-5ff1-b3a1-9323489c76b4",
+          "translations": {
+            "pl": "W sezonie wysokim wszystko kosztuje dwa razy więcej.",
+            "en": "Everything costs twice as much in high season.",
+            "de": "In der Hochsaison kostet alles doppelt so viel.",
+            "fr": "En haute saison, tout coûte deux fois plus cher.",
+            "uk": "У високий сезон усе коштує вдвічі дорожче."
+          }
+        }
+      ],
+      "id": "baa2c274-ae12-5a26-b407-40eab7c85425",
+      "translations": {
+        "pl": "sezon wysoki",
+        "en": "high season",
+        "de": "Hochsaison",
+        "fr": "haute saison",
+        "uk": "високий сезон"
+      }
+    },
+    {
+      "term": "la quemadura de sol",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Para una quemadura de sol va bien el aloe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 25
+            }
+          ],
+          "id": "f6db7353-ffac-51a1-a84b-7111332ece3d",
+          "translations": {
+            "pl": "Na oparzenie słoneczne pomaga aloes.",
+            "en": "Aloe helps with sunburn.",
+            "de": "Bei einem Sonnenbrand hilft Aloe.",
+            "fr": "Contre un coup de soleil, l'aloès est efficace.",
+            "uk": "Від сонячного опіку допомагає алое."
+          }
+        }
+      ],
+      "id": "4d23fb7e-c862-57ca-823f-87adba81ad6e",
+      "translations": {
+        "pl": "oparzenie słoneczne",
+        "en": "sunburn",
+        "de": "Sonnenbrand",
+        "fr": "coup de soleil",
+        "uk": "сонячний опік"
+      }
+    },
+    {
+      "term": "la puesta de sol",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quedémonos a ver la puesta de sol.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 33
+            }
+          ],
+          "id": "7e579422-34ff-5c69-b82d-cbf0089dffba",
+          "translations": {
+            "pl": "Zostańmy, żeby zobaczyć zachód słońca.",
+            "en": "Let's stay to watch the sunset.",
+            "de": "Bleiben wir, um den Sonnenuntergang zu sehen.",
+            "fr": "Restons pour regarder le coucher de soleil.",
+            "uk": "Залишмося подивитися на захід сонця."
+          }
+        }
+      ],
+      "id": "5c6fe103-4501-5284-b142-de5af343be6f",
+      "translations": {
+        "pl": "zachód słońca",
+        "en": "sunset",
+        "de": "Sonnenuntergang",
+        "fr": "coucher de soleil",
+        "uk": "захід сонця"
+      }
+    },
+    {
+      "term": "la multitud",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Vamos en septiembre para evitar la multitud.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 43
+            }
+          ],
+          "id": "338e8a8e-1d05-5ec0-8b20-5e5d82b27a6d",
+          "translations": {
+            "pl": "Jeździmy we wrześniu, żeby uniknąć tłumów.",
+            "en": "We go in September to avoid the crowds.",
+            "de": "Wir fahren im September, um der Menschenmenge zu entgehen.",
+            "fr": "Nous partons en septembre pour éviter la foule.",
+            "uk": "Ми їздимо у вересні, щоб уникнути натовпу."
+          }
+        }
+      ],
+      "id": "66a9aaec-b6ed-51f8-822e-e7a77157d785",
+      "translations": {
+        "pl": "tłum",
+        "en": "crowds",
+        "de": "Menschenmenge",
+        "fr": "foule",
+        "uk": "натовп"
+      }
+    },
+    {
+      "term": "disfrutar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Apaga el móvil si quieres disfrutar del silencio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 35
+            }
+          ],
+          "id": "e81077f3-226c-5309-9637-4a9ac36b15b2",
+          "translations": {
+            "pl": "Wyłącz telefon i ciesz się ciszą.",
+            "en": "Turn off your phone if you want to enjoy the silence.",
+            "de": "Schalte das Handy aus, wenn du die Stille genießen willst.",
+            "fr": "Éteins ton téléphone si tu veux profiter du silence.",
+            "uk": "Вимкни телефон, якщо хочеш насолоджуватися тишею."
+          }
+        }
+      ],
+      "id": "43cf8110-50ca-52b0-b6df-cf5284525ed8",
+      "translations": {
+        "pl": "cieszyć się; korzystać",
+        "en": "enjoy",
+        "de": "genießen",
+        "fr": "profiter",
+        "uk": "насолоджуватися"
+      }
+    },
+    {
+      "term": "abarrotado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En agosto el puerto está abarrotado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 35
+            }
+          ],
+          "id": "a73294f0-7414-5448-a8bd-e3c9f5d648fe",
+          "translations": {
+            "pl": "W sierpniu port jest zatłoczony.",
+            "en": "The harbour is crowded in August.",
+            "de": "Im August ist der Hafen überfüllt.",
+            "fr": "En août, le port est bondé.",
+            "uk": "У серпні порт переповнений."
+          }
+        }
+      ],
+      "id": "8a370831-8290-5f7f-9d03-427ad1a4c88a",
+      "translations": {
+        "pl": "zatłoczony",
+        "en": "crowded",
+        "de": "überfüllt",
+        "fr": "bondé",
+        "uk": "переповнений"
+      }
+    },
+    {
+      "term": "moreno",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Volvió de Creta moreno y descansado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 22
+            }
+          ],
+          "id": "6e574119-759e-5663-a232-5826ee175efb",
+          "translations": {
+            "pl": "Wrócił z Krety opalony i wypoczęty.",
+            "en": "He came back from Crete tanned and relaxed.",
+            "de": "Er kam braun gebrannt und erholt aus Kreta zurück.",
+            "fr": "Il est rentré de Crète bronzé et reposé.",
+            "uk": "Він повернувся з Криту засмаглий і відпочилий."
+          }
+        }
+      ],
+      "id": "d9dc3bea-6fc4-503d-95ef-84a61474b8dd",
+      "translations": {
+        "pl": "opalony",
+        "en": "tanned",
+        "de": "braun gebrannt",
+        "fr": "bronzé",
+        "uk": "засмаглий"
+      }
+    }
+  ]
+}

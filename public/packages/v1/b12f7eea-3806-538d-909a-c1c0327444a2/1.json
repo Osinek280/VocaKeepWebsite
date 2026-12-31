@@ -1,0 +1,1442 @@
+{
+  "packageId": "b12f7eea-3806-538d-909a-c1c0327444a2",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "flight",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Our flight is at six in the morning.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 10
+            }
+          ],
+          "id": "c2936b28-b332-5c10-8dd7-7fac50c48819",
+          "translations": {
+            "pl": "Nasz lot jest o szóstej rano.",
+            "es": "A las seis de la mañana sale el vuelo.",
+            "de": "Unser Flug geht um sechs Uhr morgens.",
+            "fr": "Notre vol est à six heures du matin.",
+            "uk": "Наш рейс о шостій ранку."
+          }
+        }
+      ],
+      "id": "6f18a205-437f-5702-ad21-558af359753b",
+      "translations": {
+        "pl": "lot",
+        "es": "vuelo",
+        "de": "Flug",
+        "fr": "vol",
+        "uk": "рейс"
+      }
+    },
+    {
+      "term": "airline",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This airline has cheap tickets.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "41b5e1dd-b85c-55c6-99e6-5834a2ada431",
+          "translations": {
+            "pl": "Ta linia lotnicza ma tanie bilety.",
+            "es": "Esta compañía aérea tiene billetes baratos.",
+            "de": "Diese Fluggesellschaft hat billige Tickets.",
+            "fr": "Cette compagnie aérienne a des billets pas chers.",
+            "uk": "Ця авіакомпанія має дешеві квитки."
+          }
+        }
+      ],
+      "id": "08dcb42c-9325-525a-9a78-25a48eda270f",
+      "translations": {
+        "pl": "linia lotnicza",
+        "es": "compañía aérea",
+        "de": "Fluggesellschaft",
+        "fr": "compagnie aérienne",
+        "uk": "авіакомпанія"
+      }
+    },
+    {
+      "term": "boarding pass",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My boarding pass is on my phone.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 16
+            }
+          ],
+          "id": "d8cbd051-e07a-59de-bd43-ce063a6f11fc",
+          "translations": {
+            "pl": "Kartę pokładową mam w telefonie.",
+            "es": "Llevo en el móvil la tarjeta de embarque.",
+            "de": "Meine Bordkarte habe ich auf dem Handy.",
+            "fr": "J'ai ma carte d'embarquement sur mon téléphone.",
+            "uk": "Посадковий талон у мене в телефоні."
+          }
+        }
+      ],
+      "id": "08c1d361-0910-5660-96dd-16c876360e02",
+      "translations": {
+        "pl": "karta pokładowa",
+        "es": "tarjeta de embarque",
+        "de": "Bordkarte",
+        "fr": "carte d'embarquement",
+        "uk": "посадковий талон"
+      }
+    },
+    {
+      "term": "gate",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They changed our gate at the last minute.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "3389a569-b6a9-543b-bd44-a80dc2ea775b",
+          "translations": {
+            "pl": "Zmienili nam bramkę w ostatniej chwili.",
+            "es": "En el último momento cambiaron la puerta de embarque.",
+            "de": "Im letzten Moment wurde der Flugsteig geändert.",
+            "fr": "Au dernier moment, on a changé la porte d'embarquement.",
+            "uk": "В останню мить нам змінили вихід на посадку."
+          }
+        }
+      ],
+      "id": "417e942e-1fa2-5368-967e-f657b435ba24",
+      "translations": {
+        "pl": "bramka",
+        "es": "puerta de embarque",
+        "de": "Flugsteig",
+        "fr": "porte d'embarquement",
+        "uk": "вихід на посадку"
+      }
+    },
+    {
+      "term": "luggage",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My luggage went to another city.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 10
+            }
+          ],
+          "id": "e431acd9-7499-5bf3-924f-cb0ab8b872d9",
+          "translations": {
+            "pl": "Mój bagaż poleciał do innego miasta.",
+            "es": "A otra ciudad llegó el equipaje.",
+            "de": "Mein Gepäck ist in einer anderen Stadt gelandet.",
+            "fr": "Mes bagages sont partis dans une autre ville.",
+            "uk": "Мій багаж полетів до іншого міста."
+          }
+        }
+      ],
+      "id": "88a95ca1-d63a-53e8-bbad-3b5805a04f7f",
+      "translations": {
+        "pl": "bagaż",
+        "es": "equipaje",
+        "de": "Gepäck",
+        "fr": "bagages",
+        "uk": "багаж"
+      }
+    },
+    {
+      "term": "hand luggage",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can't have scissors in your hand luggage.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 44
+            }
+          ],
+          "id": "4821eb62-7e6f-5be9-88ad-682dd92fed77",
+          "translations": {
+            "pl": "W bagażu podręcznym nie wolno mieć nożyczek.",
+            "es": "No se pueden llevar tijeras en el equipaje de mano.",
+            "de": "Im Handgepäck sind keine Scheren erlaubt.",
+            "fr": "Les ciseaux sont interdits dans le bagage à main.",
+            "uk": "У ручній поклажі не можна мати ножиці."
+          }
+        }
+      ],
+      "id": "d38de71e-541c-5398-b574-41df82e2eebb",
+      "translations": {
+        "pl": "bagaż podręczny",
+        "es": "equipaje de mano",
+        "de": "Handgepäck",
+        "fr": "bagage à main",
+        "uk": "ручна поклажа"
+      }
+    },
+    {
+      "term": "security check",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Finish your water before the security check.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 43
+            }
+          ],
+          "id": "5bb40f3b-3b51-5af4-8ebb-b8021337a941",
+          "translations": {
+            "pl": "Przed kontrolą bezpieczeństwa wypij wodę.",
+            "es": "Bébete el agua antes del control de seguridad.",
+            "de": "Trink das Wasser vor der Sicherheitskontrolle aus.",
+            "fr": "Finis ton eau avant le contrôle de sécurité.",
+            "uk": "Допий воду перед контролем безпеки."
+          }
+        }
+      ],
+      "id": "a4f0dada-cd8c-53e5-88c2-7afda46acf0e",
+      "translations": {
+        "pl": "kontrola bezpieczeństwa",
+        "es": "control de seguridad",
+        "de": "Sicherheitskontrolle",
+        "fr": "contrôle de sécurité",
+        "uk": "контроль безпеки"
+      }
+    },
+    {
+      "term": "customs",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They stopped him at customs for an hour.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "6f77b1d9-8b52-5271-9147-2f54dc61f6b4",
+          "translations": {
+            "pl": "Zatrzymali go na godzinę podczas odprawy celnej.",
+            "es": "Lo pararon una hora en la aduana.",
+            "de": "Er wurde eine Stunde am Zoll aufgehalten.",
+            "fr": "On l'a arrêté une heure à la douane.",
+            "uk": "Його затримали на митниці на годину."
+          }
+        }
+      ],
+      "id": "d023af96-5692-50a7-a576-48f058cecc82",
+      "translations": {
+        "pl": "odprawa celna",
+        "es": "aduana",
+        "de": "Zoll",
+        "fr": "douane",
+        "uk": "митниця"
+      }
+    },
+    {
+      "term": "departure",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The departure is delayed by an hour.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "fc9fc73f-9f7f-5ed4-a6be-e561b918b459",
+          "translations": {
+            "pl": "Odlot jest opóźniony o godzinę.",
+            "es": "Han retrasado una hora la salida del vuelo.",
+            "de": "Der Abflug verspätet sich um eine Stunde.",
+            "fr": "Le départ est retardé d'une heure.",
+            "uk": "Виліт затримується на годину."
+          }
+        }
+      ],
+      "id": "8dc79954-e92b-5062-bf5a-3c97e546d75e",
+      "translations": {
+        "pl": "odlot",
+        "es": "salida del vuelo",
+        "de": "Abflug",
+        "fr": "départ",
+        "uk": "виліт"
+      }
+    },
+    {
+      "term": "arrival",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We call our parents on arrival.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 30
+            }
+          ],
+          "id": "82387154-88cc-5d23-a863-df29017e3609",
+          "translations": {
+            "pl": "Po przylocie dzwonimy do rodziców.",
+            "es": "Después de la llegada llamamos a nuestros padres.",
+            "de": "Nach der Ankunft rufen wir unsere Eltern an.",
+            "fr": "Après l'arrivée, nous appelons nos parents.",
+            "uk": "Після прильоту ми телефонуємо батькам."
+          }
+        }
+      ],
+      "id": "79cd4a38-334b-5258-940b-9def52708439",
+      "translations": {
+        "pl": "przylot",
+        "es": "llegada",
+        "de": "Ankunft",
+        "fr": "arrivée",
+        "uk": "приліт"
+      }
+    },
+    {
+      "term": "check in a bag",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Would you like to check in a bag?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 32
+            }
+          ],
+          "id": "abf0b72f-e581-5ef0-97c6-a328a1b48e22",
+          "translations": {
+            "pl": "Chce pani nadać bagaż?",
+            "es": "¿Quiere facturar la maleta?",
+            "de": "Möchten Sie Gepäck aufgeben?",
+            "fr": "Voulez-vous enregistrer un bagage ?",
+            "uk": "Ви хочете здавати багаж?"
+          }
+        }
+      ],
+      "id": "7ae740cf-a720-54dc-a2d4-71451bc27211",
+      "translations": {
+        "pl": "nadawać bagaż",
+        "es": "facturar",
+        "de": "Gepäck aufgeben",
+        "fr": "enregistrer un bagage",
+        "uk": "здавати багаж"
+      }
+    },
+    {
+      "term": "pilot",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The pilot says you can already see Lisbon.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "a3da566a-c248-5824-8e99-33ee2ac6053e",
+          "translations": {
+            "pl": "Pilot mówi, że widać już Lizbonę.",
+            "es": "Dice el piloto que ya se ve Lisboa.",
+            "de": "Der Pilot sagt, dass man schon Lissabon sieht.",
+            "fr": "Le pilote dit qu'on voit déjà Lisbonne.",
+            "uk": "Пілот каже, що вже видно Лісабон."
+          }
+        }
+      ],
+      "id": "34580875-4d55-5b75-98bb-7bd4c8661c10",
+      "translations": {
+        "pl": "pilot",
+        "es": "piloto",
+        "de": "Pilot",
+        "fr": "pilote",
+        "uk": "пілот"
+      }
+    },
+    {
+      "term": "flight attendant",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The flight attendant brought me a blanket.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 20
+            }
+          ],
+          "id": "cc454f08-38aa-599a-8e93-16ef852f37d0",
+          "translations": {
+            "pl": "Stewardesa przyniosła mi koc.",
+            "es": "Me trajo una manta la azafata.",
+            "de": "Die Flugbegleiterin hat mir eine Decke gebracht.",
+            "fr": "L'hôtesse de l'air m'a apporté une couverture.",
+            "uk": "Стюардеса принесла мені ковдру."
+          }
+        }
+      ],
+      "id": "4a2357e5-a602-5fda-9748-9247f20161fb",
+      "translations": {
+        "pl": "stewardesa",
+        "es": "azafata",
+        "de": "Flugbegleiterin",
+        "fr": "hôtesse de l'air",
+        "uk": "стюардеса"
+      }
+    },
+    {
+      "term": "seat belt",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Please fasten your seat belt.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 28
+            }
+          ],
+          "id": "c78e3efb-8f00-594b-8a35-e15287f79e17",
+          "translations": {
+            "pl": "Proszę zapiąć pas bezpieczeństwa.",
+            "es": "Abróchense el cinturón de seguridad.",
+            "de": "Bitte legen Sie den Sicherheitsgurt an.",
+            "fr": "Attachez votre ceinture de sécurité.",
+            "uk": "Пристебніть, будь ласка, ремінь безпеки."
+          }
+        }
+      ],
+      "id": "0b1aa8ea-5f2c-5f9f-99c3-b678438a5422",
+      "translations": {
+        "pl": "pas bezpieczeństwa",
+        "es": "cinturón de seguridad",
+        "de": "Sicherheitsgurt",
+        "fr": "ceinture de sécurité",
+        "uk": "ремінь безпеки"
+      }
+    },
+    {
+      "term": "window seat",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I always ask for a window seat.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 30
+            }
+          ],
+          "id": "f11a62bd-96b0-5dbd-887d-2086a25bf775",
+          "translations": {
+            "pl": "Zawsze proszę o miejsce przy oknie.",
+            "es": "Siempre pido un asiento de ventanilla.",
+            "de": "Ich bitte immer um einen Fensterplatz.",
+            "fr": "Je demande toujours une place côté fenêtre.",
+            "uk": "Я завжди прошу місце біля вікна."
+          }
+        }
+      ],
+      "id": "61273e18-993b-5705-bb02-2a7bdbdfd553",
+      "translations": {
+        "pl": "miejsce przy oknie",
+        "es": "asiento de ventanilla",
+        "de": "Fensterplatz",
+        "fr": "place côté fenêtre",
+        "uk": "місце біля вікна"
+      }
+    },
+    {
+      "term": "aisle",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Please don't leave bags in the aisle.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 36
+            }
+          ],
+          "id": "2358873b-1802-5088-97da-096b8958efec",
+          "translations": {
+            "pl": "Proszę nie zostawiać toreb w przejściu.",
+            "es": "No dejen bolsas en el pasillo del avión.",
+            "de": "Lassen Sie bitte keine Taschen im Gang stehen.",
+            "fr": "Ne laissez pas de sacs dans le couloir.",
+            "uk": "Не залишайте сумок у проході."
+          }
+        }
+      ],
+      "id": "cdba0eb7-cbc6-5d11-9391-17f731a3a670",
+      "translations": {
+        "pl": "przejście (między siedzeniami)",
+        "es": "pasillo del avión",
+        "de": "Gang",
+        "fr": "couloir",
+        "uk": "прохід"
+      }
+    },
+    {
+      "term": "take off",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The plane can't take off because of the fog.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 24
+            }
+          ],
+          "id": "5460604f-dbcb-5fa4-a24c-2b830d9f9254",
+          "translations": {
+            "pl": "Samolot nie może wystartować z powodu mgły.",
+            "es": "El avión no puede despegar por la niebla.",
+            "de": "Das Flugzeug kann wegen des Nebels nicht starten.",
+            "fr": "L'avion ne peut pas décoller à cause du brouillard.",
+            "uk": "Літак не може злетіти через туман."
+          }
+        }
+      ],
+      "id": "bc7016d7-c8ef-57b0-8313-fd8493edc8b5",
+      "translations": {
+        "pl": "startować",
+        "es": "despegar",
+        "de": "starten",
+        "fr": "décoller",
+        "uk": "злітати"
+      }
+    },
+    {
+      "term": "land",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We're going to land in ten minutes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 19
+            }
+          ],
+          "id": "3c7e464a-ab68-54f2-9bfc-ac3a94efb16b",
+          "translations": {
+            "pl": "Za dziesięć minut będziemy lądować.",
+            "es": "Vamos a aterrizar en diez minutos.",
+            "de": "Wir werden in zehn Minuten landen.",
+            "fr": "Nous allons atterrir dans dix minutes.",
+            "uk": "За десять хвилин ми будемо приземлятися."
+          }
+        }
+      ],
+      "id": "23c27898-0b8d-587d-b132-b35abb4fac89",
+      "translations": {
+        "pl": "lądować",
+        "es": "aterrizar",
+        "de": "landen",
+        "fr": "atterrir",
+        "uk": "приземлятися"
+      }
+    },
+    {
+      "term": "fly",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My grandmother never wanted to fly.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 34
+            }
+          ],
+          "id": "44ee083b-6e6f-574d-9def-4da40d359add",
+          "translations": {
+            "pl": "Moja babcia nigdy nie chciała latać.",
+            "es": "Mi abuela nunca ha querido volar.",
+            "de": "Meine Oma wollte nie fliegen.",
+            "fr": "Ma grand-mère n'a jamais voulu voler.",
+            "uk": "Моя бабуся ніколи не хотіла літати."
+          }
+        }
+      ],
+      "id": "4f5b5e95-7ccb-5211-a7c6-e1396782735b",
+      "translations": {
+        "pl": "latać",
+        "es": "volar",
+        "de": "fliegen",
+        "fr": "voler",
+        "uk": "літати"
+      }
+    },
+    {
+      "term": "ticket office",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The ticket office opens at seven.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 17
+            }
+          ],
+          "id": "369640c5-7978-5b6a-9254-b0f21edc93aa",
+          "translations": {
+            "pl": "Kasa biletowa otwiera się o siódmej.",
+            "es": "A las siete abre la taquilla.",
+            "de": "Der Fahrkartenschalter öffnet um sieben.",
+            "fr": "Le guichet ouvre à sept heures.",
+            "uk": "Квиткова каса відчиняється о сьомій."
+          }
+        }
+      ],
+      "id": "bfbeffe7-a97e-56ef-9069-d6d3c8e29609",
+      "translations": {
+        "pl": "kasa biletowa",
+        "es": "taquilla",
+        "de": "Fahrkartenschalter",
+        "fr": "guichet",
+        "uk": "квиткова каса"
+      }
+    },
+    {
+      "term": "return ticket",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A return ticket to Porto, please.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 15
+            }
+          ],
+          "id": "3df592ec-1d07-5af0-953e-7e67d2056e8f",
+          "translations": {
+            "pl": "Poproszę bilet powrotny do Porto.",
+            "es": "Un billete de ida y vuelta a Oporto, por favor.",
+            "de": "Eine Rückfahrkarte nach Porto, bitte.",
+            "fr": "Un billet aller-retour pour Porto, s'il vous plaît.",
+            "uk": "Квиток туди й назад до Порту, будь ласка."
+          }
+        }
+      ],
+      "id": "e518aa6c-9df7-5f8f-b044-e3e1a106f67b",
+      "translations": {
+        "pl": "bilet powrotny",
+        "es": "billete de ida y vuelta",
+        "de": "Rückfahrkarte",
+        "fr": "billet aller-retour",
+        "uk": "квиток туди й назад"
+      }
+    },
+    {
+      "term": "carriage",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The heating isn't working in our carriage.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 41
+            }
+          ],
+          "id": "e015fe1e-1de6-5e0b-8937-bd92ce331b0e",
+          "translations": {
+            "pl": "W naszym wagonie nie działa ogrzewanie.",
+            "es": "No funciona la calefacción de nuestro vagón.",
+            "de": "In unserem Waggon funktioniert die Heizung nicht.",
+            "fr": "Le chauffage de notre wagon ne marche pas.",
+            "uk": "У нашому вагоні не працює опалення."
+          }
+        }
+      ],
+      "id": "2a7929c4-59ad-5e07-87bc-f0fdc12b7367",
+      "translations": {
+        "pl": "wagon",
+        "es": "vagón",
+        "de": "Waggon",
+        "fr": "wagon",
+        "uk": "вагон"
+      }
+    },
+    {
+      "term": "track",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The Madrid train leaves from track three.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 34
+            }
+          ],
+          "id": "d38f63ce-16b0-5c33-8b88-c05503e3548c",
+          "translations": {
+            "pl": "Pociąg do Madrytu odjeżdża z toru trzeciego.",
+            "es": "De la vía tres sale el tren a Madrid.",
+            "de": "Der Zug nach Madrid fährt von Gleis drei ab.",
+            "fr": "Le train pour Madrid part de la voie trois.",
+            "uk": "Поїзд до Мадрида відходить із третьої колії."
+          }
+        }
+      ],
+      "id": "ec9b1c4b-fc15-553d-af02-410ad42b70ae",
+      "translations": {
+        "pl": "tor",
+        "es": "vía",
+        "de": "Gleis",
+        "fr": "voie",
+        "uk": "колія"
+      }
+    },
+    {
+      "term": "connection",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We only have five minutes for our connection.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 44
+            }
+          ],
+          "id": "54198af8-2156-570e-b140-3ade4cd9726d",
+          "translations": {
+            "pl": "Mamy tylko pięć minut na przesiadkę.",
+            "es": "Solo tenemos cinco minutos para el transbordo.",
+            "de": "Wir haben nur fünf Minuten für den Umstieg.",
+            "fr": "Nous n'avons que cinq minutes pour la correspondance.",
+            "uk": "У нас лише п'ять хвилин на пересадку."
+          }
+        }
+      ],
+      "id": "70fa85f5-9868-5d61-b4a2-7690331b6daa",
+      "translations": {
+        "pl": "przesiadka",
+        "es": "transbordo",
+        "de": "Umstieg",
+        "fr": "correspondance",
+        "uk": "пересадка"
+      }
+    },
+    {
+      "term": "get on",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can get on the train with a dog too.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "21ec3a82-5e5b-5d0e-a24f-e9df82bbcf86",
+          "translations": {
+            "pl": "Z psem też można wsiąść do pociągu.",
+            "es": "Con perro también se puede subir al tren.",
+            "de": "Man darf auch mit einem Hund einsteigen.",
+            "fr": "On peut aussi monter avec un chien.",
+            "uk": "Із собакою теж можна сідати на поїзд."
+          }
+        }
+      ],
+      "id": "11c11927-f85b-59fd-92ac-20897c02b277",
+      "translations": {
+        "pl": "wsiadać",
+        "es": "subir",
+        "de": "einsteigen",
+        "fr": "monter",
+        "uk": "сідати (у транспорт)"
+      }
+    },
+    {
+      "term": "get off",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You have to get off at the next station.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "069f7e95-928c-51c0-ada8-7ce9d252b50c",
+          "translations": {
+            "pl": "Musisz wysiąść na następnej stacji.",
+            "es": "Tienes que bajar en la próxima estación.",
+            "de": "Du musst an der nächsten Station aussteigen.",
+            "fr": "Tu dois descendre à la prochaine station.",
+            "uk": "Тобі треба виходити на наступній станції."
+          }
+        }
+      ],
+      "id": "e9fe2e90-01ff-551a-9f09-5b5c0283bbc8",
+      "translations": {
+        "pl": "wysiadać",
+        "es": "bajar",
+        "de": "aussteigen",
+        "fr": "descendre",
+        "uk": "виходити (з транспорту)"
+      }
+    },
+    {
+      "term": "change trains",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You need to change trains in Lyon.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 25
+            }
+          ],
+          "id": "edc3dbbd-54f9-5ccc-9aeb-ce3fd8e7769e",
+          "translations": {
+            "pl": "W Lyonie trzeba się przesiąść.",
+            "es": "En Lyon hay que hacer transbordo.",
+            "de": "In Lyon muss man umsteigen.",
+            "fr": "Il faut changer de train à Lyon.",
+            "uk": "У Ліоні треба пересідати."
+          }
+        }
+      ],
+      "id": "ad3171aa-daa3-531b-81a3-a71f55ca8681",
+      "translations": {
+        "pl": "przesiadać się",
+        "es": "hacer transbordo",
+        "de": "umsteigen",
+        "fr": "changer de train",
+        "uk": "пересідати"
+      }
+    },
+    {
+      "term": "miss the train",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Run or we'll miss the train!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 27
+            }
+          ],
+          "id": "d873eac7-2dea-5ae5-bb6a-c7918e77eaea",
+          "translations": {
+            "pl": "Biegnij albo spóźnimy się na pociąg!",
+            "es": "¡Corre, que vamos a perder el tren!",
+            "de": "Lauf, sonst werden wir den Zug verpassen!",
+            "fr": "Cours, on va rater le train !",
+            "uk": "Біжи, бо запізнимося на поїзд!"
+          }
+        }
+      ],
+      "id": "a02cfcc6-6f9c-51d1-b2b2-ac71fbd6fb79",
+      "translations": {
+        "pl": "spóźnić się na pociąg",
+        "es": "perder el tren",
+        "de": "den Zug verpassen",
+        "fr": "rater le train",
+        "uk": "запізнитися на поїзд"
+      }
+    },
+    {
+      "term": "reception",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You have to leave the key at reception.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 38
+            }
+          ],
+          "id": "16e5e62d-9261-5a6d-9478-154a43b1fd6e",
+          "translations": {
+            "pl": "Klucz trzeba zostawić w recepcji.",
+            "es": "Hay que dejar la llave en la recepción.",
+            "de": "Man muss den Schlüssel an der Rezeption abgeben.",
+            "fr": "Il faut laisser la clé à la réception.",
+            "uk": "Ключ треба залишити на рецепції."
+          }
+        }
+      ],
+      "id": "f6fac42a-b6b0-5a6c-b7bd-1c7aea2e9f64",
+      "translations": {
+        "pl": "recepcja",
+        "es": "recepción",
+        "de": "Rezeption",
+        "fr": "réception",
+        "uk": "рецепція"
+      }
+    },
+    {
+      "term": "single room",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's only one single room left.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 28
+            }
+          ],
+          "id": "dbc3d146-9e9d-51c3-b719-8a6668ec3762",
+          "translations": {
+            "pl": "Został tylko jeden pokój jednoosobowy.",
+            "es": "Solo queda una habitación individual.",
+            "de": "Es gibt nur noch ein Einzelzimmer.",
+            "fr": "Il ne reste qu'une chambre simple.",
+            "uk": "Залишився лише один одномісний номер."
+          }
+        }
+      ],
+      "id": "d2ed81db-6f32-5ab6-b737-72080e61d350",
+      "translations": {
+        "pl": "pokój jednoosobowy",
+        "es": "habitación individual",
+        "de": "Einzelzimmer",
+        "fr": "chambre simple",
+        "uk": "одномісний номер"
+      }
+    },
+    {
+      "term": "double room",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We booked a double room with a balcony.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 23
+            }
+          ],
+          "id": "2565d603-a060-55ee-9411-260abea47f08",
+          "translations": {
+            "pl": "Zarezerwowaliśmy pokój dwuosobowy z balkonem.",
+            "es": "Reservamos una habitación doble con balcón.",
+            "de": "Wir haben ein Doppelzimmer mit Balkon gebucht.",
+            "fr": "Nous avons réservé une chambre double avec balcon.",
+            "uk": "Ми забронювали двомісний номер із балконом."
+          }
+        }
+      ],
+      "id": "e3ebbcde-1c37-524f-8c67-8cba4b296fe4",
+      "translations": {
+        "pl": "pokój dwuosobowy",
+        "es": "habitación doble",
+        "de": "Doppelzimmer",
+        "fr": "chambre double",
+        "uk": "двомісний номер"
+      }
+    },
+    {
+      "term": "booking",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I have a booking under the name Nowak.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "979b33ac-4cdc-56b5-84d0-1f5713f4e846",
+          "translations": {
+            "pl": "Mam rezerwację na nazwisko Nowak.",
+            "es": "Tengo una reserva a nombre de Nowak.",
+            "de": "Ich habe eine Buchung auf den Namen Nowak.",
+            "fr": "J'ai une réservation au nom de Nowak.",
+            "uk": "У мене бронювання на прізвище Новак."
+          }
+        }
+      ],
+      "id": "e85ce9f8-73c4-5efd-86cd-0a51459f380e",
+      "translations": {
+        "pl": "rezerwacja",
+        "es": "reserva",
+        "de": "Buchung",
+        "fr": "réservation",
+        "uk": "бронювання"
+      }
+    },
+    {
+      "term": "tourist",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A lost tourist asked me the way.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 14
+            }
+          ],
+          "id": "142c07c8-b5b9-57f8-9f01-71e9d1dae66c",
+          "translations": {
+            "pl": "Zgubiony turysta zapytał mnie o drogę.",
+            "es": "Un turista perdido me preguntó el camino.",
+            "de": "Ein verirrter Tourist hat mich nach dem Weg gefragt.",
+            "fr": "Un touriste perdu m'a demandé son chemin.",
+            "uk": "Турист, що заблукав, запитав у мене дорогу."
+          }
+        }
+      ],
+      "id": "fa16e2e2-546a-5589-90af-364142e86ae3",
+      "translations": {
+        "pl": "turysta",
+        "es": "turista",
+        "de": "Tourist",
+        "fr": "touriste",
+        "uk": "турист"
+      }
+    },
+    {
+      "term": "guide",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The guide told us a funny story.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "c29dd475-e0b0-5059-9657-e65d2c4e511d",
+          "translations": {
+            "pl": "Przewodnik opowiedział nam zabawną historię.",
+            "es": "Nos contó una historia divertida el guía.",
+            "de": "Der Reiseführer hat uns eine lustige Geschichte erzählt.",
+            "fr": "Le guide nous a raconté une histoire drôle.",
+            "uk": "Гід розповів нам смішну історію."
+          }
+        }
+      ],
+      "id": "e6d57272-4324-586e-bde7-7e758d419800",
+      "translations": {
+        "pl": "przewodnik",
+        "es": "guía",
+        "de": "Reiseführer",
+        "fr": "guide",
+        "uk": "гід"
+      }
+    },
+    {
+      "term": "souvenir",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I bring back a small souvenir from every trip.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 29
+            }
+          ],
+          "id": "9f9d7a1c-4a40-5239-96c7-1d02e2d66689",
+          "translations": {
+            "pl": "Z każdej podróży przywożę małą pamiątkę.",
+            "es": "De cada viaje traigo un recuerdo pequeño.",
+            "de": "Von jeder Reise bringe ich ein kleines Souvenir mit.",
+            "fr": "De chaque voyage, je rapporte un petit souvenir.",
+            "uk": "З кожної подорожі я привожу маленький сувенір."
+          }
+        }
+      ],
+      "id": "80cd37bc-d1a3-57a2-b6b3-ab3c4e07ea0f",
+      "translations": {
+        "pl": "pamiątka",
+        "es": "recuerdo",
+        "de": "Souvenir",
+        "fr": "souvenir",
+        "uk": "сувенір"
+      }
+    },
+    {
+      "term": "monument",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's the oldest monument in the city.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 24
+            }
+          ],
+          "id": "7e7c2d39-62af-51d3-b50e-62007d466591",
+          "translations": {
+            "pl": "To najstarszy zabytek w mieście.",
+            "es": "Es el monumento más antiguo de la ciudad.",
+            "de": "Das ist die älteste Sehenswürdigkeit der Stadt.",
+            "fr": "C'est le plus vieux monument de la ville.",
+            "uk": "Це найстаріша пам'ятка міста."
+          }
+        }
+      ],
+      "id": "ceb91a77-9d1a-5bd6-985c-01060644e255",
+      "translations": {
+        "pl": "zabytek",
+        "es": "monumento",
+        "de": "Sehenswürdigkeit",
+        "fr": "monument",
+        "uk": "пам'ятка"
+      }
+    },
+    {
+      "term": "postcard",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I sent you a postcard from Kraków.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 21
+            }
+          ],
+          "id": "1f5cbc60-f8c4-58c2-aebb-62d52504fa4e",
+          "translations": {
+            "pl": "Wysłałem ci pocztówkę z Krakowa.",
+            "es": "Te mandé una postal desde Cracovia.",
+            "de": "Ich habe dir eine Postkarte aus Krakau geschickt.",
+            "fr": "Je t'ai envoyé une carte postale de Cracovie.",
+            "uk": "Я надіслав тобі листівку з Кракова."
+          }
+        }
+      ],
+      "id": "2a8c9743-d1c0-5bc6-8e5d-20446b854b46",
+      "translations": {
+        "pl": "pocztówka",
+        "es": "postal",
+        "de": "Postkarte",
+        "fr": "carte postale",
+        "uk": "листівка"
+      }
+    },
+    {
+      "term": "make a reservation",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In August you have to make a reservation early.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 40
+            }
+          ],
+          "id": "153ea099-e3d9-5dc9-92ea-0333fcb2c7d8",
+          "translations": {
+            "pl": "W sierpniu trzeba wcześniej zrobić rezerwację.",
+            "es": "En agosto hay que hacer una reserva con tiempo.",
+            "de": "Im August muss man früh eine Reservierung machen.",
+            "fr": "En août, il faut faire une réservation à l'avance.",
+            "uk": "У серпні треба зробити бронювання заздалегідь."
+          }
+        }
+      ],
+      "id": "a2feb1ff-6c5e-5534-b1d7-4fb56e95beb8",
+      "translations": {
+        "pl": "zrobić rezerwację",
+        "es": "hacer una reserva",
+        "de": "eine Reservierung machen",
+        "fr": "faire une réservation",
+        "uk": "зробити бронювання"
+      }
+    },
+    {
+      "term": "visit",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tomorrow we want to visit the castle.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 25
+            }
+          ],
+          "id": "45dc61f9-2440-5df4-8421-2019b4e17a2a",
+          "translations": {
+            "pl": "Jutro chcemy zwiedzić zamek.",
+            "es": "Mañana queremos visitar el castillo.",
+            "de": "Morgen wollen wir die Burg besichtigen.",
+            "fr": "Demain, nous voulons visiter le château.",
+            "uk": "Завтра ми хочемо оглядати замок."
+          }
+        }
+      ],
+      "id": "9965786a-a997-503a-91f5-a21bae03d335",
+      "translations": {
+        "pl": "zwiedzać",
+        "es": "visitar",
+        "de": "besichtigen",
+        "fr": "visiter",
+        "uk": "оглядати"
+      }
+    },
+    {
+      "term": "pack",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I hate having to pack at the last minute.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "371ab3af-af23-5016-abba-e96d12ae5cc4",
+          "translations": {
+            "pl": "Nienawidzę pakować się w ostatniej chwili.",
+            "es": "Odio hacer la maleta en el último momento.",
+            "de": "Ich hasse es, in letzter Minute zu packen.",
+            "fr": "Il déteste faire sa valise au dernier moment.",
+            "uk": "Ненавиджу пакувати речі в останню мить."
+          }
+        }
+      ],
+      "id": "08952f9c-f5fb-507c-93d4-61128912dcdb",
+      "translations": {
+        "pl": "pakować się",
+        "es": "hacer la maleta",
+        "de": "packen",
+        "fr": "faire sa valise",
+        "uk": "пакувати речі"
+      }
+    },
+    {
+      "term": "Have a good trip!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Have a good trip! Text me when you get there.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 17
+            }
+          ],
+          "id": "710c86e9-8fc4-5bb9-8961-f5dd9911a454",
+          "translations": {
+            "pl": "Szczęśliwej podróży! Napisz, gdy dojedziesz.",
+            "es": "¡Buen viaje! Escríbeme al llegar.",
+            "de": "Gute Reise! Schreib mir, wenn du ankommst.",
+            "fr": "Bon voyage ! Écris-moi à ton arrivée.",
+            "uk": "Щасливої дороги! Напиши, коли доїдеш."
+          }
+        }
+      ],
+      "id": "653c37ea-c9bd-5ecc-8f21-e0c39d6ff2c6",
+      "translations": {
+        "pl": "Szczęśliwej podróży!",
+        "es": "¡Buen viaje!",
+        "de": "Gute Reise!",
+        "fr": "Bon voyage !",
+        "uk": "Щасливої дороги!"
+      }
+    }
+  ]
+}

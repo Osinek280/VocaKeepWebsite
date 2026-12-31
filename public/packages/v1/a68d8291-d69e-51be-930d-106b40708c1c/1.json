@@ -1,0 +1,1442 @@
+{
+  "packageId": "a68d8291-d69e-51be-930d-106b40708c1c",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "clothes shop",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They have opened a new clothes shop.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 35
+            }
+          ],
+          "id": "1e656385-7ef3-5b34-b2fb-274803b38313",
+          "translations": {
+            "pl": "Otworzyli nowy sklep z ubraniami.",
+            "es": "Han abierto una tienda de ropa nueva.",
+            "de": "Man hat ein neues Modegeschäft eröffnet.",
+            "fr": "On a ouvert un nouveau magasin de vêtements.",
+            "uk": "Відкрили новий магазин одягу."
+          }
+        }
+      ],
+      "id": "ea4f6820-d792-5550-b18f-89a661de0071",
+      "translations": {
+        "pl": "sklep z ubraniami",
+        "es": "tienda de ropa",
+        "de": "Modegeschäft",
+        "fr": "magasin de vêtements",
+        "uk": "магазин одягу"
+      }
+    },
+    {
+      "term": "fitting room",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The fitting room is at the end of the corridor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 16
+            }
+          ],
+          "id": "628cac81-d546-58d9-a872-ac1e9e63eb2a",
+          "translations": {
+            "pl": "Przymierzalnia jest na końcu korytarza.",
+            "es": "Al fondo del pasillo está el probador.",
+            "de": "Die Umkleidekabine ist am Ende des Ganges.",
+            "fr": "La cabine d'essayage est au fond du couloir.",
+            "uk": "Примірочна в кінці коридору."
+          }
+        }
+      ],
+      "id": "0ca06dd9-8dca-5f01-a6db-395cfd01febd",
+      "translations": {
+        "pl": "przymierzalnia",
+        "es": "probador",
+        "de": "Umkleidekabine",
+        "fr": "cabine d'essayage",
+        "uk": "примірочна"
+      }
+    },
+    {
+      "term": "suit",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'll wear a grey suit to the wedding.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "17e03661-dea0-5f04-8099-1aaaab21dc7e",
+          "translations": {
+            "pl": "Na ślub założę szary garnitur.",
+            "es": "Para la boda llevaré un traje gris.",
+            "de": "Zur Hochzeit trage ich einen grauen Anzug.",
+            "fr": "Pour le mariage, je porterai un costume gris.",
+            "uk": "На весілля я вдягну сірий костюм."
+          }
+        }
+      ],
+      "id": "f0f50946-6818-5866-a718-6a17287fe83b",
+      "translations": {
+        "pl": "garnitur",
+        "es": "traje",
+        "de": "Anzug",
+        "fr": "costume",
+        "uk": "костюм"
+      }
+    },
+    {
+      "term": "tie",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I don't know how to knot a tie.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 30
+            }
+          ],
+          "id": "22fa4548-e379-56a3-83e6-1033c2ec52dd",
+          "translations": {
+            "pl": "Nie umiem wiązać krawata.",
+            "es": "No sé hacerme el nudo de la corbata.",
+            "de": "Ich kann keine Krawatte binden.",
+            "fr": "Je ne sais pas nouer une cravate.",
+            "uk": "Я не вмію зав'язувати краватку."
+          }
+        }
+      ],
+      "id": "afa8efb2-1f3d-5014-a817-6c6e70af4690",
+      "translations": {
+        "pl": "krawat",
+        "es": "corbata",
+        "de": "Krawatte",
+        "fr": "cravate",
+        "uk": "краватка"
+      }
+    },
+    {
+      "term": "blouse",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This white blouse goes with everything.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "c143077e-dc0b-57bf-a5b4-c228d8cefa67",
+          "translations": {
+            "pl": "Ta biała bluzka pasuje do wszystkiego.",
+            "es": "Esta blusa blanca va con todo.",
+            "de": "Diese weiße Bluse passt zu allem.",
+            "fr": "Ce chemisier blanc va avec tout.",
+            "uk": "Ця біла блузка пасує до всього."
+          }
+        }
+      ],
+      "id": "8764e7c2-1c05-50f6-9ae1-e81d194153f7",
+      "translations": {
+        "pl": "bluzka",
+        "es": "blusa",
+        "de": "Bluse",
+        "fr": "chemisier",
+        "uk": "блузка"
+      }
+    },
+    {
+      "term": "jeans",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I wear jeans to work.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "e8097f43-b4e2-53ea-b6db-77b9e34925cd",
+          "translations": {
+            "pl": "Do pracy chodzę w dżinsach.",
+            "es": "Voy al trabajo con vaqueros.",
+            "de": "Ich gehe in Jeans zur Arbeit.",
+            "fr": "Je vais au travail en jean.",
+            "uk": "Я ходжу на роботу в джинсах."
+          }
+        }
+      ],
+      "id": "4e3fa5c1-4b5d-5974-8fe5-14e79ac75826",
+      "translations": {
+        "pl": "dżinsy",
+        "es": "vaqueros",
+        "de": "Jeans",
+        "fr": "jean",
+        "uk": "джинси"
+      }
+    },
+    {
+      "term": "shorts",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I wear shorts in hot weather.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 13
+            }
+          ],
+          "id": "842ad433-a1dd-50c2-8cad-2761b9922118",
+          "translations": {
+            "pl": "W upał noszę krótkie spodenki.",
+            "es": "Con este calor me pongo pantalones cortos.",
+            "de": "Bei der Hitze trage ich eine kurze Hose.",
+            "fr": "Avec cette chaleur, je mets un short.",
+            "uk": "У спеку я ношу шорти."
+          }
+        }
+      ],
+      "id": "2c30eaa3-ae00-5bdd-9c28-65783dae82e7",
+      "translations": {
+        "pl": "krótkie spodenki",
+        "es": "pantalones cortos",
+        "de": "kurze Hose",
+        "fr": "short",
+        "uk": "шорти"
+      }
+    },
+    {
+      "term": "underwear",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The underwear is in the first drawer.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "ac34a639-9322-5ee5-a003-0fdbef697fdc",
+          "translations": {
+            "pl": "Bielizna leży w pierwszej szufladzie.",
+            "es": "En el primer cajón está la ropa interior.",
+            "de": "Die Unterwäsche liegt in der ersten Schublade.",
+            "fr": "Les sous-vêtements sont dans le premier tiroir.",
+            "uk": "Білизна лежить у першій шухляді."
+          }
+        }
+      ],
+      "id": "2f47e55a-0dab-52ac-9136-beb4e83b5c4d",
+      "translations": {
+        "pl": "bielizna",
+        "es": "ropa interior",
+        "de": "Unterwäsche",
+        "fr": "sous-vêtements",
+        "uk": "білизна"
+      }
+    },
+    {
+      "term": "trainers",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "These trainers are very comfortable.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "87d8be0e-7311-5d88-9dd5-02dce25c0d16",
+          "translations": {
+            "pl": "Te trampki są bardzo wygodne.",
+            "es": "Son muy cómodas estas zapatillas de deporte.",
+            "de": "Diese Turnschuhe sind sehr bequem.",
+            "fr": "Ces baskets sont très confortables.",
+            "uk": "Ці кросівки дуже зручні."
+          }
+        }
+      ],
+      "id": "170bb1ba-a7fc-52cb-afe3-49e20f7febe8",
+      "translations": {
+        "pl": "trampki",
+        "es": "zapatillas de deporte",
+        "de": "Turnschuhe",
+        "fr": "baskets",
+        "uk": "кросівки"
+      }
+    },
+    {
+      "term": "sandals",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In summer I only wear sandals.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 29
+            }
+          ],
+          "id": "9e38554b-0874-5553-b240-f1deeabf4fe5",
+          "translations": {
+            "pl": "Latem noszę tylko sandały.",
+            "es": "En verano solo llevo sandalias.",
+            "de": "Im Sommer trage ich nur Sandalen.",
+            "fr": "En été, je ne porte que des sandales.",
+            "uk": "Улітку я ношу тільки сандалі."
+          }
+        }
+      ],
+      "id": "d3711865-5968-5b53-9df8-939122e8c562",
+      "translations": {
+        "pl": "sandały",
+        "es": "sandalias",
+        "de": "Sandalen",
+        "fr": "sandales",
+        "uk": "сандалі"
+      }
+    },
+    {
+      "term": "pocket",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The keys are in my pocket.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 25
+            }
+          ],
+          "id": "6d0f02a9-5af4-5e9b-a2a9-e1b241645e08",
+          "translations": {
+            "pl": "Mam klucze w kieszeni.",
+            "es": "Llevo las llaves en el bolsillo.",
+            "de": "Die Schlüssel sind in meiner Hosentasche.",
+            "fr": "J'ai les clés dans ma poche.",
+            "uk": "Ключі в мене в кишені."
+          }
+        }
+      ],
+      "id": "eb2f5a67-5f7b-50eb-b7a7-860690994546",
+      "translations": {
+        "pl": "kieszeń",
+        "es": "bolsillo",
+        "de": "Hosentasche",
+        "fr": "poche",
+        "uk": "кишеня"
+      }
+    },
+    {
+      "term": "button",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The shirt is missing a button.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 29
+            }
+          ],
+          "id": "469050ea-16c3-51fb-bfdb-2014919e07ca",
+          "translations": {
+            "pl": "Koszuli brakuje jednego guzika.",
+            "es": "A la camisa le falta un botón.",
+            "de": "Am Hemd fehlt ein Knopf.",
+            "fr": "Il manque un bouton à la chemise.",
+            "uk": "На сорочці бракує одного ґудзика."
+          }
+        }
+      ],
+      "id": "23c28955-b466-5f91-96d3-d184a6c70c9c",
+      "translations": {
+        "pl": "guzik",
+        "es": "botón",
+        "de": "Knopf",
+        "fr": "bouton",
+        "uk": "ґудзик"
+      }
+    },
+    {
+      "term": "zip",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The zip on the jacket is broken.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 7
+            }
+          ],
+          "id": "797ccf58-83b5-5a47-b7d8-4cd02aab3f6e",
+          "translations": {
+            "pl": "W kurtce zepsuł się zamek błyskawiczny.",
+            "es": "Se ha roto la cremallera de la chaqueta.",
+            "de": "Der Reißverschluss der Jacke ist kaputt.",
+            "fr": "La fermeture éclair de la veste est cassée.",
+            "uk": "У куртці зламалася блискавка."
+          }
+        }
+      ],
+      "id": "81d2fa89-3f99-5cde-a997-3daad29a4623",
+      "translations": {
+        "pl": "zamek błyskawiczny",
+        "es": "cremallera",
+        "de": "Reißverschluss",
+        "fr": "fermeture éclair",
+        "uk": "блискавка"
+      }
+    },
+    {
+      "term": "jewellery",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She keeps her jewellery in a little box.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 23
+            }
+          ],
+          "id": "d16a8df4-1024-5cc5-a5e0-5585a59b037c",
+          "translations": {
+            "pl": "Trzyma biżuterię w małej szkatułce.",
+            "es": "En una caja pequeña guarda las joyas.",
+            "de": "Sie bewahrt ihren Schmuck in einer kleinen Schachtel auf.",
+            "fr": "Elle garde ses bijoux dans une petite boîte.",
+            "uk": "Вона тримає прикраси в маленькій скриньці."
+          }
+        }
+      ],
+      "id": "aae3d38d-e3b6-5040-aca7-84c3cf9f7fa7",
+      "translations": {
+        "pl": "biżuteria",
+        "es": "joyas",
+        "de": "Schmuck",
+        "fr": "bijoux",
+        "uk": "прикраси"
+      }
+    },
+    {
+      "term": "ring",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Her grandmother gave her a gold ring.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 36
+            }
+          ],
+          "id": "1b98ff4b-e3a2-599d-a06d-9eb939564cdc",
+          "translations": {
+            "pl": "Dostała od babci złoty pierścionek.",
+            "es": "Su abuela le regaló un anillo de oro.",
+            "de": "Ihre Oma hat ihr einen goldenen Ring geschenkt.",
+            "fr": "Sa grand-mère lui a offert une bague en or.",
+            "uk": "Бабуся подарувала їй золоту каблучку."
+          }
+        }
+      ],
+      "id": "62141c27-b16a-5287-8995-83a38fb1e514",
+      "translations": {
+        "pl": "pierścionek",
+        "es": "anillo",
+        "de": "Ring",
+        "fr": "bague",
+        "uk": "каблучка"
+      }
+    },
+    {
+      "term": "earrings",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I've lost one of these earrings.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "64398f2f-8ed2-518e-88d3-1bdc6dbc5041",
+          "translations": {
+            "pl": "Zgubiłam jeden z tych kolczyków.",
+            "es": "He perdido uno de estos pendientes.",
+            "de": "Ich habe einen dieser Ohrringe verloren.",
+            "fr": "J'ai perdu une de ces boucles d'oreilles.",
+            "uk": "Я загубила одну з цих сережок."
+          }
+        }
+      ],
+      "id": "fe28861f-cff3-53cc-a265-621bf7ea669c",
+      "translations": {
+        "pl": "kolczyki",
+        "es": "pendientes",
+        "de": "Ohrringe",
+        "fr": "boucles d'oreilles",
+        "uk": "сережки"
+      }
+    },
+    {
+      "term": "cotton",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This T-shirt is made of cotton.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "027b52e3-8526-5701-9b4a-0d82e06f557c",
+          "translations": {
+            "pl": "Ta koszulka jest z bawełny.",
+            "es": "Esta camiseta es de algodón.",
+            "de": "Dieses T-Shirt ist aus Baumwolle.",
+            "fr": "Ce tee-shirt est en coton.",
+            "uk": "Ця футболка з бавовни."
+          }
+        }
+      ],
+      "id": "ec5c95fc-9544-5521-8723-9973d27ea6c9",
+      "translations": {
+        "pl": "bawełna",
+        "es": "algodón",
+        "de": "Baumwolle",
+        "fr": "coton",
+        "uk": "бавовна"
+      }
+    },
+    {
+      "term": "wool",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Wool makes my neck itch.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 4
+            }
+          ],
+          "id": "67c65133-45cd-5e34-b8aa-b9770cbf9c71",
+          "translations": {
+            "pl": "Wełna gryzie mnie w szyję.",
+            "es": "Me pica en el cuello la lana.",
+            "de": "Wolle kratzt mich am Hals.",
+            "fr": "La laine me gratte le cou.",
+            "uk": "Вовна коле мені шию."
+          }
+        }
+      ],
+      "id": "42c2c8c6-ccd5-547f-8bff-05054f2185e9",
+      "translations": {
+        "pl": "wełna",
+        "es": "lana",
+        "de": "Wolle",
+        "fr": "laine",
+        "uk": "вовна"
+      }
+    },
+    {
+      "term": "leather",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I bought a leather wallet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 18
+            }
+          ],
+          "id": "708516e0-3802-599e-91fe-421cc7580619",
+          "translations": {
+            "pl": "Kupiłem portfel ze skóry.",
+            "es": "Compré una cartera de cuero.",
+            "de": "Ich habe ein Portemonnaie aus Leder gekauft.",
+            "fr": "J'ai acheté un portefeuille en cuir.",
+            "uk": "Я купив гаманець зі шкіри."
+          }
+        }
+      ],
+      "id": "5787b094-9c9a-57b7-bf80-18f0dcd3a79f",
+      "translations": {
+        "pl": "skóra (materiał)",
+        "es": "cuero",
+        "de": "Leder",
+        "fr": "cuir",
+        "uk": "шкіра (матеріал)"
+      }
+    },
+    {
+      "term": "striped",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm looking for a striped jumper.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 25
+            }
+          ],
+          "id": "fb81368b-5d46-5429-bff5-b5720039212b",
+          "translations": {
+            "pl": "Szukam swetra w paski.",
+            "es": "Busco un jersey de rayas.",
+            "de": "Der Pullover, den ich suche, ist gestreift.",
+            "fr": "Je cherche un pull à rayures.",
+            "uk": "Я шукаю светр у смужку."
+          }
+        }
+      ],
+      "id": "7ed20897-faf6-58ce-a5ae-806d43cf60ad",
+      "translations": {
+        "pl": "w paski",
+        "es": "de rayas",
+        "de": "gestreift",
+        "fr": "à rayures",
+        "uk": "у смужку"
+      }
+    },
+    {
+      "term": "checked",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Grandpa is wearing a checked shirt.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "e258c869-ec74-5aad-9957-a7df07d4e357",
+          "translations": {
+            "pl": "Dziadek ma na sobie koszulę w kratę.",
+            "es": "El abuelo lleva una camisa de cuadros.",
+            "de": "Opas Hemd ist kariert.",
+            "fr": "Grand-père porte une chemise à carreaux.",
+            "uk": "Дідусь у сорочці у клітинку."
+          }
+        }
+      ],
+      "id": "8b1cef2e-e3b6-5bc8-814b-bb9ec52f6d19",
+      "translations": {
+        "pl": "w kratę",
+        "es": "de cuadros",
+        "de": "kariert",
+        "fr": "à carreaux",
+        "uk": "у клітинку"
+      }
+    },
+    {
+      "term": "tight",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This suit is too tight for me.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "adbbc9a4-49d6-541b-babf-12140117ef51",
+          "translations": {
+            "pl": "Ten garnitur jest na mnie zbyt obcisły.",
+            "es": "Este traje me queda demasiado ajustado.",
+            "de": "Dieser Anzug ist mir zu eng.",
+            "fr": "Ce costume est trop serré.",
+            "uk": "Цей костюм для мене надто вузький."
+          }
+        }
+      ],
+      "id": "639ec8ae-a194-59ca-a2d8-55591c3e3c0f",
+      "translations": {
+        "pl": "obcisły",
+        "es": "ajustado",
+        "de": "eng",
+        "fr": "serré",
+        "uk": "вузький"
+      }
+    },
+    {
+      "term": "wide",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This belt is too wide for me.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "9cce37bc-c8bb-5d6c-8c12-9987668ce335",
+          "translations": {
+            "pl": "Pasek jest dla mnie zbyt szeroki.",
+            "es": "Este cinturón es demasiado ancho para mí.",
+            "de": "Dieser Gürtel ist mir zu breit.",
+            "fr": "Cette ceinture est trop large pour moi.",
+            "uk": "Цей пояс для мене надто широкий."
+          }
+        }
+      ],
+      "id": "0216af84-b9c2-5015-aaee-223e9c3a8866",
+      "translations": {
+        "pl": "szeroki",
+        "es": "ancho",
+        "de": "breit",
+        "fr": "large",
+        "uk": "широкий"
+      }
+    },
+    {
+      "term": "smart",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You look very smart in that suit.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 19
+            }
+          ],
+          "id": "3a609a4d-c0fb-5d16-9e9a-ce0e205c4814",
+          "translations": {
+            "pl": "W tym garniturze jesteś bardzo elegancki.",
+            "es": "Con ese traje estás muy elegante.",
+            "de": "In diesem Anzug siehst du sehr elegant aus.",
+            "fr": "Tu es très élégant dans ce costume.",
+            "uk": "У цьому костюмі ти дуже елегантний."
+          }
+        }
+      ],
+      "id": "b23cd296-6d18-5bc3-b6c8-848a58afe788",
+      "translations": {
+        "pl": "elegancki",
+        "es": "elegante",
+        "de": "elegant",
+        "fr": "élégant",
+        "uk": "елегантний"
+      }
+    },
+    {
+      "term": "fashionable",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This colour is fashionable again.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 26
+            }
+          ],
+          "id": "e3dfc2c0-f12e-577f-99f1-fef44b8d7271",
+          "translations": {
+            "pl": "Ten kolor znów jest modny.",
+            "es": "Este color vuelve a estar de moda.",
+            "de": "Diese Farbe ist wieder modisch.",
+            "fr": "Cette couleur est de nouveau à la mode.",
+            "uk": "Цей колір знову модний."
+          }
+        }
+      ],
+      "id": "80ebd273-4580-50b6-928d-7949003e2fd7",
+      "translations": {
+        "pl": "modny",
+        "es": "de moda",
+        "de": "modisch",
+        "fr": "à la mode",
+        "uk": "модний"
+      }
+    },
+    {
+      "term": "sales",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The sales start in January.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "206c623f-d3da-5ca0-99a9-7bf3415eaa00",
+          "translations": {
+            "pl": "W styczniu zaczyna się wyprzedaż.",
+            "es": "En enero empiezan las rebajas.",
+            "de": "Im Januar beginnt der Schlussverkauf.",
+            "fr": "Les soldes commencent en janvier.",
+            "uk": "У січні починається розпродаж."
+          }
+        }
+      ],
+      "id": "2d36d2d2-9bf7-5be6-abe4-6678dbb33e61",
+      "translations": {
+        "pl": "wyprzedaż",
+        "es": "rebajas",
+        "de": "Schlussverkauf",
+        "fr": "soldes",
+        "uk": "розпродаж"
+      }
+    },
+    {
+      "term": "discount",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Students get a ten per cent discount.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 36
+            }
+          ],
+          "id": "132278e8-42ba-5252-a8a3-e953c38a1b72",
+          "translations": {
+            "pl": "Studenci mają dziesięć procent zniżki.",
+            "es": "Los estudiantes tienen un descuento del diez por ciento.",
+            "de": "Studenten bekommen zehn Prozent Rabatt.",
+            "fr": "Les étudiants ont une réduction de dix pour cent.",
+            "uk": "Студенти мають знижку десять відсотків."
+          }
+        }
+      ],
+      "id": "26bd5ac9-6ae7-52c5-ae90-87c684f5c1ab",
+      "translations": {
+        "pl": "zniżka",
+        "es": "descuento",
+        "de": "Rabatt",
+        "fr": "réduction",
+        "uk": "знижка"
+      }
+    },
+    {
+      "term": "special offer",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This special offer ends on Saturday.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 18
+            }
+          ],
+          "id": "127bf20a-6198-569d-a34c-d6d6d8c0d997",
+          "translations": {
+            "pl": "Ta promocja kończy się w sobotę.",
+            "es": "Esta oferta termina el sábado.",
+            "de": "Dieses Sonderangebot endet am Samstag.",
+            "fr": "Cette promotion se termine samedi.",
+            "uk": "Ця акція закінчується в суботу."
+          }
+        }
+      ],
+      "id": "5dd81f64-5e3c-5d7d-96e6-6185c03902f9",
+      "translations": {
+        "pl": "promocja",
+        "es": "oferta",
+        "de": "Sonderangebot",
+        "fr": "promotion",
+        "uk": "акція"
+      }
+    },
+    {
+      "term": "checkout",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Please pay at the checkout.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 26
+            }
+          ],
+          "id": "4d829afd-eef4-5acb-976f-3d8fd6e4c167",
+          "translations": {
+            "pl": "Proszę zapłacić przy kasie.",
+            "es": "Pague en la caja registradora, por favor.",
+            "de": "Bitte zahlen Sie an der Kasse.",
+            "fr": "Payez à la caisse, s'il vous plaît.",
+            "uk": "Будь ласка, заплатіть на касі."
+          }
+        }
+      ],
+      "id": "7423c946-3e21-5dba-98a5-0779c7b56606",
+      "translations": {
+        "pl": "kasa",
+        "es": "caja registradora",
+        "de": "Kasse",
+        "fr": "caisse",
+        "uk": "каса"
+      }
+    },
+    {
+      "term": "receipt",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Keep the receipt just in case.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "fe76c4be-ea57-5dc8-84e8-4347970c42aa",
+          "translations": {
+            "pl": "Zachowaj paragon na wszelki wypadek.",
+            "es": "Guarda el tique por si acaso.",
+            "de": "Heb den Kassenbon für alle Fälle auf.",
+            "fr": "Garde le ticket de caisse, au cas où.",
+            "uk": "Збережи чек про всяк випадок."
+          }
+        }
+      ],
+      "id": "b2c82067-16c9-5e0d-be2d-4a2b43707581",
+      "translations": {
+        "pl": "paragon",
+        "es": "tique",
+        "de": "Kassenbon",
+        "fr": "ticket de caisse",
+        "uk": "чек"
+      }
+    },
+    {
+      "term": "cash",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This market only accepts cash.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 29
+            }
+          ],
+          "id": "dc2b960e-3ca8-5653-85ea-d1a390c7d08e",
+          "translations": {
+            "pl": "Na tym targu przyjmują tylko gotówkę.",
+            "es": "En este mercado solo aceptan dinero en efectivo.",
+            "de": "Auf diesem Markt nimmt man nur Bargeld.",
+            "fr": "Sur ce marché, on n'accepte que les espèces.",
+            "uk": "На цьому ринку приймають лише готівку."
+          }
+        }
+      ],
+      "id": "f222e8da-4d9a-50b9-a797-a91ac8e709db",
+      "translations": {
+        "pl": "gotówka",
+        "es": "dinero en efectivo",
+        "de": "Bargeld",
+        "fr": "espèces",
+        "uk": "готівка"
+      }
+    },
+    {
+      "term": "change",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You've forgotten your change.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "46ee545c-a955-53b9-8abb-0e36bde8e375",
+          "translations": {
+            "pl": "Zapomniała pani o reszcie.",
+            "es": "Señora, se olvida el cambio.",
+            "de": "Sie haben das Wechselgeld vergessen.",
+            "fr": "Madame, vous oubliez votre monnaie.",
+            "uk": "Пані, ви забули решту."
+          }
+        }
+      ],
+      "id": "8b4b6165-6e1f-58f2-be84-2e090081ef5f",
+      "translations": {
+        "pl": "reszta",
+        "es": "cambio",
+        "de": "Wechselgeld",
+        "fr": "monnaie",
+        "uk": "решта"
+      }
+    },
+    {
+      "term": "queue",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The queue is very long.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "ac597358-46ca-5717-a6ca-f4933dda0b01",
+          "translations": {
+            "pl": "Kolejka do kasy jest bardzo długa.",
+            "es": "Es larguísima la cola de la caja.",
+            "de": "Die Schlange an der Kasse ist sehr lang.",
+            "fr": "La file d'attente est très longue.",
+            "uk": "Черга дуже довга."
+          }
+        }
+      ],
+      "id": "20ffd4fe-4bb1-535c-8b37-ccda7fb5c66b",
+      "translations": {
+        "pl": "kolejka",
+        "es": "cola de la caja",
+        "de": "Schlange an der Kasse",
+        "fr": "file d'attente",
+        "uk": "черга"
+      }
+    },
+    {
+      "term": "shopping trolley",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Let's take a shopping trolley, we have a lot to buy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 29
+            }
+          ],
+          "id": "15e23ed3-dc87-512c-acc7-39b9a66a454b",
+          "translations": {
+            "pl": "Weźmy wózek, mamy dużo do kupienia.",
+            "es": "Vamos a coger un carrito, hay mucho que comprar.",
+            "de": "Nehmen wir einen Einkaufswagen, wir müssen viel kaufen.",
+            "fr": "Prenons un chariot, il y a beaucoup à acheter.",
+            "uk": "Візьмімо візок, треба багато купити."
+          }
+        }
+      ],
+      "id": "523044ad-1860-5886-a972-2703c7892536",
+      "translations": {
+        "pl": "wózek sklepowy",
+        "es": "carrito",
+        "de": "Einkaufswagen",
+        "fr": "chariot",
+        "uk": "візок"
+      }
+    },
+    {
+      "term": "shopping list",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Every Friday I write a shopping list.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 36
+            }
+          ],
+          "id": "9b76aff8-44eb-5f9e-9164-11b61571a527",
+          "translations": {
+            "pl": "Co piątek piszę listę zakupów.",
+            "es": "Cada viernes escribo una lista de la compra.",
+            "de": "Jeden Freitag schreibe ich einen Einkaufszettel.",
+            "fr": "Chaque vendredi, j'écris une liste de courses.",
+            "uk": "Щоп'ятниці я пишу список покупок."
+          }
+        }
+      ],
+      "id": "9603c9e5-9283-5bff-883b-76ee22bad12f",
+      "translations": {
+        "pl": "lista zakupów",
+        "es": "lista de la compra",
+        "de": "Einkaufszettel",
+        "fr": "liste de courses",
+        "uk": "список покупок"
+      }
+    },
+    {
+      "term": "try on",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She wants to try on these trousers.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "78cc5382-733c-5057-939f-773ea47acbca",
+          "translations": {
+            "pl": "Chce przymierzyć te spodnie.",
+            "es": "Quiere probarse estos pantalones.",
+            "de": "Sie will diese Hose anprobieren.",
+            "fr": "Elle veut essayer ce pantalon.",
+            "uk": "Вона хоче приміряти ці штани."
+          }
+        }
+      ],
+      "id": "51cbc074-e1f6-5d21-a3b0-7cb9c4fadca0",
+      "translations": {
+        "pl": "przymierzać",
+        "es": "probarse",
+        "de": "anprobieren",
+        "fr": "essayer",
+        "uk": "приміряти"
+      }
+    },
+    {
+      "term": "exchange",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'd like to exchange this shirt for a bigger one.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "130333c9-f752-53b7-b286-a8878d8be8db",
+          "translations": {
+            "pl": "Chciałbym wymienić tę koszulę na większą.",
+            "es": "Quiero cambiar esta camisa por una más grande.",
+            "de": "Ich möchte dieses Hemd gegen ein größeres umtauschen.",
+            "fr": "Je voudrais échanger cette chemise contre une plus grande.",
+            "uk": "Я хотів би обміняти цю сорочку на більшу."
+          }
+        }
+      ],
+      "id": "63919a50-3b86-52ea-9ec7-ccba0407ce42",
+      "translations": {
+        "pl": "wymieniać (towar)",
+        "es": "cambiar",
+        "de": "umtauschen",
+        "fr": "échanger",
+        "uk": "обмінювати"
+      }
+    },
+    {
+      "term": "return",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You have thirty days to return the shoes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "14e516b4-60a3-50bb-8cdf-4c83e971d82c",
+          "translations": {
+            "pl": "Masz trzydzieści dni, żeby zwrócić buty.",
+            "es": "Tienes treinta días para devolver los zapatos.",
+            "de": "Du hast dreißig Tage, um die Schuhe zurückzugeben.",
+            "fr": "Tu as trente jours pour rendre les chaussures.",
+            "uk": "Ти маєш тридцять днів, щоб повернути взуття."
+          }
+        }
+      ],
+      "id": "e177769b-81da-5742-bcd9-9f77018bca9e",
+      "translations": {
+        "pl": "zwracać",
+        "es": "devolver",
+        "de": "zurückgeben",
+        "fr": "rendre",
+        "uk": "повертати (товар)"
+      }
+    },
+    {
+      "term": "spend",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I don't want to spend so much on clothes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "b41dff16-84ca-53af-bdb9-e90718b2af18",
+          "translations": {
+            "pl": "Nie chcę wydawać tyle na ubrania.",
+            "es": "No quiero gastar tanto en ropa.",
+            "de": "Ich will nicht so viel für Kleidung ausgeben.",
+            "fr": "Je ne veux pas dépenser autant pour des vêtements.",
+            "uk": "Я не хочу витрачати стільки на одяг."
+          }
+        }
+      ],
+      "id": "b8db8b1e-a00b-5ede-9d63-75740bb1edb1",
+      "translations": {
+        "pl": "wydawać (pieniądze)",
+        "es": "gastar",
+        "de": "ausgeben",
+        "fr": "dépenser",
+        "uk": "витрачати"
+      }
+    },
+    {
+      "term": "save",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I have to save for a new coat.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 14
+            }
+          ],
+          "id": "ad2e3534-0073-5256-a67f-9f6ae24e9a09",
+          "translations": {
+            "pl": "Muszę oszczędzać na nowy płaszcz.",
+            "es": "Tengo que ahorrar para un abrigo nuevo.",
+            "de": "Ich muss für einen neuen Mantel sparen.",
+            "fr": "Je dois économiser pour un nouveau manteau.",
+            "uk": "Мені треба заощаджувати на нове пальто."
+          }
+        }
+      ],
+      "id": "613d7d83-d3bb-5295-9829-0ba20c7ed705",
+      "translations": {
+        "pl": "oszczędzać",
+        "es": "ahorrar",
+        "de": "sparen",
+        "fr": "économiser",
+        "uk": "заощаджувати"
+      }
+    },
+    {
+      "term": "How much is it?",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I like this lamp. How much is it?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 33
+            }
+          ],
+          "id": "0865f867-5af9-5066-ade8-810d1a95770a",
+          "translations": {
+            "pl": "Podoba mi się ta lampa. Ile to kosztuje?",
+            "es": "Me gusta esta lámpara. ¿Cuánto cuesta?",
+            "de": "Diese Lampe gefällt mir. Was kostet das?",
+            "fr": "J'aime bien cette lampe. Ça coûte combien ?",
+            "uk": "Мені подобається ця лампа. Скільки це коштує?"
+          }
+        }
+      ],
+      "id": "ca724579-0dfd-54d6-aeb5-be05d21e8eb5",
+      "translations": {
+        "pl": "Ile to kosztuje?",
+        "es": "¿Cuánto cuesta?",
+        "de": "Was kostet das?",
+        "fr": "Ça coûte combien ?",
+        "uk": "Скільки це коштує?"
+      }
+    }
+  ]
+}

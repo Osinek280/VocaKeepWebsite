@@ -1,0 +1,1413 @@
+{
+  "packageId": "49fc6daa-0086-5d67-8daf-4e2835dd375d",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "o Natal",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No Natal vamos a casa da avó.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "2897f0fe-04b3-5531-9409-16ebf9ab6572",
+          "translations": {
+            "pl": "Na Boże Narodzenie jedziemy do babci.",
+            "en": "We're going to my grandmother's for Christmas.",
+            "es": "En Navidad vamos a casa de la abuela.",
+            "de": "Zu Weihnachten fahren wir zu Oma.",
+            "fr": "À Noël, nous allons chez grand-mère.",
+            "uk": "На Різдво ми їдемо до бабусі."
+          }
+        }
+      ],
+      "id": "140222f4-94e8-5cc2-851f-d97e4b91113d",
+      "translations": {
+        "pl": "Boże Narodzenie",
+        "en": "Christmas",
+        "es": "Navidad",
+        "de": "Weihnachten",
+        "fr": "Noël",
+        "uk": "Різдво"
+      }
+    },
+    {
+      "term": "a véspera de Natal",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na véspera de Natal comemos sopa e peixe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 19
+            }
+          ],
+          "id": "5a3112d6-9d98-51a8-af59-1feda877ce1a",
+          "translations": {
+            "pl": "W Wigilię jemy barszcz i rybę.",
+            "en": "On Christmas Eve we eat beetroot soup and fish.",
+            "es": "En Nochebuena comemos sopa y pescado.",
+            "de": "An Heiligabend essen wir Suppe und Fisch.",
+            "fr": "Au réveillon de Noël, nous mangeons de la soupe et du poisson.",
+            "uk": "На Святвечір ми їмо борщ і рибу."
+          }
+        }
+      ],
+      "id": "34f629bf-a9d3-5e43-b5db-0a6a428891b9",
+      "translations": {
+        "pl": "Wigilia",
+        "en": "Christmas Eve",
+        "es": "Nochebuena",
+        "de": "Heiligabend",
+        "fr": "réveillon de Noël",
+        "uk": "Святвечір"
+      }
+    },
+    {
+      "term": "a passagem de ano",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na passagem de ano ninguém dorme antes da meia-noite.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 18
+            }
+          ],
+          "id": "6ff2e135-06ad-5be3-9ca4-15ec9f45e5c6",
+          "translations": {
+            "pl": "W sylwestra nikt nie śpi przed północą.",
+            "en": "On New Year's Eve nobody sleeps before midnight.",
+            "es": "En Nochevieja nadie duerme antes de medianoche.",
+            "de": "An Silvester schläft niemand vor Mitternacht.",
+            "fr": "À la Saint-Sylvestre, personne ne dort avant minuit.",
+            "uk": "У новорічну ніч ніхто не спить до півночі."
+          }
+        }
+      ],
+      "id": "f0fedaa4-2a63-5ac5-96fc-c7d10aa982d9",
+      "translations": {
+        "pl": "sylwester",
+        "en": "New Year's Eve",
+        "es": "Nochevieja",
+        "de": "Silvester",
+        "fr": "Saint-Sylvestre",
+        "uk": "новорічна ніч"
+      }
+    },
+    {
+      "term": "o Ano Novo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Começamos o Ano Novo com um passeio longo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "230cd0d4-a7e4-5da6-b31b-6fed145df4d9",
+          "translations": {
+            "pl": "Nowy Rok zaczynamy od długiego spaceru.",
+            "en": "We start the New Year with a long walk.",
+            "es": "Empezamos el Año Nuevo con un paseo largo.",
+            "de": "Neujahr beginnen wir mit einem langen Spaziergang.",
+            "fr": "Nous commençons le Nouvel An par une longue promenade.",
+            "uk": "Новий рік ми починаємо з довгої прогулянки."
+          }
+        }
+      ],
+      "id": "bb8ea1a7-ed23-5ce6-aea5-b4232c648c96",
+      "translations": {
+        "pl": "Nowy Rok",
+        "en": "New Year",
+        "es": "Año Nuevo",
+        "de": "Neujahr",
+        "fr": "Nouvel An",
+        "uk": "Новий рік"
+      }
+    },
+    {
+      "term": "a Páscoa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na Páscoa pintamos ovos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 9
+            }
+          ],
+          "id": "45bedb99-35b0-59a4-93f9-f7c682125093",
+          "translations": {
+            "pl": "Na Wielkanoc malujemy jajka.",
+            "en": "We paint eggs at Easter.",
+            "es": "En Pascua pintamos huevos.",
+            "de": "Zu Ostern bemalen wir Eier.",
+            "fr": "À Pâques, nous peignons des œufs.",
+            "uk": "На Великдень ми розписуємо яйця."
+          }
+        }
+      ],
+      "id": "47e1461f-9fe1-5f61-8878-eee7f0df60b0",
+      "translations": {
+        "pl": "Wielkanoc",
+        "en": "Easter",
+        "es": "Pascua",
+        "de": "Ostern",
+        "fr": "Pâques",
+        "uk": "Великдень"
+      }
+    },
+    {
+      "term": "o Carnaval",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No Carnaval visto-me de pirata.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "674e2ffa-9a45-59a5-9a53-c3bb67376b28",
+          "translations": {
+            "pl": "Na karnawał przebieram się za pirata.",
+            "en": "I dress up as a pirate for carnival.",
+            "es": "En carnaval me visto de pirata.",
+            "de": "Zum Karneval verkleide ich mich als Pirat.",
+            "fr": "Au carnaval, je me déguise en pirate.",
+            "uk": "На карнавал я вбираюся піратом."
+          }
+        }
+      ],
+      "id": "ad0a34ad-5867-5d7f-9b04-f4cb6e784723",
+      "translations": {
+        "pl": "karnawał",
+        "en": "carnival",
+        "es": "carnaval",
+        "de": "Karneval",
+        "fr": "carnaval",
+        "uk": "карнавал"
+      }
+    },
+    {
+      "term": "o feriado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Amanhã é feriado e as lojas estão fechadas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "1e6202c2-db23-5e9d-b354-da99642dfed3",
+          "translations": {
+            "pl": "Jutro jest święto i sklepy są zamknięte.",
+            "en": "Tomorrow is a public holiday and the shops are closed.",
+            "es": "Mañana es día festivo y las tiendas cierran.",
+            "de": "Morgen ist Feiertag und die Geschäfte sind geschlossen.",
+            "fr": "Demain, c'est un jour férié et les magasins sont fermés.",
+            "uk": "Завтра святковий день, і магазини зачинені."
+          }
+        }
+      ],
+      "id": "a905b915-7952-520f-a144-393492a9da4d",
+      "translations": {
+        "pl": "dzień wolny (święto)",
+        "en": "public holiday",
+        "es": "día festivo",
+        "de": "Feiertag",
+        "fr": "jour férié",
+        "uk": "святковий день"
+      }
+    },
+    {
+      "term": "a tradição",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É uma tradição da nossa família.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "0f0ed708-7663-5737-9795-ac968cce0a6b",
+          "translations": {
+            "pl": "To tradycja w naszej rodzinie.",
+            "en": "It's a tradition in our family.",
+            "es": "Es una tradición de nuestra familia.",
+            "de": "Das ist eine Tradition in unserer Familie.",
+            "fr": "C'est une tradition dans notre famille.",
+            "uk": "Це традиція в нашій родині."
+          }
+        }
+      ],
+      "id": "15117190-bfcf-56ed-affe-574f97c18404",
+      "translations": {
+        "pl": "tradycja",
+        "en": "tradition",
+        "es": "tradición",
+        "de": "Tradition",
+        "fr": "tradition",
+        "uk": "традиція"
+      }
+    },
+    {
+      "term": "o casamento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No casamento deles havia duzentas pessoas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "3ba573a8-98e0-51fb-8287-b2799c6ae71b",
+          "translations": {
+            "pl": "Na ich weselu było dwieście osób.",
+            "en": "There were two hundred people at their wedding.",
+            "es": "En su boda había doscientas personas.",
+            "de": "Auf ihrer Hochzeit waren zweihundert Leute.",
+            "fr": "Il y avait deux cents personnes à leur mariage.",
+            "uk": "На їхньому весіллі було двісті людей."
+          }
+        }
+      ],
+      "id": "8bafaae6-4326-5269-8cb0-ceeffb9a55a0",
+      "translations": {
+        "pl": "ślub; wesele",
+        "en": "wedding",
+        "es": "boda",
+        "de": "Hochzeit",
+        "fr": "mariage",
+        "uk": "весілля"
+      }
+    },
+    {
+      "term": "a noiva",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com o avô dança a noiva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "dd6fc675-ff1c-58a4-913e-e84e930cbd7f",
+          "translations": {
+            "pl": "Panna młoda tańczy z dziadkiem.",
+            "en": "The bride is dancing with her grandfather.",
+            "es": "Con su abuelo baila la novia.",
+            "de": "Die Braut tanzt mit ihrem Opa.",
+            "fr": "La mariée danse avec son grand-père.",
+            "uk": "Наречена танцює з дідусем."
+          }
+        }
+      ],
+      "id": "5f107e62-9e15-5e4a-bd83-e5c0fb0e69fd",
+      "translations": {
+        "pl": "panna młoda",
+        "en": "bride",
+        "es": "novia",
+        "de": "Braut",
+        "fr": "mariée",
+        "uk": "наречена"
+      }
+    },
+    {
+      "term": "o noivo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De alegria chorava o noivo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "53ecd86c-fa92-5aa8-a912-f2b81e9941ef",
+          "translations": {
+            "pl": "Pan młody płakał ze szczęścia.",
+            "en": "The groom cried with joy.",
+            "es": "De alegría lloraba el novio.",
+            "de": "Der Bräutigam weinte vor Glück.",
+            "fr": "Le marié pleurait de joie.",
+            "uk": "Наречений плакав від щастя."
+          }
+        }
+      ],
+      "id": "5f69b7c6-3737-5dfa-ae34-68f7e0244bc0",
+      "translations": {
+        "pl": "pan młody",
+        "en": "groom",
+        "es": "novio",
+        "de": "Bräutigam",
+        "fr": "marié",
+        "uk": "наречений"
+      }
+    },
+    {
+      "term": "o aniversário de casamento",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Os meus pais festejam o trigésimo aniversário de casamento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 58
+            }
+          ],
+          "id": "51644962-69b5-5d6d-b7d5-0fe488ddfc44",
+          "translations": {
+            "pl": "Rodzice świętują trzydziestą rocznicę ślubu.",
+            "en": "My parents are celebrating their thirtieth anniversary.",
+            "es": "Mis padres celebran su treinta aniversario.",
+            "de": "Meine Eltern feiern ihren dreißigsten Jahrestag.",
+            "fr": "Mes parents fêtent leur trentième anniversaire de mariage.",
+            "uk": "Мої батьки святкують тридцяту річницю."
+          }
+        }
+      ],
+      "id": "76418385-23ef-5cbd-beba-5d9e3186f8d0",
+      "translations": {
+        "pl": "rocznica",
+        "en": "anniversary",
+        "es": "aniversario",
+        "de": "Jahrestag",
+        "fr": "anniversaire de mariage",
+        "uk": "річниця"
+      }
+    },
+    {
+      "term": "o nascimento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ligaram para anunciar o nascimento do filho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 34
+            }
+          ],
+          "id": "a532b05d-ceab-5511-bd88-180b18c151cd",
+          "translations": {
+            "pl": "Zadzwonili, żeby powiedzieć o narodzinach syna.",
+            "en": "They called to announce the birth of their son.",
+            "es": "Llamaron para anunciar el nacimiento de su hijo.",
+            "de": "Sie riefen an, um die Geburt ihres Sohnes mitzuteilen.",
+            "fr": "Ils ont appelé pour annoncer la naissance de leur fils.",
+            "uk": "Вони подзвонили, щоб повідомити про народження сина."
+          }
+        }
+      ],
+      "id": "fc4cc1af-7f3a-5515-95e7-1b3a493346fb",
+      "translations": {
+        "pl": "narodziny",
+        "en": "birth",
+        "es": "nacimiento",
+        "de": "Geburt",
+        "fr": "naissance",
+        "uk": "народження"
+      }
+    },
+    {
+      "term": "o convidado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada convidado trouxe alguma coisa para comer.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 14
+            }
+          ],
+          "id": "2224a09f-43fb-5718-8587-22ab88d818e2",
+          "translations": {
+            "pl": "Każdy gość przyniósł coś do jedzenia.",
+            "en": "Every guest brought something to eat.",
+            "es": "Cada invitado trajo algo de comer.",
+            "de": "Jeder Gast brachte etwas zu essen mit.",
+            "fr": "Chaque invité a apporté quelque chose à manger.",
+            "uk": "Кожен гість приніс щось поїсти."
+          }
+        }
+      ],
+      "id": "7aa9c37a-c006-541f-a8ca-32c321855833",
+      "translations": {
+        "pl": "gość",
+        "en": "guest",
+        "es": "invitado",
+        "de": "Gast",
+        "fr": "invité",
+        "uk": "гість"
+      }
+    },
+    {
+      "term": "o convite",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Obrigado pelo convite, vou com todo o gosto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "c2910093-5e86-5eb5-a1ab-1012365004ff",
+          "translations": {
+            "pl": "Dziękuję za zaproszenie, chętnie przyjdę.",
+            "en": "Thank you for the invitation, I'd love to come.",
+            "es": "Gracias por la invitación, iré encantado.",
+            "de": "Danke für die Einladung, ich komme gern.",
+            "fr": "Merci pour l'invitation, je viendrai avec plaisir.",
+            "uk": "Дякую за запрошення, радо прийду."
+          }
+        }
+      ],
+      "id": "87b6085f-7b0b-583b-8fa1-230fea46d23c",
+      "translations": {
+        "pl": "zaproszenie",
+        "en": "invitation",
+        "es": "invitación",
+        "de": "Einladung",
+        "fr": "invitation",
+        "uk": "запрошення"
+      }
+    },
+    {
+      "term": "a surpresa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não lhe digas nada, é uma surpresa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 34
+            }
+          ],
+          "id": "1e37ec67-241c-5d9c-9920-a9afd249937d",
+          "translations": {
+            "pl": "Nic jej nie mów, to niespodzianka.",
+            "en": "Don't tell her anything, it's a surprise.",
+            "es": "No le digas nada, es una sorpresa.",
+            "de": "Sag ihr nichts, es ist eine Überraschung.",
+            "fr": "Ne lui dis rien, c'est une surprise.",
+            "uk": "Нічого їй не кажи, це сюрприз."
+          }
+        }
+      ],
+      "id": "6a529b9f-9659-5e5a-a929-aa664af2903d",
+      "translations": {
+        "pl": "niespodzianka",
+        "en": "surprise",
+        "es": "sorpresa",
+        "de": "Überraschung",
+        "fr": "surprise",
+        "uk": "сюрприз"
+      }
+    },
+    {
+      "term": "a prenda",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A melhor prenda foi ela que a fez.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "1747f999-df65-57ae-a144-36e9446b6ec2",
+          "translations": {
+            "pl": "Najlepszy prezent zrobiła sama.",
+            "en": "She made the best present herself.",
+            "es": "El mejor regalo lo hizo ella misma.",
+            "de": "Das beste Geschenk hat sie selbst gemacht.",
+            "fr": "Elle a fait elle-même le plus beau cadeau.",
+            "uk": "Найкращий подарунок вона зробила сама."
+          }
+        }
+      ],
+      "id": "c7eadb31-2213-5ecc-9c50-99d96027c015",
+      "translations": {
+        "pl": "prezent",
+        "en": "present",
+        "es": "regalo",
+        "de": "Geschenk",
+        "fr": "cadeau",
+        "uk": "подарунок"
+      }
+    },
+    {
+      "term": "a árvore de Natal",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O gato deitou abaixo a árvore de Natal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 38
+            }
+          ],
+          "id": "fbac51a3-eaaf-54f6-8fb1-73b0819b83fc",
+          "translations": {
+            "pl": "Kot przewrócił choinkę.",
+            "en": "The cat knocked over the Christmas tree.",
+            "es": "El gato ha tirado el árbol de Navidad.",
+            "de": "Die Katze hat den Weihnachtsbaum umgeworfen.",
+            "fr": "Le chat a fait tomber le sapin de Noël.",
+            "uk": "Кіт перекинув ялинку."
+          }
+        }
+      ],
+      "id": "6d242e39-97c1-582e-b998-e51f50112636",
+      "translations": {
+        "pl": "choinka",
+        "en": "Christmas tree",
+        "es": "árbol de Navidad",
+        "de": "Weihnachtsbaum",
+        "fr": "sapin de Noël",
+        "uk": "ялинка"
+      }
+    },
+    {
+      "term": "a vela",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No bolo só há uma vela.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 22
+            }
+          ],
+          "id": "fc13b32f-179c-5fe6-8c5d-a17b6551b06d",
+          "translations": {
+            "pl": "Na torcie jest tylko jedna świeczka.",
+            "en": "There's only one candle on the cake.",
+            "es": "En la tarta solo hay una vela.",
+            "de": "Auf der Torte ist nur eine Kerze.",
+            "fr": "Il n'y a qu'une bougie sur le gâteau.",
+            "uk": "На торті лише одна свічка."
+          }
+        }
+      ],
+      "id": "6c45adb0-a22a-5892-adb7-fc74a7961d54",
+      "translations": {
+        "pl": "świeczka",
+        "en": "candle",
+        "es": "vela",
+        "de": "Kerze",
+        "fr": "bougie",
+        "uk": "свічка"
+      }
+    },
+    {
+      "term": "o balão",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O menino chora porque lhe rebentou o balão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 42
+            }
+          ],
+          "id": "34a0dc27-dd62-52a2-80a3-2ff1ef3521c2",
+          "translations": {
+            "pl": "Dziecko płacze, bo pękł mu balon.",
+            "en": "The child is crying because his balloon burst.",
+            "es": "El niño llora porque se le ha roto el globo.",
+            "de": "Das Kind weint, weil sein Luftballon geplatzt ist.",
+            "fr": "L'enfant pleure parce que son ballon a éclaté.",
+            "uk": "Дитина плаче, бо в неї луснула повітряна кулька."
+          }
+        }
+      ],
+      "id": "533bcdb2-d6a2-5638-ab07-ba720333eb24",
+      "translations": {
+        "pl": "balon",
+        "en": "balloon",
+        "es": "globo",
+        "de": "Luftballon",
+        "fr": "ballon",
+        "uk": "повітряна кулька"
+      }
+    },
+    {
+      "term": "o fogo de artifício",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "À meia-noite veremos o fogo de artifício sobre o rio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 40
+            }
+          ],
+          "id": "fd9873b8-fa4e-5748-a56e-8d32f55cb0d8",
+          "translations": {
+            "pl": "O północy zobaczymy fajerwerki nad rzeką.",
+            "en": "At midnight we'll see fireworks over the river.",
+            "es": "A medianoche veremos los fuegos artificiales sobre el río.",
+            "de": "Um Mitternacht sehen wir das Feuerwerk über dem Fluss.",
+            "fr": "À minuit, nous verrons le feu d'artifice sur la rivière.",
+            "uk": "Опівночі ми побачимо феєрверк над річкою."
+          }
+        }
+      ],
+      "id": "3abdce3f-f072-5111-a175-449ec8d7be8d",
+      "translations": {
+        "pl": "fajerwerki",
+        "en": "fireworks",
+        "es": "fuegos artificiales",
+        "de": "Feuerwerk",
+        "fr": "feu d'artifice",
+        "uk": "феєрверк"
+      }
+    },
+    {
+      "term": "o disfarce",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A mãe fez-me um disfarce de fada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 24
+            }
+          ],
+          "id": "e18e626a-253f-5181-aa0d-44c76104c3c8",
+          "translations": {
+            "pl": "Mama uszyła mi przebranie wróżki.",
+            "en": "Mum made me a fairy costume.",
+            "es": "Mamá me hizo un disfraz de hada.",
+            "de": "Mama hat mir ein Kostüm als Fee genäht.",
+            "fr": "Maman m'a cousu un déguisement de fée.",
+            "uk": "Мама пошила мені карнавальний костюм феї."
+          }
+        }
+      ],
+      "id": "21d7e180-067c-503c-bf75-1d362f689554",
+      "translations": {
+        "pl": "przebranie",
+        "en": "costume",
+        "es": "disfraz",
+        "de": "Kostüm",
+        "fr": "déguisement",
+        "uk": "карнавальний костюм"
+      }
+    },
+    {
+      "term": "a máscara",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Atrás daquela máscara estava o meu professor!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "3fea176e-374f-5ccb-ba99-04d3758f7a2f",
+          "translations": {
+            "pl": "Za tą maską był mój nauczyciel!",
+            "en": "My teacher was behind that mask!",
+            "es": "¡Detrás de esa máscara estaba mi profesor!",
+            "de": "Hinter dieser Maske war mein Lehrer!",
+            "fr": "Derrière ce masque, il y avait mon professeur !",
+            "uk": "За цією маскою був мій учитель!"
+          }
+        }
+      ],
+      "id": "8c022b8e-3add-5fda-98c7-1f4486955ad8",
+      "translations": {
+        "pl": "maska",
+        "en": "mask",
+        "es": "máscara",
+        "de": "Maske",
+        "fr": "masque",
+        "uk": "маска"
+      }
+    },
+    {
+      "term": "o desfile",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pela rua principal passa o desfile.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 34
+            }
+          ],
+          "id": "20586234-3683-5b23-9355-6577eb2fd909",
+          "translations": {
+            "pl": "Parada przechodzi główną ulicą.",
+            "en": "The parade goes down the main street.",
+            "es": "Por la calle principal pasa el desfile.",
+            "de": "Der Umzug zieht durch die Hauptstraße.",
+            "fr": "Le défilé passe par la rue principale.",
+            "uk": "Парад проходить головною вулицею."
+          }
+        }
+      ],
+      "id": "69aa4126-bbe7-5fd2-832b-57e6f852f838",
+      "translations": {
+        "pl": "orszak; parada",
+        "en": "parade",
+        "es": "desfile",
+        "de": "Umzug",
+        "fr": "défilé",
+        "uk": "парад"
+      }
+    },
+    {
+      "term": "o cântico de Natal",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na escola as crianças aprendem um cântico de Natal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 50
+            }
+          ],
+          "id": "2b497c4b-5cd3-5c82-a1a9-69699d133706",
+          "translations": {
+            "pl": "Dzieci uczą się w szkole kolędy.",
+            "en": "The children are learning a Christmas carol at school.",
+            "es": "En el colegio los niños aprenden un villancico.",
+            "de": "Die Kinder lernen in der Schule ein Weihnachtslied.",
+            "fr": "Les enfants apprennent un chant de Noël à l'école.",
+            "uk": "Діти вчать у школі колядку."
+          }
+        }
+      ],
+      "id": "d0d71900-3a30-5250-8952-6f58aa38bc61",
+      "translations": {
+        "pl": "kolęda",
+        "en": "Christmas carol",
+        "es": "villancico",
+        "de": "Weihnachtslied",
+        "fr": "chant de Noël",
+        "uk": "колядка"
+      }
+    },
+    {
+      "term": "o bolo de anos",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quem corta o bolo de anos?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 25
+            }
+          ],
+          "id": "eec3035e-96f8-5c97-9c5c-49b2335f6f41",
+          "translations": {
+            "pl": "Kto pokroi tort urodzinowy?",
+            "en": "Who's going to cut the birthday cake?",
+            "es": "¿Quién corta la tarta de cumpleaños?",
+            "de": "Wer schneidet die Geburtstagstorte an?",
+            "fr": "Qui coupe le gâteau d'anniversaire ?",
+            "uk": "Хто розріже торт на день народження?"
+          }
+        }
+      ],
+      "id": "33af76bf-b7cb-59ab-9aa0-6aae9f95f9f2",
+      "translations": {
+        "pl": "tort",
+        "en": "birthday cake",
+        "es": "tarta de cumpleaños",
+        "de": "Geburtstagstorte",
+        "fr": "gâteau d'anniversaire",
+        "uk": "торт на день народження"
+      }
+    },
+    {
+      "term": "festejar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Temos de festejar o teu exame.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "bfc3413c-8b2e-5d93-aa57-cc7578e720aa",
+          "translations": {
+            "pl": "Musimy uczcić twój egzamin.",
+            "en": "We must celebrate your exam result.",
+            "es": "Tenemos que celebrar tu aprobado.",
+            "de": "Wir müssen deine Prüfung feiern.",
+            "fr": "Nous devons fêter ton examen.",
+            "uk": "Ми мусимо святкувати твій іспит."
+          }
+        }
+      ],
+      "id": "1378af28-37a2-5e41-9ad6-b41c44268e88",
+      "translations": {
+        "pl": "świętować",
+        "en": "celebrate",
+        "es": "celebrar",
+        "de": "feiern",
+        "fr": "fêter",
+        "uk": "святкувати"
+      }
+    },
+    {
+      "term": "oferecer",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O que lhe queres oferecer?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 25
+            }
+          ],
+          "id": "b7f9606b-4c20-5f86-9ecd-b495f1fc2590",
+          "translations": {
+            "pl": "Co chcesz jej dać w prezencie?",
+            "en": "What do you want to give as a present?",
+            "es": "¿Qué le quieres regalar?",
+            "de": "Was willst du ihr schenken?",
+            "fr": "Qu'est-ce que tu veux lui offrir ?",
+            "uk": "Що ти хочеш їй дарувати?"
+          }
+        }
+      ],
+      "id": "497938e9-3a8b-50ab-9147-1b28d2697ea6",
+      "translations": {
+        "pl": "dawać w prezencie",
+        "en": "give as a present",
+        "es": "regalar",
+        "de": "schenken",
+        "fr": "offrir",
+        "uk": "дарувати"
+      }
+    },
+    {
+      "term": "decorar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoje vamos decorar a sala.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 18
+            }
+          ],
+          "id": "d905a2f9-8996-52c2-b2fb-94157527de04",
+          "translations": {
+            "pl": "Dziś będziemy ozdabiać salon.",
+            "en": "Today we're going to decorate the living room.",
+            "es": "Hoy vamos a decorar el salón.",
+            "de": "Heute wollen wir das Wohnzimmer schmücken.",
+            "fr": "Aujourd'hui, nous allons décorer le salon.",
+            "uk": "Сьогодні ми будемо прикрашати вітальню."
+          }
+        }
+      ],
+      "id": "f4d52fda-69f7-5f4d-8998-41536ba331a7",
+      "translations": {
+        "pl": "ozdabiać",
+        "en": "decorate",
+        "es": "decorar",
+        "de": "schmücken",
+        "fr": "décorer",
+        "uk": "прикрашати"
+      }
+    },
+    {
+      "term": "mascarar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu filho adora mascarar-se de cavaleiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 29
+            }
+          ],
+          "id": "ebb7ce02-0cb2-560e-8101-1a1fb7862c58",
+          "translations": {
+            "pl": "Mój syn uwielbia przebierać się za rycerza.",
+            "en": "My son loves to dress up as a knight.",
+            "es": "A mi hijo le encanta disfrazarse de caballero.",
+            "de": "Mein Sohn liebt es, sich als Ritter zu verkleiden.",
+            "fr": "Mon fils adore se déguiser en chevalier.",
+            "uk": "Мій син обожнює перевдягатися лицарем."
+          }
+        }
+      ],
+      "id": "7ccd9c81-e5c8-5dfe-ba19-fd390a638526",
+      "translations": {
+        "pl": "przebierać się",
+        "en": "dress up",
+        "es": "disfrazarse",
+        "de": "sich verkleiden",
+        "fr": "se déguiser",
+        "uk": "перевдягатися"
+      }
+    },
+    {
+      "term": "casar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Eles querem casar-se no verão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "83daffc3-4b3c-5703-9596-f468d435ba99",
+          "translations": {
+            "pl": "Chcą wziąć ślub latem.",
+            "en": "They want to get married in the summer.",
+            "es": "Quieren casarse en verano.",
+            "de": "Sie wollen im Sommer heiraten.",
+            "fr": "Ils veulent se marier cet été.",
+            "uk": "Вони хочуть одружуватися влітку."
+          }
+        }
+      ],
+      "id": "8fdafbf5-fd13-5cd4-9012-753a25fa528e",
+      "translations": {
+        "pl": "brać ślub",
+        "en": "get married",
+        "es": "casarse",
+        "de": "heiraten",
+        "fr": "se marier",
+        "uk": "одружуватися"
+      }
+    },
+    {
+      "term": "felicitar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ligo para felicitar a tua irmã.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 19
+            }
+          ],
+          "id": "d8e3d914-1a56-5308-a51d-f4bdb045cb99",
+          "translations": {
+            "pl": "Dzwonię, żeby pogratulować twojej siostrze.",
+            "en": "I'm calling to congratulate your sister.",
+            "es": "Llamo para felicitar a tu hermana.",
+            "de": "Ich rufe an, um deiner Schwester zu gratulieren.",
+            "fr": "J'appelle pour féliciter ta sœur.",
+            "uk": "Телефоную, щоб вітати твою сестру."
+          }
+        }
+      ],
+      "id": "eafcdd41-acb9-5ab7-9826-8a1075623242",
+      "translations": {
+        "pl": "gratulować",
+        "en": "congratulate",
+        "es": "felicitar",
+        "de": "gratulieren",
+        "fr": "féliciter",
+        "uk": "вітати (з успіхом)"
+      }
+    },
+    {
+      "term": "Feliz aniversário!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Feliz aniversário! Quantos anos fazes?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 18
+            }
+          ],
+          "id": "3fd49cea-42aa-56a8-af2c-0f1400cda45f",
+          "translations": {
+            "pl": "Wszystkiego najlepszego! Ile masz lat?",
+            "en": "Happy birthday! How old are you?",
+            "es": "¡Feliz cumpleaños! ¿Cuántos cumples?",
+            "de": "Alles Gute zum Geburtstag! Wie alt bist du?",
+            "fr": "Joyeux anniversaire ! Quel âge as-tu ?",
+            "uk": "З днем народження! Скільки тобі років?"
+          }
+        }
+      ],
+      "id": "0fa3327b-9494-5dd6-aa71-1d987fd6d0ec",
+      "translations": {
+        "pl": "Wszystkiego najlepszego!",
+        "en": "Happy birthday!",
+        "es": "¡Feliz cumpleaños!",
+        "de": "Alles Gute zum Geburtstag!",
+        "fr": "Joyeux anniversaire !",
+        "uk": "З днем народження!"
+      }
+    },
+    {
+      "term": "Feliz Natal!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Feliz Natal! Isto é para vocês.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 12
+            }
+          ],
+          "id": "222f60d3-0377-549d-bb93-7564193e8ed6",
+          "translations": {
+            "pl": "Wesołych Świąt! To dla was.",
+            "en": "Merry Christmas! This is for you.",
+            "es": "¡Feliz Navidad! Esto es para vosotros.",
+            "de": "Frohe Weihnachten! Das ist für euch.",
+            "fr": "Joyeux Noël ! C'est pour vous.",
+            "uk": "Веселого Різдва! Це для вас."
+          }
+        }
+      ],
+      "id": "29e1269a-2ce5-5dbc-9629-a44f422a1804",
+      "translations": {
+        "pl": "Wesołych Świąt!",
+        "en": "Merry Christmas!",
+        "es": "¡Feliz Navidad!",
+        "de": "Frohe Weihnachten!",
+        "fr": "Joyeux Noël !",
+        "uk": "Веселого Різдва!"
+      }
+    },
+    {
+      "term": "Feliz Ano Novo!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Feliz Ano Novo! Muita saúde para todos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 15
+            }
+          ],
+          "id": "5ca125ee-8697-52d1-8907-67a12fec73fb",
+          "translations": {
+            "pl": "Szczęśliwego Nowego Roku! Dużo zdrowia dla wszystkich.",
+            "en": "Happy New Year! Good health to everyone.",
+            "es": "¡Feliz Año Nuevo! Mucha salud para todos.",
+            "de": "Frohes neues Jahr! Viel Gesundheit für alle.",
+            "fr": "Bonne année ! Une bonne santé à tous.",
+            "uk": "З Новим роком! Міцного здоров'я всім."
+          }
+        }
+      ],
+      "id": "6972411c-c0f5-59bd-a4de-77019e89f1dc",
+      "translations": {
+        "pl": "Szczęśliwego Nowego Roku!",
+        "en": "Happy New Year!",
+        "es": "¡Feliz Año Nuevo!",
+        "de": "Frohes neues Jahr!",
+        "fr": "Bonne année !",
+        "uk": "З Новим роком!"
+      }
+    },
+    {
+      "term": "Parabéns!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Passaste no exame? Parabéns!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 28
+            }
+          ],
+          "id": "78e25a61-94fc-5476-8feb-6ff884a563e6",
+          "translations": {
+            "pl": "Zdałeś? Gratulacje!",
+            "en": "Did you pass? Congratulations!",
+            "es": "¿Has aprobado? ¡Enhorabuena!",
+            "de": "Hast du bestanden? Herzlichen Glückwunsch!",
+            "fr": "Tu as réussi ? Félicitations !",
+            "uk": "Ти склав? Вітаю!"
+          }
+        }
+      ],
+      "id": "85eee8b9-f5c3-59a0-9a34-627adc06ba0c",
+      "translations": {
+        "pl": "Gratulacje!",
+        "en": "Congratulations!",
+        "es": "¡Enhorabuena!",
+        "de": "Herzlichen Glückwunsch!",
+        "fr": "Félicitations !",
+        "uk": "Вітаю!"
+      }
+    },
+    {
+      "term": "Boa sorte!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Amanhã tens o exame, não é? Boa sorte!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 38
+            }
+          ],
+          "id": "6581eb4b-b0e7-5b4b-b6c5-458d4768674a",
+          "translations": {
+            "pl": "Jutro masz egzamin, prawda? Powodzenia!",
+            "en": "You have your exam tomorrow, don't you? Good luck!",
+            "es": "Mañana tienes el examen, ¿no? ¡Buena suerte!",
+            "de": "Morgen ist deine Prüfung, oder? Viel Glück!",
+            "fr": "Tu as ton examen demain, non ? Bonne chance !",
+            "uk": "Завтра в тебе іспит, так? Успіхів!"
+          }
+        }
+      ],
+      "id": "9dd3bb5f-9bc1-5531-816f-58f7348aed71",
+      "translations": {
+        "pl": "Powodzenia!",
+        "en": "Good luck!",
+        "es": "¡Buena suerte!",
+        "de": "Viel Glück!",
+        "fr": "Bonne chance !",
+        "uk": "Успіхів!"
+      }
+    },
+    {
+      "term": "Saúde!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aos noivos! Saúde!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "8b543158-3b06-52a0-9094-e059702faa45",
+          "translations": {
+            "pl": "Za nowożeńców! Na zdrowie!",
+            "en": "To the happy couple! Cheers!",
+            "es": "¡Por los novios! ¡Salud!",
+            "de": "Auf das Brautpaar! Prost!",
+            "fr": "Aux mariés ! Santé !",
+            "uk": "За молодят! Будьмо!"
+          }
+        }
+      ],
+      "id": "a7051d78-35f2-5d4a-93c5-d27919af044f",
+      "translations": {
+        "pl": "Na zdrowie!",
+        "en": "Cheers!",
+        "es": "¡Salud!",
+        "de": "Prost!",
+        "fr": "Santé !",
+        "uk": "Будьмо!"
+      }
+    }
+  ]
+}

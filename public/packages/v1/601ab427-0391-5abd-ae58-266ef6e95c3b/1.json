@@ -1,0 +1,1372 @@
+{
+  "packageId": "601ab427-0391-5abd-ae58-266ef6e95c3b",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "steering wheel",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Keep both hands on the steering wheel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 37
+            }
+          ],
+          "id": "9805eec4-7533-565d-832b-06bec7128377",
+          "translations": {
+            "pl": "Trzymaj obie ręce na kierownicy.",
+            "es": "No quites las manos del volante.",
+            "de": "Lass beide Hände am Lenkrad.",
+            "fr": "Garde les deux mains sur le volant.",
+            "uk": "Тримай обидві руки на кермі."
+          }
+        }
+      ],
+      "id": "8b025282-9ceb-5f33-8e55-b53b40c19c8b",
+      "translations": {
+        "pl": "kierownica",
+        "es": "volante",
+        "de": "Lenkrad",
+        "fr": "volant",
+        "uk": "кермо"
+      }
+    },
+    {
+      "term": "brake",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Check the brake before you set off.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "fab72d48-dd9c-5b5d-88ab-c6ba374f59c0",
+          "translations": {
+            "pl": "Zanim ruszysz, sprawdź hamulec ręczny.",
+            "es": "Antes de arrancar comprueba el freno.",
+            "de": "Prüf die Bremse, bevor du losfährst.",
+            "fr": "Vérifie le frein avant de démarrer.",
+            "uk": "Перевір гальмо, перш ніж рушати."
+          }
+        }
+      ],
+      "id": "2a46596f-b995-5aaa-8234-60a88cfc8c73",
+      "translations": {
+        "pl": "hamulec",
+        "es": "freno",
+        "de": "Bremse",
+        "fr": "frein",
+        "uk": "гальмо"
+      }
+    },
+    {
+      "term": "clutch",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "An automatic car has no clutch.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "57559401-1261-51c8-9f19-e50888194c44",
+          "translations": {
+            "pl": "W automacie nie ma sprzęgła.",
+            "es": "Los coches automáticos no tienen embrague.",
+            "de": "Autos mit Automatik haben keine Kupplung.",
+            "fr": "Les voitures automatiques n'ont pas d'embrayage.",
+            "uk": "В автоматі немає зчеплення."
+          }
+        }
+      ],
+      "id": "60f2239f-a80d-5bba-8b72-3d3c3dfe12d8",
+      "translations": {
+        "pl": "sprzęgło",
+        "es": "embrague",
+        "de": "Kupplung",
+        "fr": "embrayage",
+        "uk": "зчеплення"
+      }
+    },
+    {
+      "term": "engine",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The engine is making a strange noise.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 10
+            }
+          ],
+          "id": "eecac393-2b3f-5b9a-80ba-d20ec82c798f",
+          "translations": {
+            "pl": "Silnik wydaje dziwny dźwięk.",
+            "es": "Hace un ruido raro el motor.",
+            "de": "Der Motor macht ein komisches Geräusch.",
+            "fr": "Le moteur fait un drôle de bruit.",
+            "uk": "Двигун видає дивний звук."
+          }
+        }
+      ],
+      "id": "7400c100-7f29-53f3-9cd2-c7f9c42174e5",
+      "translations": {
+        "pl": "silnik",
+        "es": "motor",
+        "de": "Motor",
+        "fr": "moteur",
+        "uk": "двигун"
+      }
+    },
+    {
+      "term": "boot",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The pushchair won't fit in the boot.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 35
+            }
+          ],
+          "id": "f1d91944-8fa0-56cd-bd23-a385adbb7ecf",
+          "translations": {
+            "pl": "Wózek nie mieści się w bagażniku.",
+            "es": "El carrito no cabe en el maletero.",
+            "de": "Der Kinderwagen passt nicht in den Kofferraum.",
+            "fr": "La poussette ne rentre pas dans le coffre.",
+            "uk": "Візок не влазить у багажник."
+          }
+        }
+      ],
+      "id": "6b13cca7-64ab-576f-bc78-d8fe7d4c72f3",
+      "translations": {
+        "pl": "bagażnik",
+        "es": "maletero",
+        "de": "Kofferraum",
+        "fr": "coffre",
+        "uk": "багажник"
+      }
+    },
+    {
+      "term": "bonnet",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The cat is sleeping on the warm bonnet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "3122d3e6-2545-539b-a98f-ba9e57416349",
+          "translations": {
+            "pl": "Kot śpi na ciepłej masce samochodu.",
+            "es": "El gato duerme encima del capó caliente.",
+            "de": "Die Katze schläft auf der warmen Motorhaube.",
+            "fr": "Le chat dort sur le capot encore chaud.",
+            "uk": "Кіт спить на теплому капоті."
+          }
+        }
+      ],
+      "id": "512a0afa-d2d6-5bf6-b56e-06ef6cd68a23",
+      "translations": {
+        "pl": "maska (samochodu)",
+        "es": "capó",
+        "de": "Motorhaube",
+        "fr": "capot",
+        "uk": "капот"
+      }
+    },
+    {
+      "term": "windscreen",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A stone broke my windscreen.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 27
+            }
+          ],
+          "id": "0db6a995-1192-5246-92c1-6fdd54482f44",
+          "translations": {
+            "pl": "Kamień rozbił mi przednią szybę.",
+            "es": "Una piedra me rompió el parabrisas.",
+            "de": "Ein Stein hat mir die Windschutzscheibe zerschlagen.",
+            "fr": "Une pierre a cassé mon pare-brise.",
+            "uk": "Камінь розбив мені лобове скло."
+          }
+        }
+      ],
+      "id": "633811f2-29be-53ae-9d1e-31cf3d6d4213",
+      "translations": {
+        "pl": "przednia szyba",
+        "es": "parabrisas",
+        "de": "Windschutzscheibe",
+        "fr": "pare-brise",
+        "uk": "лобове скло"
+      }
+    },
+    {
+      "term": "windscreen wiper",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Someone left a note under the windscreen wiper.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 46
+            }
+          ],
+          "id": "3482bd89-1286-53bd-b867-6696d236daae",
+          "translations": {
+            "pl": "Ktoś zostawił kartkę pod wycieraczką.",
+            "es": "Alguien dejó una nota en el limpiaparabrisas.",
+            "de": "Jemand hat einen Zettel unter den Scheibenwischer geklemmt.",
+            "fr": "Quelqu'un a laissé un mot sous l'essuie-glace.",
+            "uk": "Хтось залишив записку під склоочисником."
+          }
+        }
+      ],
+      "id": "cd4549f8-f1e6-56ec-b557-174b082011cb",
+      "translations": {
+        "pl": "wycieraczka",
+        "es": "limpiaparabrisas",
+        "de": "Scheibenwischer",
+        "fr": "essuie-glace",
+        "uk": "склоочисник"
+      }
+    },
+    {
+      "term": "tyre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A worn tyre has to be changed as soon as possible.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 11
+            }
+          ],
+          "id": "1a91afa2-8677-5c70-9715-ceaec603edce",
+          "translations": {
+            "pl": "Zużytą oponę trzeba jak najszybciej wymienić.",
+            "es": "Hay que cambiar un neumático gastado cuanto antes.",
+            "de": "Einen abgefahrenen Reifen muss man sofort wechseln.",
+            "fr": "Il faut vite changer un pneu usé.",
+            "uk": "Зношену шину треба міняти якнайшвидше."
+          }
+        }
+      ],
+      "id": "eb1808c0-802b-50a7-ad30-d07c10f58c06",
+      "translations": {
+        "pl": "opona",
+        "es": "neumático",
+        "de": "Reifen",
+        "fr": "pneu",
+        "uk": "шина"
+      }
+    },
+    {
+      "term": "headlight",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The police stopped us because one headlight wasn't working.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 43
+            }
+          ],
+          "id": "801e3d48-c9a1-587a-a4c9-0b2e15001a14",
+          "translations": {
+            "pl": "Policja zatrzymała nas, bo nie działał reflektor.",
+            "es": "La policía nos paró porque no funcionaba un faro delantero.",
+            "de": "Die Polizei hielt uns an, weil ein Scheinwerfer kaputt war.",
+            "fr": "La police nous a arrêtés parce qu'un phare avant ne marchait pas.",
+            "uk": "Поліція зупинила нас, бо не працювала фара."
+          }
+        }
+      ],
+      "id": "d1cad214-522e-59ed-aada-ed7d60acd636",
+      "translations": {
+        "pl": "reflektor",
+        "es": "faro delantero",
+        "de": "Scheinwerfer",
+        "fr": "phare avant",
+        "uk": "фара"
+      }
+    },
+    {
+      "term": "rear-view mirror",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He saw a police car in the rear-view mirror.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 43
+            }
+          ],
+          "id": "b7720c83-b250-5515-b75a-aafcfc759439",
+          "translations": {
+            "pl": "W lusterku wstecznym zobaczył radiowóz.",
+            "es": "Vio un coche de policía por el espejo retrovisor.",
+            "de": "Im Rückspiegel sah er ein Polizeiauto.",
+            "fr": "Il a vu une voiture de police dans le rétroviseur.",
+            "uk": "У дзеркалі заднього огляду він побачив поліцейську машину."
+          }
+        }
+      ],
+      "id": "717c2557-fe30-5723-bc5c-f73fdd01694e",
+      "translations": {
+        "pl": "lusterko wsteczne",
+        "es": "espejo retrovisor",
+        "de": "Rückspiegel",
+        "fr": "rétroviseur",
+        "uk": "дзеркало заднього огляду"
+      }
+    },
+    {
+      "term": "horn",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Only use the horn if there's danger.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 17
+            }
+          ],
+          "id": "df5bd87e-efbf-52c8-be50-0f49c2134039",
+          "translations": {
+            "pl": "Używaj klaksonu tylko w razie niebezpieczeństwa.",
+            "es": "Usa el claxon solo si hay peligro.",
+            "de": "Benutze die Hupe nur bei Gefahr.",
+            "fr": "N'utilise le klaxon qu'en cas de danger.",
+            "uk": "Користуйся клаксоном лише в разі небезпеки."
+          }
+        }
+      ],
+      "id": "76f2b7b6-65fa-5fee-8cb3-7cec5c22f7e0",
+      "translations": {
+        "pl": "klakson",
+        "es": "claxon",
+        "de": "Hupe",
+        "fr": "klaxon",
+        "uk": "клаксон"
+      }
+    },
+    {
+      "term": "gears",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This bike has twenty-one gears.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 30
+            }
+          ],
+          "id": "371bd7a2-574c-5c4b-8a81-48cb49c99d78",
+          "translations": {
+            "pl": "Ten rower ma dwadzieścia jeden biegów.",
+            "es": "Esta bicicleta tiene veintiuna marchas.",
+            "de": "Dieses Fahrrad hat einundzwanzig Gänge.",
+            "fr": "Ce vélo a vingt et une vitesses.",
+            "uk": "Цей велосипед має двадцять одну передачу."
+          }
+        }
+      ],
+      "id": "5db84d4d-6901-574b-a915-b45ac8364edc",
+      "translations": {
+        "pl": "biegi",
+        "es": "marchas",
+        "de": "Gänge",
+        "fr": "vitesses",
+        "uk": "передачі"
+      }
+    },
+    {
+      "term": "driver",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The bus driver waited for me to catch up.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "377f6e77-97aa-5eb6-ae58-11e6cf843f60",
+          "translations": {
+            "pl": "Kierowca autobusu poczekał, aż dobiegnę.",
+            "es": "Me esperó hasta que llegué el conductor.",
+            "de": "Der Fahrer wartete, bis ich am Bus war.",
+            "fr": "Le conducteur a attendu que j'arrive.",
+            "uk": "Водій автобуса зачекав, поки я добіжу."
+          }
+        }
+      ],
+      "id": "6bfa971f-6464-5e4b-a8c3-1eed13585d84",
+      "translations": {
+        "pl": "kierowca",
+        "es": "conductor",
+        "de": "Fahrer",
+        "fr": "conducteur",
+        "uk": "водій"
+      }
+    },
+    {
+      "term": "pedestrian",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Here a pedestrian always has priority.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 17
+            }
+          ],
+          "id": "89234033-5a90-5c1e-a6c8-48c7fe839e29",
+          "translations": {
+            "pl": "Tutaj pieszy ma zawsze pierwszeństwo.",
+            "es": "Aquí un peatón siempre tiene preferencia.",
+            "de": "Hier hat ein Fußgänger immer Vorrang.",
+            "fr": "Ici, un piéton a toujours la priorité.",
+            "uk": "Тут пішохід завжди має перевагу."
+          }
+        }
+      ],
+      "id": "3de4713e-edbe-599e-889a-c3683bacbc5b",
+      "translations": {
+        "pl": "pieszy",
+        "es": "peatón",
+        "de": "Fußgänger",
+        "fr": "piéton",
+        "uk": "пішохід"
+      }
+    },
+    {
+      "term": "zebra crossing",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Slow down, we're coming to a zebra crossing.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 43
+            }
+          ],
+          "id": "ebc17b9a-87a3-552b-aa5d-fd3c99941ee2",
+          "translations": {
+            "pl": "Zwolnij, zbliżamy się do przejścia dla pieszych.",
+            "es": "Frena, que hay un paso de peatones.",
+            "de": "Fahr langsamer, da kommt ein Zebrastreifen.",
+            "fr": "Ralentis, il y a un passage piéton.",
+            "uk": "Пригальмуй, попереду пішохідний перехід."
+          }
+        }
+      ],
+      "id": "d6ba1e97-8437-512e-bc84-a41889614446",
+      "translations": {
+        "pl": "przejście dla pieszych",
+        "es": "paso de peatones",
+        "de": "Zebrastreifen",
+        "fr": "passage piéton",
+        "uk": "пішохідний перехід"
+      }
+    },
+    {
+      "term": "roundabout",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "At the roundabout take the third exit.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 17
+            }
+          ],
+          "id": "131d725b-603c-56da-a159-6d4bda45762f",
+          "translations": {
+            "pl": "Na rondzie zjedź trzecim zjazdem.",
+            "es": "En la rotonda toma la tercera salida.",
+            "de": "Nimm im Kreisverkehr die dritte Ausfahrt.",
+            "fr": "Au rond-point, prends la troisième sortie.",
+            "uk": "На кільцевому перехресті звертай на третьому з'їзді."
+          }
+        }
+      ],
+      "id": "5ae6b91e-54cc-5050-ba31-f9d728b8788c",
+      "translations": {
+        "pl": "rondo",
+        "es": "rotonda",
+        "de": "Kreisverkehr",
+        "fr": "rond-point",
+        "uk": "кільцеве перехрестя"
+      }
+    },
+    {
+      "term": "crossroads",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The accident happened at a crossroads without lights.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 37
+            }
+          ],
+          "id": "0e8305a1-58ab-5df1-85c9-3262e1ad3482",
+          "translations": {
+            "pl": "Do wypadku doszło na skrzyżowaniu bez świateł.",
+            "es": "El accidente ocurrió en un cruce sin semáforos.",
+            "de": "Der Unfall passierte an einer Kreuzung ohne Ampel.",
+            "fr": "L'accident a eu lieu à un carrefour sans feux.",
+            "uk": "Аварія сталася на перехресті без світлофорів."
+          }
+        }
+      ],
+      "id": "1b0b374d-0ab7-59be-b71c-7296274db1f3",
+      "translations": {
+        "pl": "skrzyżowanie",
+        "es": "cruce",
+        "de": "Kreuzung",
+        "fr": "carrefour",
+        "uk": "перехрестя"
+      }
+    },
+    {
+      "term": "bend",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Careful, the road is icy after this bend.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 40
+            }
+          ],
+          "id": "3a1773ba-3c36-5446-b75f-0fe3d8910c05",
+          "translations": {
+            "pl": "Uważaj, za tym zakrętem droga jest oblodzona.",
+            "es": "Ojo, después de esta curva hay hielo.",
+            "de": "Vorsicht, hinter dieser Kurve ist es glatt.",
+            "fr": "Attention, il y a du verglas après ce virage.",
+            "uk": "Обережно, за цим поворотом слизько."
+          }
+        }
+      ],
+      "id": "de787c4b-1207-50e5-b0e7-e197cda6df5f",
+      "translations": {
+        "pl": "zakręt",
+        "es": "curva",
+        "de": "Kurve",
+        "fr": "virage",
+        "uk": "поворот"
+      }
+    },
+    {
+      "term": "lane",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The left lane is closed because of roadworks.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 13
+            }
+          ],
+          "id": "5fbefe17-bdc5-582f-b7e5-35798e36cc94",
+          "translations": {
+            "pl": "Lewy pas jest zamknięty z powodu remontu.",
+            "es": "Está cerrado por obras el carril izquierdo.",
+            "de": "Die linke Fahrspur ist wegen Bauarbeiten gesperrt.",
+            "fr": "La voie de circulation de gauche est fermée pour travaux.",
+            "uk": "Ліва смуга руху закрита через ремонт."
+          }
+        }
+      ],
+      "id": "9ce914fd-67e1-54eb-be9f-6bfefe5b5513",
+      "translations": {
+        "pl": "pas ruchu",
+        "es": "carril",
+        "de": "Fahrspur",
+        "fr": "voie de circulation",
+        "uk": "смуга руху"
+      }
+    },
+    {
+      "term": "cycle path",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "If there were a cycle path, I'd ride to work.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 26
+            }
+          ],
+          "id": "dbd93361-c6c4-58c1-a54d-b482baad3281",
+          "translations": {
+            "pl": "Gdyby była ścieżka rowerowa, jeździłbym rowerem do pracy.",
+            "es": "Si hubiera carril bici, iría en bici al trabajo.",
+            "de": "Gäbe es einen Radweg, würde ich mit dem Rad zur Arbeit fahren.",
+            "fr": "S'il y avait une piste cyclable, j'irais au travail à vélo.",
+            "uk": "Якби була велодоріжка, я їздив би на роботу велосипедом."
+          }
+        }
+      ],
+      "id": "e971b45f-b994-58ee-b8ad-7efae1881251",
+      "translations": {
+        "pl": "ścieżka rowerowa",
+        "es": "carril bici",
+        "de": "Radweg",
+        "fr": "piste cyclable",
+        "uk": "велодоріжка"
+      }
+    },
+    {
+      "term": "road sign",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A tree is hiding the road sign.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "b079d724-a533-5fd1-aaa0-4ba509a530e6",
+          "translations": {
+            "pl": "Drzewo zasłania znak drogowy.",
+            "es": "Un árbol tapa la señal de tráfico.",
+            "de": "Ein Baum verdeckt das Verkehrsschild.",
+            "fr": "Un arbre cache le panneau routier.",
+            "uk": "Дерево затуляє дорожній знак."
+          }
+        }
+      ],
+      "id": "5c4dd5ca-bbed-504e-9293-2bf83039e826",
+      "translations": {
+        "pl": "znak drogowy",
+        "es": "señal de tráfico",
+        "de": "Verkehrsschild",
+        "fr": "panneau routier",
+        "uk": "дорожній знак"
+      }
+    },
+    {
+      "term": "pavement",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Scooters are lying in the middle of the pavement.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 48
+            }
+          ],
+          "id": "cc4ede4f-96e1-583d-9ee2-f0ffe1adee24",
+          "translations": {
+            "pl": "Hulajnogi leżą na środku chodnika.",
+            "es": "Hay patinetes tirados en medio de la acera.",
+            "de": "Mitten auf dem Bürgersteig liegen Roller.",
+            "fr": "Des trottinettes traînent au milieu du trottoir.",
+            "uk": "Самокати лежать посеред тротуару."
+          }
+        }
+      ],
+      "id": "a7b1266e-dace-5aae-8473-48f37d680340",
+      "translations": {
+        "pl": "chodnik",
+        "es": "acera",
+        "de": "Bürgersteig",
+        "fr": "trottoir",
+        "uk": "тротуар"
+      }
+    },
+    {
+      "term": "tunnel",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The radio stops working in the tunnel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 37
+            }
+          ],
+          "id": "83130e9b-7d32-5c1e-873a-671b7822f6c3",
+          "translations": {
+            "pl": "W tunelu radio przestaje działać.",
+            "es": "Dentro del túnel se corta la radio.",
+            "de": "Im Tunnel hat man keinen Radioempfang.",
+            "fr": "La radio se coupe dans le tunnel.",
+            "uk": "У тунелі радіо перестає працювати."
+          }
+        }
+      ],
+      "id": "7d780b8b-7f87-5239-ad5f-d4b624c649cb",
+      "translations": {
+        "pl": "tunel",
+        "es": "túnel",
+        "de": "Tunnel",
+        "fr": "tunnel",
+        "uk": "тунель"
+      }
+    },
+    {
+      "term": "driving licence",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She got her driving licence on the fourth attempt.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 27
+            }
+          ],
+          "id": "e11c3e78-da89-54d5-862a-fb558c3b06e9",
+          "translations": {
+            "pl": "Zdała na prawo jazdy za czwartym razem.",
+            "es": "Sacó a la cuarta el carné de conducir.",
+            "de": "Sie hat den Führerschein beim vierten Mal geschafft.",
+            "fr": "Elle a eu son permis de conduire à la quatrième tentative.",
+            "uk": "Вона отримала водійські права з четвертої спроби."
+          }
+        }
+      ],
+      "id": "65541118-b8bd-5495-b7a8-74fa911dc564",
+      "translations": {
+        "pl": "prawo jazdy",
+        "es": "carné de conducir",
+        "de": "Führerschein",
+        "fr": "permis de conduire",
+        "uk": "водійські права"
+      }
+    },
+    {
+      "term": "traffic fine",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He got a traffic fine for parking on the pavement.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 21
+            }
+          ],
+          "id": "d7f87988-0e90-59af-9a34-8a2b8daf7b5a",
+          "translations": {
+            "pl": "Dostał mandat za parkowanie na chodniku.",
+            "es": "Le pusieron una multa por aparcar mal.",
+            "de": "Er bekam ein Bußgeld, weil er falsch geparkt hatte.",
+            "fr": "Il a eu une amende pour s'être mal garé.",
+            "uk": "Він отримав штраф за неправильне паркування."
+          }
+        }
+      ],
+      "id": "26622378-78ba-52b7-a41e-d7e0724c44c5",
+      "translations": {
+        "pl": "mandat",
+        "es": "multa",
+        "de": "Bußgeld",
+        "fr": "amende",
+        "uk": "штраф"
+      }
+    },
+    {
+      "term": "speed",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Reduce your speed, there are children playing here.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "ab0514e0-44cf-578a-a0e6-0654da6976a2",
+          "translations": {
+            "pl": "Zmniejsz prędkość, tu bawią się dzieci.",
+            "es": "Reduce la velocidad, aquí juegan niños.",
+            "de": "Verringere die Geschwindigkeit, hier spielen Kinder.",
+            "fr": "Réduis ta vitesse, des enfants jouent ici.",
+            "uk": "Зменш швидкість, тут граються діти."
+          }
+        }
+      ],
+      "id": "ae53e3f0-7b0e-511c-bcc3-7c8246053f5b",
+      "translations": {
+        "pl": "prędkość",
+        "es": "velocidad",
+        "de": "Geschwindigkeit",
+        "fr": "vitesse",
+        "uk": "швидкість"
+      }
+    },
+    {
+      "term": "right of way",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Who has right of way, the car on the right?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 20
+            }
+          ],
+          "id": "58f3b5c8-fc58-5b3c-b09f-eacb0e35a370",
+          "translations": {
+            "pl": "Kto ma pierwszeństwo, ten z prawej?",
+            "es": "¿Quién tiene preferencia, el de la derecha?",
+            "de": "Wer hat Vorfahrt, der von rechts?",
+            "fr": "Qui a la priorité, celui de droite ?",
+            "uk": "Хто має перевагу на дорозі, той, що справа?"
+          }
+        }
+      ],
+      "id": "8061f1a3-d3d1-5c48-8308-80a1ea6b6ba0",
+      "translations": {
+        "pl": "pierwszeństwo",
+        "es": "preferencia",
+        "de": "Vorfahrt",
+        "fr": "priorité",
+        "uk": "перевага на дорозі"
+      }
+    },
+    {
+      "term": "accident",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Luckily nobody was hurt in the accident.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 39
+            }
+          ],
+          "id": "506cccba-bdd5-5074-b4db-653c37a7061a",
+          "translations": {
+            "pl": "Na szczęście w wypadku nikt nie ucierpiał.",
+            "es": "Por suerte nadie resultó herido en el accidente.",
+            "de": "Zum Glück wurde bei dem Unfall niemand verletzt.",
+            "fr": "Heureusement, l'accident n'a fait aucun blessé.",
+            "uk": "На щастя, в аварії ніхто не постраждав."
+          }
+        }
+      ],
+      "id": "a0368bf3-1f36-57ce-9e66-778865e39376",
+      "translations": {
+        "pl": "wypadek",
+        "es": "accidente",
+        "de": "Unfall",
+        "fr": "accident",
+        "uk": "аварія"
+      }
+    },
+    {
+      "term": "breakdown",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We were stuck on the motorway because of a breakdown.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 43,
+              "endExclusive": 52
+            }
+          ],
+          "id": "7020eace-48bf-53a2-8764-d38da699036f",
+          "translations": {
+            "pl": "Przez awarię utknęliśmy na autostradzie.",
+            "es": "Por una avería nos quedamos tirados en la autopista.",
+            "de": "Wegen einer Panne saßen wir auf der Autobahn fest.",
+            "fr": "À cause d'une panne, nous sommes restés bloqués sur l'autoroute.",
+            "uk": "Через поломку ми застрягли на автостраді."
+          }
+        }
+      ],
+      "id": "cec96184-b9c1-525a-a149-d40f5b01318f",
+      "translations": {
+        "pl": "awaria",
+        "es": "avería",
+        "de": "Panne",
+        "fr": "panne",
+        "uk": "поломка"
+      }
+    },
+    {
+      "term": "garage",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The car has to stay at the garage until Thursday.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 33
+            }
+          ],
+          "id": "3ffb7d78-07d5-5497-ba0a-01e7e09b1eb5",
+          "translations": {
+            "pl": "Samochód zostaje w warsztacie do czwartku.",
+            "es": "El coche se queda en el taller hasta el jueves.",
+            "de": "Das Auto bleibt bis Donnerstag in der Autowerkstatt.",
+            "fr": "La voiture reste au garage jusqu'à jeudi.",
+            "uk": "Машина залишається в автомайстерні до четверга."
+          }
+        }
+      ],
+      "id": "793789dd-42c1-529b-a317-a8b2d5a2b317",
+      "translations": {
+        "pl": "warsztat",
+        "es": "taller",
+        "de": "Autowerkstatt",
+        "fr": "garage",
+        "uk": "автомайстерня"
+      }
+    },
+    {
+      "term": "petrol station",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The next petrol station is a hundred kilometres away.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 23
+            }
+          ],
+          "id": "eacf515b-a55e-5c57-afe2-0ae2ff94def3",
+          "translations": {
+            "pl": "Następna stacja benzynowa jest za sto kilometrów.",
+            "es": "A cien kilómetros está la próxima gasolinera.",
+            "de": "Die nächste Tankstelle ist hundert Kilometer entfernt.",
+            "fr": "La prochaine station-service est à cent kilomètres.",
+            "uk": "Наступна автозаправка за сто кілометрів."
+          }
+        }
+      ],
+      "id": "ab2445d5-0ac0-557f-bf6b-012cf7748993",
+      "translations": {
+        "pl": "stacja benzynowa",
+        "es": "gasolinera",
+        "de": "Tankstelle",
+        "fr": "station-service",
+        "uk": "автозаправка"
+      }
+    },
+    {
+      "term": "insurance",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The insurance doesn't cover theft.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "bf546ec1-3344-510e-aaee-d642bb391c36",
+          "translations": {
+            "pl": "Ubezpieczenie nie obejmuje kradzieży.",
+            "es": "No cubre los robos el seguro.",
+            "de": "Die Versicherung deckt keinen Diebstahl ab.",
+            "fr": "L'assurance ne couvre pas le vol.",
+            "uk": "Страхування не покриває крадіжку."
+          }
+        }
+      ],
+      "id": "47f34351-94a5-5ab3-972c-e91c4be31654",
+      "translations": {
+        "pl": "ubezpieczenie",
+        "es": "seguro",
+        "de": "Versicherung",
+        "fr": "assurance",
+        "uk": "страхування"
+      }
+    },
+    {
+      "term": "find parking",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's hard to find parking here.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 25
+            }
+          ],
+          "id": "2c589d1e-ce45-5d17-a822-fca8b2d98dba",
+          "translations": {
+            "pl": "Trudno tu zaparkować.",
+            "es": "Es difícil aparcar aquí.",
+            "de": "Hier ist es schwer zu parken.",
+            "fr": "Il est difficile de se garer ici.",
+            "uk": "Тут важко паркуватися."
+          }
+        }
+      ],
+      "id": "07365c45-3fa4-54eb-9722-0c4abb347029",
+      "translations": {
+        "pl": "parkować",
+        "es": "aparcar",
+        "de": "parken",
+        "fr": "se garer",
+        "uk": "паркуватися"
+      }
+    },
+    {
+      "term": "slow down",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "When the road is icy you have to slow down gently.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 42
+            }
+          ],
+          "id": "737f24e1-4771-5187-af15-795e7d7ff4b3",
+          "translations": {
+            "pl": "Na oblodzonej drodze trzeba hamować delikatnie.",
+            "es": "Con hielo hay que frenar con suavidad.",
+            "de": "Bei Glätte muss man sanft bremsen.",
+            "fr": "Sur le verglas, il faut freiner en douceur.",
+            "uk": "На льоду треба гальмувати обережно."
+          }
+        }
+      ],
+      "id": "e1cf4160-0920-5aea-b0a0-d0d42644368c",
+      "translations": {
+        "pl": "hamować",
+        "es": "frenar",
+        "de": "bremsen",
+        "fr": "freiner",
+        "uk": "гальмувати"
+      }
+    },
+    {
+      "term": "overtake",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You aren't allowed to overtake on this stretch.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 30
+            }
+          ],
+          "id": "58213f40-3b70-5df2-a307-8c1bf24672e5",
+          "translations": {
+            "pl": "Na tym odcinku nie wolno wyprzedzać.",
+            "es": "En este tramo está prohibido adelantar.",
+            "de": "Auf dieser Strecke darf man nicht überholen.",
+            "fr": "Il est interdit de doubler sur cette portion.",
+            "uk": "На цій ділянці заборонено обганяти."
+          }
+        }
+      ],
+      "id": "4e364f9c-59e7-5dc1-9fcc-aecbd087dafe",
+      "translations": {
+        "pl": "wyprzedzać",
+        "es": "adelantar",
+        "de": "überholen",
+        "fr": "doubler",
+        "uk": "обганяти"
+      }
+    },
+    {
+      "term": "turn",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You have to turn left at the pharmacy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "a1ac0618-a210-57a5-b028-68e7aca956e0",
+          "translations": {
+            "pl": "Przy aptece trzeba skręcić w lewo.",
+            "es": "En la farmacia hay que girar a la izquierda.",
+            "de": "An der Apotheke muss man links abbiegen.",
+            "fr": "Il faut tourner à gauche à la pharmacie.",
+            "uk": "Біля аптеки треба повертати ліворуч."
+          }
+        }
+      ],
+      "id": "4c2d4949-0358-5414-8637-9d6c1cf90d0f",
+      "translations": {
+        "pl": "skręcać",
+        "es": "girar",
+        "de": "abbiegen",
+        "fr": "tourner",
+        "uk": "повертати (убік)"
+      }
+    },
+    {
+      "term": "start up",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The car won't start up.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "76a5c40b-438a-564b-ab7b-3951be05dc5f",
+          "translations": {
+            "pl": "Samochód nie chce odpalić.",
+            "es": "El coche no quiere arrancar.",
+            "de": "Das Auto will nicht anspringen.",
+            "fr": "La voiture ne veut pas démarrer.",
+            "uk": "Машина не хоче заводитися."
+          }
+        }
+      ],
+      "id": "ba29f2b5-1f97-594b-a1c7-a28137c62f4a",
+      "translations": {
+        "pl": "odpalać; ruszać",
+        "es": "arrancar",
+        "de": "anspringen",
+        "fr": "démarrer",
+        "uk": "заводитися"
+      }
+    },
+    {
+      "term": "fill up",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Let's stop, I need to fill up.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 29
+            }
+          ],
+          "id": "8d5ce5d3-680f-5e34-8fd0-412c572ee44d",
+          "translations": {
+            "pl": "Zatrzymajmy się, muszę zatankować.",
+            "es": "Paremos, tengo que echar gasolina.",
+            "de": "Halten wir an, ich muss tanken.",
+            "fr": "Arrêtons-nous, je dois faire le plein.",
+            "uk": "Зупинімося, мені треба заправлятися."
+          }
+        }
+      ],
+      "id": "7ffac30d-bf29-579a-a3a8-d348eedb55de",
+      "translations": {
+        "pl": "tankować",
+        "es": "echar gasolina",
+        "de": "tanken",
+        "fr": "faire le plein",
+        "uk": "заправлятися"
+      }
+    }
+  ]
+}

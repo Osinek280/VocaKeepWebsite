@@ -1,0 +1,1413 @@
+{
+  "packageId": "904d3717-546e-509a-b523-8910fc9cfd65",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a epidemia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No cais começou a epidemia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 26
+            }
+          ],
+          "id": "a7723f28-9faa-5755-884d-3f6280df55e3",
+          "translations": {
+            "pl": "Epidemia zaczęła się w porcie.",
+            "en": "The epidemic began in the port.",
+            "es": "En los muelles empezó la epidemia.",
+            "de": "Die Epidemie begann im Hafen.",
+            "fr": "L'épidémie a commencé sur les quais.",
+            "uk": "Епідемія почалася в порту."
+          }
+        }
+      ],
+      "id": "f5b2e1ed-4756-5184-9c3f-f2e550ebdd8f",
+      "translations": {
+        "pl": "epidemia",
+        "en": "epidemic",
+        "es": "epidemia",
+        "de": "Epidemie",
+        "fr": "épidémie",
+        "uk": "епідемія"
+      }
+    },
+    {
+      "term": "a pandemia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Durante a pandemia aprendemos a fazer pão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 18
+            }
+          ],
+          "id": "2b7813da-285c-5913-86b8-50f39039ed83",
+          "translations": {
+            "pl": "Podczas pandemii nauczyliśmy się piec chleb.",
+            "en": "We learned to bake bread during the pandemic.",
+            "es": "Durante la pandemia aprendimos a hacer pan.",
+            "de": "Während der Pandemie lernten wir, Brot zu backen.",
+            "fr": "Pendant la pandémie, nous avons appris à faire du pain.",
+            "uk": "Під час пандемії ми навчилися пекти хліб."
+          }
+        }
+      ],
+      "id": "11a6e7ff-2b5f-5a6f-b036-30b46c6e7e3e",
+      "translations": {
+        "pl": "pandemia",
+        "en": "pandemic",
+        "es": "pandemia",
+        "de": "Pandemie",
+        "fr": "pandémie",
+        "uk": "пандемія"
+      }
+    },
+    {
+      "term": "a infeção",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O médico suspeita que é uma infeção nos rins.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 35
+            }
+          ],
+          "id": "8c671a4c-d707-519b-a254-4dc77cd8ff2d",
+          "translations": {
+            "pl": "Lekarz podejrzewa zakażenie nerek.",
+            "en": "The doctor suspects a kidney infection.",
+            "es": "El médico sospecha que es una infección de riñón.",
+            "de": "Der Arzt vermutet eine Infektion der Nieren.",
+            "fr": "Le médecin pense à une infection des reins.",
+            "uk": "Лікар підозрює, що це інфекція нирок."
+          }
+        }
+      ],
+      "id": "2485ffd3-d30c-5434-bb79-859ed17d42ce",
+      "translations": {
+        "pl": "zakażenie",
+        "en": "infection",
+        "es": "infección",
+        "de": "Infektion",
+        "fr": "infection",
+        "uk": "інфекція"
+      }
+    },
+    {
+      "term": "o vírus",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Muda mais depressa do que o previsto o vírus.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 44
+            }
+          ],
+          "id": "42c61018-385f-5db6-b4c4-c12623a41a88",
+          "translations": {
+            "pl": "Wirus zmienia się szybciej, niż myślano.",
+            "en": "The virus is changing faster than expected.",
+            "es": "Cambia más rápido de lo previsto el virus.",
+            "de": "Das Virus verändert sich schneller als gedacht.",
+            "fr": "Le virus change plus vite que prévu.",
+            "uk": "Вірус змінюється швидше, ніж думали."
+          }
+        }
+      ],
+      "id": "54096917-2bdf-5f14-982d-f2408a4e29fd",
+      "translations": {
+        "pl": "wirus",
+        "en": "virus",
+        "es": "virus",
+        "de": "Virus",
+        "fr": "virus",
+        "uk": "вірус"
+      }
+    },
+    {
+      "term": "a bactéria",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta bactéria resiste aos antibióticos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 13
+            }
+          ],
+          "id": "21021095-b8a2-5920-8448-7af08f20f28d",
+          "translations": {
+            "pl": "Ta bakteria jest odporna na antybiotyki.",
+            "en": "This bacterium is resistant to antibiotics.",
+            "es": "Esta bacteria resiste a los antibióticos.",
+            "de": "Diese Bakterie ist gegen Antibiotika resistent.",
+            "fr": "Cette bactérie résiste aux antibiotiques.",
+            "uk": "Ця бактерія стійка до антибіотиків."
+          }
+        }
+      ],
+      "id": "22d8ddfb-ee8c-5c75-bd87-9df49be91ccd",
+      "translations": {
+        "pl": "bakteria",
+        "en": "bacterium",
+        "es": "bacteria",
+        "de": "Bakterie",
+        "fr": "bactérie",
+        "uk": "бактерія"
+      }
+    },
+    {
+      "term": "o contágio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nos espaços fechados é maior o risco de contágio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 48
+            }
+          ],
+          "id": "22a9017d-a3a3-5a9b-a9b4-c0450bb57d5f",
+          "translations": {
+            "pl": "Największe ryzyko zarażenia jest w zamkniętych pomieszczeniach.",
+            "en": "The risk of contagion is highest indoors.",
+            "es": "En los espacios cerrados es mayor el riesgo de contagio.",
+            "de": "In geschlossenen Räumen ist die Gefahr einer Ansteckung am größten.",
+            "fr": "Le risque de contagion est plus élevé dans les lieux fermés.",
+            "uk": "У закритих приміщеннях найбільший ризик зараження."
+          }
+        }
+      ],
+      "id": "8dbd3c3b-a574-58bb-a96a-2a081200ec5e",
+      "translations": {
+        "pl": "zarażanie",
+        "en": "contagion",
+        "es": "contagio",
+        "de": "Ansteckung",
+        "fr": "contagion",
+        "uk": "зараження"
+      }
+    },
+    {
+      "term": "o sintoma",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O primeiro sintoma foi a perda do olfato.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 18
+            }
+          ],
+          "id": "7f00d728-9b35-5218-a651-fd833062902c",
+          "translations": {
+            "pl": "Utrata węchu była pierwszym objawem.",
+            "en": "Loss of smell was the first symptom.",
+            "es": "El primer síntoma fue la pérdida del olfato.",
+            "de": "Das erste Symptom war der Verlust des Geruchssinns.",
+            "fr": "Le premier symptôme a été la perte de l'odorat.",
+            "uk": "Перший симптом — втрата нюху."
+          }
+        }
+      ],
+      "id": "b666248d-cc8e-5fbf-bcf6-3f61810ad02e",
+      "translations": {
+        "pl": "objaw",
+        "en": "symptom",
+        "es": "síntoma",
+        "de": "Symptom",
+        "fr": "symptôme",
+        "uk": "симптом"
+      }
+    },
+    {
+      "term": "a vítima",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A primeira vítima foi um marinheiro jovem.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "48ba36bb-cc0a-5759-a13d-ea8bcbf447e0",
+          "translations": {
+            "pl": "Pierwszą ofiarą był młody marynarz.",
+            "en": "The first victim was a young sailor.",
+            "es": "La primera víctima fue un marinero joven.",
+            "de": "Das erste Opfer war ein junger Seemann.",
+            "fr": "La première victime a été un jeune marin.",
+            "uk": "Перша жертва — молодий моряк."
+          }
+        }
+      ],
+      "id": "5e12629e-b306-5b87-b40f-aae8dbcf4b33",
+      "translations": {
+        "pl": "ofiara",
+        "en": "victim",
+        "es": "víctima",
+        "de": "Opfer",
+        "fr": "victime",
+        "uk": "жертва"
+      }
+    },
+    {
+      "term": "a mortalidade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com água limpa desceu depressa a mortalidade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 44
+            }
+          ],
+          "id": "1c8e9edf-15e7-5deb-8efb-e634656799eb",
+          "translations": {
+            "pl": "Dzięki czystej wodzie śmiertelność szybko spadła.",
+            "en": "Clean water quickly brought down the death rate.",
+            "es": "Con agua limpia bajó rápido la mortalidad.",
+            "de": "Dank sauberem Wasser sank die Sterblichkeit schnell.",
+            "fr": "Grâce à l'eau propre, la mortalité a vite baissé.",
+            "uk": "Завдяки чистій воді смертність швидко знизилася."
+          }
+        }
+      ],
+      "id": "fee72c52-2d14-55a6-8eb6-33bd48df8641",
+      "translations": {
+        "pl": "śmiertelność",
+        "en": "death rate",
+        "es": "mortalidad",
+        "de": "Sterblichkeit",
+        "fr": "mortalité",
+        "uk": "смертність"
+      }
+    },
+    {
+      "term": "o surto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Houve um novo surto numa escola.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 19
+            }
+          ],
+          "id": "66827440-036b-5c2c-b133-f821c4050ede",
+          "translations": {
+            "pl": "Nowa fala zachorowań wybuchła w szkole.",
+            "en": "A new outbreak started at a school.",
+            "es": "Hubo un nuevo brote en un colegio.",
+            "de": "In einer Schule gab es einen neuen Ausbruch.",
+            "fr": "Un nouveau foyer est apparu dans une école.",
+            "uk": "У школі стався новий спалах."
+          }
+        }
+      ],
+      "id": "291580cf-690f-5311-8488-599055d45ffb",
+      "translations": {
+        "pl": "fala zachorowań",
+        "en": "outbreak",
+        "es": "brote",
+        "de": "Ausbruch",
+        "fr": "foyer",
+        "uk": "спалах"
+      }
+    },
+    {
+      "term": "o pânico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Os boatos espalharam o pânico e as lojas ficaram vazias.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 29
+            }
+          ],
+          "id": "da3361e3-856e-5c23-941e-a2fd4e8610db",
+          "translations": {
+            "pl": "Plotki wywołały panikę i sklepy opustoszały.",
+            "en": "Rumours caused panic and the shops emptied.",
+            "es": "Los rumores sembraron el pánico y se vaciaron las tiendas.",
+            "de": "Gerüchte lösten Panik aus und die Läden leerten sich.",
+            "fr": "Les rumeurs ont semé la panique et les magasins se sont vidés.",
+            "uk": "Чутки спричинили паніку, і крамниці спорожніли."
+          }
+        }
+      ],
+      "id": "52445fd6-dccb-5dd3-934c-b8963ae1846f",
+      "translations": {
+        "pl": "panika",
+        "en": "panic",
+        "es": "pánico",
+        "de": "Panik",
+        "fr": "panique",
+        "uk": "паніка"
+      }
+    },
+    {
+      "term": "a quarentena",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O navio passou quarenta dias em quarentena.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 42
+            }
+          ],
+          "id": "473d9b7f-ee7d-5cda-a36a-2d5ef98c6fcb",
+          "translations": {
+            "pl": "Statek spędził czterdzieści dni na kwarantannie.",
+            "en": "The ship spent forty days in quarantine.",
+            "es": "El barco pasó cuarenta días en cuarentena.",
+            "de": "Das Schiff lag vierzig Tage in Quarantäne.",
+            "fr": "Le bateau a passé quarante jours en quarantaine.",
+            "uk": "Корабель сорок днів стояв на карантині."
+          }
+        }
+      ],
+      "id": "3538c910-15be-5cf0-b801-400d67105f33",
+      "translations": {
+        "pl": "kwarantanna",
+        "en": "quarantine",
+        "es": "cuarentena",
+        "de": "Quarantäne",
+        "fr": "quarantaine",
+        "uk": "карантин"
+      }
+    },
+    {
+      "term": "a vacina",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Em menos de um ano desenvolveram a vacina.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 41
+            }
+          ],
+          "id": "8c79994e-58db-5d3e-bd39-5e35c68a91ed",
+          "translations": {
+            "pl": "Szczepionkę opracowano w niecały rok.",
+            "en": "The vaccine was developed in less than a year.",
+            "es": "En menos de un año desarrollaron la vacuna.",
+            "de": "Der Impfstoff wurde in weniger als einem Jahr entwickelt.",
+            "fr": "Le vaccin a été mis au point en moins d'un an.",
+            "uk": "Вакцину розробили менш ніж за рік."
+          }
+        }
+      ],
+      "id": "7a520b3b-1471-50c8-8822-d025072d2633",
+      "translations": {
+        "pl": "szczepionka",
+        "en": "vaccine",
+        "es": "vacuna",
+        "de": "Impfstoff",
+        "fr": "vaccin",
+        "uk": "вакцина"
+      }
+    },
+    {
+      "term": "a prevenção",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Fica mais barata do que curar a prevenção.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 41
+            }
+          ],
+          "id": "012f001a-ba53-52d5-955d-85068f5c9d7e",
+          "translations": {
+            "pl": "Zapobieganie kosztuje mniej niż leczenie.",
+            "en": "Prevention costs less than treatment.",
+            "es": "Sale más barata que curar la prevención.",
+            "de": "Vorbeugung ist billiger als Heilung.",
+            "fr": "La prévention coûte moins cher que les soins.",
+            "uk": "Профілактика дешевша за лікування."
+          }
+        }
+      ],
+      "id": "07334d28-2b9f-5491-856c-2525c1387360",
+      "translations": {
+        "pl": "zapobieganie",
+        "en": "prevention",
+        "es": "prevención",
+        "de": "Vorbeugung",
+        "fr": "prévention",
+        "uk": "профілактика"
+      }
+    },
+    {
+      "term": "a higiene",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com um pouco de higiene salvaram-se milhares de vidas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "d52cdd60-09a6-569e-b9f1-8b57a738d794",
+          "translations": {
+            "pl": "Podstawowa higiena uratowała tysiące żyć.",
+            "en": "Basic hygiene saved thousands of lives.",
+            "es": "Con un poco de higiene se salvaron miles de vidas.",
+            "de": "Einfache Hygiene rettete Tausende Leben.",
+            "fr": "Un peu d'hygiène a sauvé des milliers de vies.",
+            "uk": "Елементарна гігієна врятувала тисячі життів."
+          }
+        }
+      ],
+      "id": "2ffeb9c0-db05-563a-9da0-8a9894766099",
+      "translations": {
+        "pl": "higiena",
+        "en": "hygiene",
+        "es": "higiene",
+        "de": "Hygiene",
+        "fr": "hygiène",
+        "uk": "гігієна"
+      }
+    },
+    {
+      "term": "a imunidade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com o tempo diminui a imunidade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 31
+            }
+          ],
+          "id": "99c2d39b-a73a-5d24-881f-3ebcec114b44",
+          "translations": {
+            "pl": "Odporność spada z czasem, dlatego trzeba się doszczepić.",
+            "en": "Immunity fades with time, so you need a booster.",
+            "es": "Con el tiempo disminuye la inmunidad.",
+            "de": "Die Immunität lässt mit der Zeit nach.",
+            "fr": "L'immunité diminue avec le temps.",
+            "uk": "Імунітет із часом слабшає."
+          }
+        }
+      ],
+      "id": "26e8e8a9-0035-53de-9ea2-24dd5d45e52b",
+      "translations": {
+        "pl": "odporność",
+        "en": "immunity",
+        "es": "inmunidad",
+        "de": "Immunität",
+        "fr": "immunité",
+        "uk": "імунітет"
+      }
+    },
+    {
+      "term": "o desinfetante",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Todo o corredor cheira a desinfetante.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 37
+            }
+          ],
+          "id": "56694ddc-0b5a-54f7-8636-d5cdb24ed0f8",
+          "translations": {
+            "pl": "W całym korytarzu czuć środek dezynfekujący.",
+            "en": "The whole corridor smells of disinfectant.",
+            "es": "Todo el pasillo huele a desinfectante.",
+            "de": "Der ganze Flur riecht nach Desinfektionsmittel.",
+            "fr": "Tout le couloir sent le désinfectant.",
+            "uk": "На весь коридор чути дезінфекційний засіб."
+          }
+        }
+      ],
+      "id": "17a80b7f-a307-5b81-bc6c-614fdf0d2b96",
+      "translations": {
+        "pl": "środek dezynfekujący",
+        "en": "disinfectant",
+        "es": "desinfectante",
+        "de": "Desinfektionsmittel",
+        "fr": "désinfectant",
+        "uk": "дезінфекційний засіб"
+      }
+    },
+    {
+      "term": "o distanciamento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mantenham o distanciamento na fila.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 26
+            }
+          ],
+          "id": "f885e4b8-0275-5558-8dca-8d1cd76300f0",
+          "translations": {
+            "pl": "Proszę zachować dystans w kolejce.",
+            "en": "Please keep a social distance in the queue.",
+            "es": "Mantengan la distancia de seguridad en la cola.",
+            "de": "Bitte halten Sie in der Schlange Sicherheitsabstand.",
+            "fr": "Respectez la distanciation dans la file.",
+            "uk": "Дотримуйтеся дистанції в черзі."
+          }
+        }
+      ],
+      "id": "2e1a73e4-dc11-5a2f-b376-d6b10551ef1c",
+      "translations": {
+        "pl": "dystans",
+        "en": "social distance",
+        "es": "distancia de seguridad",
+        "de": "Sicherheitsabstand",
+        "fr": "distanciation",
+        "uk": "дистанція"
+      }
+    },
+    {
+      "term": "vacinar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Convém vacinar-se antes de ir para os trópicos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 17
+            }
+          ],
+          "id": "2d568590-b653-5ae4-b92e-e2541f0c2660",
+          "translations": {
+            "pl": "Przed podróżą do tropików warto się zaszczepić.",
+            "en": "It's wise to get vaccinated before going to the tropics.",
+            "es": "Conviene vacunarse antes de ir al trópico.",
+            "de": "Vor einer Tropenreise sollte man sich impfen lassen.",
+            "fr": "Il vaut mieux se faire vacciner avant d'aller sous les tropiques.",
+            "uk": "Перед подорожжю в тропіки варто щепитися."
+          }
+        }
+      ],
+      "id": "4e7dd349-a363-5074-8741-3c553c71b406",
+      "translations": {
+        "pl": "szczepić się",
+        "en": "get vaccinated",
+        "es": "vacunarse",
+        "de": "sich impfen lassen",
+        "fr": "se faire vacciner",
+        "uk": "щепитися"
+      }
+    },
+    {
+      "term": "prevenir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O exercício ajuda a prevenir muitas doenças.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "147254a0-13a7-5501-b1cb-6e5296baf543",
+          "translations": {
+            "pl": "Ruch pomaga zapobiegać wielu chorobom.",
+            "en": "Exercise helps to prevent many illnesses.",
+            "es": "El ejercicio ayuda a prevenir muchas enfermedades.",
+            "de": "Bewegung hilft, vielen Krankheiten vorzubeugen.",
+            "fr": "L'exercice aide à prévenir de nombreuses maladies.",
+            "uk": "Рух допомагає запобігати багатьом хворобам."
+          }
+        }
+      ],
+      "id": "2d489b1a-fa67-54bf-9d3e-313ac7b7955b",
+      "translations": {
+        "pl": "zapobiegać",
+        "en": "prevent",
+        "es": "prevenir",
+        "de": "vorbeugen",
+        "fr": "prévenir",
+        "uk": "запобігати"
+      }
+    },
+    {
+      "term": "propagar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A doença pode propagar-se pela água.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 25
+            }
+          ],
+          "id": "b8dc98c2-c0e4-57f6-9433-3b1c57ccfc5c",
+          "translations": {
+            "pl": "Choroba może się rozprzestrzenić przez wodę.",
+            "en": "The disease can spread through water.",
+            "es": "La enfermedad puede propagarse por el agua.",
+            "de": "Die Krankheit kann sich über das Wasser ausbreiten.",
+            "fr": "La maladie peut se propager par l'eau.",
+            "uk": "Хвороба може поширюватися через воду."
+          }
+        }
+      ],
+      "id": "d21b4291-529b-57f9-b54e-ba1b0bb005f7",
+      "translations": {
+        "pl": "rozprzestrzeniać się",
+        "en": "spread",
+        "es": "propagarse",
+        "de": "sich ausbreiten",
+        "fr": "se propager",
+        "uk": "поширюватися"
+      }
+    },
+    {
+      "term": "contagiar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tinha medo de contagiar-se e não saía de casa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 26
+            }
+          ],
+          "id": "4b3a1d2e-5979-50c8-8ee4-9351f8e8f978",
+          "translations": {
+            "pl": "Bała się zarazić i nie wychodziła z domu.",
+            "en": "She was afraid to become infected and stayed at home.",
+            "es": "Tenía miedo de contagiarse y no salía de casa.",
+            "de": "Sie hatte Angst, sich anzustecken, und blieb zu Hause.",
+            "fr": "Elle avait peur d'attraper la maladie et ne sortait plus.",
+            "uk": "Вона боялася заразитися й не виходила з дому."
+          }
+        }
+      ],
+      "id": "3e63c135-cb09-51fd-ba5f-07f6fe37a719",
+      "translations": {
+        "pl": "zarazić się",
+        "en": "become infected",
+        "es": "contagiarse",
+        "de": "sich anstecken",
+        "fr": "attraper la maladie",
+        "uk": "заразитися"
+      }
+    },
+    {
+      "term": "o cirurgião",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Catorze horas seguidas operou o cirurgião.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 41
+            }
+          ],
+          "id": "00b1db87-935b-5a43-834c-0cd33994d4e4",
+          "translations": {
+            "pl": "Chirurg operował przez czternaście godzin bez przerwy.",
+            "en": "The surgeon operated for fourteen hours without a break.",
+            "es": "Catorce horas seguidas operó el cirujano.",
+            "de": "Der Chirurg operierte vierzehn Stunden ohne Pause.",
+            "fr": "Le chirurgien a opéré quatorze heures sans pause.",
+            "uk": "Хірург оперував чотирнадцять годин без перерви."
+          }
+        }
+      ],
+      "id": "4edfd90e-c683-5b04-9e25-de7a1a15b4e4",
+      "translations": {
+        "pl": "chirurg",
+        "en": "surgeon",
+        "es": "cirujano",
+        "de": "Chirurg",
+        "fr": "chirurgien",
+        "uk": "хірург"
+      }
+    },
+    {
+      "term": "a intervenção cirúrgica",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Após a intervenção cirúrgica teve de aprender a andar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 28
+            }
+          ],
+          "id": "29559e75-d05a-5157-9790-29051fc16eb0",
+          "translations": {
+            "pl": "Po operacji musiał uczyć się chodzić od nowa.",
+            "en": "After the surgical operation he had to learn to walk again.",
+            "es": "Tras la intervención quirúrgica tuvo que aprender a andar.",
+            "de": "Nach der Operation musste er wieder laufen lernen.",
+            "fr": "Après l'opération, il a dû réapprendre à marcher.",
+            "uk": "Після операції він мусив знову вчитися ходити."
+          }
+        }
+      ],
+      "id": "26dae1b4-0e85-577f-b0a6-a3976e4dbaf7",
+      "translations": {
+        "pl": "operacja",
+        "en": "surgical operation",
+        "es": "intervención quirúrgica",
+        "de": "Operation",
+        "fr": "opération",
+        "uk": "операція"
+      }
+    },
+    {
+      "term": "o tratamento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Embora devagar, faz efeito o tratamento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 39
+            }
+          ],
+          "id": "35a0a751-ee02-592e-8291-8f9b16992044",
+          "translations": {
+            "pl": "Leczenie działa, choć powoli.",
+            "en": "The treatment is working, though slowly.",
+            "es": "Aunque despacio, hace efecto el tratamiento.",
+            "de": "Die Behandlung wirkt, wenn auch langsam.",
+            "fr": "Le traitement fait effet, même si c'est lent.",
+            "uk": "Лікування діє, хоч і повільно."
+          }
+        }
+      ],
+      "id": "08287a38-9d88-5e5a-a7c3-5fc204fdd1e1",
+      "translations": {
+        "pl": "leczenie",
+        "en": "treatment",
+        "es": "tratamiento",
+        "de": "Behandlung",
+        "fr": "traitement",
+        "uk": "лікування"
+      }
+    },
+    {
+      "term": "o diagnóstico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Outra médica deu-lhe um diagnóstico diferente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 35
+            }
+          ],
+          "id": "36b7fb8e-349e-5d45-a2f6-fb16a5795079",
+          "translations": {
+            "pl": "Druga lekarka postawiła inną diagnozę.",
+            "en": "A second doctor gave a different diagnosis.",
+            "es": "Otra doctora le dio un diagnóstico distinto.",
+            "de": "Eine andere Ärztin stellte eine andere Diagnose.",
+            "fr": "Une autre médecin a posé un diagnostic différent.",
+            "uk": "Інша лікарка поставила інший діагноз."
+          }
+        }
+      ],
+      "id": "75dc36cd-74a7-570c-982f-7b2babaf3cc3",
+      "translations": {
+        "pl": "diagnoza",
+        "en": "diagnosis",
+        "es": "diagnóstico",
+        "de": "Diagnose",
+        "fr": "diagnostic",
+        "uk": "діагноз"
+      }
+    },
+    {
+      "term": "a análise ao sangue",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não se pode comer antes de uma análise ao sangue.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 48
+            }
+          ],
+          "id": "14aaad21-0775-52a6-826f-81c768d1a411",
+          "translations": {
+            "pl": "Na badanie krwi trzeba przyjść na czczo.",
+            "en": "You mustn't eat before a blood test.",
+            "es": "No se puede comer antes de un análisis de sangre.",
+            "de": "Zur Blutuntersuchung muss man nüchtern kommen.",
+            "fr": "Il faut être à jeun pour une prise de sang.",
+            "uk": "На аналіз крові треба йти натще."
+          }
+        }
+      ],
+      "id": "a5667a01-1448-5e42-9f59-f5075d43cfb7",
+      "translations": {
+        "pl": "badanie krwi",
+        "en": "blood test",
+        "es": "análisis de sangre",
+        "de": "Blutuntersuchung",
+        "fr": "prise de sang",
+        "uk": "аналіз крові"
+      }
+    },
+    {
+      "term": "o antibiótico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Contra a gripe não serve um antibiótico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 39
+            }
+          ],
+          "id": "c6eadf3f-bd59-5110-b832-cff74d9e915f",
+          "translations": {
+            "pl": "Antybiotyk nie działa na grypę.",
+            "en": "An antibiotic doesn't work against flu.",
+            "es": "Contra la gripe no sirve un antibiótico.",
+            "de": "Gegen Grippe hilft kein Antibiotikum.",
+            "fr": "Un antibiotique ne sert à rien contre la grippe.",
+            "uk": "Антибіотик не допомагає від грипу."
+          }
+        }
+      ],
+      "id": "8de5d6fd-8ee4-59ea-b33e-e74551179f41",
+      "translations": {
+        "pl": "antybiotyk",
+        "en": "antibiotic",
+        "es": "antibiótico",
+        "de": "Antibiotikum",
+        "fr": "antibiotique",
+        "uk": "антибіотик"
+      }
+    },
+    {
+      "term": "o efeito secundário",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O único efeito secundário é o sono.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 25
+            }
+          ],
+          "id": "86f3579e-ccb2-5e72-a10b-23fa05d17bb3",
+          "translations": {
+            "pl": "Jedynym skutkiem ubocznym jest senność.",
+            "en": "The only side effect is sleepiness.",
+            "es": "El único efecto secundario es el sueño.",
+            "de": "Die einzige Nebenwirkung ist Müdigkeit.",
+            "fr": "Le seul effet secondaire est la somnolence.",
+            "uk": "Єдина побічна дія — сонливість."
+          }
+        }
+      ],
+      "id": "9637efcf-dced-5cda-8989-3a8c4fc72bb6",
+      "translations": {
+        "pl": "skutek uboczny",
+        "en": "side effect",
+        "es": "efecto secundario",
+        "de": "Nebenwirkung",
+        "fr": "effet secondaire",
+        "uk": "побічна дія"
+      }
+    },
+    {
+      "term": "as urgências",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esperámos cinco horas nas urgências.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 35
+            }
+          ],
+          "id": "a28110f2-8dc2-529a-ba55-75f1dcf6ab7a",
+          "translations": {
+            "pl": "Na izbie przyjęć czekaliśmy pięć godzin.",
+            "en": "We waited five hours in A&E.",
+            "es": "Esperamos cinco horas en urgencias.",
+            "de": "In der Notaufnahme warteten wir fünf Stunden.",
+            "fr": "Nous avons attendu cinq heures aux urgences.",
+            "uk": "У приймальному відділенні ми чекали п'ять годин."
+          }
+        }
+      ],
+      "id": "6ade3165-a9b9-5c2f-b384-962770555c7d",
+      "translations": {
+        "pl": "izba przyjęć",
+        "en": "A&E",
+        "es": "urgencias",
+        "de": "Notaufnahme",
+        "fr": "urgences",
+        "uk": "приймальне відділення"
+      }
+    },
+    {
+      "term": "o investigador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O investigador comparou amostras de há cem anos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 14
+            }
+          ],
+          "id": "e54aee9d-fa73-5e08-84eb-cf602b27812f",
+          "translations": {
+            "pl": "Badacz porównał próbki sprzed stu lat.",
+            "en": "The researcher compared samples from a hundred years ago.",
+            "es": "El investigador comparó muestras de hace cien años.",
+            "de": "Der Forscher verglich hundert Jahre alte Proben.",
+            "fr": "Le chercheur a comparé des échantillons vieux de cent ans.",
+            "uk": "Дослідник порівняв зразки сторічної давнини."
+          }
+        }
+      ],
+      "id": "d477b20a-8469-5234-bf94-d6d678be03e5",
+      "translations": {
+        "pl": "badacz",
+        "en": "researcher",
+        "es": "investigador",
+        "de": "Forscher",
+        "fr": "chercheur",
+        "uk": "дослідник"
+      }
+    },
+    {
+      "term": "o voluntário",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada voluntário fez um curso breve.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "41d1b831-2874-5b52-8e0d-e75cb76c2efc",
+          "translations": {
+            "pl": "Każdy wolontariusz przeszedł krótkie szkolenie.",
+            "en": "Every volunteer had a short training course.",
+            "es": "Cada voluntario hizo un curso breve.",
+            "de": "Jeder, der als Freiwilliger kam, machte einen kurzen Kurs.",
+            "fr": "Chaque bénévole a suivi une courte formation.",
+            "uk": "Кожен волонтер пройшов короткий курс."
+          }
+        }
+      ],
+      "id": "093a65b1-c4d3-5ca8-a47c-ee15671bbd8e",
+      "translations": {
+        "pl": "wolontariusz",
+        "en": "volunteer",
+        "es": "voluntario",
+        "de": "Freiwilliger",
+        "fr": "bénévole",
+        "uk": "волонтер"
+      }
+    },
+    {
+      "term": "a deficiência",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não o impediu de subir ao Evereste a sua deficiência.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 41,
+              "endExclusive": 52
+            }
+          ],
+          "id": "54eddd61-1faa-53b1-9743-c95f613fecde",
+          "translations": {
+            "pl": "Niepełnosprawność nie przeszkodziła mu wejść na Everest.",
+            "en": "His disability didn't stop him climbing Everest.",
+            "es": "No le impidió subir al Everest su discapacidad.",
+            "de": "Seine Behinderung hielt ihn nicht vom Everest ab.",
+            "fr": "Son handicap ne l'a pas empêché de gravir l'Everest.",
+            "uk": "Інвалідність не завадила йому зійти на Еверест."
+          }
+        }
+      ],
+      "id": "dd4887e9-64d6-57ed-a2dd-df96b5c01d44",
+      "translations": {
+        "pl": "niepełnosprawność",
+        "en": "disability",
+        "es": "discapacidad",
+        "de": "Behinderung",
+        "fr": "handicap",
+        "uk": "інвалідність"
+      }
+    },
+    {
+      "term": "operar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Têm de a operar ainda esta noite.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "ecc4612c-0a12-57f9-8ece-f86e5b1640e5",
+          "translations": {
+            "pl": "Trzeba ją operować jeszcze dziś w nocy.",
+            "en": "They need to operate on her tonight.",
+            "es": "La tienen que operar esta misma noche.",
+            "de": "Man muss sie noch heute Nacht operieren.",
+            "fr": "Il faut l'opérer dès ce soir.",
+            "uk": "Її треба оперувати ще цієї ночі."
+          }
+        }
+      ],
+      "id": "19dac961-7316-5c4f-a978-f17819f4ad5d",
+      "translations": {
+        "pl": "operować",
+        "en": "operate on",
+        "es": "operar",
+        "de": "operieren",
+        "fr": "opérer",
+        "uk": "оперувати"
+      }
+    },
+    {
+      "term": "desmaiar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com este calor uma pessoa pode desmaiar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 39
+            }
+          ],
+          "id": "c101258f-a308-558c-b260-9f3cb6b5076f",
+          "translations": {
+            "pl": "Z takiego upału można zemdleć.",
+            "en": "You could faint in this heat.",
+            "es": "Con este calor uno puede desmayarse.",
+            "de": "Bei dieser Hitze kann man ohnmächtig werden.",
+            "fr": "Avec cette chaleur, on peut s'évanouir.",
+            "uk": "Від такої спеки можна знепритомніти."
+          }
+        }
+      ],
+      "id": "8a1d0440-db19-57ff-8355-59449ba75a89",
+      "translations": {
+        "pl": "zemdleć",
+        "en": "faint",
+        "es": "desmayarse",
+        "de": "ohnmächtig werden",
+        "fr": "s'évanouir",
+        "uk": "знепритомніти"
+      }
+    },
+    {
+      "term": "contagioso",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O doente já não é contagioso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 28
+            }
+          ],
+          "id": "b08f511c-a329-5998-9963-fa5a3801e1e6",
+          "translations": {
+            "pl": "Pacjent nie jest już zakaźny.",
+            "en": "The patient is no longer contagious.",
+            "es": "El enfermo ya no es contagioso.",
+            "de": "Der Kranke ist nicht mehr ansteckend.",
+            "fr": "Le malade n'est plus contagieux.",
+            "uk": "Хворий уже не заразний."
+          }
+        }
+      ],
+      "id": "a2081769-c5ec-576d-989c-777c23c0efca",
+      "translations": {
+        "pl": "zakaźny",
+        "en": "contagious",
+        "es": "contagioso",
+        "de": "ansteckend",
+        "fr": "contagieux",
+        "uk": "заразний"
+      }
+    },
+    {
+      "term": "mortal",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Há um século este mal era mortal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "04241709-dc71-5cac-b78b-45982289b861",
+          "translations": {
+            "pl": "Sto lat temu taki wirus był śmiertelny.",
+            "en": "A century ago this virus was deadly.",
+            "es": "Hace un siglo este mal era mortal.",
+            "de": "Vor hundert Jahren war dieses Virus tödlich.",
+            "fr": "Il y a un siècle, ce virus était mortel.",
+            "uk": "Сто років тому цей вірус був смертельний."
+          }
+        }
+      ],
+      "id": "7fefdf0d-02cc-5fec-b044-e7bbe4c1b444",
+      "translations": {
+        "pl": "śmiertelny",
+        "en": "deadly",
+        "es": "mortal",
+        "de": "tödlich",
+        "fr": "mortel",
+        "uk": "смертельний"
+      }
+    },
+    {
+      "term": "crónico",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com o tempo o problema tornou-se crónico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 40
+            }
+          ],
+          "id": "686ae05f-c30b-5575-ab7e-b518f04c3a1b",
+          "translations": {
+            "pl": "Z czasem ból stał się przewlekły.",
+            "en": "Over time the pain became chronic.",
+            "es": "Con el tiempo el dolor se hizo crónico.",
+            "de": "Mit der Zeit wurde der Schmerz chronisch.",
+            "fr": "Avec le temps, le mal est devenu chronique.",
+            "uk": "Із часом біль став хронічний."
+          }
+        }
+      ],
+      "id": "8b3d5d41-35cf-55c9-be5d-21d5a8258883",
+      "translations": {
+        "pl": "przewlekły",
+        "en": "chronic",
+        "es": "crónico",
+        "de": "chronisch",
+        "fr": "chronique",
+        "uk": "хронічний"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1407 @@
+{
+  "packageId": "4444b749-b135-598a-bb42-51fd1d80bba4",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "la entrevista de trabajo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la entrevista de trabajo me preguntaron por mi mayor fracaso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 27
+            }
+          ],
+          "id": "01a6c826-3bc4-57b1-911b-ab0371566f89",
+          "translations": {
+            "pl": "Na rozmowie kwalifikacyjnej zapytali mnie o największą porażkę.",
+            "en": "At the job interview they asked me about my biggest failure.",
+            "de": "Im Vorstellungsgespräch fragte man mich nach meinem größten Misserfolg.",
+            "fr": "Lors de l'entretien d'embauche, on m'a demandé quel était mon plus grand échec.",
+            "uk": "На співбесіді мене запитали про мою найбільшу невдачу."
+          }
+        }
+      ],
+      "id": "53f1dacb-4bdc-5e37-8fc5-3dc62f09c87a",
+      "translations": {
+        "pl": "rozmowa kwalifikacyjna",
+        "en": "job interview",
+        "de": "Vorstellungsgespräch",
+        "fr": "entretien d'embauche",
+        "uk": "співбесіда"
+      }
+    },
+    {
+      "term": "el currículum",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mandó el currículum a cuarenta empresas antes de que alguien contestara.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 19
+            }
+          ],
+          "id": "59769b87-8899-52e9-b26b-fc9e625f77a3",
+          "translations": {
+            "pl": "Przesłała życiorys do czterdziestu firm, zanim ktoś odpowiedział.",
+            "en": "She sent her CV to forty companies before anyone replied.",
+            "de": "Sie schickte ihren Lebenslauf an vierzig Firmen, bevor jemand antwortete.",
+            "fr": "Elle a envoyé son CV à quarante entreprises avant d'avoir une réponse.",
+            "uk": "Вона надіслала резюме до сорока компаній, перш ніж хтось відповів."
+          }
+        }
+      ],
+      "id": "638214db-ce07-54a0-bf52-ca9cb53bcbe7",
+      "translations": {
+        "pl": "życiorys",
+        "en": "CV",
+        "de": "Lebenslauf",
+        "fr": "CV",
+        "uk": "резюме"
+      }
+    },
+    {
+      "term": "el candidato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ningún candidato cumplía todos los requisitos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 16
+            }
+          ],
+          "id": "9a3fd1e0-8207-5365-960d-7fca1b161481",
+          "translations": {
+            "pl": "Żaden kandydat nie spełniał wszystkich wymagań.",
+            "en": "No candidate met all the requirements.",
+            "de": "Kein Bewerber erfüllte alle Anforderungen.",
+            "fr": "Aucun candidat ne remplissait toutes les conditions.",
+            "uk": "Жоден кандидат не відповідав усім вимогам."
+          }
+        }
+      ],
+      "id": "7ed0f1e2-8c59-58fb-9dbf-f8035785d58c",
+      "translations": {
+        "pl": "kandydat",
+        "en": "candidate",
+        "de": "Bewerber",
+        "fr": "candidat",
+        "uk": "кандидат"
+      }
+    },
+    {
+      "term": "el cargo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Le ofrecieron el cargo con el que soñaba.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "60175847-f282-5998-9e66-edd30f158198",
+          "translations": {
+            "pl": "Zaproponowano jej stanowisko, o którym marzyła.",
+            "en": "She was offered the position she had dreamed of.",
+            "de": "Man bot ihr die Position an, von der sie geträumt hatte.",
+            "fr": "On lui a proposé le poste dont elle rêvait.",
+            "uk": "Їй запропонували посаду, про яку вона мріяла."
+          }
+        }
+      ],
+      "id": "641f9f26-a8ce-5051-9a8c-c4785201afae",
+      "translations": {
+        "pl": "stanowisko",
+        "en": "position",
+        "de": "Position",
+        "fr": "poste",
+        "uk": "посада"
+      }
+    },
+    {
+      "term": "la experiencia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Piden experiencia, pero nadie quiere dártela.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 17
+            }
+          ],
+          "id": "8a230050-b02e-576f-b634-82a771319e39",
+          "translations": {
+            "pl": "Wymagają doświadczenia, ale nikt nie chce go dać.",
+            "en": "They ask for experience, but nobody wants to give it to you.",
+            "de": "Alle verlangen Berufserfahrung, aber niemand gibt dir die Chance.",
+            "fr": "On demande de l'expérience, mais personne ne veut en donner.",
+            "uk": "Вимагають досвіду, але ніхто не хоче його дати."
+          }
+        }
+      ],
+      "id": "9807b67d-f110-57c9-9b10-0dc56eac2fcd",
+      "translations": {
+        "pl": "doświadczenie",
+        "en": "experience",
+        "de": "Berufserfahrung",
+        "fr": "expérience",
+        "uk": "досвід"
+      }
+    },
+    {
+      "term": "la habilidad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Escuchar es una habilidad que se puede entrenar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 25
+            }
+          ],
+          "id": "5818f27f-2fbf-5e37-90f0-e7ba40a259e1",
+          "translations": {
+            "pl": "Słuchanie innych to umiejętność, którą można ćwiczyć.",
+            "en": "Listening to others is a skill you can practise.",
+            "de": "Zuhören ist eine Fähigkeit, die man trainieren kann.",
+            "fr": "Savoir écouter est une compétence qui se travaille.",
+            "uk": "Уміння слухати — це навичка, яку можна тренувати."
+          }
+        }
+      ],
+      "id": "4133e2b4-5ef1-5859-831f-ad2ad8d32ed9",
+      "translations": {
+        "pl": "umiejętność",
+        "en": "skill",
+        "de": "Fähigkeit",
+        "fr": "compétence",
+        "uk": "навичка"
+      }
+    },
+    {
+      "term": "la formación académica",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tiene una formación académica excelente, solo le falta práctica.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 29
+            }
+          ],
+          "id": "330efd58-3c3c-5696-b4cf-11bf9fad1591",
+          "translations": {
+            "pl": "Ma świetne wykształcenie, brakuje jej tylko praktyki.",
+            "en": "She has excellent qualifications and only lacks practice.",
+            "de": "Sie hat eine ausgezeichnete Ausbildung, ihr fehlt nur die Praxis.",
+            "fr": "Elle a une excellente formation, il ne lui manque que la pratique.",
+            "uk": "Вона має чудову освіту, їй бракує лише практики."
+          }
+        }
+      ],
+      "id": "80f71a1b-806f-5787-b496-86f8fd790a7a",
+      "translations": {
+        "pl": "wykształcenie",
+        "en": "qualifications",
+        "de": "Ausbildung",
+        "fr": "formation",
+        "uk": "освіта"
+      }
+    },
+    {
+      "term": "el contrato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes de firmar el contrato, lee la letra pequeña.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 27
+            }
+          ],
+          "id": "097e063d-bade-57fc-9f7b-f7fe253a21e9",
+          "translations": {
+            "pl": "Zanim podpiszesz umowę, przeczytaj drobny druk.",
+            "en": "Before you sign the contract, read the small print.",
+            "de": "Lies das Kleingedruckte, bevor du den Vertrag unterschreibst.",
+            "fr": "Avant de signer le contrat, lis les petits caractères.",
+            "uk": "Перш ніж підписати договір, прочитай дрібний шрифт."
+          }
+        }
+      ],
+      "id": "9158b348-bd81-5db4-97c5-dc63aa6c9bcb",
+      "translations": {
+        "pl": "umowa",
+        "en": "contract",
+        "de": "Vertrag",
+        "fr": "contrat",
+        "uk": "договір"
+      }
+    },
+    {
+      "term": "el periodo de prueba",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Superó el periodo de prueba sin problemas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 27
+            }
+          ],
+          "id": "5f110bf6-f601-5302-8920-03739aae00d3",
+          "translations": {
+            "pl": "Bez problemu przeszła okres próbny.",
+            "en": "She got through the trial period without any problems.",
+            "de": "Sie hat die Probezeit problemlos bestanden.",
+            "fr": "Elle a passé la période d'essai sans difficulté.",
+            "uk": "Вона без проблем пройшла випробувальний термін."
+          }
+        }
+      ],
+      "id": "e2c8b820-7e5b-5512-a49b-bf8bd4f7caa9",
+      "translations": {
+        "pl": "okres próbny",
+        "en": "trial period",
+        "de": "Probezeit",
+        "fr": "période d'essai",
+        "uk": "випробувальний термін"
+      }
+    },
+    {
+      "term": "solicitar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Decidió solicitar un puesto en el extranjero.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 17
+            }
+          ],
+          "id": "7f98098e-e509-505b-ad94-36ff5991ddc8",
+          "translations": {
+            "pl": "Postanowiła ubiegać się o pracę za granicą.",
+            "en": "She decided to apply for a job abroad.",
+            "de": "Sie beschloss, sich im Ausland zu bewerben.",
+            "fr": "Elle a décidé de postuler à l'étranger.",
+            "uk": "Вона вирішила подавати заявку на роботу за кордоном."
+          }
+        }
+      ],
+      "id": "9b037152-caf4-56a2-b933-cdf6e4db0271",
+      "translations": {
+        "pl": "ubiegać się o",
+        "en": "apply for",
+        "de": "sich bewerben",
+        "fr": "postuler",
+        "uk": "подавати заявку"
+      }
+    },
+    {
+      "term": "contratar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La tienda tendrá que contratar a más gente para Navidad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "c748c92b-33ae-5845-b054-d8fe1ee90dea",
+          "translations": {
+            "pl": "Przed świętami sklep musi zatrudnić więcej osób.",
+            "en": "The shop has to hire more people before Christmas.",
+            "de": "Vor Weihnachten muss der Laden mehr Leute einstellen.",
+            "fr": "Le magasin devra embaucher davantage pour Noël.",
+            "uk": "Перед святами крамниця мусить наймати більше людей."
+          }
+        }
+      ],
+      "id": "4c2a9d6e-2b85-533e-bb8f-9ccd87a3c127",
+      "translations": {
+        "pl": "zatrudniać",
+        "en": "hire",
+        "de": "einstellen",
+        "fr": "embaucher",
+        "uk": "наймати"
+      }
+    },
+    {
+      "term": "el compañero de trabajo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un compañero de trabajo me cubrió cuando estuve enfermo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 23
+            }
+          ],
+          "id": "49ca43bc-b9e6-552d-b729-c23dce94c33d",
+          "translations": {
+            "pl": "Współpracownik zastąpił mnie, kiedy byłem chory.",
+            "en": "A colleague covered for me when I was ill.",
+            "de": "Ein Kollege vertrat mich, als ich krank war.",
+            "fr": "Un collègue m'a remplacé quand j'étais malade.",
+            "uk": "Колега замінив мене, коли я хворів."
+          }
+        }
+      ],
+      "id": "be62ca36-1c88-5701-a53a-9770530d06a8",
+      "translations": {
+        "pl": "współpracownik",
+        "en": "colleague",
+        "de": "Kollege",
+        "fr": "collègue",
+        "uk": "колега"
+      }
+    },
+    {
+      "term": "el trabajo en equipo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sin confianza no funciona el trabajo en equipo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 46
+            }
+          ],
+          "id": "c73998ed-e758-5f53-98e5-a5c7b9bc5403",
+          "translations": {
+            "pl": "Dobra praca zespołowa wymaga wzajemnego zaufania.",
+            "en": "Good teamwork requires mutual trust.",
+            "de": "Gute Teamarbeit braucht gegenseitiges Vertrauen.",
+            "fr": "Sans confiance, le travail d'équipe ne fonctionne pas.",
+            "uk": "Добра командна робота потребує взаємної довіри."
+          }
+        }
+      ],
+      "id": "0408a6d0-a659-517e-b5a6-725b4a39b91d",
+      "translations": {
+        "pl": "praca zespołowa",
+        "en": "teamwork",
+        "de": "Teamarbeit",
+        "fr": "travail d'équipe",
+        "uk": "командна робота"
+      }
+    },
+    {
+      "term": "la reunión",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta reunión podría haber sido un correo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "2d13eedf-cd81-5ec4-98a9-cd23d983d23d",
+          "translations": {
+            "pl": "To zebranie mogło być mailem.",
+            "en": "This meeting could have been an email.",
+            "de": "Diese Besprechung hätte auch eine E-Mail sein können.",
+            "fr": "Cette réunion aurait pu être un e-mail.",
+            "uk": "Ця нарада могла б бути листом."
+          }
+        }
+      ],
+      "id": "0e681ad5-8581-52ab-93fa-cf4bff80b43f",
+      "translations": {
+        "pl": "zebranie",
+        "en": "meeting",
+        "de": "Besprechung",
+        "fr": "réunion",
+        "uk": "нарада"
+      }
+    },
+    {
+      "term": "el plazo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nos han ampliado una semana el plazo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 36
+            }
+          ],
+          "id": "2410a72e-2d88-5a15-a962-b0b1179c5556",
+          "translations": {
+            "pl": "Przesunęli nam termin o tydzień.",
+            "en": "They've extended our deadline by a week.",
+            "de": "Man hat unsere Frist um eine Woche verlängert.",
+            "fr": "On nous a prolongé le délai d'une semaine.",
+            "uk": "Нам на тиждень подовжили термін виконання."
+          }
+        }
+      ],
+      "id": "30fcbc7a-0bab-5088-abb4-cb52c7537519",
+      "translations": {
+        "pl": "termin (ostateczny)",
+        "en": "deadline",
+        "de": "Frist",
+        "fr": "délai",
+        "uk": "термін виконання"
+      }
+    },
+    {
+      "term": "el encargo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada uno recibió un encargo distinto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "f47ba228-5994-5327-8e3e-e78d235feb71",
+          "translations": {
+            "pl": "Każdy dostał inne zadanie, zgodnie ze swoimi mocnymi stronami.",
+            "en": "Everyone got a different task according to their strengths.",
+            "de": "Jeder bekam je nach Stärken eine andere Aufgabe.",
+            "fr": "Chacun a reçu une tâche adaptée à ses points forts.",
+            "uk": "Кожен отримав інше завдання відповідно до сильних сторін."
+          }
+        }
+      ],
+      "id": "c9ce6476-1006-55b3-aa1f-2a38da893572",
+      "translations": {
+        "pl": "zadanie",
+        "en": "task",
+        "de": "Aufgabe",
+        "fr": "tâche",
+        "uk": "завдання"
+      }
+    },
+    {
+      "term": "el líder",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un buen líder primero pregunta y luego decide.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "214fda06-639b-5be1-b6e7-c3790b0769c9",
+          "translations": {
+            "pl": "Dobry lider najpierw pyta, a potem decyduje.",
+            "en": "A good leader asks first and decides later.",
+            "de": "Eine gute Führungskraft fragt zuerst und entscheidet dann.",
+            "fr": "Un bon leader demande d'abord et décide ensuite.",
+            "uk": "Добрий лідер спочатку питає, а потім вирішує."
+          }
+        }
+      ],
+      "id": "c1677de6-5707-5fc7-a60c-8fa170b907cd",
+      "translations": {
+        "pl": "przywódca",
+        "en": "leader",
+        "de": "Führungskraft",
+        "fr": "leader",
+        "uk": "лідер"
+      }
+    },
+    {
+      "term": "el conflicto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El conflicto creció porque nadie hablaba de él.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "a86d09d3-ae67-54f8-90ff-01707c2ce3ea",
+          "translations": {
+            "pl": "Konflikt narastał, bo nikt nie mówił o nim głośno.",
+            "en": "The conflict grew because nobody talked about it openly.",
+            "de": "Der Konflikt wuchs, weil niemand offen darüber sprach.",
+            "fr": "Le conflit s'est aggravé parce que personne n'en parlait.",
+            "uk": "Конфлікт наростав, бо ніхто не говорив про нього вголос."
+          }
+        }
+      ],
+      "id": "ca649ac8-b699-54f0-919d-93eb059ecea2",
+      "translations": {
+        "pl": "konflikt",
+        "en": "conflict",
+        "de": "Konflikt",
+        "fr": "conflit",
+        "uk": "конфлікт"
+      }
+    },
+    {
+      "term": "la responsabilidad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Asumió toda la responsabilidad del error.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 30
+            }
+          ],
+          "id": "1c10cb03-6f42-5681-a885-5c590ff26c63",
+          "translations": {
+            "pl": "Wzięła na siebie całą odpowiedzialność za błąd.",
+            "en": "She took full responsibility for the mistake.",
+            "de": "Sie übernahm die volle Verantwortung für den Fehler.",
+            "fr": "Elle a assumé toute la responsabilité de l'erreur.",
+            "uk": "Вона взяла на себе всю відповідальність за помилку."
+          }
+        }
+      ],
+      "id": "61a29e06-022c-5640-8bc1-05840814fe65",
+      "translations": {
+        "pl": "odpowiedzialność",
+        "en": "responsibility",
+        "de": "Verantwortung",
+        "fr": "responsabilité",
+        "uk": "відповідальність"
+      }
+    },
+    {
+      "term": "la confianza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se tarda años en ganar la confianza y un minuto en perderla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 35
+            }
+          ],
+          "id": "41b85534-b795-5946-9f86-d80782a85b17",
+          "translations": {
+            "pl": "Zaufanie buduje się latami, a traci w minutę.",
+            "en": "It takes years to build trust and a minute to lose it.",
+            "de": "Vertrauen aufzubauen dauert Jahre, es zu verlieren eine Minute.",
+            "fr": "Il faut des années pour gagner la confiance et une minute pour la perdre.",
+            "uk": "Довіру здобувають роками, а втрачають за хвилину."
+          }
+        }
+      ],
+      "id": "cd1ef5f5-4ff1-55a4-8b02-dae4a32c220e",
+      "translations": {
+        "pl": "zaufanie",
+        "en": "trust",
+        "de": "Vertrauen",
+        "fr": "confiance",
+        "uk": "довіра"
+      }
+    },
+    {
+      "term": "colaborar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los dos departamentos aceptaron colaborar en el proyecto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 41
+            }
+          ],
+          "id": "9033bce5-67bc-58a9-b20a-010fabcb0232",
+          "translations": {
+            "pl": "Oba działy zgodziły się współpracować przy projekcie.",
+            "en": "The two departments agreed to cooperate on the project.",
+            "de": "Die beiden Abteilungen waren bereit, bei dem Projekt zusammenzuarbeiten.",
+            "fr": "Les deux services ont accepté de collaborer au projet.",
+            "uk": "Обидва відділи погодилися співпрацювати над проєктом."
+          }
+        }
+      ],
+      "id": "e7fd010a-b443-5e2d-920c-7be377178508",
+      "translations": {
+        "pl": "współpracować",
+        "en": "cooperate",
+        "de": "zusammenarbeiten",
+        "fr": "collaborer",
+        "uk": "співпрацювати"
+      }
+    },
+    {
+      "term": "organizar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Quién puede ayudar a organizar el congreso?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 31
+            }
+          ],
+          "id": "fe7a60fe-9f81-537e-83e4-7f0ff5d27ab7",
+          "translations": {
+            "pl": "Kto pomoże zorganizować konferencję?",
+            "en": "Who can help organise the conference?",
+            "de": "Wer hilft mir, die Konferenz zu organisieren?",
+            "fr": "Qui peut aider à organiser la conférence ?",
+            "uk": "Хто допоможе організовувати конференцію?"
+          }
+        }
+      ],
+      "id": "cf652bad-f216-5956-b194-3e67b4e2ea13",
+      "translations": {
+        "pl": "organizować",
+        "en": "organise",
+        "de": "organisieren",
+        "fr": "organiser",
+        "uk": "організовувати"
+      }
+    },
+    {
+      "term": "lograr",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Juntos podemos lograr más que por separado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "47191e7e-5520-53f1-837c-c6d414333025",
+          "translations": {
+            "pl": "Razem możemy osiągnąć więcej niż osobno.",
+            "en": "Together we can achieve more than on our own.",
+            "de": "Gemeinsam können wir mehr erzielen als allein.",
+            "fr": "Ensemble, on peut réussir à obtenir davantage.",
+            "uk": "Разом ми можемо досягти більшого, ніж поодинці."
+          }
+        }
+      ],
+      "id": "a5cafd85-a7c9-5a32-b610-e861b173c9c5",
+      "translations": {
+        "pl": "osiągać",
+        "en": "achieve",
+        "de": "erzielen",
+        "fr": "réussir à obtenir",
+        "uk": "досягти"
+      }
+    },
+    {
+      "term": "resolver",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No se puede resolver un problema que nadie nombra.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "8101e583-02ea-53ed-987f-e63dfb872b4f",
+          "translations": {
+            "pl": "Nie da się rozwiązać problemu, którego nikt nie nazwał.",
+            "en": "You can't solve a problem nobody has named.",
+            "de": "Man kann kein Problem lösen, das niemand benennt.",
+            "fr": "On ne peut pas résoudre un problème dont personne ne parle.",
+            "uk": "Неможливо розв'язувати проблему, якої ніхто не називає."
+          }
+        }
+      ],
+      "id": "1c556281-3127-5e37-a026-289bf86f9b0c",
+      "translations": {
+        "pl": "rozwiązywać (problem)",
+        "en": "solve",
+        "de": "lösen",
+        "fr": "résoudre",
+        "uk": "розв'язувати"
+      }
+    },
+    {
+      "term": "el sueldo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No está mal el sueldo, pero el horario es horrible.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 21
+            }
+          ],
+          "id": "a2ae4c88-bed9-565b-af85-92d6cf40b149",
+          "translations": {
+            "pl": "Wynagrodzenie jest niezłe, ale godziny pracy fatalne.",
+            "en": "The salary isn't bad, but the hours are terrible.",
+            "de": "Das Gehalt ist nicht schlecht, aber die Arbeitszeiten sind furchtbar.",
+            "fr": "Le salaire est correct, mais les horaires sont terribles.",
+            "uk": "Зарплата непогана, але графік жахливий."
+          }
+        }
+      ],
+      "id": "20861978-3358-5dd6-844d-1d9b7648bec1",
+      "translations": {
+        "pl": "wynagrodzenie",
+        "en": "salary",
+        "de": "Gehalt",
+        "fr": "salaire",
+        "uk": "зарплата"
+      }
+    },
+    {
+      "term": "el aumento de sueldo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Yo que tú pediría un aumento de sueldo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 38
+            }
+          ],
+          "id": "b688b58b-4a53-5771-89ba-8b7d04d43ab0",
+          "translations": {
+            "pl": "Gdybym był tobą, poprosiłbym o podwyżkę.",
+            "en": "If I were you, I'd ask for a pay rise.",
+            "de": "An deiner Stelle würde ich um eine Gehaltserhöhung bitten.",
+            "fr": "À ta place, je demanderais une augmentation.",
+            "uk": "На твоєму місці я попросив би підвищення зарплати."
+          }
+        }
+      ],
+      "id": "f50e4d26-9e52-5a5c-a201-3d1654f61c39",
+      "translations": {
+        "pl": "podwyżka",
+        "en": "pay rise",
+        "de": "Gehaltserhöhung",
+        "fr": "augmentation",
+        "uk": "підвищення зарплати"
+      }
+    },
+    {
+      "term": "el ascenso",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El ascenso se lo dieron a otro, aunque ella había hecho más.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 10
+            }
+          ],
+          "id": "5002d0c2-ab82-5243-befa-63627a2911e2",
+          "translations": {
+            "pl": "Awans dostał ktoś inny, choć to ona zrobiła najwięcej.",
+            "en": "Someone else got the promotion, though she had done the most.",
+            "de": "Die Beförderung bekam ein anderer, obwohl sie mehr geleistet hatte.",
+            "fr": "Un autre a eu l'avancement, bien qu'elle ait fait davantage.",
+            "uk": "Підвищення по службі отримав інший, хоча вона зробила найбільше."
+          }
+        }
+      ],
+      "id": "f23559ba-216f-52e2-be94-4c1370a8aaf3",
+      "translations": {
+        "pl": "awans",
+        "en": "promotion",
+        "de": "Beförderung",
+        "fr": "avancement",
+        "uk": "підвищення по службі"
+      }
+    },
+    {
+      "term": "las horas extras",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En diciembre todos hacemos horas extras.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 39
+            }
+          ],
+          "id": "10b9fdfb-ab95-52ff-94bb-c20f687fe3f9",
+          "translations": {
+            "pl": "W grudniu wszyscy robią nadgodziny.",
+            "en": "Everybody works overtime in December.",
+            "de": "Im Dezember machen alle Überstunden.",
+            "fr": "En décembre, tout le monde fait des heures supplémentaires.",
+            "uk": "У грудні всі працюють понаднормові."
+          }
+        }
+      ],
+      "id": "c08f47e0-c426-5872-9728-ffd8bc068352",
+      "translations": {
+        "pl": "nadgodziny",
+        "en": "overtime",
+        "de": "Überstunden",
+        "fr": "heures supplémentaires",
+        "uk": "понаднормові"
+      }
+    },
+    {
+      "term": "los días libres",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Me quedan tres días libres este año.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 26
+            }
+          ],
+          "id": "2f3b6db4-fb5e-5c73-afc1-2e00e8b26c42",
+          "translations": {
+            "pl": "Zostały mi trzy dni urlopu do końca roku.",
+            "en": "I have three days of annual leave left this year.",
+            "de": "Ich habe dieses Jahr noch drei Tage Urlaub.",
+            "fr": "Il me reste trois jours de congés cette année.",
+            "uk": "До кінця року мені лишилося три дні відпустки."
+          }
+        }
+      ],
+      "id": "2d373e53-42a8-547d-8e7d-30fb7880d26a",
+      "translations": {
+        "pl": "urlop",
+        "en": "annual leave",
+        "de": "Urlaub",
+        "fr": "congés",
+        "uk": "відпустка"
+      }
+    },
+    {
+      "term": "el trabajo a tiempo parcial",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Busca un trabajo a tiempo parcial para poder acabar la carrera.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 33
+            }
+          ],
+          "id": "142e55b3-2ce7-5d36-9289-dd487a45f0cd",
+          "translations": {
+            "pl": "Szuka pracy na pół etatu, żeby dokończyć studia.",
+            "en": "He's looking for a part-time job so he can finish his degree.",
+            "de": "Er sucht Teilzeitarbeit, um sein Studium beenden zu können.",
+            "fr": "Il cherche un emploi à temps partiel pour finir ses études.",
+            "uk": "Він шукає роботу на пів ставки, щоб закінчити навчання."
+          }
+        }
+      ],
+      "id": "283a0701-e2cc-5563-bf2b-330dc307d5a7",
+      "translations": {
+        "pl": "praca na pół etatu",
+        "en": "part-time job",
+        "de": "Teilzeitarbeit",
+        "fr": "emploi à temps partiel",
+        "uk": "робота на пів ставки"
+      }
+    },
+    {
+      "term": "el teletrabajo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Gracias al teletrabajo pudo volver a su pueblo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 22
+            }
+          ],
+          "id": "112722e6-c58c-5fb4-83e9-740ae4d81ec6",
+          "translations": {
+            "pl": "Dzięki pracy zdalnej mogła wrócić w rodzinne strony.",
+            "en": "Remote work allowed her to go back to her home town.",
+            "de": "Dank Fernarbeit konnte sie in ihre Heimat zurückkehren.",
+            "fr": "Grâce au télétravail, elle a pu rentrer dans son village.",
+            "uk": "Завдяки віддаленій роботі вона змогла повернутися в рідні краї."
+          }
+        }
+      ],
+      "id": "34fecb54-3a1c-59a4-ac8a-da199a88a26f",
+      "translations": {
+        "pl": "praca zdalna",
+        "en": "remote work",
+        "de": "Fernarbeit",
+        "fr": "télétravail",
+        "uk": "віддалена робота"
+      }
+    },
+    {
+      "term": "el sindicato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Rechazó la oferta de la dirección el sindicato.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 46
+            }
+          ],
+          "id": "b331107f-8799-581a-99a9-123cd8975359",
+          "translations": {
+            "pl": "Związek zawodowy odrzucił propozycję dyrekcji.",
+            "en": "The trade union turned down the management's offer.",
+            "de": "Die Gewerkschaft lehnte das Angebot der Leitung ab.",
+            "fr": "Le syndicat a rejeté l'offre de la direction.",
+            "uk": "Профспілка відхилила пропозицію керівництва."
+          }
+        }
+      ],
+      "id": "4b6de1b5-27ca-5075-b436-8d2f73afda3e",
+      "translations": {
+        "pl": "związek zawodowy",
+        "en": "trade union",
+        "de": "Gewerkschaft",
+        "fr": "syndicat",
+        "uk": "профспілка"
+      }
+    },
+    {
+      "term": "la huelga",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la huelga cancelaron la mitad de los trenes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "b176e986-0905-5584-bfdb-59fc693c711b",
+          "translations": {
+            "pl": "Przez strajk odwołano połowę pociągów.",
+            "en": "Half the trains were cancelled because of the strike.",
+            "de": "Wegen des Streiks fiel die Hälfte der Züge aus.",
+            "fr": "La moitié des trains ont été annulés à cause de la grève.",
+            "uk": "Через страйк скасували половину поїздів."
+          }
+        }
+      ],
+      "id": "8bfb2c09-ae5f-5a4a-9ec9-fcf3801a9d4f",
+      "translations": {
+        "pl": "strajk",
+        "en": "strike",
+        "de": "Streik",
+        "fr": "grève",
+        "uk": "страйк"
+      }
+    },
+    {
+      "term": "despedir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La empresa prevé despedir a cien personas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 25
+            }
+          ],
+          "id": "ddc4381a-9bcd-5ef6-b42b-dae9958580d7",
+          "translations": {
+            "pl": "Firma planuje zwolnić sto osób.",
+            "en": "The company plans to make redundant a hundred people.",
+            "de": "Die Firma plant, hundert Leute zu entlassen.",
+            "fr": "L'entreprise prévoit de licencier cent personnes.",
+            "uk": "Компанія планує звільняти сто людей."
+          }
+        }
+      ],
+      "id": "37ba7bc9-89b4-5bec-a0c8-4c1eed6d1bd0",
+      "translations": {
+        "pl": "zwalniać (z pracy)",
+        "en": "make redundant",
+        "de": "entlassen",
+        "fr": "licencier",
+        "uk": "звільняти"
+      }
+    },
+    {
+      "term": "dimitir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Después de aquella conversación decidió dimitir.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 47
+            }
+          ],
+          "id": "2035af9c-ba03-5b74-8fa4-19a0e8cd3572",
+          "translations": {
+            "pl": "Po tej rozmowie postanowił zrezygnować z pracy.",
+            "en": "After that conversation he decided to resign.",
+            "de": "Nach diesem Gespräch beschloss er zu kündigen.",
+            "fr": "Après cette conversation, il a décidé de démissionner.",
+            "uk": "Після тієї розмови він вирішив звільнитися."
+          }
+        }
+      ],
+      "id": "b5f0908f-44b9-5dba-b462-4d248d7a955e",
+      "translations": {
+        "pl": "rezygnować z pracy",
+        "en": "resign",
+        "de": "kündigen",
+        "fr": "démissionner",
+        "uk": "звільнитися"
+      }
+    },
+    {
+      "term": "ganar dinero",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se puede ganar dinero y no ser feliz.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 21
+            }
+          ],
+          "id": "f20c3f02-46b9-5367-991e-be76061e7e37",
+          "translations": {
+            "pl": "Można dużo zarabiać i nie być szczęśliwym.",
+            "en": "You can earn a lot and not be happy.",
+            "de": "Man kann viel verdienen und nicht glücklich sein.",
+            "fr": "On peut gagner sa vie sans être heureux.",
+            "uk": "Можна багато заробляти й не бути щасливим."
+          }
+        }
+      ],
+      "id": "ebfc35ea-320a-5b5d-ab1c-d3dc0c5efe3b",
+      "translations": {
+        "pl": "zarabiać",
+        "en": "earn",
+        "de": "verdienen",
+        "fr": "gagner sa vie",
+        "uk": "заробляти"
+      }
+    },
+    {
+      "term": "exigente",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El cliente es exigente, pero justo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "eed7f1e4-3c93-5a1a-b9de-ba8a84a38062",
+          "translations": {
+            "pl": "Klient jest wymagający, ale sprawiedliwy.",
+            "en": "The client is demanding but fair.",
+            "de": "Der Kunde ist anspruchsvoll, aber fair.",
+            "fr": "Le client est exigeant mais juste.",
+            "uk": "Клієнт вимогливий, але справедливий."
+          }
+        }
+      ],
+      "id": "cf8acf2a-7fae-5f0a-870b-f8135c4612e3",
+      "translations": {
+        "pl": "wymagający",
+        "en": "demanding",
+        "de": "anspruchsvoll",
+        "fr": "exigeant",
+        "uk": "вимогливий"
+      }
+    },
+    {
+      "term": "fiable",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Necesitamos un socio fiable.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 27
+            }
+          ],
+          "id": "3fcb8757-8e8a-5f03-b9b0-6448b2b88531",
+          "translations": {
+            "pl": "Potrzebujemy niezawodnego wspólnika.",
+            "en": "We need a reliable partner.",
+            "de": "Wir brauchen einen Partner, der zuverlässig ist.",
+            "fr": "Il nous faut un associé fiable.",
+            "uk": "Нам потрібен надійний партнер."
+          }
+        }
+      ],
+      "id": "af6ac7ef-fde3-52ba-9b60-00a9be24cd54",
+      "translations": {
+        "pl": "niezawodny",
+        "en": "reliable",
+        "de": "zuverlässig",
+        "fr": "fiable",
+        "uk": "надійний"
+      }
+    },
+    {
+      "term": "creativo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nuestro nuevo diseñador es muy creativo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 39
+            }
+          ],
+          "id": "3e568e4f-7b79-552b-8adb-3fb60b1384b5",
+          "translations": {
+            "pl": "Nasz nowy projektant jest bardzo kreatywny.",
+            "en": "Our new designer is very creative.",
+            "de": "Unser neuer Designer ist sehr kreativ.",
+            "fr": "Notre nouveau designer est très créatif.",
+            "uk": "Наш новий дизайнер дуже творчий."
+          }
+        }
+      ],
+      "id": "ca83ddfb-8378-5e57-9b96-4134c8250178",
+      "translations": {
+        "pl": "kreatywny",
+        "en": "creative",
+        "de": "kreativ",
+        "fr": "créatif",
+        "uk": "творчий"
+      }
+    },
+    {
+      "term": "perseverante",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No era el más brillante, pero sí perseverante.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 45
+            }
+          ],
+          "id": "67421869-8dd4-597f-a700-6efb69446644",
+          "translations": {
+            "pl": "Nie był najzdolniejszy, ale był wytrwały.",
+            "en": "He wasn't the most gifted, but he was persistent.",
+            "de": "Er war nicht der Begabteste, aber beharrlich.",
+            "fr": "Il n'était pas le plus doué, mais il était persévérant.",
+            "uk": "Він був не найздібніший, але наполегливий."
+          }
+        }
+      ],
+      "id": "a68adfe5-bacc-522b-8b14-fc22ab8c4ccf",
+      "translations": {
+        "pl": "wytrwały",
+        "en": "persistent",
+        "de": "beharrlich",
+        "fr": "persévérant",
+        "uk": "наполегливий"
+      }
+    }
+  ]
+}

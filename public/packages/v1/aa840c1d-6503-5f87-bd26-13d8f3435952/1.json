@@ -1,0 +1,1337 @@
+{
+  "packageId": "aa840c1d-6503-5f87-bd26-13d8f3435952",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "la catedral",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tardaron casi tres siglos en acabar la catedral.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 47
+            }
+          ],
+          "id": "6017334b-bc57-5104-9656-ebf6b08d5e78",
+          "translations": {
+            "pl": "Katedrę budowano prawie trzysta lat.",
+            "en": "The cathedral took almost three hundred years to build.",
+            "de": "Der Bau der Kathedrale dauerte fast dreihundert Jahre.",
+            "fr": "Il a fallu presque trois cents ans pour achever la cathédrale.",
+            "uk": "Кафедральний собор будували майже триста років."
+          }
+        }
+      ],
+      "id": "ffa5a359-1b6d-5a22-a4d6-8a480d6287d2",
+      "translations": {
+        "pl": "katedra",
+        "en": "cathedral",
+        "de": "Kathedrale",
+        "fr": "cathédrale",
+        "uk": "кафедральний собор"
+      }
+    },
+    {
+      "term": "el monasterio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Solo quedan cinco monjes en el monasterio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 41
+            }
+          ],
+          "id": "b9d7a896-fcab-5df7-a9c6-2ad64d183ce5",
+          "translations": {
+            "pl": "W klasztorze mieszka już tylko pięciu mnichów.",
+            "en": "Only five monks still live in the monastery.",
+            "de": "Im Kloster leben nur noch fünf Mönche.",
+            "fr": "Il ne reste que cinq moines dans le monastère.",
+            "uk": "У монастирі лишилося тільки п'ятеро ченців."
+          }
+        }
+      ],
+      "id": "e6a555ed-d909-535f-b629-e24f46abc231",
+      "translations": {
+        "pl": "klasztor",
+        "en": "monastery",
+        "de": "Kloster",
+        "fr": "monastère",
+        "uk": "монастир"
+      }
+    },
+    {
+      "term": "la mezquita",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La antigua mezquita es hoy una iglesia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 19
+            }
+          ],
+          "id": "42d31621-e9c6-53fc-96bb-05bd4ae75df7",
+          "translations": {
+            "pl": "Dawny meczet jest dziś kościołem.",
+            "en": "The former mosque is now a church.",
+            "de": "Die ehemalige Moschee ist heute eine Kirche.",
+            "fr": "L'ancienne mosquée est aujourd'hui une église.",
+            "uk": "Колишня мечеть сьогодні є церквою."
+          }
+        }
+      ],
+      "id": "b6c8a18b-7f6b-5588-9d8d-8d6b45ba1e45",
+      "translations": {
+        "pl": "meczet",
+        "en": "mosque",
+        "de": "Moschee",
+        "fr": "mosquée",
+        "uk": "мечеть"
+      }
+    },
+    {
+      "term": "la sinagoga",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Gracias a las donaciones reconstruyeron la sinagoga.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 51
+            }
+          ],
+          "id": "a98e5209-ac66-5edb-8c5f-21ead9ae0d5f",
+          "translations": {
+            "pl": "Synagogę odbudowano dzięki darowiznom.",
+            "en": "The synagogue was rebuilt thanks to donations.",
+            "de": "Dank Spenden wurde die Synagoge wieder aufgebaut.",
+            "fr": "La synagogue a été reconstruite grâce à des dons.",
+            "uk": "Синагогу відбудували завдяки пожертвам."
+          }
+        }
+      ],
+      "id": "7b672a28-4c24-5b30-b981-72484e317288",
+      "translations": {
+        "pl": "synagoga",
+        "en": "synagogue",
+        "de": "Synagoge",
+        "fr": "synagogue",
+        "uk": "синагога"
+      }
+    },
+    {
+      "term": "la capilla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La boda se celebró en una capilla diminuta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "fe5de211-4a70-59b8-a9f0-1cd586622366",
+          "translations": {
+            "pl": "Ślub odbył się w malutkiej kaplicy.",
+            "en": "The wedding was held in a tiny chapel.",
+            "de": "Die Hochzeit fand in einer winzigen Kapelle statt.",
+            "fr": "Le mariage a eu lieu dans une minuscule chapelle.",
+            "uk": "Вінчання відбулося в крихітній каплиці."
+          }
+        }
+      ],
+      "id": "662ce8fe-618b-54d0-9624-388051a2ca25",
+      "translations": {
+        "pl": "kaplica",
+        "en": "chapel",
+        "de": "Kapelle",
+        "fr": "chapelle",
+        "uk": "каплиця"
+      }
+    },
+    {
+      "term": "el acueducto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sin cemento se mantiene en pie el acueducto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 43
+            }
+          ],
+          "id": "19ff7b1e-ac6d-5163-b762-6230a637cc35",
+          "translations": {
+            "pl": "Rzymski akwedukt trzyma się bez grama zaprawy.",
+            "en": "The Roman aqueduct stands without any mortar.",
+            "de": "Das römische Aquädukt steht ganz ohne Mörtel.",
+            "fr": "L'aqueduc romain tient debout sans mortier.",
+            "uk": "Римський акведук тримається без розчину."
+          }
+        }
+      ],
+      "id": "79a0137e-8f5a-5ef0-9161-5be9cf8801b1",
+      "translations": {
+        "pl": "akwedukt",
+        "en": "aqueduct",
+        "de": "Aquädukt",
+        "fr": "aqueduc",
+        "uk": "акведук"
+      }
+    },
+    {
+      "term": "el rascacielos",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ese rascacielos nos tapa la bahía.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 15
+            }
+          ],
+          "id": "5cbd838a-ff99-55db-8875-b9406739a421",
+          "translations": {
+            "pl": "Ten wieżowiec zasłonił nam widok na zatokę.",
+            "en": "That skyscraper has blocked our view of the bay.",
+            "de": "Dieser Wolkenkratzer versperrt uns den Blick auf die Bucht.",
+            "fr": "Ce gratte-ciel nous cache la baie.",
+            "uk": "Цей хмарочос заступив нам вид на затоку."
+          }
+        }
+      ],
+      "id": "c35ef748-f6a3-5425-ac59-a1f9b1662871",
+      "translations": {
+        "pl": "wieżowiec",
+        "en": "skyscraper",
+        "de": "Wolkenkratzer",
+        "fr": "gratte-ciel",
+        "uk": "хмарочос"
+      }
+    },
+    {
+      "term": "el cementerio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este cementerio descansan muchos poetas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 18
+            }
+          ],
+          "id": "eeea38de-98bc-5640-b010-e5b8762ff6d7",
+          "translations": {
+            "pl": "Na tym cmentarzu leży wielu poetów.",
+            "en": "Many poets are buried in this cemetery.",
+            "de": "Auf diesem Friedhof liegen viele Dichter.",
+            "fr": "Beaucoup de poètes reposent dans ce cimetière.",
+            "uk": "На цьому цвинтарі поховано багато поетів."
+          }
+        }
+      ],
+      "id": "689038a6-9e04-5ca5-acc5-17ddff4e073c",
+      "translations": {
+        "pl": "cmentarz",
+        "en": "cemetery",
+        "de": "Friedhof",
+        "fr": "cimetière",
+        "uk": "цвинтар"
+      }
+    },
+    {
+      "term": "la cúpula",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Bajo la cúpula se oye hasta un susurro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 14
+            }
+          ],
+          "id": "533356d1-e445-5cc4-b826-790f227400ac",
+          "translations": {
+            "pl": "Pod kopułą słychać nawet szept.",
+            "en": "Under the dome you can hear even a whisper.",
+            "de": "Unter der Kuppel hört man sogar ein Flüstern.",
+            "fr": "Sous la coupole, on entend même un murmure.",
+            "uk": "Під куполом чути навіть шепіт."
+          }
+        }
+      ],
+      "id": "54189462-9f81-53a2-99b1-c22697001b04",
+      "translations": {
+        "pl": "kopuła",
+        "en": "dome",
+        "de": "Kuppel",
+        "fr": "coupole",
+        "uk": "купол"
+      }
+    },
+    {
+      "term": "el arco",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pasa por debajo del arco y luego gira a mano derecha.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 24
+            }
+          ],
+          "id": "98811a96-1241-5dfe-9884-d79db0df8c11",
+          "translations": {
+            "pl": "Przejdź pod łukiem i skręć w prawo.",
+            "en": "Walk under the arch and turn right.",
+            "de": "Geh unter dem Bogen durch und dann rechts.",
+            "fr": "Passe sous l'arc et tourne à droite.",
+            "uk": "Пройди під аркою і зверни праворуч."
+          }
+        }
+      ],
+      "id": "26a4843e-96e4-58b7-87a7-82a313e6af8a",
+      "translations": {
+        "pl": "łuk",
+        "en": "arch",
+        "de": "Bogen",
+        "fr": "arc",
+        "uk": "арка"
+      }
+    },
+    {
+      "term": "la columna",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hay una columna torcida, pero no hay peligro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "4320af64-d7cb-57ed-b5de-d99fe53437d5",
+          "translations": {
+            "pl": "Jedna kolumna jest krzywa, ale nie grozi zawaleniem.",
+            "en": "One column is crooked, but it's quite safe.",
+            "de": "Eine Säule ist schief, aber es besteht keine Gefahr.",
+            "fr": "Une colonne est penchée, mais il n'y a pas de danger.",
+            "uk": "Одна колона крива, але небезпеки немає."
+          }
+        }
+      ],
+      "id": "ca49ea37-ddd4-5109-b746-aef4b0c69d34",
+      "translations": {
+        "pl": "kolumna",
+        "en": "column",
+        "de": "Säule",
+        "fr": "colonne",
+        "uk": "колона"
+      }
+    },
+    {
+      "term": "la fachada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Es barroca la fachada, pero el interior es nuevo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 21
+            }
+          ],
+          "id": "534500dc-7ce0-50e9-ab56-a5b56fe1577a",
+          "translations": {
+            "pl": "Fasada jest barokowa, a wnętrze zupełnie nowe.",
+            "en": "The façade is baroque and the interior brand new.",
+            "de": "Die Fassade ist barock, das Innere ganz neu.",
+            "fr": "La façade est baroque, mais l'intérieur est tout neuf.",
+            "uk": "Фасад бароковий, а інтер'єр зовсім новий."
+          }
+        }
+      ],
+      "id": "516f37c2-aa81-59cf-840a-5f43240721bd",
+      "translations": {
+        "pl": "fasada",
+        "en": "façade",
+        "de": "Fassade",
+        "fr": "façade",
+        "uk": "фасад"
+      }
+    },
+    {
+      "term": "la vidriera",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El sol atraviesa la vidriera y tiñe el suelo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 28
+            }
+          ],
+          "id": "49bfafe3-31ee-5101-a786-6b167dce8e08",
+          "translations": {
+            "pl": "Słońce wpada przez witraż i barwi podłogę.",
+            "en": "Sunlight through the stained glass colours the floor.",
+            "de": "Die Sonne fällt durch das Buntglas und färbt den Boden.",
+            "fr": "Le soleil traverse le vitrail et colore le sol.",
+            "uk": "Сонце світить крізь вітраж і фарбує підлогу."
+          }
+        }
+      ],
+      "id": "981dbcf6-0980-5bc3-ba15-6d96a24a9474",
+      "translations": {
+        "pl": "witraż",
+        "en": "stained glass",
+        "de": "Buntglas",
+        "fr": "vitrail",
+        "uk": "вітраж"
+      }
+    },
+    {
+      "term": "la campana",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Trece toneladas pesa la campana más grande.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "135789d2-d238-514b-81d0-5e5b0338e077",
+          "translations": {
+            "pl": "Największy dzwon waży trzynaście ton.",
+            "en": "The biggest bell weighs thirteen tonnes.",
+            "de": "Die größte Glocke wiegt dreizehn Tonnen.",
+            "fr": "La plus grosse cloche pèse treize tonnes.",
+            "uk": "Найбільший дзвін важить тринадцять тонн."
+          }
+        }
+      ],
+      "id": "a9cefaf0-6900-5b5d-911e-35b3e11d3b3c",
+      "translations": {
+        "pl": "dzwon",
+        "en": "bell",
+        "de": "Glocke",
+        "fr": "cloche",
+        "uk": "дзвін"
+      }
+    },
+    {
+      "term": "el patio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el patio crecían naranjos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "7c7da278-2d53-5d98-939c-4438e0dfe7af",
+          "translations": {
+            "pl": "Na dziedzińcu rosły drzewka pomarańczowe.",
+            "en": "Orange trees grew in the courtyard.",
+            "de": "Im Innenhof wuchsen Orangenbäume.",
+            "fr": "Des orangers poussaient dans la cour intérieure.",
+            "uk": "У внутрішньому дворі росли апельсинові дерева."
+          }
+        }
+      ],
+      "id": "ad41e72f-48ea-59c8-9b08-4932e8676a31",
+      "translations": {
+        "pl": "dziedziniec",
+        "en": "courtyard",
+        "de": "Innenhof",
+        "fr": "cour intérieure",
+        "uk": "внутрішній двір"
+      }
+    },
+    {
+      "term": "el altar",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con oro de ultramar está decorado el altar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 42
+            }
+          ],
+          "id": "1b78e106-c205-5d33-a809-af3086d7b8a9",
+          "translations": {
+            "pl": "Ołtarz zdobi złoto przywiezione zza oceanu.",
+            "en": "The altar is decorated with gold from overseas.",
+            "de": "Der Altar ist mit Gold aus Übersee geschmückt.",
+            "fr": "L'autel est décoré d'or venu d'outre-mer.",
+            "uk": "Вівтар прикрашений золотом із-за океану."
+          }
+        }
+      ],
+      "id": "ab521f20-e744-5278-b775-aee8c94a5c43",
+      "translations": {
+        "pl": "ołtarz",
+        "en": "altar",
+        "de": "Altar",
+        "fr": "autel",
+        "uk": "вівтар"
+      }
+    },
+    {
+      "term": "el azulejo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada azulejo se pintó a mano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "bb8e11a6-63dd-521d-bf20-d96074837f18",
+          "translations": {
+            "pl": "Każda płytka została pomalowana ręcznie.",
+            "en": "Every decorative tile was painted by hand.",
+            "de": "Jede Fliese wurde von Hand bemalt.",
+            "fr": "Chaque carreau de faïence a été peint à la main.",
+            "uk": "Кожен кахель розмалювали вручну."
+          }
+        }
+      ],
+      "id": "c9e2b427-1fe2-5b82-9344-3105aa49920b",
+      "translations": {
+        "pl": "płytka ceramiczna",
+        "en": "decorative tile",
+        "de": "Fliese",
+        "fr": "carreau de faïence",
+        "uk": "кахель"
+      }
+    },
+    {
+      "term": "el ladrillo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde fuera se ve el ladrillo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 29
+            }
+          ],
+          "id": "bfeb3570-9bbf-5f74-a3c3-0fc32e504936",
+          "translations": {
+            "pl": "Z zewnątrz widać gołą cegłę.",
+            "en": "From outside you can see the bare brick.",
+            "de": "Von außen sieht man den nackten Ziegel.",
+            "fr": "De l'extérieur, on voit la brique nue.",
+            "uk": "Зовні видно голу цеглу."
+          }
+        }
+      ],
+      "id": "e0dc2f95-e521-5e09-874d-109a5a6b4d9b",
+      "translations": {
+        "pl": "cegła",
+        "en": "brick",
+        "de": "Ziegel",
+        "fr": "brique",
+        "uk": "цегла"
+      }
+    },
+    {
+      "term": "el mármol",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una figura de mármol blanco parece viva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 20
+            }
+          ],
+          "id": "2b6e569f-e1dc-53f0-bf55-0b5414106196",
+          "translations": {
+            "pl": "Rzeźba z białego marmuru wygląda jak żywa.",
+            "en": "The white marble figure looks alive.",
+            "de": "Die Figur aus weißem Marmor wirkt lebendig.",
+            "fr": "La figure en marbre blanc semble vivante.",
+            "uk": "Фігура з білого мармуру здається живою."
+          }
+        }
+      ],
+      "id": "6d4dd9a4-bf61-5d06-b0e2-4edcd67cdc27",
+      "translations": {
+        "pl": "marmur",
+        "en": "marble",
+        "de": "Marmor",
+        "fr": "marbre",
+        "uk": "мармур"
+      }
+    },
+    {
+      "term": "la cripta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por una escalera estrecha se baja a la cripta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 45
+            }
+          ],
+          "id": "8469d054-cbf4-5fbe-98de-df6694f80560",
+          "translations": {
+            "pl": "Do krypty schodzi się wąskimi schodkami.",
+            "en": "A narrow staircase leads down to the crypt.",
+            "de": "Eine schmale Treppe führt in die Krypta hinunter.",
+            "fr": "Un escalier étroit descend à la crypte.",
+            "uk": "До крипти ведуть вузькі сходи."
+          }
+        }
+      ],
+      "id": "d32fc789-de9c-5faa-b56a-e186e2b0e3e2",
+      "translations": {
+        "pl": "krypta",
+        "en": "crypt",
+        "de": "Krypta",
+        "fr": "crypte",
+        "uk": "крипта"
+      }
+    },
+    {
+      "term": "la escultura",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el jardín hay una escultura donde anidan pájaros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "0f0930b5-0ea8-5541-af38-2cff0fcfe3e9",
+          "translations": {
+            "pl": "Rzeźba stoi w ogrodzie i służy ptakom za gniazdo.",
+            "en": "The sculpture in the garden has become a nest for birds.",
+            "de": "Im Garten steht eine Skulptur, in der Vögel nisten.",
+            "fr": "Dans le jardin, des oiseaux nichent dans une sculpture.",
+            "uk": "У саду стоїть скульптура, де гніздяться птахи."
+          }
+        }
+      ],
+      "id": "3e0e31c9-957a-5d7e-b85f-5ba985f2ea12",
+      "translations": {
+        "pl": "rzeźba",
+        "en": "sculpture",
+        "de": "Skulptur",
+        "fr": "sculpture",
+        "uk": "скульптура"
+      }
+    },
+    {
+      "term": "el pintor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nunca firmó este retrato el pintor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 34
+            }
+          ],
+          "id": "dcac39d8-2ecc-517f-ae5d-5931df52280c",
+          "translations": {
+            "pl": "Malarz nigdy nie podpisał tego portretu.",
+            "en": "The painter never signed this portrait.",
+            "de": "Der Maler hat dieses Porträt nie signiert.",
+            "fr": "Le peintre n'a jamais signé ce portrait.",
+            "uk": "Художник так і не підписав цього портрета."
+          }
+        }
+      ],
+      "id": "dd57fd38-9807-5102-9af5-548fd5fbeb7d",
+      "translations": {
+        "pl": "malarz",
+        "en": "painter",
+        "de": "Maler",
+        "fr": "peintre",
+        "uk": "художник"
+      }
+    },
+    {
+      "term": "la obra maestra",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se rieron del cuadro que hoy se considera una obra maestra.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 46,
+              "endExclusive": 58
+            }
+          ],
+          "id": "b966b3e4-ac9f-5ce2-959c-cd035f3ca342",
+          "translations": {
+            "pl": "Krytycy wyśmiali obraz, dziś uważany za arcydzieło.",
+            "en": "Critics laughed at a painting now considered a masterpiece.",
+            "de": "Über das Bild lachte man, heute gilt es als Meisterwerk.",
+            "fr": "On s'est moqué de ce tableau, aujourd'hui considéré comme un chef-d'œuvre.",
+            "uk": "З картини сміялися, а нині це шедевр."
+          }
+        }
+      ],
+      "id": "2d3215f8-2f8a-598e-8c42-6716d481b2ea",
+      "translations": {
+        "pl": "arcydzieło",
+        "en": "masterpiece",
+        "de": "Meisterwerk",
+        "fr": "chef-d'œuvre",
+        "uk": "шедевр"
+      }
+    },
+    {
+      "term": "el retrato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Encargó un retrato y luego no quiso pagarlo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 18
+            }
+          ],
+          "id": "22ff09f8-e28a-586c-90ad-e6a423631fec",
+          "translations": {
+            "pl": "Zamówił portret, ale nie chciał za niego zapłacić.",
+            "en": "He ordered a portrait but refused to pay for it.",
+            "de": "Er bestellte ein Porträt und wollte es dann nicht bezahlen.",
+            "fr": "Il a commandé un portrait, puis a refusé de le payer.",
+            "uk": "Він замовив портрет, а потім не хотів платити."
+          }
+        }
+      ],
+      "id": "28eeaf62-e8a0-5984-a79c-5e43375e6f1d",
+      "translations": {
+        "pl": "portret",
+        "en": "portrait",
+        "de": "Porträt",
+        "fr": "portrait",
+        "uk": "портрет"
+      }
+    },
+    {
+      "term": "el estilo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El edificio mezcla el estilo gótico con el moderno.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "e211eacc-e0c4-596e-9c11-052f078aa046",
+          "translations": {
+            "pl": "Budynek łączy styl gotycki z nowoczesnym.",
+            "en": "The building mixes a Gothic style with a modern one.",
+            "de": "Das Gebäude mischt gotischen Stil mit modernem Design.",
+            "fr": "Le bâtiment mêle un style gothique et moderne.",
+            "uk": "Будівля поєднує готичний стиль із сучасним."
+          }
+        }
+      ],
+      "id": "132f3361-3414-5efa-9d93-89f3a7b7384c",
+      "translations": {
+        "pl": "styl",
+        "en": "style",
+        "de": "Stil",
+        "fr": "style",
+        "uk": "стиль"
+      }
+    },
+    {
+      "term": "la obra de arte",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Para algunos cada puente es una obra de arte.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 44
+            }
+          ],
+          "id": "f709db77-11a0-529d-abdb-63c3f5135350",
+          "translations": {
+            "pl": "Dla niektórych każdy most to dzieło sztuki.",
+            "en": "For some people every bridge is a work of art.",
+            "de": "Für manche ist jede Brücke ein Kunstwerk.",
+            "fr": "Pour certains, chaque pont est une œuvre d'art.",
+            "uk": "Для декого кожен міст — це витвір мистецтва."
+          }
+        }
+      ],
+      "id": "c2c286ee-4519-502f-9f5e-517b0f44ac00",
+      "translations": {
+        "pl": "dzieło sztuki",
+        "en": "work of art",
+        "de": "Kunstwerk",
+        "fr": "œuvre d'art",
+        "uk": "витвір мистецтва"
+      }
+    },
+    {
+      "term": "el arquitecto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes de que terminaran las obras murió el arquitecto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 53
+            }
+          ],
+          "id": "6f946ff2-7d4f-555d-ac29-cb5a7680bce5",
+          "translations": {
+            "pl": "Architekt zmarł, zanim dokończono budowę.",
+            "en": "The architect died before the work was finished.",
+            "de": "Der Architekt starb, bevor der Bau fertig war.",
+            "fr": "L'architecte est mort avant la fin des travaux.",
+            "uk": "Архітектор помер, перш ніж закінчили будівництво."
+          }
+        }
+      ],
+      "id": "8598ce29-a38f-5c47-834b-806ed1f2028e",
+      "translations": {
+        "pl": "architekt",
+        "en": "architect",
+        "de": "Architekt",
+        "fr": "architecte",
+        "uk": "архітектор"
+      }
+    },
+    {
+      "term": "el artesano",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este pueblo vive el último artesano que hace estas puertas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 38
+            }
+          ],
+          "id": "075de937-0844-5caa-ad8d-2000e2362a69",
+          "translations": {
+            "pl": "W tej wsi został ostatni rzemieślnik, który robi takie drzwi.",
+            "en": "The last craftsman who makes such doors lives in this village.",
+            "de": "In diesem Dorf lebt der letzte Handwerker, der solche Türen baut.",
+            "fr": "Le dernier artisan qui fait ces portes vit dans ce village.",
+            "uk": "У цьому селі живе останній ремісник, що робить такі двері."
+          }
+        }
+      ],
+      "id": "f2b62e0b-49d5-5b75-afc3-681968d5dc4e",
+      "translations": {
+        "pl": "rzemieślnik",
+        "en": "craftsman",
+        "de": "Handwerker",
+        "fr": "artisan",
+        "uk": "ремісник"
+      }
+    },
+    {
+      "term": "el andamio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde hace medio año solo vemos un andamio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 42
+            }
+          ],
+          "id": "f2154b60-be58-589a-9917-142e998c5e34",
+          "translations": {
+            "pl": "Od pół roku nie widzimy nic poza rusztowaniem.",
+            "en": "For six months all we've seen is scaffolding.",
+            "de": "Seit einem halben Jahr sehen wir nur ein Gerüst.",
+            "fr": "Depuis six mois, on ne voit qu'un échafaudage.",
+            "uk": "Уже пів року ми бачимо саме риштування."
+          }
+        }
+      ],
+      "id": "96d89195-ae36-550e-ac55-48e614b06f34",
+      "translations": {
+        "pl": "rusztowanie",
+        "en": "scaffolding",
+        "de": "Gerüst",
+        "fr": "échafaudage",
+        "uk": "риштування"
+      }
+    },
+    {
+      "term": "la restauración",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Durante la restauración apareció un fresco oculto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 23
+            }
+          ],
+          "id": "ef2776e8-2629-5102-b034-327504dd8ca1",
+          "translations": {
+            "pl": "Podczas renowacji odkryto ukryty fresk.",
+            "en": "During the restoration a hidden fresco came to light.",
+            "de": "Bei der Restaurierung kam ein verborgenes Fresko zum Vorschein.",
+            "fr": "Pendant la restauration, on a découvert une fresque cachée.",
+            "uk": "Під час реставрації виявили приховану фреску."
+          }
+        }
+      ],
+      "id": "f6a9280c-7a47-550d-af6c-108ff48d9fb2",
+      "translations": {
+        "pl": "renowacja",
+        "en": "restoration",
+        "de": "Restaurierung",
+        "fr": "restauration",
+        "uk": "реставрація"
+      }
+    },
+    {
+      "term": "la construcción",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por falta de dinero se paró la construcción.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 43
+            }
+          ],
+          "id": "85c55c76-4b04-5caa-b358-e6c8e2c644d6",
+          "translations": {
+            "pl": "Budowa stanęła z braku pieniędzy.",
+            "en": "Construction stopped for lack of money.",
+            "de": "Der Bau stoppte aus Geldmangel.",
+            "fr": "La construction s'est arrêtée faute d'argent.",
+            "uk": "Будівництво зупинилося через брак грошей."
+          }
+        }
+      ],
+      "id": "c1898613-2557-5beb-8ecf-6401da7cdbbf",
+      "translations": {
+        "pl": "budowa (prace)",
+        "en": "construction",
+        "de": "Bau",
+        "fr": "construction",
+        "uk": "будівництво"
+      }
+    },
+    {
+      "term": "los cimientos",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Son demasiado débiles los cimientos de la torre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 35
+            }
+          ],
+          "id": "44d10fd9-201a-5443-8814-b92897fffe32",
+          "translations": {
+            "pl": "Fundamenty wieży są za słabe.",
+            "en": "The tower's foundations are too weak.",
+            "de": "Das Fundament des Turms ist zu schwach.",
+            "fr": "Les fondations de la tour sont trop faibles.",
+            "uk": "Фундамент вежі заслабкий."
+          }
+        }
+      ],
+      "id": "34a175af-b708-5efd-856c-66fd9aaee771",
+      "translations": {
+        "pl": "fundament",
+        "en": "foundations",
+        "de": "Fundament",
+        "fr": "fondations",
+        "uk": "фундамент"
+      }
+    },
+    {
+      "term": "el Patrimonio de la Humanidad",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La ciudad es Patrimonio de la Humanidad desde 1985.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 39
+            }
+          ],
+          "id": "98381285-d15f-5ecb-817a-ef2a1861c969",
+          "translations": {
+            "pl": "Od 1985 roku miasto jest na liście światowego dziedzictwa.",
+            "en": "The city has had World Heritage status since 1985.",
+            "de": "Seit 1985 ist die Stadt Weltkulturerbe.",
+            "fr": "La ville est classée patrimoine de l'humanité depuis 1985.",
+            "uk": "Від 1985 року місто — Світова спадщина."
+          }
+        }
+      ],
+      "id": "82dd8488-4fef-51e8-9894-9b47f8f6443b",
+      "translations": {
+        "pl": "światowe dziedzictwo",
+        "en": "World Heritage",
+        "de": "Weltkulturerbe",
+        "fr": "patrimoine de l'humanité",
+        "uk": "Світова спадщина"
+      }
+    },
+    {
+      "term": "diseñar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Le pidieron diseñar la nueva biblioteca.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "4e95bf42-92b8-519a-a58d-44d7282cca70",
+          "translations": {
+            "pl": "Poproszono ją, żeby zaprojektowała nową bibliotekę.",
+            "en": "She was asked to design the new library.",
+            "de": "Man bat sie, die neue Bibliothek zu entwerfen.",
+            "fr": "On lui a demandé de concevoir la nouvelle bibliothèque.",
+            "uk": "Її попросили проєктувати нову бібліотеку."
+          }
+        }
+      ],
+      "id": "1678abd5-de4d-5ece-b24f-d20b1fb703b5",
+      "translations": {
+        "pl": "projektować",
+        "en": "design",
+        "de": "entwerfen",
+        "fr": "concevoir",
+        "uk": "проєктувати"
+      }
+    },
+    {
+      "term": "construir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Solo les permitieron construir tres plantas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "6176f654-95e9-524e-b3c6-f1698242baaf",
+          "translations": {
+            "pl": "Pozwolono im budować tylko do trzeciego piętra.",
+            "en": "They were only allowed to build three storeys.",
+            "de": "Man erlaubte ihnen, nur drei Stockwerke zu bauen.",
+            "fr": "On ne leur a permis de construire que trois étages.",
+            "uk": "Їм дозволили будувати лише три поверхи."
+          }
+        }
+      ],
+      "id": "05cde15c-d17f-531b-8ccc-739e649b7ac9",
+      "translations": {
+        "pl": "budować",
+        "en": "build",
+        "de": "bauen",
+        "fr": "construire",
+        "uk": "будувати"
+      }
+    },
+    {
+      "term": "restaurar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Costaría una fortuna restaurar el fresco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "abb196ab-5e97-5c8e-97f1-1cde6c395f52",
+          "translations": {
+            "pl": "Odnowienie fresku kosztowałoby fortunę.",
+            "en": "It would cost a fortune to restore the fresco.",
+            "de": "Es würde ein Vermögen kosten, das Fresko zu restaurieren.",
+            "fr": "Restaurer la fresque coûterait une fortune.",
+            "uk": "Реставрувати фреску коштувало б цілий статок."
+          }
+        }
+      ],
+      "id": "5b449def-4fab-5d4e-a10e-0bf90aee0a41",
+      "translations": {
+        "pl": "odnawiać",
+        "en": "restore",
+        "de": "restaurieren",
+        "fr": "restaurer",
+        "uk": "реставрувати"
+      }
+    },
+    {
+      "term": "gótico",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un templo gótico domina el mercado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 16
+            }
+          ],
+          "id": "03d15363-c39b-585a-88f4-e34055820bb5",
+          "translations": {
+            "pl": "Kościół gotycki wznosi się nad targiem.",
+            "en": "A Gothic church towers over the market.",
+            "de": "Der Turm über dem Markt ist gotisch.",
+            "fr": "Un temple gothique domine le marché.",
+            "uk": "Готичний храм здіймається над ринком."
+          }
+        }
+      ],
+      "id": "b12bd33a-e1a1-5a9c-a075-029d283a9193",
+      "translations": {
+        "pl": "gotycki",
+        "en": "Gothic",
+        "de": "gotisch",
+        "fr": "gothique",
+        "uk": "готичний"
+      }
+    },
+    {
+      "term": "imponente",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De cerca el puente es aún más imponente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 39
+            }
+          ],
+          "id": "7d42b6a6-0e7a-5dbb-b522-67b6a2ad1916",
+          "translations": {
+            "pl": "Z bliska most jest jeszcze bardziej imponujący.",
+            "en": "The bridge is even more impressive up close.",
+            "de": "Aus der Nähe ist die Brücke wirklich beeindruckend.",
+            "fr": "De près, le pont est encore plus impressionnant.",
+            "uk": "Зблизька міст ще більш разючий."
+          }
+        }
+      ],
+      "id": "a28f78c7-8ee1-5870-a8e4-444ad3b0b5f3",
+      "translations": {
+        "pl": "imponujący",
+        "en": "impressive",
+        "de": "beeindruckend",
+        "fr": "impressionnant",
+        "uk": "разючий"
+      }
+    }
+  ]
+}

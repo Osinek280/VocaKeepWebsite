@@ -1,0 +1,1372 @@
+{
+  "packageId": "df3bce69-d6c4-5d98-a97b-06c380e2f9dc",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el patrimonio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este barrio forma parte del patrimonio mundial.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 38
+            }
+          ],
+          "id": "069decf8-8a99-54ae-b06f-c813484e59f3",
+          "translations": {
+            "pl": "Ta dzielnica należy do dziedzictwa ludzkości.",
+            "en": "This quarter is part of the world's heritage.",
+            "de": "Dieses Viertel gehört zum Erbe der Menschheit.",
+            "fr": "Ce quartier fait partie du patrimoine mondial.",
+            "uk": "Цей квартал належить до світової спадщини."
+          }
+        }
+      ],
+      "id": "1017fb39-3c65-5021-9ad9-4f12d42ba3e6",
+      "translations": {
+        "pl": "dziedzictwo",
+        "en": "heritage",
+        "de": "Erbe",
+        "fr": "patrimoine",
+        "uk": "спадщина"
+      }
+    },
+    {
+      "term": "el imperio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ningún imperio dura para siempre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 14
+            }
+          ],
+          "id": "1b47e901-7e47-5b14-bcf3-1a872e021433",
+          "translations": {
+            "pl": "Żadne imperium nie trwa wiecznie.",
+            "en": "No empire lasts for ever.",
+            "de": "Kein Reich währt ewig.",
+            "fr": "Aucun empire ne dure éternellement.",
+            "uk": "Жодна імперія не триває вічно."
+          }
+        }
+      ],
+      "id": "111ecccc-d6af-53a3-b676-f3a4f489a5cd",
+      "translations": {
+        "pl": "imperium",
+        "en": "empire",
+        "de": "Reich",
+        "fr": "empire",
+        "uk": "імперія"
+      }
+    },
+    {
+      "term": "el reino",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Gracias a una boda nació un nuevo reino.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 39
+            }
+          ],
+          "id": "8d0fb327-2e1c-575b-bd96-14d820fc88d3",
+          "translations": {
+            "pl": "Dzięki małżeństwu powstało nowe królestwo.",
+            "en": "A new kingdom was born thanks to a marriage.",
+            "de": "Durch eine Heirat entstand ein neues Königreich.",
+            "fr": "Grâce à un mariage est né un nouveau royaume.",
+            "uk": "Завдяки шлюбу постало нове королівство."
+          }
+        }
+      ],
+      "id": "ba7282e6-95fd-5938-a08a-2ce386916ec4",
+      "translations": {
+        "pl": "królestwo",
+        "en": "kingdom",
+        "de": "Königreich",
+        "fr": "royaume",
+        "uk": "королівство"
+      }
+    },
+    {
+      "term": "el rey",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nueve años tenía el rey cuando subió al trono.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 23
+            }
+          ],
+          "id": "7d730765-6f79-56db-825e-2498769bab4a",
+          "translations": {
+            "pl": "Król miał dziewięć lat, kiedy objął tron.",
+            "en": "The king was nine when he came to the throne.",
+            "de": "Der König war neun, als er den Thron bestieg.",
+            "fr": "Le roi avait neuf ans quand il est monté sur le trône.",
+            "uk": "Королю було дев'ять років, коли він зійшов на трон."
+          }
+        }
+      ],
+      "id": "923560b6-2dc4-5e06-bb55-aeba319eccbc",
+      "translations": {
+        "pl": "król",
+        "en": "king",
+        "de": "König",
+        "fr": "roi",
+        "uk": "король"
+      }
+    },
+    {
+      "term": "la reina",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En clave escribía sus cartas la reina.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 37
+            }
+          ],
+          "id": "5d3cb9a2-0798-5419-8024-4c419b9feb0c",
+          "translations": {
+            "pl": "Królowa pisała listy szyfrem.",
+            "en": "The queen wrote her letters in code.",
+            "de": "Die Königin schrieb ihre Briefe verschlüsselt.",
+            "fr": "La reine écrivait ses lettres en code.",
+            "uk": "Королева писала листи шифром."
+          }
+        }
+      ],
+      "id": "1c917abe-4f38-5892-ba67-f360c0b42738",
+      "translations": {
+        "pl": "królowa",
+        "en": "queen",
+        "de": "Königin",
+        "fr": "reine",
+        "uk": "королева"
+      }
+    },
+    {
+      "term": "la nobleza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No pagaba impuestos la nobleza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 30
+            }
+          ],
+          "id": "f0c92d97-2345-51a7-ba65-16ff63bb74ce",
+          "translations": {
+            "pl": "Szlachta nie płaciła podatków.",
+            "en": "The nobility didn't pay taxes.",
+            "de": "Der Adel zahlte keine Steuern.",
+            "fr": "La noblesse ne payait pas d'impôts.",
+            "uk": "Шляхта не платила податків."
+          }
+        }
+      ],
+      "id": "5f1a9540-f82e-51c7-ad17-474b6bfcf7c4",
+      "translations": {
+        "pl": "szlachta",
+        "en": "nobility",
+        "de": "Adel",
+        "fr": "noblesse",
+        "uk": "шляхта"
+      }
+    },
+    {
+      "term": "la guerra",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La familia huyó del país antes de que acabara la guerra.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 46,
+              "endExclusive": 55
+            }
+          ],
+          "id": "bc74e2e9-9bfb-5ac5-9cc8-af2d364f499c",
+          "translations": {
+            "pl": "Rodzina uciekła z kraju przed końcem wojny.",
+            "en": "The family fled the country before the end of the war.",
+            "de": "Die Familie floh aus dem Land, bevor der Krieg endete.",
+            "fr": "La famille a fui le pays avant la fin de la guerre.",
+            "uk": "Родина втекла з країни до кінця війни."
+          }
+        }
+      ],
+      "id": "62765514-7549-5e18-91dd-ab91b3d2397c",
+      "translations": {
+        "pl": "wojna",
+        "en": "war",
+        "de": "Krieg",
+        "fr": "guerre",
+        "uk": "війна"
+      }
+    },
+    {
+      "term": "la batalla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ganaron la batalla los que tenían menos soldados.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 18
+            }
+          ],
+          "id": "9348e52c-7b8f-56bd-b3fa-e0a99a891954",
+          "translations": {
+            "pl": "Bitwę wygrali ci, którzy mieli mniej żołnierzy.",
+            "en": "The battle was won by the side with fewer soldiers.",
+            "de": "Die Schlacht gewannen die mit weniger Soldaten.",
+            "fr": "Ce sont les moins nombreux qui ont gagné la bataille.",
+            "uk": "Битву виграли ті, хто мав менше солдатів."
+          }
+        }
+      ],
+      "id": "2854c879-17fc-5746-998b-a35da6006a59",
+      "translations": {
+        "pl": "bitwa",
+        "en": "battle",
+        "de": "Schlacht",
+        "fr": "bataille",
+        "uk": "битва"
+      }
+    },
+    {
+      "term": "el ejército",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cruzó las montañas en pleno invierno el ejército.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 48
+            }
+          ],
+          "id": "0bbd0686-fff4-5cfe-88c2-2be8851f3c9f",
+          "translations": {
+            "pl": "Wojsko przekroczyło góry w środku zimy.",
+            "en": "The army crossed the mountains in the middle of winter.",
+            "de": "Die Armee überquerte mitten im Winter die Berge.",
+            "fr": "L'armée a franchi les montagnes en plein hiver.",
+            "uk": "Військо перейшло гори посеред зими."
+          }
+        }
+      ],
+      "id": "7c3ba54c-e7c5-596a-aa01-58e35b624912",
+      "translations": {
+        "pl": "wojsko",
+        "en": "army",
+        "de": "Armee",
+        "fr": "armée",
+        "uk": "військо"
+      }
+    },
+    {
+      "term": "la paz",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Firmaron la paz tras treinta años de lucha.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "f8ead126-2b24-5a04-bab3-56770dba2882",
+          "translations": {
+            "pl": "Podpisali pokój po trzydziestu latach walk.",
+            "en": "They signed a peace treaty after thirty years of fighting.",
+            "de": "Nach dreißig Jahren Kampf schlossen sie Frieden.",
+            "fr": "Ils ont signé la paix après trente ans de combats.",
+            "uk": "Після тридцяти років боротьби вони уклали мир."
+          }
+        }
+      ],
+      "id": "0438ea1f-3126-5433-b065-b890a77c8d8a",
+      "translations": {
+        "pl": "pokój (nie wojna)",
+        "en": "peace",
+        "de": "Frieden",
+        "fr": "paix",
+        "uk": "мир"
+      }
+    },
+    {
+      "term": "la independencia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El país declaró su independencia en 1822.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 32
+            }
+          ],
+          "id": "fc27652f-65a9-56d4-95ab-9cceb3c6b15c",
+          "translations": {
+            "pl": "Kraj ogłosił niepodległość w 1822 roku.",
+            "en": "The country declared independence in 1822.",
+            "de": "Das Land erklärte 1822 seine Unabhängigkeit.",
+            "fr": "Le pays a proclamé son indépendance en 1822.",
+            "uk": "Країна проголосила незалежність у 1822 році."
+          }
+        }
+      ],
+      "id": "61168993-ccb0-55bf-988a-dad776e8e858",
+      "translations": {
+        "pl": "niepodległość",
+        "en": "independence",
+        "de": "Unabhängigkeit",
+        "fr": "indépendance",
+        "uk": "незалежність"
+      }
+    },
+    {
+      "term": "la conquista",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No llegó a siete años la conquista.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 34
+            }
+          ],
+          "id": "9a60df60-c4d4-59e3-8a1b-0a3f9b034cb9",
+          "translations": {
+            "pl": "Podbój trwał niecałe siedem lat.",
+            "en": "The conquest took less than seven years.",
+            "de": "Die Eroberung dauerte keine sieben Jahre.",
+            "fr": "La conquête a duré moins de sept ans.",
+            "uk": "Завоювання тривало менше семи років."
+          }
+        }
+      ],
+      "id": "eae89272-52b6-51f1-b390-e3ee57083bb6",
+      "translations": {
+        "pl": "podbój",
+        "en": "conquest",
+        "de": "Eroberung",
+        "fr": "conquête",
+        "uk": "завоювання"
+      }
+    },
+    {
+      "term": "la dictadura",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Durante la dictadura estas canciones estaban prohibidas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 20
+            }
+          ],
+          "id": "b3f3442d-de57-5c4c-8b06-117e9e7bd0dc",
+          "translations": {
+            "pl": "Za dyktatury te piosenki były zakazane.",
+            "en": "These songs were banned during the dictatorship.",
+            "de": "Während der Diktatur waren diese Lieder verboten.",
+            "fr": "Sous la dictature, ces chansons étaient interdites.",
+            "uk": "За диктатури ці пісні були заборонені."
+          }
+        }
+      ],
+      "id": "a254cb18-7498-5192-8203-a7059705bae0",
+      "translations": {
+        "pl": "dyktatura",
+        "en": "dictatorship",
+        "de": "Diktatur",
+        "fr": "dictature",
+        "uk": "диктатура"
+      }
+    },
+    {
+      "term": "la democracia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No consiste solo en votar la democracia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 39
+            }
+          ],
+          "id": "7fbbc5bd-96c3-5a1b-88e1-5b657a003899",
+          "translations": {
+            "pl": "Demokracja nie polega tylko na głosowaniu.",
+            "en": "Democracy is about more than voting.",
+            "de": "Demokratie bedeutet mehr als nur wählen.",
+            "fr": "La démocratie ne se résume pas au vote.",
+            "uk": "Демократія — це не лише голосування."
+          }
+        }
+      ],
+      "id": "0bafb7ca-186a-58e4-a13c-6605168a2207",
+      "translations": {
+        "pl": "demokracja",
+        "en": "democracy",
+        "de": "Demokratie",
+        "fr": "démocratie",
+        "uk": "демократія"
+      }
+    },
+    {
+      "term": "la civilización",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sabemos poco de esta civilización anterior a las pirámides.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 33
+            }
+          ],
+          "id": "dad5cb22-6d08-5368-b10c-b71bfe3e0e7c",
+          "translations": {
+            "pl": "Niewiele wiemy o tej cywilizacji sprzed piramid.",
+            "en": "We know little about this civilisation from before the pyramids.",
+            "de": "Über diese Zivilisation wissen wir wenig.",
+            "fr": "On sait peu de choses sur cette civilisation.",
+            "uk": "Ми мало знаємо про цю цивілізацію."
+          }
+        }
+      ],
+      "id": "8b318a08-6f92-5c91-9d6d-82a95e83627d",
+      "translations": {
+        "pl": "cywilizacja",
+        "en": "civilisation",
+        "de": "Zivilisation",
+        "fr": "civilisation",
+        "uk": "цивілізація"
+      }
+    },
+    {
+      "term": "el colono",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El primer colono construyó aquí un molino.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 16
+            }
+          ],
+          "id": "e3e71875-83a2-5325-bb0a-4523d14ee13d",
+          "translations": {
+            "pl": "Pierwszy osadnik zbudował tu młyn.",
+            "en": "The first settler built a mill here.",
+            "de": "Der erste Siedler baute hier eine Mühle.",
+            "fr": "Le premier colon a construit un moulin ici.",
+            "uk": "Перший поселенець збудував тут млин."
+          }
+        }
+      ],
+      "id": "93b43275-6c1c-55f7-85e1-2750d071c1c7",
+      "translations": {
+        "pl": "osadnik",
+        "en": "settler",
+        "de": "Siedler",
+        "fr": "colon",
+        "uk": "поселенець"
+      }
+    },
+    {
+      "term": "el esclavo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El autor del diario nació esclavo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "3a2f458b-52c5-5664-b378-fce55b3d41de",
+          "translations": {
+            "pl": "Autor pamiętnika urodził się jako niewolnik.",
+            "en": "The author of the diary was born a slave.",
+            "de": "Der Autor des Tagebuchs wurde als Sklave geboren.",
+            "fr": "L'auteur du journal est né esclave.",
+            "uk": "Автор щоденника народився як раб."
+          }
+        }
+      ],
+      "id": "1b16df69-a2e6-5e22-9483-d9cc408def5e",
+      "translations": {
+        "pl": "niewolnik",
+        "en": "slave",
+        "de": "Sklave",
+        "fr": "esclave",
+        "uk": "раб"
+      }
+    },
+    {
+      "term": "la influencia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la cocina de la región se nota la influencia árabe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 47
+            }
+          ],
+          "id": "dc26d8c2-0743-582d-82bb-eb81026c74b5",
+          "translations": {
+            "pl": "W kuchni regionu widać wpływ arabski.",
+            "en": "You can see the Arab influence in the region's cooking.",
+            "de": "In der Küche der Region merkt man den arabischen Einfluss.",
+            "fr": "On sent l'influence arabe dans la cuisine de la région.",
+            "uk": "У кухні регіону відчутний арабський вплив."
+          }
+        }
+      ],
+      "id": "f169a4d0-671b-5b1e-8aad-ab6543376386",
+      "translations": {
+        "pl": "wpływ",
+        "en": "influence",
+        "de": "Einfluss",
+        "fr": "influence",
+        "uk": "вплив"
+      }
+    },
+    {
+      "term": "el origen",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Es un misterio el origen de este nombre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 24
+            }
+          ],
+          "id": "d5a6826b-d822-5951-8e56-fc9bd222d5c5",
+          "translations": {
+            "pl": "Pochodzenie tej nazwy jest zagadką.",
+            "en": "The origin of this name is a mystery.",
+            "de": "Der Ursprung dieses Namens ist ein Rätsel.",
+            "fr": "L'origine de ce nom est un mystère.",
+            "uk": "Походження цієї назви — загадка."
+          }
+        }
+      ],
+      "id": "f422b632-84da-5275-b4af-754f28e52e52",
+      "translations": {
+        "pl": "pochodzenie",
+        "en": "origin",
+        "de": "Ursprung",
+        "fr": "origine",
+        "uk": "походження"
+      }
+    },
+    {
+      "term": "la religión",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En esta ciudad convivía gente de cualquier religión.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 43,
+              "endExclusive": 51
+            }
+          ],
+          "id": "fed08bf7-ba9c-5305-b731-36a82a61edb1",
+          "translations": {
+            "pl": "W tym mieście żyli obok siebie ludzie każdej religii.",
+            "en": "People of every religion lived side by side in this town.",
+            "de": "In dieser Stadt lebten Menschen jeder Religion zusammen.",
+            "fr": "Dans cette ville vivaient des gens de toute religion.",
+            "uk": "У цьому місті разом жили люди різних релігій."
+          }
+        }
+      ],
+      "id": "65604f83-9a70-5dad-a03e-1fc6d1796e9f",
+      "translations": {
+        "pl": "religia",
+        "en": "religion",
+        "de": "Religion",
+        "fr": "religion",
+        "uk": "релігія"
+      }
+    },
+    {
+      "term": "el mercader",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un mercader rico traía seda de Oriente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "245bac14-83a2-5ffc-b654-9549ea8bfcae",
+          "translations": {
+            "pl": "Bogaty kupiec sprowadzał jedwab ze Wschodu.",
+            "en": "A rich merchant brought silk from the East.",
+            "de": "Ein reicher Kaufmann brachte Seide aus dem Osten.",
+            "fr": "Un riche marchand rapportait de la soie d'Orient.",
+            "uk": "Багатий купець привозив шовк зі Сходу."
+          }
+        }
+      ],
+      "id": "acf3af1f-546f-5cb8-bfce-cc97fb2f0d45",
+      "translations": {
+        "pl": "kupiec",
+        "en": "merchant",
+        "de": "Kaufmann",
+        "fr": "marchand",
+        "uk": "купець"
+      }
+    },
+    {
+      "term": "el campesino",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El campesino entregaba al señor media cosecha.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "ea8252d1-0a88-5287-b438-6b6c14439725",
+          "translations": {
+            "pl": "Chłop oddawał panu połowę zbiorów.",
+            "en": "A peasant had to give his lord half the harvest.",
+            "de": "Der Bauer gab dem Herrn die halbe Ernte.",
+            "fr": "Le paysan donnait au seigneur la moitié de sa récolte.",
+            "uk": "Селянин віддавав панові половину врожаю."
+          }
+        }
+      ],
+      "id": "8e576cef-b90a-5b40-aee6-38543f177cf7",
+      "translations": {
+        "pl": "chłop (historycznie)",
+        "en": "peasant",
+        "de": "Bauer",
+        "fr": "paysan",
+        "uk": "селянин"
+      }
+    },
+    {
+      "term": "la minoría",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una minoría conservó su lengua a pesar de las prohibiciones.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "c52f0bcd-a1f1-5e39-a96a-acd579a3776c",
+          "translations": {
+            "pl": "Mniejszość zachowała własny język mimo zakazów.",
+            "en": "The minority kept its own language despite the bans.",
+            "de": "Eine Minderheit bewahrte trotz Verboten ihre Sprache.",
+            "fr": "Une minorité a gardé sa langue malgré les interdictions.",
+            "uk": "Меншина зберегла свою мову попри заборони."
+          }
+        }
+      ],
+      "id": "51ae33b9-d97d-5b9d-b953-f1f3250cb915",
+      "translations": {
+        "pl": "mniejszość",
+        "en": "minority",
+        "de": "Minderheit",
+        "fr": "minorité",
+        "uk": "меншина"
+      }
+    },
+    {
+      "term": "el refugiado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes de ser alcalde fue refugiado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 34
+            }
+          ],
+          "id": "3776e0bc-237a-556a-8f15-12c122044241",
+          "translations": {
+            "pl": "Zanim został burmistrzem, był uchodźcą.",
+            "en": "Before he became mayor he was a refugee.",
+            "de": "Bevor er Bürgermeister wurde, war er Flüchtling.",
+            "fr": "Avant de devenir maire, il était réfugié.",
+            "uk": "Перш ніж стати мером, він був біженцем."
+          }
+        }
+      ],
+      "id": "56de57cb-18ca-5310-985a-2b76dda38a1f",
+      "translations": {
+        "pl": "uchodźca",
+        "en": "refugee",
+        "de": "Flüchtling",
+        "fr": "réfugié",
+        "uk": "біженець"
+      }
+    },
+    {
+      "term": "la Edad Media",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la Edad Media un libro valía tanto como una casa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 16
+            }
+          ],
+          "id": "2a8c08fd-4004-56d8-bc57-9804164c59f4",
+          "translations": {
+            "pl": "W średniowieczu książka kosztowała tyle co dom.",
+            "en": "In the Middle Ages a book cost as much as a house.",
+            "de": "Im Mittelalter kostete ein Buch so viel wie ein Haus.",
+            "fr": "Au Moyen Âge, un livre valait autant qu'une maison.",
+            "uk": "У середньовіччі книга коштувала стільки, як дім."
+          }
+        }
+      ],
+      "id": "6c4fc9f3-4bd1-538d-86d5-612c1ad3dfe8",
+      "translations": {
+        "pl": "średniowiecze",
+        "en": "the Middle Ages",
+        "de": "Mittelalter",
+        "fr": "Moyen Âge",
+        "uk": "середньовіччя"
+      }
+    },
+    {
+      "term": "la Antigüedad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ya en la Antigüedad se hacía vino aquí.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 19
+            }
+          ],
+          "id": "39bd5f06-2482-5d4b-9752-f304199d47d0",
+          "translations": {
+            "pl": "Już w starożytności robiono tu wino.",
+            "en": "Wine was made here as far back as ancient times.",
+            "de": "Schon in der Antike machte man hier Wein.",
+            "fr": "Dès l'Antiquité, on faisait du vin ici.",
+            "uk": "Ще в античність тут робили вино."
+          }
+        }
+      ],
+      "id": "aed02d41-5867-5e84-901d-ddece2506180",
+      "translations": {
+        "pl": "starożytność",
+        "en": "ancient times",
+        "de": "Antike",
+        "fr": "Antiquité",
+        "uk": "античність"
+      }
+    },
+    {
+      "term": "la época",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Fue una época de grandes viajes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "99cd2982-5d58-5a3e-802e-3b3da9760b44",
+          "translations": {
+            "pl": "To była epoka wielkich podróży.",
+            "en": "It was an era of great voyages.",
+            "de": "Es war eine Epoche großer Reisen.",
+            "fr": "C'était une époque de grands voyages.",
+            "uk": "То була епоха великих подорожей."
+          }
+        }
+      ],
+      "id": "e03df7b4-690b-55f2-987f-72576bcf7c69",
+      "translations": {
+        "pl": "epoka",
+        "en": "era",
+        "de": "Epoche",
+        "fr": "époque",
+        "uk": "епоха"
+      }
+    },
+    {
+      "term": "las ruinas",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Entre las ruinas pastan cabras.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 16
+            }
+          ],
+          "id": "dc565595-73c9-5b33-90a9-30ef9de3592c",
+          "translations": {
+            "pl": "Wśród ruin pasą się kozy.",
+            "en": "Goats graze among the ruins.",
+            "de": "Zwischen den Ruinen weiden Ziegen.",
+            "fr": "Des chèvres broutent au milieu des ruines.",
+            "uk": "Серед руїн пасуться кози."
+          }
+        }
+      ],
+      "id": "1462710c-d5ff-5f4f-9557-3b12131bb631",
+      "translations": {
+        "pl": "ruiny",
+        "en": "ruins",
+        "de": "Ruinen",
+        "fr": "ruines",
+        "uk": "руїни"
+      }
+    },
+    {
+      "term": "la excavación",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la excavación apareció una moneda de oro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 16
+            }
+          ],
+          "id": "faffb215-5034-5a7e-bdff-32d10ed84832",
+          "translations": {
+            "pl": "Na wykopaliskach znaleziono złotą monetę.",
+            "en": "A gold coin was found at the archaeological dig.",
+            "de": "Bei der Ausgrabung tauchte eine Goldmünze auf.",
+            "fr": "Pendant les fouilles, on a trouvé une pièce d'or.",
+            "uk": "На розкопках знайшли золоту монету."
+          }
+        }
+      ],
+      "id": "82216672-f7fa-58b3-af5e-52eaa05675c1",
+      "translations": {
+        "pl": "wykopaliska",
+        "en": "archaeological dig",
+        "de": "Ausgrabung",
+        "fr": "fouilles",
+        "uk": "розкопки"
+      }
+    },
+    {
+      "term": "el manuscrito",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ochocientos años pasó en un monasterio el manuscrito.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 52
+            }
+          ],
+          "id": "425883e4-6121-5d7e-ad03-fbadfc6c6fc9",
+          "translations": {
+            "pl": "Rękopis przeleżał osiemset lat w klasztorze.",
+            "en": "The manuscript lay in a monastery for eight hundred years.",
+            "de": "Das Manuskript lag achthundert Jahre in einem Kloster.",
+            "fr": "Le manuscrit est resté huit cents ans dans un monastère.",
+            "uk": "Рукопис пролежав у монастирі вісімсот років."
+          }
+        }
+      ],
+      "id": "1ea90448-2cc9-5dc4-8b02-afb4b8682f45",
+      "translations": {
+        "pl": "rękopis",
+        "en": "manuscript",
+        "de": "Manuskript",
+        "fr": "manuscrit",
+        "uk": "рукопис"
+      }
+    },
+    {
+      "term": "el tesoro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un agricultor encontró un tesoro arando el campo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "5940a0e5-4d67-5cc9-b9de-028b25525d41",
+          "translations": {
+            "pl": "Rolnik znalazł skarb, orząc pole.",
+            "en": "A farmer found treasure while ploughing his field.",
+            "de": "Ein Bauer fand beim Pflügen einen Schatz.",
+            "fr": "Un agriculteur a trouvé un trésor en labourant son champ.",
+            "uk": "Фермер знайшов скарб, орючи поле."
+          }
+        }
+      ],
+      "id": "7317ba91-150a-5347-bf61-ed1dc49472ee",
+      "translations": {
+        "pl": "skarb",
+        "en": "treasure",
+        "de": "Schatz",
+        "fr": "trésor",
+        "uk": "скарб"
+      }
+    },
+    {
+      "term": "la tumba",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la tumba no había más que unos zapatos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 11
+            }
+          ],
+          "id": "68f397dc-3b0f-58ea-a3bd-5ab0289e8d6b",
+          "translations": {
+            "pl": "W grobowcu nie było nic oprócz butów.",
+            "en": "There was nothing in the tomb but a pair of shoes.",
+            "de": "In dem Grab lag nur ein Paar Schuhe.",
+            "fr": "Dans la tombe, il n'y avait qu'une paire de chaussures.",
+            "uk": "У гробниці не було нічого, крім взуття."
+          }
+        }
+      ],
+      "id": "ff560689-a103-51de-8bac-ecb87b05fce0",
+      "translations": {
+        "pl": "grobowiec",
+        "en": "tomb",
+        "de": "Grab",
+        "fr": "tombe",
+        "uk": "гробниця"
+      }
+    },
+    {
+      "term": "la fuente histórica",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una leyenda no es una fuente histórica fiable.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 38
+            }
+          ],
+          "id": "af6cdadb-957e-52fd-986f-6a471a8761e3",
+          "translations": {
+            "pl": "Legenda nie jest wiarygodnym źródłem historycznym.",
+            "en": "A legend isn't a reliable historical source.",
+            "de": "Eine Legende ist keine verlässliche historische Quelle.",
+            "fr": "Une légende n'est pas une source historique fiable.",
+            "uk": "Легенда — не надійне історичне джерело."
+          }
+        }
+      ],
+      "id": "13dc49f0-aad0-5ae0-8631-8e570e8a283a",
+      "translations": {
+        "pl": "źródło historyczne",
+        "en": "historical source",
+        "de": "historische Quelle",
+        "fr": "source historique",
+        "uk": "історичне джерело"
+      }
+    },
+    {
+      "term": "fundar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Decidieron fundar una ciudad junto a la desembocadura.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "e2f9ebda-7a74-532e-9243-ddf50fbac2ef",
+          "translations": {
+            "pl": "Postanowili założyć miasto przy ujściu rzeki.",
+            "en": "They decided to found a city at the mouth of the river.",
+            "de": "Sie beschlossen, an der Flussmündung eine Stadt zu gründen.",
+            "fr": "Ils ont décidé de fonder une ville à l'embouchure du fleuve.",
+            "uk": "Вони вирішили заснувати місто в гирлі річки."
+          }
+        }
+      ],
+      "id": "0270273a-725d-5593-b748-e36e5d746718",
+      "translations": {
+        "pl": "zakładać (miasto)",
+        "en": "found",
+        "de": "gründen",
+        "fr": "fonder",
+        "uk": "засновувати"
+      }
+    },
+    {
+      "term": "gobernar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Empezó a gobernar a los diecisiete años.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "c15c26f9-cc53-5837-bcf4-8793b111caad",
+          "translations": {
+            "pl": "Zaczęła rządzić, mając siedemnaście lat.",
+            "en": "She began to rule at the age of seventeen.",
+            "de": "Mit siebzehn begann sie zu regieren.",
+            "fr": "Elle a commencé à gouverner à dix-sept ans.",
+            "uk": "Вона почала правити в сімнадцять років."
+          }
+        }
+      ],
+      "id": "bafe51ee-4fdc-5814-a6e3-44883bc21d5f",
+      "translations": {
+        "pl": "rządzić",
+        "en": "rule",
+        "de": "regieren",
+        "fr": "gouverner",
+        "uk": "правити"
+      }
+    },
+    {
+      "term": "sobrevivir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Solo tres soldados lograron sobrevivir a la batalla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 38
+            }
+          ],
+          "id": "76d5145b-e299-5150-a514-505258f0f74a",
+          "translations": {
+            "pl": "Tylko trzem żołnierzom udało się przetrwać bitwę.",
+            "en": "Only three soldiers managed to survive the battle.",
+            "de": "Nur drei Soldaten konnten die Schlacht überleben.",
+            "fr": "Seuls trois soldats ont pu survivre à la bataille.",
+            "uk": "Лише троє солдатів змогли вижити в битві."
+          }
+        }
+      ],
+      "id": "3491879f-86c7-5f36-9553-7d17fe610f38",
+      "translations": {
+        "pl": "przetrwać",
+        "en": "survive",
+        "de": "überleben",
+        "fr": "survivre",
+        "uk": "вижити"
+      }
+    },
+    {
+      "term": "destruir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mandó destruir todas las cartas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "72d3be3c-ab58-557a-8fed-11ab280dd8cd",
+          "translations": {
+            "pl": "Kazał zniszczyć wszystkie listy.",
+            "en": "He ordered them to destroy all the letters.",
+            "de": "Er ließ alle Briefe zerstören.",
+            "fr": "Il a fait détruire toutes les lettres.",
+            "uk": "Він наказав знищити всі листи."
+          }
+        }
+      ],
+      "id": "ac1c51f1-0dcc-5e77-82fa-de03bca45fd9",
+      "translations": {
+        "pl": "niszczyć",
+        "en": "destroy",
+        "de": "zerstören",
+        "fr": "détruire",
+        "uk": "знищувати"
+      }
+    },
+    {
+      "term": "conservar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los vecinos luchan por conservar los muros antiguos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 32
+            }
+          ],
+          "id": "3d701c18-adf5-5d85-a7ac-70c39991a730",
+          "translations": {
+            "pl": "Mieszkańcy walczą, żeby zachować dawne mury.",
+            "en": "The locals are fighting to preserve the old walls.",
+            "de": "Die Bewohner kämpfen darum, die alten Mauern zu bewahren.",
+            "fr": "Les habitants se battent pour préserver les vieux murs.",
+            "uk": "Мешканці борються, щоб зберегти давні мури."
+          }
+        }
+      ],
+      "id": "e2a35b40-f2b6-5b6e-a624-5124ab622381",
+      "translations": {
+        "pl": "zachowywać (dla potomnych)",
+        "en": "preserve",
+        "de": "bewahren",
+        "fr": "préserver",
+        "uk": "зберігати (для нащадків)"
+      }
+    },
+    {
+      "term": "milenario",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Bajo el aparcamiento descubrieron un puerto milenario.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 44,
+              "endExclusive": 53
+            }
+          ],
+          "id": "42cdb6f2-5b56-5c57-acc8-3fd8bed5c24b",
+          "translations": {
+            "pl": "Pod parkingiem odkryto starożytny port.",
+            "en": "An ancient harbour was discovered under the car park.",
+            "de": "Der Hafen unter dem Parkplatz ist uralt.",
+            "fr": "Sous le parking, on a découvert un port ancien.",
+            "uk": "Під стоянкою виявили стародавній порт."
+          }
+        }
+      ],
+      "id": "17c87253-86c8-5b94-98ad-dfb45f279002",
+      "translations": {
+        "pl": "starożytny",
+        "en": "ancient",
+        "de": "uralt",
+        "fr": "ancien",
+        "uk": "стародавній"
+      }
+    }
+  ]
+}

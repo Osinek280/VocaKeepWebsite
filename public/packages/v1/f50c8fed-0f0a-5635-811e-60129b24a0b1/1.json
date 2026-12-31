@@ -1,0 +1,1376 @@
+{
+  "packageId": "f50c8fed-0f0a-5635-811e-60129b24a0b1",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a sociedade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Envelhece mais depressa do que nunca a sociedade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 48
+            }
+          ],
+          "id": "1e98a25e-d0d8-5494-91ec-c220f4423eb6",
+          "translations": {
+            "pl": "Społeczeństwo starzeje się szybciej niż kiedykolwiek.",
+            "en": "Society is ageing faster than ever.",
+            "es": "Envejece más rápido que nunca la sociedad.",
+            "de": "Die Gesellschaft altert schneller denn je.",
+            "fr": "La société vieillit plus vite que jamais.",
+            "uk": "Суспільство старіє швидше, ніж будь-коли."
+          }
+        }
+      ],
+      "id": "c267da56-93e7-53ea-8cf6-89b8c4496b83",
+      "translations": {
+        "pl": "społeczeństwo",
+        "en": "society",
+        "es": "sociedad",
+        "de": "Gesellschaft",
+        "fr": "société",
+        "uk": "суспільство"
+      }
+    },
+    {
+      "term": "o cidadão",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Qualquer cidadão pode falar na assembleia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "c5b95aa8-0604-5b6d-8865-b2a8aefbe885",
+          "translations": {
+            "pl": "Każdy obywatel może zabrać głos na sesji rady.",
+            "en": "Any citizen can speak at a council meeting.",
+            "es": "Cualquier ciudadano puede hablar en el pleno.",
+            "de": "Jeder Bürger darf in der Ratssitzung sprechen.",
+            "fr": "Tout citoyen peut prendre la parole au conseil.",
+            "uk": "Кожен громадянин може виступити на засіданні ради."
+          }
+        }
+      ],
+      "id": "bbd0c067-6912-5d4f-a332-fab2a0d10e33",
+      "translations": {
+        "pl": "obywatel",
+        "en": "citizen",
+        "es": "ciudadano",
+        "de": "Bürger",
+        "fr": "citoyen",
+        "uk": "громадянин"
+      }
+    },
+    {
+      "term": "a igualdade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De pouco serve a igualdade só no papel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 26
+            }
+          ],
+          "id": "3c910fc2-33b9-53e2-b2b3-31f26fc24399",
+          "translations": {
+            "pl": "Równość tylko na papierze niewiele daje.",
+            "en": "Equality only on paper isn't much use.",
+            "es": "De poco sirve la igualdad solo en el papel.",
+            "de": "Gleichheit nur auf dem Papier nützt wenig.",
+            "fr": "L'égalité sur le papier ne suffit pas.",
+            "uk": "Рівність лише на папері мало що дає."
+          }
+        }
+      ],
+      "id": "022d2d69-3d9f-5940-ba95-5fd26f21df36",
+      "translations": {
+        "pl": "równość",
+        "en": "equality",
+        "es": "igualdad",
+        "de": "Gleichheit",
+        "fr": "égalité",
+        "uk": "рівність"
+      }
+    },
+    {
+      "term": "a desigualdade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Começa logo no infantário a desigualdade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 40
+            }
+          ],
+          "id": "88b22fe1-191f-5da2-aa88-7d3470a83ded",
+          "translations": {
+            "pl": "Nierówność zaczyna się już w przedszkolu.",
+            "en": "Inequality starts as early as nursery school.",
+            "es": "Empieza ya en la guardería la desigualdad.",
+            "de": "Die Ungleichheit beginnt schon im Kindergarten.",
+            "fr": "L'inégalité commence dès la maternelle.",
+            "uk": "Нерівність починається вже в дитячому садку."
+          }
+        }
+      ],
+      "id": "f589a3eb-d84a-55dc-8783-7f4e6d00b576",
+      "translations": {
+        "pl": "nierówność",
+        "en": "inequality",
+        "es": "desigualdad",
+        "de": "Ungleichheit",
+        "fr": "inégalité",
+        "uk": "нерівність"
+      }
+    },
+    {
+      "term": "a discriminação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Multaram a empresa por discriminação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 36
+            }
+          ],
+          "id": "8b507f7c-bbdb-5b47-8cae-a8e285e8e902",
+          "translations": {
+            "pl": "Firmę ukarano za dyskryminację.",
+            "en": "The company was fined for discrimination.",
+            "es": "Sancionaron a la empresa por discriminación.",
+            "de": "Die Firma wurde wegen Diskriminierung bestraft.",
+            "fr": "L'entreprise a été condamnée pour discrimination.",
+            "uk": "Компанію покарали за дискримінацію."
+          }
+        }
+      ],
+      "id": "ef512153-fc4e-56c6-b8f9-a6ee2795fa14",
+      "translations": {
+        "pl": "dyskryminacja",
+        "en": "discrimination",
+        "es": "discriminación",
+        "de": "Diskriminierung",
+        "fr": "discrimination",
+        "uk": "дискримінація"
+      }
+    },
+    {
+      "term": "o preconceito",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A viajar perdeu mais do que um preconceito.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 42
+            }
+          ],
+          "id": "1c3229c8-d380-5649-9b1d-111f20b962dd",
+          "translations": {
+            "pl": "W podróżach pozbył się niejednego uprzedzenia.",
+            "en": "Travelling cured him of more than one prejudice.",
+            "es": "Viajando perdió más de un prejuicio.",
+            "de": "Auf Reisen verlor er so manches Vorurteil.",
+            "fr": "En voyageant, il a perdu plus d'un préjugé.",
+            "uk": "У подорожах він позбувся не одного упередження."
+          }
+        }
+      ],
+      "id": "1125469a-8321-598b-b1d7-ddb9bd0cb7b1",
+      "translations": {
+        "pl": "uprzedzenie",
+        "en": "prejudice",
+        "es": "prejuicio",
+        "de": "Vorurteil",
+        "fr": "préjugé",
+        "uk": "упередження"
+      }
+    },
+    {
+      "term": "o estereótipo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O anúncio reforça o estereótipo da mãe perfeita.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 31
+            }
+          ],
+          "id": "fe34e5df-7c5e-5776-a613-5eeaca9b385c",
+          "translations": {
+            "pl": "Reklama utrwala stereotyp idealnej matki.",
+            "en": "The advert reinforces the stereotype of the perfect mother.",
+            "es": "El anuncio refuerza el estereotipo de la madre perfecta.",
+            "de": "Die Werbung verstärkt das Stereotyp der perfekten Mutter.",
+            "fr": "La publicité renforce le stéréotype de la mère parfaite.",
+            "uk": "Реклама закріплює стереотип ідеальної матері."
+          }
+        }
+      ],
+      "id": "7259d631-0c1a-5c47-9918-7564f0811bcf",
+      "translations": {
+        "pl": "stereotyp",
+        "en": "stereotype",
+        "es": "estereotipo",
+        "de": "Stereotyp",
+        "fr": "stéréotype",
+        "uk": "стереотип"
+      }
+    },
+    {
+      "term": "o racismo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O clube lançou uma campanha contra o racismo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 44
+            }
+          ],
+          "id": "7b844502-a623-5ab1-93c3-6b2cb358d729",
+          "translations": {
+            "pl": "Klub rozpoczął kampanię przeciwko rasizmowi na trybunach.",
+            "en": "The club launched a campaign against racism in the stands.",
+            "es": "El club lanzó una campaña contra el racismo.",
+            "de": "Der Verein startete eine Kampagne gegen Rassismus.",
+            "fr": "Le club a lancé une campagne contre le racisme.",
+            "uk": "Клуб розпочав кампанію проти расизму."
+          }
+        }
+      ],
+      "id": "bfebaf88-77cf-50cb-ab79-55c3a7b59811",
+      "translations": {
+        "pl": "rasizm",
+        "en": "racism",
+        "es": "racismo",
+        "de": "Rassismus",
+        "fr": "racisme",
+        "uk": "расизм"
+      }
+    },
+    {
+      "term": "o feminismo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Também a muitos homens mudou a vida o feminismo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 47
+            }
+          ],
+          "id": "bbe14ac8-9674-5e98-9564-15189aba22f4",
+          "translations": {
+            "pl": "Feminizm zmienił życie także wielu mężczyzn.",
+            "en": "Feminism has changed the lives of many men too.",
+            "es": "También a muchos hombres les cambió la vida el feminismo.",
+            "de": "Der Feminismus veränderte auch das Leben vieler Männer.",
+            "fr": "Le féminisme a aussi changé la vie de beaucoup d'hommes.",
+            "uk": "Фемінізм змінив життя й багатьох чоловіків."
+          }
+        }
+      ],
+      "id": "12475b5d-75f9-5162-8401-a002d03dc99b",
+      "translations": {
+        "pl": "feminizm",
+        "en": "feminism",
+        "es": "feminismo",
+        "de": "Feminismus",
+        "fr": "féminisme",
+        "uk": "фемінізм"
+      }
+    },
+    {
+      "term": "o género",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O ordenado não devia depender do género.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 39
+            }
+          ],
+          "id": "1e7b38b7-83fe-537e-97e6-3c1bc2b871e8",
+          "translations": {
+            "pl": "Pensja nie powinna zależeć od płci.",
+            "en": "Pay shouldn't depend on gender.",
+            "es": "El salario no debería depender del género.",
+            "de": "Das Einkommen sollte nicht vom Geschlecht abhängen.",
+            "fr": "La paie ne devrait pas dépendre du genre.",
+            "uk": "Заробіток не має залежати від того, яка в людини стать."
+          }
+        }
+      ],
+      "id": "e1b662ac-f278-577e-9b38-c36e5b6750ef",
+      "translations": {
+        "pl": "płeć",
+        "en": "gender",
+        "es": "género",
+        "de": "Geschlecht",
+        "fr": "genre",
+        "uk": "стать"
+      }
+    },
+    {
+      "term": "o imigrante",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu vizinho, imigrante do Senegal, abriu uma padaria.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 24
+            }
+          ],
+          "id": "ab69f22f-4d4e-5ed8-b000-cb65f0b092a9",
+          "translations": {
+            "pl": "Mój sąsiad, imigrant z Senegalu, otworzył piekarnię.",
+            "en": "My neighbour, an immigrant from Senegal, opened a bakery.",
+            "es": "Mi vecino, inmigrante de Senegal, abrió una panadería.",
+            "de": "Mein Nachbar, ein Einwanderer aus dem Senegal, eröffnete eine Bäckerei.",
+            "fr": "Mon voisin, un immigré du Sénégal, a ouvert une boulangerie.",
+            "uk": "Мій сусід, іммігрант із Сенегалу, відкрив пекарню."
+          }
+        }
+      ],
+      "id": "c77c767b-f01e-5eb6-a4ff-127df63432a9",
+      "translations": {
+        "pl": "imigrant",
+        "en": "immigrant",
+        "es": "inmigrante",
+        "de": "Einwanderer",
+        "fr": "immigré",
+        "uk": "іммігрант"
+      }
+    },
+    {
+      "term": "a diversidade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A força desta escola está na sua diversidade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 44
+            }
+          ],
+          "id": "25091e2f-597b-57a6-8bb6-7d3f5df09b63",
+          "translations": {
+            "pl": "Siłą tej szkoły jest różnorodność.",
+            "en": "Diversity is the strength of this school.",
+            "es": "La fuerza de este colegio está en su diversidad.",
+            "de": "Die Stärke dieser Schule ist ihre Vielfalt.",
+            "fr": "La force de cette école, c'est sa diversité.",
+            "uk": "Сила цієї школи — розмаїття."
+          }
+        }
+      ],
+      "id": "375cbd45-2af8-50c5-90f7-cc62597a3f04",
+      "translations": {
+        "pl": "różnorodność",
+        "en": "diversity",
+        "es": "diversidad",
+        "de": "Vielfalt",
+        "fr": "diversité",
+        "uk": "розмаїття"
+      }
+    },
+    {
+      "term": "o governo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Após os protestos retirou a reforma o governo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 45
+            }
+          ],
+          "id": "3db794b9-c5a4-5c55-9a5e-ba09f0fa5dff",
+          "translations": {
+            "pl": "Rząd wycofał się z reformy po protestach.",
+            "en": "The government dropped the reform after the protests.",
+            "es": "Tras las protestas retiró la reforma el gobierno.",
+            "de": "Nach den Protesten zog die Regierung die Reform zurück.",
+            "fr": "Après les manifestations, le gouvernement a retiré la réforme.",
+            "uk": "Після протестів уряд відмовився від реформи."
+          }
+        }
+      ],
+      "id": "eaf03da0-b439-5b7a-8cbf-3ed9d7ff9d16",
+      "translations": {
+        "pl": "rząd",
+        "en": "government",
+        "es": "gobierno",
+        "de": "Regierung",
+        "fr": "gouvernement",
+        "uk": "уряд"
+      }
+    },
+    {
+      "term": "as eleições",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Em maio haverá eleições locais.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 23
+            }
+          ],
+          "id": "b9e70319-5627-592d-a9e0-59ff928ec4b5",
+          "translations": {
+            "pl": "W maju odbędą się wybory lokalne.",
+            "en": "There will be a local election in May.",
+            "es": "En mayo habrá elecciones locales.",
+            "de": "Im Mai finden lokale Wahlen statt.",
+            "fr": "Des élections locales auront lieu en mai.",
+            "uk": "У травні відбудуться місцеві вибори."
+          }
+        }
+      ],
+      "id": "34b32289-5bc4-5ce4-ba64-9529f886ad6c",
+      "translations": {
+        "pl": "wybory",
+        "en": "election",
+        "es": "elecciones",
+        "de": "Wahlen",
+        "fr": "élections",
+        "uk": "вибори"
+      }
+    },
+    {
+      "term": "o voto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Faltou-lhe um voto para ganhar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 18
+            }
+          ],
+          "id": "fc4cbde9-4297-5bce-8b1c-5ca58a01a0d8",
+          "translations": {
+            "pl": "Zabrakło mu jednego głosu do zwycięstwa.",
+            "en": "He was one vote short of winning.",
+            "es": "Le faltó un voto para ganar.",
+            "de": "Ihm fehlte eine einzige Wählerstimme zum Sieg.",
+            "fr": "Il lui a manqué un vote pour gagner.",
+            "uk": "До перемоги йому забракло одного голосу."
+          }
+        }
+      ],
+      "id": "f3861950-16dc-5ccb-b2bb-bad40070cf22",
+      "translations": {
+        "pl": "głos (w wyborach)",
+        "en": "vote",
+        "es": "voto",
+        "de": "Wählerstimme",
+        "fr": "vote",
+        "uk": "голос"
+      }
+    },
+    {
+      "term": "o partido político",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Fundaram um partido político porque ninguém os representava.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 28
+            }
+          ],
+          "id": "186e4339-0ded-50bb-a00d-ab8f4dfd03bc",
+          "translations": {
+            "pl": "Założyli partię, bo nikt ich nie reprezentował.",
+            "en": "They founded a political party because nobody represented them.",
+            "es": "Fundaron un partido político porque nadie los representaba.",
+            "de": "Sie gründeten eine Partei, weil niemand sie vertrat.",
+            "fr": "Ils ont fondé un parti politique parce que personne ne les représentait.",
+            "uk": "Вони заснували політичну партію, бо їх ніхто не представляв."
+          }
+        }
+      ],
+      "id": "5c1d83b2-90b8-5da1-9428-e89d693c35c1",
+      "translations": {
+        "pl": "partia",
+        "en": "political party",
+        "es": "partido político",
+        "de": "Partei",
+        "fr": "parti politique",
+        "uk": "політична партія"
+      }
+    },
+    {
+      "term": "o presidente da câmara",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De bicicleta vai para o trabalho o presidente da câmara.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 55
+            }
+          ],
+          "id": "dee1802c-c96a-5d84-80c0-1a0eb29e06c8",
+          "translations": {
+            "pl": "Burmistrz jeździ do pracy na rowerze.",
+            "en": "The mayor cycles to work.",
+            "es": "En bicicleta va al trabajo el alcalde.",
+            "de": "Der Bürgermeister fährt mit dem Rad zur Arbeit.",
+            "fr": "Le maire va au travail à vélo.",
+            "uk": "Мер їздить на роботу велосипедом."
+          }
+        }
+      ],
+      "id": "7218c2ef-9df9-5983-af4d-3bc3b0007bb5",
+      "translations": {
+        "pl": "burmistrz",
+        "en": "mayor",
+        "es": "alcalde",
+        "de": "Bürgermeister",
+        "fr": "maire",
+        "uk": "мер"
+      }
+    },
+    {
+      "term": "a reforma política",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sem a oposição não avançará a reforma política.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 46
+            }
+          ],
+          "id": "f78d8ba9-ee66-51fc-b3bb-abb2cdcae1e8",
+          "translations": {
+            "pl": "Bez zgody opozycji reforma nie przejdzie.",
+            "en": "Without the opposition's support the reform won't pass.",
+            "es": "Sin la oposición no saldrá adelante la reforma política.",
+            "de": "Ohne die Opposition kommt die Reform nicht durch.",
+            "fr": "Sans l'opposition, la réforme ne passera pas.",
+            "uk": "Без опозиції реформа не пройде."
+          }
+        }
+      ],
+      "id": "d6bf492e-ba66-56bc-9213-c428ae88a3b1",
+      "translations": {
+        "pl": "reforma",
+        "en": "reform",
+        "es": "reforma política",
+        "de": "Reform",
+        "fr": "réforme",
+        "uk": "реформа"
+      }
+    },
+    {
+      "term": "a manifestação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Famílias inteiras foram à manifestação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 38
+            }
+          ],
+          "id": "a1466944-10f1-52fb-a04e-12f559546bbe",
+          "translations": {
+            "pl": "W demonstracji uczestniczyły całe rodziny.",
+            "en": "Whole families took part in the demonstration.",
+            "es": "Familias enteras fueron a la manifestación.",
+            "de": "Ganze Familien nahmen an der Demonstration teil.",
+            "fr": "Des familles entières ont participé à la manifestation.",
+            "uk": "У демонстрації брали участь цілі родини."
+          }
+        }
+      ],
+      "id": "69493b4e-3075-5f35-a9d4-4da0d3d73be6",
+      "translations": {
+        "pl": "demonstracja",
+        "en": "demonstration",
+        "es": "manifestación",
+        "de": "Demonstration",
+        "fr": "manifestation",
+        "uk": "демонстрація"
+      }
+    },
+    {
+      "term": "a luta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Durou gerações a luta pelo sufrágio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "4cf459b0-9f81-59e7-bfef-ece6a042ddad",
+          "translations": {
+            "pl": "Walka o prawo głosu trwała pokolenia.",
+            "en": "The struggle for the vote lasted generations.",
+            "es": "Duró generaciones la lucha por el sufragio.",
+            "de": "Der Kampf um das Wahlrecht dauerte Generationen.",
+            "fr": "La lutte pour le suffrage a duré des générations.",
+            "uk": "Боротьба за виборче право тривала поколіннями."
+          }
+        }
+      ],
+      "id": "19cbc2fe-d704-52c3-9570-6bb78de2a4ee",
+      "translations": {
+        "pl": "walka (o coś)",
+        "en": "struggle",
+        "es": "lucha",
+        "de": "Kampf",
+        "fr": "lutte",
+        "uk": "боротьба"
+      }
+    },
+    {
+      "term": "a liberdade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Também implica responsabilidade a liberdade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 43
+            }
+          ],
+          "id": "1026035d-eda6-579f-a176-43997fb2683d",
+          "translations": {
+            "pl": "Wolność to także odpowiedzialność.",
+            "en": "Freedom also means responsibility.",
+            "es": "También implica responsabilidad la libertad.",
+            "de": "Freiheit bedeutet auch Verantwortung.",
+            "fr": "La liberté implique aussi une responsabilité.",
+            "uk": "Свобода — це також відповідальність."
+          }
+        }
+      ],
+      "id": "68ed00d4-63ec-5ac5-8073-288f58c50884",
+      "translations": {
+        "pl": "wolność",
+        "en": "freedom",
+        "es": "libertad",
+        "de": "Freiheit",
+        "fr": "liberté",
+        "uk": "свобода"
+      }
+    },
+    {
+      "term": "a solidariedade",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Depois da inundação houve muita solidariedade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 45
+            }
+          ],
+          "id": "2b957f1a-87c9-559d-91c7-7042adfc8e78",
+          "translations": {
+            "pl": "Po powodzi solidarność sąsiadów była niezwykła.",
+            "en": "The solidarity of the neighbours after the flood was amazing.",
+            "es": "Tras la inundación hubo mucha solidaridad.",
+            "de": "Nach der Flut gab es viel Solidarität.",
+            "fr": "Après l'inondation, il y a eu beaucoup de solidarité.",
+            "uk": "Після повені було багато солідарності."
+          }
+        }
+      ],
+      "id": "24b76da3-4583-529a-ab61-ef14fb8fa7e1",
+      "translations": {
+        "pl": "solidarność",
+        "en": "solidarity",
+        "es": "solidaridad",
+        "de": "Solidarität",
+        "fr": "solidarité",
+        "uk": "солідарність"
+      }
+    },
+    {
+      "term": "a instituição de solidariedade",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Vão doar o dinheiro a uma instituição de solidariedade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 54
+            }
+          ],
+          "id": "6beb95c5-7dec-5806-b15f-1bfd4b87a36c",
+          "translations": {
+            "pl": "Dochód przekażą organizacji charytatywnej.",
+            "en": "The money raised will go to charity.",
+            "es": "Donarán lo recaudado a una organización benéfica.",
+            "de": "Der Erlös geht an eine Wohltätigkeitsorganisation.",
+            "fr": "L'argent récolté ira à une association caritative.",
+            "uk": "Виручку отримає благодійна організація."
+          }
+        }
+      ],
+      "id": "393cff66-4cf5-5a12-b8e3-4e894ca580f6",
+      "translations": {
+        "pl": "organizacja charytatywna",
+        "en": "charity",
+        "es": "organización benéfica",
+        "de": "Wohltätigkeitsorganisation",
+        "fr": "association caritative",
+        "uk": "благодійна організація"
+      }
+    },
+    {
+      "term": "o respeito",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ninguém pode impor o respeito.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 29
+            }
+          ],
+          "id": "c319d67a-f953-5d78-aa31-2cec43ac44df",
+          "translations": {
+            "pl": "Szacunku nie można wymusić.",
+            "en": "You can't force people to show respect.",
+            "es": "Nadie puede imponer el respeto.",
+            "de": "Respekt kann man nicht erzwingen.",
+            "fr": "On ne peut pas imposer le respect.",
+            "uk": "Повагу неможливо нав'язати."
+          }
+        }
+      ],
+      "id": "c430d054-319b-5a90-894c-aeed501e520c",
+      "translations": {
+        "pl": "szacunek",
+        "en": "respect",
+        "es": "respeto",
+        "de": "Respekt",
+        "fr": "respect",
+        "uk": "повага"
+      }
+    },
+    {
+      "term": "a diferença",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Entre nós a única diferença é a idade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "a6e4dfef-5716-57bb-9927-9b017db36ecb",
+          "translations": {
+            "pl": "Różnica między nami to tylko wiek.",
+            "en": "The only difference between us is our age.",
+            "es": "Entre nosotros la única diferencia es la edad.",
+            "de": "Der einzige Unterschied zwischen uns ist das Alter.",
+            "fr": "La seule différence entre nous, c'est l'âge.",
+            "uk": "Єдина різниця між нами — вік."
+          }
+        }
+      ],
+      "id": "54441781-679d-5356-b53c-70a5ea687bc8",
+      "translations": {
+        "pl": "różnica",
+        "en": "difference",
+        "es": "diferencia",
+        "de": "Unterschied",
+        "fr": "différence",
+        "uk": "різниця"
+      }
+    },
+    {
+      "term": "os cuidados aos filhos",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dividem a meias os cuidados aos filhos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 38
+            }
+          ],
+          "id": "541cc5be-ecff-5f80-a081-8a071c127c68",
+          "translations": {
+            "pl": "Dzielą się opieką nad dziećmi po połowie.",
+            "en": "They split the childcare fifty-fifty.",
+            "es": "Se reparten a medias el cuidado de los hijos.",
+            "de": "Sie teilen sich die Kinderbetreuung zur Hälfte.",
+            "fr": "Ils se partagent la garde des enfants à égalité.",
+            "uk": "Вони порівну ділять догляд за дітьми."
+          }
+        }
+      ],
+      "id": "20a199f6-4685-55cc-81d6-328ff1daa0d8",
+      "translations": {
+        "pl": "opieka nad dziećmi",
+        "en": "childcare",
+        "es": "cuidado de los hijos",
+        "de": "Kinderbetreuung",
+        "fr": "garde des enfants",
+        "uk": "догляд за дітьми"
+      }
+    },
+    {
+      "term": "a licença parental",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada vez mais pais pedem a licença parental.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 43
+            }
+          ],
+          "id": "5a403494-d09a-59f4-b351-55f5efb7ab71",
+          "translations": {
+            "pl": "Coraz więcej ojców bierze urlop rodzicielski.",
+            "en": "More and more fathers are taking parental leave.",
+            "es": "Cada vez más padres piden el permiso parental.",
+            "de": "Immer mehr Väter nehmen Elternzeit.",
+            "fr": "De plus en plus de pères prennent un congé parental.",
+            "uk": "Дедалі більше батьків беруть батьківську відпустку."
+          }
+        }
+      ],
+      "id": "75b0df2d-4e2c-5a96-ab5a-0162b6938027",
+      "translations": {
+        "pl": "urlop rodzicielski",
+        "en": "parental leave",
+        "es": "permiso parental",
+        "de": "Elternzeit",
+        "fr": "congé parental",
+        "uk": "батьківська відпустка"
+      }
+    },
+    {
+      "term": "o modelo a seguir",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha avó foi sempre um modelo a seguir.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 41
+            }
+          ],
+          "id": "ca642d7e-305a-590d-8728-becf259419fa",
+          "translations": {
+            "pl": "Babcia była dla mnie zawsze wzorem.",
+            "en": "My grandmother has always been a role model for me.",
+            "es": "Mi abuela siempre fue un modelo a seguir.",
+            "de": "Meine Oma war immer ein Vorbild für mich.",
+            "fr": "Ma grand-mère a toujours été un modèle pour moi.",
+            "uk": "Бабуся завжди була для мене взірцем."
+          }
+        }
+      ],
+      "id": "40c35e4f-ef6c-52a7-8b34-c99a66a72029",
+      "translations": {
+        "pl": "autorytet; wzór",
+        "en": "role model",
+        "es": "modelo a seguir",
+        "de": "Vorbild",
+        "fr": "modèle",
+        "uk": "взірець"
+      }
+    },
+    {
+      "term": "respeitar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pode-se discordar e respeitar o outro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 29
+            }
+          ],
+          "id": "2938d1d9-f69e-5a96-8efa-d1e01a6f19c6",
+          "translations": {
+            "pl": "Można się nie zgadzać i nadal się szanować.",
+            "en": "You can disagree with people and still show respect for them.",
+            "es": "Se puede discrepar y respetar al otro.",
+            "de": "Man kann anderer Meinung sein und den anderen respektieren.",
+            "fr": "On peut ne pas être d'accord et témoigner du respect.",
+            "uk": "Можна не погоджуватися й поважати іншого."
+          }
+        }
+      ],
+      "id": "be7752f2-04b8-5cb9-a193-ac1d599fa40e",
+      "translations": {
+        "pl": "szanować",
+        "en": "show respect for",
+        "es": "respetar",
+        "de": "respektieren",
+        "fr": "témoigner du respect",
+        "uk": "поважати"
+      }
+    },
+    {
+      "term": "votar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este ano posso votar pela primeira vez.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "3b19ef42-5530-5b63-bf59-c984e7c9c5a5",
+          "translations": {
+            "pl": "W tym roku po raz pierwszy mogę głosować.",
+            "en": "This year I can cast a vote for the first time.",
+            "es": "Este año puedo votar por primera vez.",
+            "de": "Dieses Jahr darf ich zum ersten Mal wählen.",
+            "fr": "Cette année, je peux voter pour la première fois.",
+            "uk": "Цього року я вперше можу голосувати."
+          }
+        }
+      ],
+      "id": "5d1a48bb-1ec6-5e51-a980-6687880d330a",
+      "translations": {
+        "pl": "głosować",
+        "en": "cast a vote",
+        "es": "votar",
+        "de": "wählen",
+        "fr": "voter",
+        "uk": "голосувати"
+      }
+    },
+    {
+      "term": "protestar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Saíram à rua para protestar contra o preço da luz.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "1b37c3cf-56c1-5a17-bc9d-4988dd6866c1",
+          "translations": {
+            "pl": "Wyszli na ulice, żeby zaprotestować przeciwko cenom prądu.",
+            "en": "They took to the streets to protest against electricity prices.",
+            "es": "Salieron a la calle para protestar por el precio de la luz.",
+            "de": "Sie gingen auf die Straße, um gegen die Strompreise zu protestieren.",
+            "fr": "Ils sont descendus dans la rue pour protester contre le prix de l'électricité.",
+            "uk": "Вони вийшли на вулиці протестувати проти цін на світло."
+          }
+        }
+      ],
+      "id": "b928f088-1230-51bb-9723-3a8cd2104c65",
+      "translations": {
+        "pl": "protestować",
+        "en": "protest",
+        "es": "protestar",
+        "de": "protestieren",
+        "fr": "protester",
+        "uk": "протестувати"
+      }
+    },
+    {
+      "term": "exigir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Temos direito a exigir uma explicação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 22
+            }
+          ],
+          "id": "2ba56fef-fd8a-501d-aa6d-c4bc5c385056",
+          "translations": {
+            "pl": "Mamy prawo domagać się wyjaśnień.",
+            "en": "We're entitled to demand an explanation.",
+            "es": "Tenemos derecho a exigir una explicación.",
+            "de": "Wir dürfen eine Erklärung fordern.",
+            "fr": "Nous avons le droit d'exiger une explication.",
+            "uk": "Ми маємо право вимагати пояснень."
+          }
+        }
+      ],
+      "id": "8312dec7-25d4-561b-a264-399b83a8804a",
+      "translations": {
+        "pl": "domagać się",
+        "en": "demand",
+        "es": "exigir",
+        "de": "fordern",
+        "fr": "exiger",
+        "uk": "вимагати"
+      }
+    },
+    {
+      "term": "integrar-se",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A uma criança custa menos integrar-se.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 37
+            }
+          ],
+          "id": "d58ee436-4a97-55c4-b9c1-eafe32e84e9c",
+          "translations": {
+            "pl": "Dzieciom łatwiej się zintegrować niż rodzicom.",
+            "en": "Children find it easier to integrate than their parents.",
+            "es": "A un niño le cuesta menos integrarse.",
+            "de": "Kindern fällt es leichter, sich zu integrieren.",
+            "fr": "Un enfant a moins de mal à s'intégrer.",
+            "uk": "Дитині легше інтегруватися."
+          }
+        }
+      ],
+      "id": "a9cf1bb9-8584-5bb0-9473-9d99ff938d73",
+      "translations": {
+        "pl": "integrować się",
+        "en": "integrate",
+        "es": "integrarse",
+        "de": "sich integrieren",
+        "fr": "s'intégrer",
+        "uk": "інтегруватися"
+      }
+    },
+    {
+      "term": "dar apoio a",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A câmara quer dar apoio a famílias jovens.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 25
+            }
+          ],
+          "id": "1801a7ec-4d3d-5ab7-868b-d75ef3d942bf",
+          "translations": {
+            "pl": "Miasto chce wspierać młode rodziny.",
+            "en": "The council wants to give support to young families.",
+            "es": "El ayuntamiento quiere apoyar a las familias jóvenes.",
+            "de": "Die Stadt will junge Familien unterstützen.",
+            "fr": "La ville veut soutenir les jeunes familles.",
+            "uk": "Місто хоче підтримувати молоді родини."
+          }
+        }
+      ],
+      "id": "492d6e3c-dd54-5a6e-beac-ba5aa6bd0c38",
+      "translations": {
+        "pl": "wspierać",
+        "en": "give support to",
+        "es": "apoyar",
+        "de": "unterstützen",
+        "fr": "soutenir",
+        "uk": "підтримувати"
+      }
+    },
+    {
+      "term": "equitativo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O acordo não foi equitativo, mas ninguém disse nada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 27
+            }
+          ],
+          "id": "276eda3b-2e0c-5c70-9f0b-b182c9b19f87",
+          "translations": {
+            "pl": "Podział nie był sprawiedliwy, ale nikt nie protestował.",
+            "en": "The split wasn't fair, but nobody objected.",
+            "es": "El reparto no fue equitativo, pero nadie dijo nada.",
+            "de": "Das war nicht gerecht, aber niemand sagte etwas.",
+            "fr": "Le partage n'était pas équitable, mais personne n'a rien dit.",
+            "uk": "Поділ був не справедливий, але всі мовчали."
+          }
+        }
+      ],
+      "id": "7c0a7392-d062-55c7-bd87-eaa3608efa7d",
+      "translations": {
+        "pl": "sprawiedliwy",
+        "en": "fair",
+        "es": "equitativo",
+        "de": "gerecht",
+        "fr": "équitable",
+        "uk": "справедливий"
+      }
+    },
+    {
+      "term": "tolerante",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com os anos tornou-se mais tolerante.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 36
+            }
+          ],
+          "id": "7aa8ba41-386f-5c84-97cc-c2c84e00b147",
+          "translations": {
+            "pl": "Z wiekiem stał się bardziej tolerancyjny.",
+            "en": "He has become more tolerant with age.",
+            "es": "Con los años se ha vuelto más tolerante.",
+            "de": "Mit den Jahren ist er sehr tolerant geworden.",
+            "fr": "Avec l'âge, il est devenu plus tolérant.",
+            "uk": "З віком він став більш толерантний."
+          }
+        }
+      ],
+      "id": "ac335c0b-672a-547b-a165-484bac678322",
+      "translations": {
+        "pl": "tolerancyjny",
+        "en": "tolerant",
+        "es": "tolerante",
+        "de": "tolerant",
+        "fr": "tolérant",
+        "uk": "толерантний"
+      }
+    },
+    {
+      "term": "independente",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde pequeno foi sempre muito independente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 43
+            }
+          ],
+          "id": "7fa86ed7-2949-5964-b0bd-f07330de13af",
+          "translations": {
+            "pl": "Od dziecka był bardzo niezależny.",
+            "en": "He has been very independent since he was a child.",
+            "es": "Desde pequeño ha sido muy independiente.",
+            "de": "Er war schon als Kind sehr unabhängig.",
+            "fr": "Il a été très indépendant dès l'enfance.",
+            "uk": "Він з дитинства дуже незалежний."
+          }
+        }
+      ],
+      "id": "f108ff5e-2f80-5bdd-a3b2-4d22c668ec96",
+      "translations": {
+        "pl": "niezależny",
+        "en": "independent",
+        "es": "independiente",
+        "de": "unabhängig",
+        "fr": "indépendant",
+        "uk": "незалежний"
+      }
+    }
+  ]
+}

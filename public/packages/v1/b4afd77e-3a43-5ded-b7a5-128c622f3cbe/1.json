@@ -1,0 +1,1407 @@
+{
+  "packageId": "b4afd77e-3a43-5ded-b7a5-128c622f3cbe",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "wake up",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He doesn't like to wake up in the dark.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 26
+            }
+          ],
+          "id": "2a5e2486-2987-5699-92f4-be3a5e7767cc",
+          "translations": {
+            "pl": "Nie lubi budzić się po ciemku.",
+            "es": "No le gusta despertarse a oscuras.",
+            "de": "Er mag es nicht, im Dunkeln aufzuwachen.",
+            "fr": "Il n'aime pas se réveiller dans le noir.",
+            "uk": "Він не любить прокидатися в темряві."
+          }
+        }
+      ],
+      "id": "b474f205-0843-5f40-9ede-f2ea2fc5e537",
+      "translations": {
+        "pl": "budzić się",
+        "es": "despertarse",
+        "de": "aufwachen",
+        "fr": "se réveiller",
+        "uk": "прокидатися"
+      }
+    },
+    {
+      "term": "get up",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She has to get up at five tomorrow.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "f2063995-a606-58b2-9fe5-578914e5a568",
+          "translations": {
+            "pl": "Jutro musi wstać o piątej.",
+            "es": "Mañana tiene que levantarse a las cinco.",
+            "de": "Morgen muss sie um fünf aufstehen.",
+            "fr": "Demain, elle doit se lever à cinq heures.",
+            "uk": "Завтра їй треба вставати о п'ятій."
+          }
+        }
+      ],
+      "id": "c7d6866a-c6b5-5583-8045-993168fcc4f9",
+      "translations": {
+        "pl": "wstawać",
+        "es": "levantarse",
+        "de": "aufstehen",
+        "fr": "se lever",
+        "uk": "вставати"
+      }
+    },
+    {
+      "term": "have a wash",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The children must have a wash before dinner.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 29
+            }
+          ],
+          "id": "2b0e2f07-6a14-56bf-9ebf-32ad5facf38f",
+          "translations": {
+            "pl": "Dzieci muszą umyć się przed kolacją.",
+            "es": "Los niños tienen que lavarse antes de cenar.",
+            "de": "Die Kinder müssen sich vor dem Abendessen waschen.",
+            "fr": "Les enfants doivent se laver avant le dîner.",
+            "uk": "Діти мають митися перед вечерею."
+          }
+        }
+      ],
+      "id": "4bd8140b-ff95-5ecd-a4c1-f7bdcce614f0",
+      "translations": {
+        "pl": "myć się",
+        "es": "lavarse",
+        "de": "sich waschen",
+        "fr": "se laver",
+        "uk": "митися"
+      }
+    },
+    {
+      "term": "have a shower",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "After training everyone goes to have a shower.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 45
+            }
+          ],
+          "id": "6017d3b1-8048-51ae-836e-0d7f0fadd5bc",
+          "translations": {
+            "pl": "Po treningu wszyscy idą wziąć prysznic.",
+            "es": "Después del entrenamiento todos van a ducharse.",
+            "de": "Nach dem Training gehen alle duschen.",
+            "fr": "Après l'entraînement, tout le monde va se doucher.",
+            "uk": "Після тренування всі йдуть приймати душ."
+          }
+        }
+      ],
+      "id": "866ba9fa-bcb6-5b3c-99e6-78617dafe811",
+      "translations": {
+        "pl": "brać prysznic",
+        "es": "ducharse",
+        "de": "duschen",
+        "fr": "se doucher",
+        "uk": "приймати душ"
+      }
+    },
+    {
+      "term": "have a bath",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In winter she likes to have a bath with music on.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 34
+            }
+          ],
+          "id": "82e43175-9e4e-5086-b606-100b15e660b0",
+          "translations": {
+            "pl": "Zimą lubi kąpać się w wannie przy muzyce.",
+            "es": "En invierno le gusta bañarse con música.",
+            "de": "Im Winter mag sie es, mit Musik zu baden.",
+            "fr": "En hiver, elle aime prendre un bain en musique.",
+            "uk": "Узимку вона любить приймати ванну під музику."
+          }
+        }
+      ],
+      "id": "3eee72d3-b6e7-5333-807b-507764ed16bb",
+      "translations": {
+        "pl": "kąpać się w wannie",
+        "es": "bañarse",
+        "de": "baden",
+        "fr": "prendre un bain",
+        "uk": "приймати ванну"
+      }
+    },
+    {
+      "term": "comb your hair",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Don't forget to comb your hair before the photo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 30
+            }
+          ],
+          "id": "a33962ef-bdc6-5e78-98ad-55812a4a04b9",
+          "translations": {
+            "pl": "Nie zapomnij uczesać się przed zdjęciem.",
+            "es": "No debe olvidar peinarse antes de la foto.",
+            "de": "Er darf nicht vergessen, sich vor dem Foto zu kämmen.",
+            "fr": "Il ne doit pas oublier de se coiffer avant la photo.",
+            "uk": "Не забудь розчесатися перед фото."
+          }
+        }
+      ],
+      "id": "5a139f7b-bd1b-5fbd-ba67-e90bb30ee28c",
+      "translations": {
+        "pl": "czesać się",
+        "es": "peinarse",
+        "de": "sich kämmen",
+        "fr": "se coiffer",
+        "uk": "розчісуватися"
+      }
+    },
+    {
+      "term": "shave",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dad doesn't want to shave on holiday.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 25
+            }
+          ],
+          "id": "50d2e398-36e2-5c3e-86fd-b626a93b5dc4",
+          "translations": {
+            "pl": "W wakacje tata nie chce się golić.",
+            "es": "En vacaciones papá no quiere afeitarse.",
+            "de": "Im Urlaub will Papa sich nicht rasieren.",
+            "fr": "En vacances, papa ne veut pas se raser.",
+            "uk": "У відпустці тато не хоче голитися."
+          }
+        }
+      ],
+      "id": "01cb0b7b-d49c-5d96-8a48-d98b32187103",
+      "translations": {
+        "pl": "golić się",
+        "es": "afeitarse",
+        "de": "sich rasieren",
+        "fr": "se raser",
+        "uk": "голитися"
+      }
+    },
+    {
+      "term": "put on make-up",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She needs ten minutes to put on make-up.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 39
+            }
+          ],
+          "id": "9efbf0b6-7708-58a5-8924-d92ebf7fa449",
+          "translations": {
+            "pl": "Potrzebuje dziesięciu minut, żeby się umalować.",
+            "es": "Necesita diez minutos para maquillarse.",
+            "de": "Sie braucht zehn Minuten, um sich zu schminken.",
+            "fr": "Il lui faut dix minutes pour se maquiller.",
+            "uk": "Їй треба десять хвилин, щоб нафарбуватися."
+          }
+        }
+      ],
+      "id": "33e9e2bd-22cd-5ced-b710-822d228b7048",
+      "translations": {
+        "pl": "malować się",
+        "es": "maquillarse",
+        "de": "sich schminken",
+        "fr": "se maquiller",
+        "uk": "фарбуватися"
+      }
+    },
+    {
+      "term": "put on",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can put on the blue jumper.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "786f1abe-8de9-512f-ac00-3252bb28eb4f",
+          "translations": {
+            "pl": "Możesz założyć ten niebieski sweter.",
+            "es": "Puede ponerse el jersey azul.",
+            "de": "Du kannst den blauen Pullover anziehen.",
+            "fr": "Tu peux mettre le pull bleu.",
+            "uk": "Можеш одягти цей синій светр."
+          }
+        }
+      ],
+      "id": "dcae5c1a-90ed-56cf-99b5-5dd827030adb",
+      "translations": {
+        "pl": "zakładać (ubranie)",
+        "es": "ponerse",
+        "de": "anziehen",
+        "fr": "mettre",
+        "uk": "одягати"
+      }
+    },
+    {
+      "term": "undress",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The doctor asked him to undress.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "dfdfdab2-8f94-594d-a6af-97e0c284f473",
+          "translations": {
+            "pl": "U lekarza musiał się rozebrać.",
+            "es": "En el médico tuvo que desvestirse.",
+            "de": "Beim Arzt musste er sich ausziehen.",
+            "fr": "Chez le médecin, il a dû se déshabiller.",
+            "uk": "У лікаря йому довелося роздягатися."
+          }
+        }
+      ],
+      "id": "4f1662e8-bd54-5bca-89df-6ca61b3a56d9",
+      "translations": {
+        "pl": "rozbierać się",
+        "es": "desvestirse",
+        "de": "sich ausziehen",
+        "fr": "se déshabiller",
+        "uk": "роздягатися"
+      }
+    },
+    {
+      "term": "brush your teeth",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's time to brush your teeth and go to sleep.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 29
+            }
+          ],
+          "id": "0e85506d-eeed-5616-ac36-ae3109a240ad",
+          "translations": {
+            "pl": "Czas umyć zęby i iść spać.",
+            "es": "Es hora de lavarse los dientes y dormir.",
+            "de": "Es ist Zeit, sich die Zähne zu putzen und zu schlafen.",
+            "fr": "C'est l'heure de se brosser les dents et de dormir.",
+            "uk": "Час чистити зуби й лягати спати."
+          }
+        }
+      ],
+      "id": "345ad5d6-5ac3-573e-9aa8-bc20a7acb938",
+      "translations": {
+        "pl": "myć zęby",
+        "es": "lavarse los dientes",
+        "de": "sich die Zähne putzen",
+        "fr": "se brosser les dents",
+        "uk": "чистити зуби"
+      }
+    },
+    {
+      "term": "have breakfast",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "On Sundays we like to have breakfast late.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 36
+            }
+          ],
+          "id": "05f05c9d-ce4c-5b2e-b9fb-bc6658b5f9ca",
+          "translations": {
+            "pl": "W niedziele lubimy późno jeść śniadanie.",
+            "es": "Los domingos nos gusta desayunar tarde.",
+            "de": "Sonntags wollen wir spät frühstücken.",
+            "fr": "Le dimanche, nous aimons prendre le petit déjeuner tard.",
+            "uk": "У неділю ми любимо пізно снідати."
+          }
+        }
+      ],
+      "id": "c59af756-bcb4-5734-be05-9895ed13ab90",
+      "translations": {
+        "pl": "jeść śniadanie",
+        "es": "desayunar",
+        "de": "frühstücken",
+        "fr": "prendre le petit déjeuner",
+        "uk": "снідати"
+      }
+    },
+    {
+      "term": "alarm clock",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My alarm clock didn't ring today.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 14
+            }
+          ],
+          "id": "32c501d4-4d9b-57d0-96ea-3918bf7f1a25",
+          "translations": {
+            "pl": "Mój budzik dziś nie zadzwonił.",
+            "es": "Hoy no ha sonado el despertador.",
+            "de": "Mein Wecker hat heute nicht geklingelt.",
+            "fr": "Mon réveil n'a pas sonné aujourd'hui.",
+            "uk": "Мій будильник сьогодні не задзвонив."
+          }
+        }
+      ],
+      "id": "31aa0d80-72f4-58a7-b9e3-24cd587b6cdd",
+      "translations": {
+        "pl": "budzik",
+        "es": "despertador",
+        "de": "Wecker",
+        "fr": "réveil",
+        "uk": "будильник"
+      }
+    },
+    {
+      "term": "soap",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This soap smells of lavender.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 9
+            }
+          ],
+          "id": "2a5e2be3-b0c1-51fa-89fa-5e78bb55032a",
+          "translations": {
+            "pl": "To mydło pachnie lawendą.",
+            "es": "Este jabón huele a lavanda.",
+            "de": "Diese Seife riecht nach Lavendel.",
+            "fr": "Ce savon sent la lavande.",
+            "uk": "Це мило пахне лавандою."
+          }
+        }
+      ],
+      "id": "876c2490-a7db-5547-9edf-97c259f1c959",
+      "translations": {
+        "pl": "mydło",
+        "es": "jabón",
+        "de": "Seife",
+        "fr": "savon",
+        "uk": "мило"
+      }
+    },
+    {
+      "term": "shampoo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We've run out of shampoo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "3d964408-d2c7-521a-8552-41f98472d1f5",
+          "translations": {
+            "pl": "Skończył się szampon.",
+            "es": "Se ha acabado el champú.",
+            "de": "Das Shampoo ist leer.",
+            "fr": "Il n'y a plus de shampooing.",
+            "uk": "Шампунь закінчився."
+          }
+        }
+      ],
+      "id": "0261b776-2b3f-52d5-86fb-53134fd70189",
+      "translations": {
+        "pl": "szampon",
+        "es": "champú",
+        "de": "Shampoo",
+        "fr": "shampooing",
+        "uk": "шампунь"
+      }
+    },
+    {
+      "term": "toothbrush",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I forgot to pack my toothbrush.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 30
+            }
+          ],
+          "id": "2dc9670c-1a32-53f2-bb2a-1f2d3cdcaf6b",
+          "translations": {
+            "pl": "Zapomniałem spakować szczoteczkę do zębów.",
+            "es": "He olvidado meter en la maleta el cepillo de dientes.",
+            "de": "Ich habe vergessen, meine Zahnbürste einzupacken.",
+            "fr": "J'ai oublié d'emporter ma brosse à dents.",
+            "uk": "Я забув спакувати зубну щітку."
+          }
+        }
+      ],
+      "id": "4eb33995-c091-5dad-95ad-e7d572815281",
+      "translations": {
+        "pl": "szczoteczka do zębów",
+        "es": "cepillo de dientes",
+        "de": "Zahnbürste",
+        "fr": "brosse à dents",
+        "uk": "зубна щітка"
+      }
+    },
+    {
+      "term": "toothpaste",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This toothpaste tastes of strawberries.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "bcbb5054-0372-56c7-a72c-9c5fe06e0c06",
+          "translations": {
+            "pl": "Ta pasta do zębów smakuje truskawkami.",
+            "es": "Esta pasta de dientes sabe a fresa.",
+            "de": "Diese Zahnpasta schmeckt nach Erdbeeren.",
+            "fr": "Ce dentifrice a un goût de fraise.",
+            "uk": "Ця зубна паста на смак як полуниця."
+          }
+        }
+      ],
+      "id": "09f8d172-be69-57a4-9599-703e7b673f4c",
+      "translations": {
+        "pl": "pasta do zębów",
+        "es": "pasta de dientes",
+        "de": "Zahnpasta",
+        "fr": "dentifrice",
+        "uk": "зубна паста"
+      }
+    },
+    {
+      "term": "leave the house",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Before you leave the house, turn off the light.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 26
+            }
+          ],
+          "id": "2dd8af7a-e6bc-5e22-9265-170a2d18a2f5",
+          "translations": {
+            "pl": "Zanim wyjdziesz z domu, zgaś światło.",
+            "es": "Antes de salir de casa, apaga la luz.",
+            "de": "Bevor wir aus dem Haus gehen, machen wir das Licht aus.",
+            "fr": "Avant de sortir de la maison, éteins la lumière.",
+            "uk": "Перш ніж виходити з дому, вимкни світло."
+          }
+        }
+      ],
+      "id": "d71e1605-3d59-5c0d-a194-98aec2cec635",
+      "translations": {
+        "pl": "wychodzić z domu",
+        "es": "salir de casa",
+        "de": "aus dem Haus gehen",
+        "fr": "sortir de la maison",
+        "uk": "виходити з дому"
+      }
+    },
+    {
+      "term": "come back",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "What time do you want to come back?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 34
+            }
+          ],
+          "id": "eda9dcc4-61c0-5e9b-9718-8c8cb94f14e4",
+          "translations": {
+            "pl": "O której chcesz wrócić?",
+            "es": "¿A qué hora quieres volver?",
+            "de": "Wann willst du zurückkommen?",
+            "fr": "À quelle heure veux-tu revenir ?",
+            "uk": "О котрій ти хочеш повернутися?"
+          }
+        }
+      ],
+      "id": "ab144201-f6ad-5d4e-aafb-b3f94a5148e9",
+      "translations": {
+        "pl": "wracać",
+        "es": "volver",
+        "de": "zurückkommen",
+        "fr": "revenir",
+        "uk": "повертатися"
+      }
+    },
+    {
+      "term": "start",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We can start without him.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "5f01b205-1084-5fce-85e6-0d431783f6de",
+          "translations": {
+            "pl": "Możemy zacząć bez niego.",
+            "es": "Podemos empezar sin él.",
+            "de": "Wir können ohne ihn anfangen.",
+            "fr": "Nous pouvons commencer sans lui.",
+            "uk": "Ми можемо почати без нього."
+          }
+        }
+      ],
+      "id": "7cbeee32-ef04-59b7-ac7b-c3fa55f12f68",
+      "translations": {
+        "pl": "zaczynać",
+        "es": "empezar",
+        "de": "anfangen",
+        "fr": "commencer",
+        "uk": "починати"
+      }
+    },
+    {
+      "term": "finish",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I must finish this report before lunch.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 13
+            }
+          ],
+          "id": "4acfa242-8085-5951-b669-8408749b5930",
+          "translations": {
+            "pl": "Muszę skończyć ten raport przed obiadem.",
+            "es": "Tengo que terminar este informe antes de comer.",
+            "de": "Ich muss diesen Bericht vor dem Mittagessen beenden.",
+            "fr": "Je dois finir ce rapport avant le déjeuner.",
+            "uk": "Мені треба закінчити цей звіт до обіду."
+          }
+        }
+      ],
+      "id": "f18d6eb4-ccc4-595f-8ee8-3096d5968c0d",
+      "translations": {
+        "pl": "kończyć",
+        "es": "terminar",
+        "de": "beenden",
+        "fr": "finir",
+        "uk": "закінчувати"
+      }
+    },
+    {
+      "term": "be late",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hurry up, I don't want to be late.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "a4589433-5a43-51ae-8a45-15159e57591f",
+          "translations": {
+            "pl": "Pośpiesz się, nie chcę się spóźnić.",
+            "es": "Date prisa, no quiero llegar tarde.",
+            "de": "Beeil dich, ich will nicht zu spät kommen.",
+            "fr": "Dépêche-toi, je ne veux pas être en retard.",
+            "uk": "Поспішай, я не хочу запізнюватися."
+          }
+        }
+      ],
+      "id": "6e6357ef-ab09-555c-8246-08ca16f4b925",
+      "translations": {
+        "pl": "spóźniać się",
+        "es": "llegar tarde",
+        "de": "zu spät kommen",
+        "fr": "être en retard",
+        "uk": "запізнюватися"
+      }
+    },
+    {
+      "term": "hurry",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She doesn't have to hurry, we have time.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 25
+            }
+          ],
+          "id": "cc66adb0-7cf1-5e68-8c9a-74b0390a94da",
+          "translations": {
+            "pl": "Nie musi się spieszyć, mamy czas.",
+            "es": "No tiene que darse prisa, hay tiempo.",
+            "de": "Sie muss sich nicht beeilen, wir haben Zeit.",
+            "fr": "Elle n'a pas besoin de se dépêcher, on a le temps.",
+            "uk": "Їй не треба поспішати, ми маємо час."
+          }
+        }
+      ],
+      "id": "054d7a96-4707-5375-8ceb-31dc51b60897",
+      "translations": {
+        "pl": "spieszyć się",
+        "es": "darse prisa",
+        "de": "sich beeilen",
+        "fr": "se dépêcher",
+        "uk": "поспішати"
+      }
+    },
+    {
+      "term": "forget",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I don't want to forget anything.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 22
+            }
+          ],
+          "id": "ae0d9a94-a756-527b-b90a-8bd4d16876b1",
+          "translations": {
+            "pl": "Nie chcę niczego zapomnieć.",
+            "es": "No quiero olvidar nada.",
+            "de": "Ich will nichts vergessen.",
+            "fr": "Je ne veux rien oublier.",
+            "uk": "Я не хочу нічого забути."
+          }
+        }
+      ],
+      "id": "0ac4d7c9-5efc-5d3b-9824-99a85ebacb89",
+      "translations": {
+        "pl": "zapominać",
+        "es": "olvidar",
+        "de": "vergessen",
+        "fr": "oublier",
+        "uk": "забувати"
+      }
+    },
+    {
+      "term": "remember",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's hard to remember all the surnames.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 21
+            }
+          ],
+          "id": "dab8edeb-11cc-5887-aba6-580917061fe8",
+          "translations": {
+            "pl": "Trudno pamiętać wszystkie nazwiska.",
+            "es": "Es difícil recordar todos los apellidos.",
+            "de": "Es ist schwer, sich an alle Nachnamen zu erinnern.",
+            "fr": "Il est difficile de se souvenir de tous les noms.",
+            "uk": "Важко пам'ятати всі прізвища."
+          }
+        }
+      ],
+      "id": "39169b54-f911-55ec-ac10-ed6f9e60ea69",
+      "translations": {
+        "pl": "pamiętać",
+        "es": "recordar",
+        "de": "sich erinnern",
+        "fr": "se souvenir",
+        "uk": "пам'ятати"
+      }
+    },
+    {
+      "term": "help",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Can you help me with this box?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 12
+            }
+          ],
+          "id": "afa67c2f-9927-5116-b597-5a65088e4777",
+          "translations": {
+            "pl": "Czy możesz mi pomóc z tym pudełkiem?",
+            "es": "¿Me puedes ayudar con esta caja?",
+            "de": "Kannst du mir mit dieser Kiste helfen?",
+            "fr": "Tu peux m'aider avec cette boîte ?",
+            "uk": "Можеш допомогти мені з цією коробкою?"
+          }
+        }
+      ],
+      "id": "7a2a124e-f4e1-5bad-ae38-bf280987dc99",
+      "translations": {
+        "pl": "pomagać",
+        "es": "ayudar",
+        "de": "helfen",
+        "fr": "aider",
+        "uk": "допомагати"
+      }
+    },
+    {
+      "term": "call",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I forgot to call my grandmother.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "3fb7873d-5ad3-5438-9ec6-060970e75c75",
+          "translations": {
+            "pl": "Zapomniałem zadzwonić do babci.",
+            "es": "Se me olvidó llamar a la abuela.",
+            "de": "Ich habe vergessen, Oma anzurufen.",
+            "fr": "J'ai oublié d'appeler ma grand-mère.",
+            "uk": "Я забув подзвонити бабусі."
+          }
+        }
+      ],
+      "id": "6d4df4ef-7f97-5f9b-8a13-3c093c5088e9",
+      "translations": {
+        "pl": "dzwonić",
+        "es": "llamar",
+        "de": "anrufen",
+        "fr": "appeler",
+        "uk": "дзвонити"
+      }
+    },
+    {
+      "term": "invite",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I want to invite the neighbours for coffee.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 16
+            }
+          ],
+          "id": "3574c1c7-1047-572a-963c-494569eb5b32",
+          "translations": {
+            "pl": "Chcę zaprosić sąsiadów na kawę.",
+            "es": "Quiero invitar a los vecinos a un café.",
+            "de": "Ich will die Nachbarn zum Kaffee einladen.",
+            "fr": "Je veux inviter les voisins à prendre un café.",
+            "uk": "Я хочу запросити сусідів на каву."
+          }
+        }
+      ],
+      "id": "3104a379-68ae-5c77-aede-0cb2bb6ae8df",
+      "translations": {
+        "pl": "zapraszać",
+        "es": "invitar",
+        "de": "einladen",
+        "fr": "inviter",
+        "uk": "запрошувати"
+      }
+    },
+    {
+      "term": "break",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "During the break I go out into the sun.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 16
+            }
+          ],
+          "id": "8cd2c149-ef71-5c81-95e1-ecf9399f3dcc",
+          "translations": {
+            "pl": "W czasie przerwy wychodzę na słońce.",
+            "es": "En el descanso salgo a tomar el sol.",
+            "de": "In der Pause gehe ich in die Sonne.",
+            "fr": "Pendant la pause, je sors au soleil.",
+            "uk": "Під час перерви я виходжу на сонце."
+          }
+        }
+      ],
+      "id": "9b80c765-c40e-51d9-83fc-11990207e817",
+      "translations": {
+        "pl": "przerwa",
+        "es": "descanso",
+        "de": "Pause",
+        "fr": "pause",
+        "uk": "перерва"
+      }
+    },
+    {
+      "term": "daily schedule",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Our daily schedule is on the fridge.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 18
+            }
+          ],
+          "id": "18d4be19-4ee2-5f6f-b91f-687d043cd5cc",
+          "translations": {
+            "pl": "Na lodówce wisi nasz plan dnia.",
+            "es": "En la nevera está el horario del día.",
+            "de": "Am Kühlschrank hängt unser Tagesplan.",
+            "fr": "Le programme de la journée est sur le frigo.",
+            "uk": "На холодильнику висить наш розклад дня."
+          }
+        }
+      ],
+      "id": "0df64d0d-5553-5bdd-9908-e3589d40a6d7",
+      "translations": {
+        "pl": "plan dnia",
+        "es": "horario del día",
+        "de": "Tagesplan",
+        "fr": "programme de la journée",
+        "uk": "розклад дня"
+      }
+    },
+    {
+      "term": "home-cooked meal",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I miss a home-cooked meal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 25
+            }
+          ],
+          "id": "1f5dbc3d-e962-5a83-bb62-2a4770441f28",
+          "translations": {
+            "pl": "Tęsknię za domowym jedzeniem.",
+            "es": "Echo de menos la comida casera.",
+            "de": "Mir fehlt die Hausmannskost.",
+            "fr": "La cuisine maison me manque.",
+            "uk": "Я сумую за домашньою їжею."
+          }
+        }
+      ],
+      "id": "94e303eb-c1d7-59ac-9c3d-d1bf0e7e2993",
+      "translations": {
+        "pl": "domowe jedzenie",
+        "es": "comida casera",
+        "de": "Hausmannskost",
+        "fr": "cuisine maison",
+        "uk": "домашня їжа"
+      }
+    },
+    {
+      "term": "go to bed",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The children don't want to go to bed.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 36
+            }
+          ],
+          "id": "38caab13-c3e8-522a-9b36-f1e4916c2f8c",
+          "translations": {
+            "pl": "Dzieci nie chcą iść spać.",
+            "es": "Los niños no quieren acostarse.",
+            "de": "Die Kinder wollen nicht ins Bett gehen.",
+            "fr": "Les enfants ne veulent pas se coucher.",
+            "uk": "Діти не хочуть лягати спати."
+          }
+        }
+      ],
+      "id": "0435289d-9beb-575a-86b6-f8fb5c7fb8cd",
+      "translations": {
+        "pl": "iść spać",
+        "es": "acostarse",
+        "de": "ins Bett gehen",
+        "fr": "se coucher",
+        "uk": "лягати спати"
+      }
+    },
+    {
+      "term": "fall asleep",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He reads to fall asleep faster.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 23
+            }
+          ],
+          "id": "2141b4ba-116f-595c-bada-832af3cb176a",
+          "translations": {
+            "pl": "Czyta, żeby szybciej zasnąć.",
+            "es": "Lee para dormirse antes.",
+            "de": "Er liest, um schneller einzuschlafen.",
+            "fr": "Il lit pour s'endormir plus vite.",
+            "uk": "Він читає, щоб швидше заснути."
+          }
+        }
+      ],
+      "id": "fd957bae-7967-5a2e-bf54-061a655669be",
+      "translations": {
+        "pl": "zasypiać",
+        "es": "dormirse",
+        "de": "einschlafen",
+        "fr": "s'endormir",
+        "uk": "засинати"
+      }
+    },
+    {
+      "term": "meet friends",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "On Fridays he likes to meet friends.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 35
+            }
+          ],
+          "id": "175a595e-4ccb-5cc4-b886-8b6c1d11bd52",
+          "translations": {
+            "pl": "W piątki lubi spotykać się z przyjaciółmi.",
+            "es": "Los viernes le gusta quedar con amigos.",
+            "de": "Freitags will er Freunde treffen.",
+            "fr": "Le vendredi, il aime retrouver des amis.",
+            "uk": "У п'ятницю він любить зустрічатися з друзями."
+          }
+        }
+      ],
+      "id": "fbf44c5e-a036-5e31-8bfc-b53a261bdf12",
+      "translations": {
+        "pl": "spotykać się z przyjaciółmi",
+        "es": "quedar con amigos",
+        "de": "Freunde treffen",
+        "fr": "retrouver des amis",
+        "uk": "зустрічатися з друзями"
+      }
+    },
+    {
+      "term": "dream",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I had a very strange dream.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "7617ff19-1f5e-5fcb-922d-0a445d13cc48",
+          "translations": {
+            "pl": "Miałem bardzo dziwny sen.",
+            "es": "Anoche tuve un sueño muy raro.",
+            "de": "Ich hatte einen sehr seltsamen Traum.",
+            "fr": "J'ai fait un rêve très étrange.",
+            "uk": "Мені наснився дуже дивний сон."
+          }
+        }
+      ],
+      "id": "ee511689-b1ce-5c71-a3de-0af0aeec4d4c",
+      "translations": {
+        "pl": "sen (marzenie senne)",
+        "es": "sueño",
+        "de": "Traum",
+        "fr": "rêve",
+        "uk": "сон"
+      }
+    },
+    {
+      "term": "usually",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I usually have lunch at two.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "a513abff-3f6a-53b6-96bc-70fb3ce19025",
+          "translations": {
+            "pl": "Zwykle jem obiad o drugiej.",
+            "es": "Yo normalmente como a las dos.",
+            "de": "Ich esse normalerweise um zwei zu Mittag.",
+            "fr": "D'habitude, je déjeune à deux heures.",
+            "uk": "Зазвичай я обідаю о другій."
+          }
+        }
+      ],
+      "id": "a7911f72-8ca6-5f07-9770-12a246a164c3",
+      "translations": {
+        "pl": "zwykle",
+        "es": "normalmente",
+        "de": "normalerweise",
+        "fr": "d'habitude",
+        "uk": "зазвичай"
+      }
+    },
+    {
+      "term": "often",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I often work from home.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 7
+            }
+          ],
+          "id": "a5a2b3c4-2024-5e7d-a872-a1f3666eebe2",
+          "translations": {
+            "pl": "Często pracuję z domu.",
+            "es": "Trabajo a menudo desde casa.",
+            "de": "Ich arbeite oft von zu Hause.",
+            "fr": "Je travaille souvent de chez moi.",
+            "uk": "Я часто працюю з дому."
+          }
+        }
+      ],
+      "id": "fe2fbd34-25cf-5d2a-b9b8-462d1f43c58a",
+      "translations": {
+        "pl": "często",
+        "es": "a menudo",
+        "de": "oft",
+        "fr": "souvent",
+        "uk": "часто"
+      }
+    },
+    {
+      "term": "sometimes",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I sometimes fall asleep on the sofa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 11
+            }
+          ],
+          "id": "703be904-5434-5ee5-97a5-99a0a931d0d9",
+          "translations": {
+            "pl": "Czasami zasypiam na kanapie.",
+            "es": "Me duermo a veces en el sofá.",
+            "de": "Ich schlafe manchmal auf dem Sofa ein.",
+            "fr": "Je m'endors parfois sur le canapé.",
+            "uk": "Я іноді засинаю на дивані."
+          }
+        }
+      ],
+      "id": "b295c0c5-df20-5119-b41b-3c5d805145f2",
+      "translations": {
+        "pl": "czasami",
+        "es": "a veces",
+        "de": "manchmal",
+        "fr": "parfois",
+        "uk": "іноді"
+      }
+    },
+    {
+      "term": "rarely",
+      "kind": "WORD",
+      "partOfSpeech": "ADVERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We rarely watch the news.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 9
+            }
+          ],
+          "id": "5c6c6f0a-b69b-53cb-b48f-bfbaf7ea0ad6",
+          "translations": {
+            "pl": "Rzadko oglądamy wiadomości.",
+            "es": "Nosotros raramente vemos las noticias.",
+            "de": "Wir sehen selten Nachrichten.",
+            "fr": "Nous regardons rarement les informations.",
+            "uk": "Ми рідко дивимося новини."
+          }
+        }
+      ],
+      "id": "592633a8-9b18-58b3-a9d3-6f42c6cecad3",
+      "translations": {
+        "pl": "rzadko",
+        "es": "raramente",
+        "de": "selten",
+        "fr": "rarement",
+        "uk": "рідко"
+      }
+    },
+    {
+      "term": "every day",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I learn ten words every day.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "8b85a985-d64d-5031-aaf4-463dc7b9447f",
+          "translations": {
+            "pl": "Codziennie uczę się dziesięciu słówek.",
+            "es": "Aprendo diez palabras todos los días.",
+            "de": "Ich lerne jeden Tag zehn Wörter.",
+            "fr": "J'apprends dix mots tous les jours.",
+            "uk": "Щодня я вчу десять слів."
+          }
+        }
+      ],
+      "id": "69226753-224a-55a5-8464-a97d6bdd3306",
+      "translations": {
+        "pl": "codziennie",
+        "es": "todos los días",
+        "de": "jeden Tag",
+        "fr": "tous les jours",
+        "uk": "щодня"
+      }
+    }
+  ]
+}
