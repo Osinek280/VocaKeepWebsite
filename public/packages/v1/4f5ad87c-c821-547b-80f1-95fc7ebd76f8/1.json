@@ -1,0 +1,1524 @@
+{
+  "packageId": "4f5ad87c-c821-547b-80f1-95fc7ebd76f8",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "o computador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Está muito lento o computador.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 29
+            }
+          ],
+          "id": "6de60526-bc54-550f-bfcb-7d26a02a1057",
+          "translations": {
+            "pl": "Komputer jest wolny i trzeba go wymienić.",
+            "en": "The computer is slow and needs replacing.",
+            "es": "Va muy lento el ordenador.",
+            "de": "Der Computer ist langsam und muss ersetzt werden.",
+            "fr": "L'ordinateur est lent, il faut le changer.",
+            "uk": "Комп'ютер повільний, його треба замінити."
+          }
+        }
+      ],
+      "id": "49d78d49-dd90-5c38-9f7a-115b57ae592d",
+      "translations": {
+        "pl": "komputer",
+        "en": "computer",
+        "es": "ordenador",
+        "de": "Computer",
+        "fr": "ordinateur",
+        "uk": "комп'ютер"
+      }
+    },
+    {
+      "term": "o portátil",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Levo para a cafetaria o portátil.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 32
+            }
+          ],
+          "id": "2b11da15-aa51-5d05-a003-768dfcee16b7",
+          "translations": {
+            "pl": "Biorę laptopa do kawiarni.",
+            "en": "I take my laptop to the café.",
+            "es": "Me llevo a la cafetería el portátil.",
+            "de": "Ich nehme meinen Laptop mit ins Café.",
+            "fr": "J'emporte mon ordinateur portable au café.",
+            "uk": "Я беру ноутбук до кав'ярні."
+          }
+        }
+      ],
+      "id": "e3e9b4f4-2acb-56ae-90c4-d94e7029d0aa",
+      "translations": {
+        "pl": "laptop",
+        "en": "laptop",
+        "es": "portátil",
+        "de": "Laptop",
+        "fr": "ordinateur portable",
+        "uk": "ноутбук"
+      }
+    },
+    {
+      "term": "o ecrã",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Está partido o ecrã do telemóvel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 19
+            }
+          ],
+          "id": "1b8ddd15-3b82-5110-8175-420d879fedf4",
+          "translations": {
+            "pl": "Ekran telefonu jest pęknięty.",
+            "en": "The phone screen is cracked.",
+            "es": "Está rota la pantalla del móvil.",
+            "de": "Der Bildschirm des Handys ist gesprungen.",
+            "fr": "L'écran du téléphone est fissuré.",
+            "uk": "Екран телефону тріснув."
+          }
+        }
+      ],
+      "id": "d05342bf-b55e-535a-a667-f6e17ee737be",
+      "translations": {
+        "pl": "ekran",
+        "en": "screen",
+        "es": "pantalla",
+        "de": "Bildschirm",
+        "fr": "écran",
+        "uk": "екран"
+      }
+    },
+    {
+      "term": "o teclado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Entornei café no teclado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "9de656c3-68be-5623-b1e1-b8ccf2b3ab01",
+          "translations": {
+            "pl": "Wylałem kawę na klawiaturę.",
+            "en": "I spilt coffee on the keyboard.",
+            "es": "Se me cayó el café en el teclado.",
+            "de": "Ich habe Kaffee über die Tastatur geschüttet.",
+            "fr": "J'ai renversé du café sur le clavier.",
+            "uk": "Я пролив каву на клавіатуру."
+          }
+        }
+      ],
+      "id": "9b93241a-03da-53a2-a830-321f96b3a94d",
+      "translations": {
+        "pl": "klawiatura",
+        "en": "keyboard",
+        "es": "teclado",
+        "de": "Tastatur",
+        "fr": "clavier",
+        "uk": "клавіатура"
+      }
+    },
+    {
+      "term": "o tapete do rato",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Está sujo o tapete do rato.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 26
+            }
+          ],
+          "id": "01a8ccb9-e06f-52f7-a811-8402c29df1af",
+          "translations": {
+            "pl": "Podkładka pod myszkę jest brudna.",
+            "en": "The mouse pad is dirty.",
+            "es": "Está sucia la alfombrilla del ratón.",
+            "de": "Das Mauspad ist schmutzig.",
+            "fr": "Le tapis de souris est sale.",
+            "uk": "Килимок для миші брудний."
+          }
+        }
+      ],
+      "id": "fc108d84-5e91-565c-8541-0c2ec59f7a78",
+      "translations": {
+        "pl": "podkładka pod myszkę",
+        "en": "mouse pad",
+        "es": "alfombrilla del ratón",
+        "de": "Mauspad",
+        "fr": "tapis de souris",
+        "uk": "килимок для миші"
+      }
+    },
+    {
+      "term": "a impressora",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não há papel na impressora.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 26
+            }
+          ],
+          "id": "34bfd455-c305-563a-9f66-3882959c5c5a",
+          "translations": {
+            "pl": "W drukarce nie ma papieru.",
+            "en": "There's no paper in the printer.",
+            "es": "No queda papel en la impresora.",
+            "de": "Im Drucker ist kein Papier.",
+            "fr": "Il n'y a plus de papier dans l'imprimante.",
+            "uk": "У принтері немає паперу."
+          }
+        }
+      ],
+      "id": "2ada16c8-2c49-57f3-99ab-edff66bb9350",
+      "translations": {
+        "pl": "drukarka",
+        "en": "printer",
+        "es": "impresora",
+        "de": "Drucker",
+        "fr": "imprimante",
+        "uk": "принтер"
+      }
+    },
+    {
+      "term": "o telemóvel",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No cinema desliga o telemóvel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 29
+            }
+          ],
+          "id": "2b6592fb-413e-55d6-bb09-80697521c59f",
+          "translations": {
+            "pl": "Wyłącz telefon komórkowy w kinie.",
+            "en": "Switch off your mobile phone in the cinema.",
+            "es": "En el cine apaga el móvil.",
+            "de": "Schalte im Kino dein Handy aus.",
+            "fr": "Éteins ton téléphone portable au cinéma.",
+            "uk": "Вимкни мобільний телефон у кіно."
+          }
+        }
+      ],
+      "id": "fa4628e1-861b-5530-9def-837f591cdefa",
+      "translations": {
+        "pl": "telefon komórkowy",
+        "en": "mobile phone",
+        "es": "móvil",
+        "de": "Handy",
+        "fr": "téléphone portable",
+        "uk": "мобільний телефон"
+      }
+    },
+    {
+      "term": "o carregador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Emprestas-me o carregador?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 25
+            }
+          ],
+          "id": "f8279f07-92ce-5de7-88ed-fde949b7b970",
+          "translations": {
+            "pl": "Pożyczysz mi ładowarkę?",
+            "en": "Can you lend me your charger?",
+            "es": "¿Me prestas el cargador?",
+            "de": "Leihst du mir dein Ladegerät?",
+            "fr": "Tu me prêtes ton chargeur ?",
+            "uk": "Позичиш мені зарядний пристрій?"
+          }
+        }
+      ],
+      "id": "ec9e138d-a3ad-55cd-94da-45504381d0f6",
+      "translations": {
+        "pl": "ładowarka",
+        "en": "charger",
+        "es": "cargador",
+        "de": "Ladegerät",
+        "fr": "chargeur",
+        "uk": "зарядний пристрій"
+      }
+    },
+    {
+      "term": "a bateria",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dura-me o dia todo a bateria.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "0d5a7e8f-ffa6-5a40-b70d-2a73de1d222c",
+          "translations": {
+            "pl": "Bateria wystarcza na cały dzień.",
+            "en": "The battery lasts all day.",
+            "es": "Todo el día me dura la batería.",
+            "de": "Der Akku hält den ganzen Tag.",
+            "fr": "La batterie tient toute la journée.",
+            "uk": "Акумулятора вистачає на цілий день."
+          }
+        }
+      ],
+      "id": "60cde1ff-02c3-5395-b88e-cd58b4fda961",
+      "translations": {
+        "pl": "bateria",
+        "en": "battery",
+        "es": "batería",
+        "de": "Akku",
+        "fr": "batterie",
+        "uk": "акумулятор"
+      }
+    },
+    {
+      "term": "os auscultadores",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No comboio uso sempre auscultadores.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 35
+            }
+          ],
+          "id": "7aec0d21-8567-5c1b-b02e-babc01d71149",
+          "translations": {
+            "pl": "W pociągu zawsze mam na uszach słuchawki.",
+            "en": "I always wear headphones on the train.",
+            "es": "En el tren siempre llevo auriculares.",
+            "de": "Im Zug trage ich immer Kopfhörer.",
+            "fr": "Dans le train, je mets toujours des écouteurs.",
+            "uk": "У поїзді я завжди в навушниках."
+          }
+        }
+      ],
+      "id": "6603624e-6a91-59a9-bf65-aaf61dc47603",
+      "translations": {
+        "pl": "słuchawki",
+        "en": "headphones",
+        "es": "auriculares",
+        "de": "Kopfhörer",
+        "fr": "écouteurs",
+        "uk": "навушники"
+      }
+    },
+    {
+      "term": "a câmara",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Liga a câmara durante a chamada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 13
+            }
+          ],
+          "id": "eb9a5a2a-3740-510c-99f2-d095c605a1be",
+          "translations": {
+            "pl": "Podczas rozmowy włącz kamerę.",
+            "en": "Turn on your camera during the call.",
+            "es": "Enciende la cámara durante la llamada.",
+            "de": "Schalte während des Gesprächs die Kamera ein.",
+            "fr": "Allume la caméra pendant l'appel.",
+            "uk": "Увімкни камеру під час розмови."
+          }
+        }
+      ],
+      "id": "c40434d4-c42d-5c28-9722-f7458cb303af",
+      "translations": {
+        "pl": "aparat; kamera",
+        "en": "camera",
+        "es": "cámara",
+        "de": "Kamera",
+        "fr": "caméra",
+        "uk": "камера"
+      }
+    },
+    {
+      "term": "o tablet",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A minha tia lê o jornal no tablet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 33
+            }
+          ],
+          "id": "b87d64b6-beab-591e-8045-db3479a86a6a",
+          "translations": {
+            "pl": "Moja ciocia czyta gazetę na tablecie.",
+            "en": "My aunt reads the news on a tablet computer.",
+            "es": "Mi tía lee el periódico en la tableta.",
+            "de": "Meine Tante liest die Zeitung auf dem Tablet.",
+            "fr": "Ma tante lit le journal sur sa tablette.",
+            "uk": "Моя тітка читає газету на планшеті."
+          }
+        }
+      ],
+      "id": "9d120394-8b2d-576f-9dff-9adaaa0248f0",
+      "translations": {
+        "pl": "tablet",
+        "en": "tablet computer",
+        "es": "tableta",
+        "de": "Tablet",
+        "fr": "tablette",
+        "uk": "планшет"
+      }
+    },
+    {
+      "term": "a Internet",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na aldeia é lenta a Internet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "577f789b-f3a8-53dc-bfde-338f4f4ed3d0",
+          "translations": {
+            "pl": "Na wsi internet działa wolno.",
+            "en": "In the village the internet is slow.",
+            "es": "En el pueblo va lento el internet.",
+            "de": "Im Dorf ist das Internet langsam.",
+            "fr": "Au village, Internet est lent.",
+            "uk": "У селі інтернет повільний."
+          }
+        }
+      ],
+      "id": "5d8d4fd9-6c93-5ece-a05f-1f111a660342",
+      "translations": {
+        "pl": "internet",
+        "en": "the internet",
+        "es": "internet",
+        "de": "Internet",
+        "fr": "Internet",
+        "uk": "інтернет"
+      }
+    },
+    {
+      "term": "o site",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A morada está no nosso site.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 27
+            }
+          ],
+          "id": "ca21d2c5-af8f-5f57-ab48-4433d1e76a66",
+          "translations": {
+            "pl": "Adres jest na naszej stronie internetowej.",
+            "en": "The address is on our website.",
+            "es": "La dirección está en nuestra página web.",
+            "de": "Die Adresse steht auf unserer Website.",
+            "fr": "L'adresse est sur notre site web.",
+            "uk": "Адреса є на нашому вебсайті."
+          }
+        }
+      ],
+      "id": "29ede2b2-ae6f-5664-9aa4-c69b35dd5bc5",
+      "translations": {
+        "pl": "strona internetowa",
+        "en": "website",
+        "es": "página web",
+        "de": "Website",
+        "fr": "site web",
+        "uk": "вебсайт"
+      }
+    },
+    {
+      "term": "o e-mail",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mandei-te um e-mail com a morada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "a0eeba7a-5555-5a8d-838d-e533ad2a76b7",
+          "translations": {
+            "pl": "Wysłałam ci e-mail z adresem.",
+            "en": "I've sent you an email with the address.",
+            "es": "Te he mandado un correo electrónico con la dirección.",
+            "de": "Ich habe dir eine E-Mail mit der Adresse geschickt.",
+            "fr": "Je t'ai envoyé un e-mail avec l'adresse.",
+            "uk": "Я надіслала тобі електронний лист з адресою."
+          }
+        }
+      ],
+      "id": "a6d32621-1e76-5d74-8092-975db081687b",
+      "translations": {
+        "pl": "e-mail",
+        "en": "email",
+        "es": "correo electrónico",
+        "de": "E-Mail",
+        "fr": "e-mail",
+        "uk": "електронний лист"
+      }
+    },
+    {
+      "term": "a mensagem",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Deixou-me uma mensagem de voz.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "49dce1fd-3055-53cc-ae54-d6433133f3aa",
+          "translations": {
+            "pl": "Zostawiła mi wiadomość głosową.",
+            "en": "She left me a voice message.",
+            "es": "Me ha dejado un mensaje de voz.",
+            "de": "Sie hat mir eine Nachricht hinterlassen.",
+            "fr": "Elle m'a laissé un message vocal.",
+            "uk": "Вона залишила мені голосове повідомлення."
+          }
+        }
+      ],
+      "id": "7fa9453f-ee67-5e70-846d-0684ae1b5d82",
+      "translations": {
+        "pl": "wiadomość",
+        "en": "message",
+        "es": "mensaje",
+        "de": "Nachricht",
+        "fr": "message",
+        "uk": "повідомлення"
+      }
+    },
+    {
+      "term": "a palavra-passe",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não dês a ninguém a palavra-passe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 33
+            }
+          ],
+          "id": "4eb0d56b-3eb4-5698-b057-241315d2deea",
+          "translations": {
+            "pl": "Nikomu nie podawaj hasła.",
+            "en": "Don't give your password to anyone.",
+            "es": "No le des a nadie la contraseña.",
+            "de": "Gib niemandem dein Passwort.",
+            "fr": "Ne donne ton mot de passe à personne.",
+            "uk": "Нікому не давай свій пароль."
+          }
+        }
+      ],
+      "id": "fb81f637-2364-595f-9d0c-ea23a0030828",
+      "translations": {
+        "pl": "hasło",
+        "en": "password",
+        "es": "contraseña",
+        "de": "Passwort",
+        "fr": "mot de passe",
+        "uk": "пароль"
+      }
+    },
+    {
+      "term": "o utilizador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada utilizador tem o seu próprio perfil.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "c46baf6f-1694-5ff2-a75a-e9fffb893651",
+          "translations": {
+            "pl": "Każdy użytkownik ma własny profil.",
+            "en": "Each user has their own profile.",
+            "es": "Cada usuario tiene su propio perfil.",
+            "de": "Jeder Benutzer hat ein eigenes Profil.",
+            "fr": "Chaque utilisateur a son propre profil.",
+            "uk": "Кожен користувач має власний профіль."
+          }
+        }
+      ],
+      "id": "4d3900fd-b568-58da-9f4f-e95dd3865061",
+      "translations": {
+        "pl": "użytkownik",
+        "en": "user",
+        "es": "usuario",
+        "de": "Benutzer",
+        "fr": "utilisateur",
+        "uk": "користувач"
+      }
+    },
+    {
+      "term": "as redes sociais",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Passas demasiado tempo nas redes sociais.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 40
+            }
+          ],
+          "id": "10da9dbe-34da-5288-9a83-44628da118cb",
+          "translations": {
+            "pl": "Spędzasz za dużo czasu w mediach społecznościowych.",
+            "en": "You spend too much time on social media.",
+            "es": "Pasas demasiado tiempo en las redes sociales.",
+            "de": "Soziale Medien nehmen dir zu viel Zeit.",
+            "fr": "Tu passes trop de temps sur les réseaux sociaux.",
+            "uk": "Ти проводиш забагато часу в соціальних мережах."
+          }
+        }
+      ],
+      "id": "5101d15e-2cb2-53d5-bbf3-33975a78c785",
+      "translations": {
+        "pl": "media społecznościowe",
+        "en": "social media",
+        "es": "redes sociales",
+        "de": "soziale Medien",
+        "fr": "réseaux sociaux",
+        "uk": "соціальні мережі"
+      }
+    },
+    {
+      "term": "o vídeo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Gravámos um vídeo para os avós.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "ce93a533-fdab-5699-8b2a-18e2a7047fd6",
+          "translations": {
+            "pl": "Nagraliśmy wideo dla dziadków.",
+            "en": "We recorded a video for our grandparents.",
+            "es": "Grabamos un vídeo para los abuelos.",
+            "de": "Wir haben ein Video für unsere Großeltern aufgenommen.",
+            "fr": "Nous avons enregistré une vidéo pour nos grands-parents.",
+            "uk": "Ми записали відео для бабусі й дідуся."
+          }
+        }
+      ],
+      "id": "9f8211c6-8910-506b-991d-300490cf6cd7",
+      "translations": {
+        "pl": "wideo",
+        "en": "video",
+        "es": "vídeo",
+        "de": "Video",
+        "fr": "vidéo",
+        "uk": "відео"
+      }
+    },
+    {
+      "term": "a ligação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Clica na ligação da mensagem.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "d8634e30-09a8-514c-8562-b3c5ab737f62",
+          "translations": {
+            "pl": "Kliknij link w wiadomości.",
+            "en": "Click on the link in the message.",
+            "es": "Haz clic en el enlace del mensaje.",
+            "de": "Klick auf den Link in der Nachricht.",
+            "fr": "Clique sur le lien dans le message.",
+            "uk": "Натисни на посилання в повідомленні."
+          }
+        }
+      ],
+      "id": "663f7c05-9cb9-5b17-842f-bf326612f0e4",
+      "translations": {
+        "pl": "link",
+        "en": "link",
+        "es": "enlace",
+        "de": "Link",
+        "fr": "lien",
+        "uk": "посилання"
+      }
+    },
+    {
+      "term": "as notícias",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Primeiro leio as notícias de desporto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 25
+            }
+          ],
+          "id": "25f5006c-5bd2-5cdc-9634-25edfb7fcb21",
+          "translations": {
+            "pl": "Najpierw czytam wiadomości sportowe.",
+            "en": "I read the sports news first.",
+            "es": "Primero leo las noticias de deporte.",
+            "de": "Zuerst lese ich die Neuigkeiten aus dem Sport.",
+            "fr": "Je lis d'abord les actualités sportives.",
+            "uk": "Спочатку я читаю новини спорту."
+          }
+        }
+      ],
+      "id": "8cadcc7e-7877-54ee-a4af-742fcf21f501",
+      "translations": {
+        "pl": "wiadomości; aktualności",
+        "en": "news",
+        "es": "noticias",
+        "de": "Neuigkeiten",
+        "fr": "actualités",
+        "uk": "новини"
+      }
+    },
+    {
+      "term": "o motor de busca",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Escreve o nome do hotel no motor de busca.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 41
+            }
+          ],
+          "id": "b03a78a0-b268-5df1-b99e-21b8003b503c",
+          "translations": {
+            "pl": "Wpisz nazwę hotelu w wyszukiwarkę.",
+            "en": "Type the hotel's name into the search engine.",
+            "es": "Escribe el nombre del hotel en el buscador.",
+            "de": "Gib den Namen des Hotels in die Suchmaschine ein.",
+            "fr": "Tape le nom de l'hôtel dans le moteur de recherche.",
+            "uk": "Введи назву готелю в пошукову систему."
+          }
+        }
+      ],
+      "id": "3f81ea03-bfbe-5df6-b486-24c8f3990ef7",
+      "translations": {
+        "pl": "wyszukiwarka",
+        "en": "search engine",
+        "es": "buscador",
+        "de": "Suchmaschine",
+        "fr": "moteur de recherche",
+        "uk": "пошукова система"
+      }
+    },
+    {
+      "term": "o programa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este programa corrige os erros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 13
+            }
+          ],
+          "id": "90ac88d0-0ed7-5537-8f10-ac05386312f4",
+          "translations": {
+            "pl": "Ten program poprawia błędy.",
+            "en": "This program corrects mistakes.",
+            "es": "Este programa corrige los errores.",
+            "de": "Dieses Programm korrigiert Fehler.",
+            "fr": "Ce programme corrige les erreurs.",
+            "uk": "Ця програма виправляє помилки."
+          }
+        }
+      ],
+      "id": "7246bfd3-d6cc-5311-857e-e8d261e5eb6d",
+      "translations": {
+        "pl": "program",
+        "en": "program",
+        "es": "programa",
+        "de": "Programm",
+        "fr": "programme",
+        "uk": "програма"
+      }
+    },
+    {
+      "term": "a aplicação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta aplicação tem mapas sem ligação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 14
+            }
+          ],
+          "id": "cddc2c5f-d1c9-535f-826f-c1b6641b82ba",
+          "translations": {
+            "pl": "W tej aplikacji są mapy bez internetu.",
+            "en": "This app has offline maps.",
+            "es": "Esta aplicación tiene mapas sin conexión.",
+            "de": "Diese App hat Karten ohne Internet.",
+            "fr": "Cette application a des cartes hors ligne.",
+            "uk": "Цей застосунок має карти без інтернету."
+          }
+        }
+      ],
+      "id": "25392de8-3f8e-5df7-b874-df3c98935c49",
+      "translations": {
+        "pl": "aplikacja",
+        "en": "app",
+        "es": "aplicación",
+        "de": "App",
+        "fr": "application",
+        "uk": "застосунок"
+      }
+    },
+    {
+      "term": "o ficheiro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não consigo abrir este ficheiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "9320262a-bb56-5bc1-b586-83e064e33aff",
+          "translations": {
+            "pl": "Nie mogę otworzyć tego pliku.",
+            "en": "I can't open this file.",
+            "es": "No puedo abrir este archivo.",
+            "de": "Ich kann diese Datei nicht öffnen.",
+            "fr": "Je n'arrive pas à ouvrir ce fichier.",
+            "uk": "Я не можу відкрити цей файл."
+          }
+        }
+      ],
+      "id": "b7ac261a-9c62-521f-b1ff-451cc70dbc48",
+      "translations": {
+        "pl": "plik",
+        "en": "file",
+        "es": "archivo",
+        "de": "Datei",
+        "fr": "fichier",
+        "uk": "файл"
+      }
+    },
+    {
+      "term": "a pasta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "As fotografias estão na pasta «Férias».",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "2a35bdb1-69d6-57ee-9543-3bfffeb4ac8b",
+          "translations": {
+            "pl": "Zdjęcia są w folderze „Wakacje”.",
+            "en": "The photos are in the folder called \"Holidays\".",
+            "es": "Las fotos están en la carpeta «Vacaciones».",
+            "de": "Die Fotos sind im Ordner „Urlaub“.",
+            "fr": "Les photos sont dans le dossier « Vacances ».",
+            "uk": "Фото в папці «Відпустка»."
+          }
+        }
+      ],
+      "id": "54050453-8a9a-50b7-b42b-923f1ca3e051",
+      "translations": {
+        "pl": "folder",
+        "en": "folder",
+        "es": "carpeta",
+        "de": "Ordner",
+        "fr": "dossier",
+        "uk": "папка"
+      }
+    },
+    {
+      "term": "o documento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este documento tem vinte páginas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 14
+            }
+          ],
+          "id": "0acf0b0e-d318-59ae-955e-af3428aa052e",
+          "translations": {
+            "pl": "Ten dokument ma dwadzieścia stron.",
+            "en": "This document is twenty pages long.",
+            "es": "Este documento tiene veinte páginas.",
+            "de": "Dieses Dokument hat zwanzig Seiten.",
+            "fr": "Ce document a vingt pages.",
+            "uk": "Цей документ має двадцять сторінок."
+          }
+        }
+      ],
+      "id": "42372bf1-c90d-5dbb-a0ae-a4785247ca23",
+      "translations": {
+        "pl": "dokument",
+        "en": "document",
+        "es": "documento",
+        "de": "Dokument",
+        "fr": "document",
+        "uk": "документ"
+      }
+    },
+    {
+      "term": "o vírus informático",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Um vírus informático apagou todos os ficheiros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 20
+            }
+          ],
+          "id": "3ce80617-e64e-559c-be94-6cfde71206fd",
+          "translations": {
+            "pl": "Przez wirusa straciliśmy wszystkie pliki.",
+            "en": "We lost all our files because of a computer virus.",
+            "es": "Un virus informático borró todos los archivos.",
+            "de": "Ein Computervirus hat alle Dateien gelöscht.",
+            "fr": "Un virus informatique a effacé tous les fichiers.",
+            "uk": "Комп'ютерний вірус видалив усі файли."
+          }
+        }
+      ],
+      "id": "cde22c9a-0810-57f2-83f9-fbfcf1e8cc82",
+      "translations": {
+        "pl": "wirus",
+        "en": "computer virus",
+        "es": "virus informático",
+        "de": "Computervirus",
+        "fr": "virus informatique",
+        "uk": "комп'ютерний вірус"
+      }
+    },
+    {
+      "term": "o jogo de computador",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Deram-lhe um jogo de computador nos anos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 31
+            }
+          ],
+          "id": "64cedad1-dbde-5725-afcc-cf7920548649",
+          "translations": {
+            "pl": "Dostał na urodziny nową grę komputerową.",
+            "en": "He got a new computer game for his birthday.",
+            "es": "Le regalaron un videojuego por su cumpleaños.",
+            "de": "Er hat zum Geburtstag ein neues Computerspiel bekommen.",
+            "fr": "Il a reçu un jeu vidéo pour son anniversaire.",
+            "uk": "На день народження йому подарували комп'ютерну гру."
+          }
+        }
+      ],
+      "id": "6a3930a9-008d-5552-aa85-0f724a526ac1",
+      "translations": {
+        "pl": "gra komputerowa",
+        "en": "computer game",
+        "es": "videojuego",
+        "de": "Computerspiel",
+        "fr": "jeu vidéo",
+        "uk": "комп'ютерна гра"
+      }
+    },
+    {
+      "term": "ligar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não consigo ligar a televisão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "c396be60-e3d6-50cd-8aad-65146273b1ce",
+          "translations": {
+            "pl": "Nie mogę włączyć telewizora.",
+            "en": "I can't switch on the television.",
+            "es": "No puedo encender la tele.",
+            "de": "Ich kann den Fernseher nicht einschalten.",
+            "fr": "Je n'arrive pas à allumer la télé.",
+            "uk": "Я не можу ввімкнути телевізор."
+          }
+        }
+      ],
+      "id": "9cd51d8b-35ec-5253-84ec-b1ff90973562",
+      "translations": {
+        "pl": "włączać",
+        "en": "switch on",
+        "es": "encender",
+        "de": "einschalten",
+        "fr": "allumer",
+        "uk": "вмикати"
+      }
+    },
+    {
+      "term": "desligar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É preciso desligar o computador antes de sair.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 18
+            }
+          ],
+          "id": "93600982-c2d1-57fd-9903-b4d0ffb912bd",
+          "translations": {
+            "pl": "Przed wyjściem trzeba wyłączyć komputer.",
+            "en": "You must switch off the computer before leaving.",
+            "es": "Hay que apagar el ordenador antes de salir.",
+            "de": "Vor dem Gehen muss man den Computer ausschalten.",
+            "fr": "Il faut éteindre l'ordinateur avant de partir.",
+            "uk": "Перед виходом треба вимкнути комп'ютер."
+          }
+        }
+      ],
+      "id": "3aecbf62-bff0-537f-8f01-12e8df632bbb",
+      "translations": {
+        "pl": "wyłączać",
+        "en": "switch off",
+        "es": "apagar",
+        "de": "ausschalten",
+        "fr": "éteindre",
+        "uk": "вимикати"
+      }
+    },
+    {
+      "term": "guardar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Para guardar o ficheiro, clica aqui.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "b0af72fc-e22f-5afd-a16c-7af3c2cbd7f9",
+          "translations": {
+            "pl": "Aby zapisać plik, kliknij tutaj.",
+            "en": "To save a file, click here.",
+            "es": "Para guardar el archivo, haz clic aquí.",
+            "de": "Um die Datei zu speichern, klick hier.",
+            "fr": "Pour enregistrer le fichier, clique ici.",
+            "uk": "Щоб зберігати файл, натисни тут."
+          }
+        }
+      ],
+      "id": "0cffe912-a896-5f69-a843-900704bb15bd",
+      "translations": {
+        "pl": "zapisywać (plik)",
+        "en": "save a file",
+        "es": "guardar",
+        "de": "speichern",
+        "fr": "enregistrer",
+        "uk": "зберігати"
+      }
+    },
+    {
+      "term": "apagar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quero apagar fotografias antigas do telemóvel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 12
+            }
+          ],
+          "id": "0d07fffc-e990-51af-a40a-d33e5ee3441e",
+          "translations": {
+            "pl": "Chcę usunąć stare zdjęcia z telefonu.",
+            "en": "I want to delete old photos from my phone.",
+            "es": "Quiero borrar fotos viejas del móvil.",
+            "de": "Ich will alte Fotos vom Handy löschen.",
+            "fr": "Je veux supprimer de vieilles photos de mon téléphone.",
+            "uk": "Я хочу видалити старі фото з телефону."
+          }
+        }
+      ],
+      "id": "b26d03d8-02e9-5b92-9789-397151ea8b5c",
+      "translations": {
+        "pl": "usuwać",
+        "en": "delete",
+        "es": "borrar",
+        "de": "löschen",
+        "fr": "supprimer",
+        "uk": "видаляти"
+      }
+    },
+    {
+      "term": "descarregar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pode-se descarregar esta canção de graça.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 19
+            }
+          ],
+          "id": "aa3b06c0-7520-5095-a0c2-710bdb6ac88d",
+          "translations": {
+            "pl": "Tę piosenkę można pobrać za darmo.",
+            "en": "You can download this song for free.",
+            "es": "Esta canción se puede descargar gratis.",
+            "de": "Dieses Lied kann man kostenlos herunterladen.",
+            "fr": "On peut télécharger cette chanson gratuitement.",
+            "uk": "Цю пісню можна завантажити безкоштовно."
+          }
+        }
+      ],
+      "id": "95e31e51-4cbf-5cd7-af0f-c8168b8f18c0",
+      "translations": {
+        "pl": "pobierać",
+        "en": "download",
+        "es": "descargar",
+        "de": "herunterladen",
+        "fr": "télécharger",
+        "uk": "завантажувати"
+      }
+    },
+    {
+      "term": "imprimir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho de imprimir os bilhetes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "efef9cbc-aee1-5499-902a-f69917cff945",
+          "translations": {
+            "pl": "Muszę wydrukować bilety.",
+            "en": "I need to print the tickets.",
+            "es": "Tengo que imprimir las entradas.",
+            "de": "Ich muss die Karten noch drucken.",
+            "fr": "Je dois imprimer les billets.",
+            "uk": "Мені треба надрукувати квитки."
+          }
+        }
+      ],
+      "id": "461e96d1-e770-5041-9ab3-e65b81780f15",
+      "translations": {
+        "pl": "drukować",
+        "en": "print",
+        "es": "imprimir",
+        "de": "drucken",
+        "fr": "imprimer",
+        "uk": "друкувати"
+      }
+    },
+    {
+      "term": "copiar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Podes copiar este texto para um e-mail.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 12
+            }
+          ],
+          "id": "685165c5-e34d-598f-94d9-1cc613a6fd34",
+          "translations": {
+            "pl": "Możesz skopiować ten tekst do e-maila.",
+            "en": "You can copy this text into an email.",
+            "es": "Puedes copiar este texto en un correo.",
+            "de": "Du kannst diesen Text in eine E-Mail kopieren.",
+            "fr": "Tu peux copier ce texte dans un e-mail.",
+            "uk": "Ти можеш скопіювати цей текст у лист."
+          }
+        }
+      ],
+      "id": "0dbf0eee-1f69-58c2-990c-77d2f9d96fbb",
+      "translations": {
+        "pl": "kopiować",
+        "en": "copy",
+        "es": "copiar",
+        "de": "kopieren",
+        "fr": "copier",
+        "uk": "копіювати"
+      }
+    },
+    {
+      "term": "enviar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Podes-me enviar essa fotografia?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "4de5c4fd-16ed-51ca-92c3-311422a59201",
+          "translations": {
+            "pl": "Możesz mi wysłać to zdjęcie?",
+            "en": "Can you send me that photo?",
+            "es": "¿Me puedes enviar esa foto?",
+            "de": "Kannst du mir das Foto schicken?",
+            "fr": "Tu peux m'envoyer cette photo ?",
+            "uk": "Можеш надіслати мені це фото?"
+          }
+        }
+      ],
+      "id": "0305dd15-9eb0-5aa5-9e0a-fc95c97d0a3f",
+      "translations": {
+        "pl": "wysyłać",
+        "en": "send",
+        "es": "enviar",
+        "de": "schicken",
+        "fr": "envoyer",
+        "uk": "надсилати"
+      }
+    },
+    {
+      "term": "procurar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho de procurar informações sobre esta cidade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "93825b5d-a616-52d9-9841-62b4cbb956bf",
+          "translations": {
+            "pl": "Muszę poszukać informacji o tym mieście.",
+            "en": "I have to search for information about this city.",
+            "es": "Tengo que buscar información sobre esta ciudad.",
+            "de": "Ich muss Informationen über diese Stadt suchen.",
+            "fr": "Je dois chercher des informations sur cette ville.",
+            "uk": "Мені треба шукати інформацію про це місто."
+          }
+        }
+      ],
+      "id": "c691adc7-48ad-5263-9e66-3c9a555a8b89",
+      "translations": {
+        "pl": "szukać",
+        "en": "search for",
+        "es": "buscar",
+        "de": "suchen",
+        "fr": "chercher",
+        "uk": "шукати"
+      }
+    },
+    {
+      "term": "partilhar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quero partilhar este artigo com os meus amigos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 15
+            }
+          ],
+          "id": "1a581caa-c954-5d65-b44c-cc3fb7f1ba4b",
+          "translations": {
+            "pl": "Chcę udostępnić ten artykuł znajomym.",
+            "en": "I want to share this article with my friends.",
+            "es": "Quiero compartir este artículo con mis amigos.",
+            "de": "Ich möchte diesen Artikel mit Freunden teilen.",
+            "fr": "Je veux partager cet article avec mes amis.",
+            "uk": "Я хочу поділитися цією статтею з друзями."
+          }
+        }
+      ],
+      "id": "016a7b73-9cc9-5c50-a178-27d5c4ae6f72",
+      "translations": {
+        "pl": "udostępniać",
+        "en": "share",
+        "es": "compartir",
+        "de": "teilen",
+        "fr": "partager",
+        "uk": "ділитися"
+      }
+    },
+    {
+      "term": "reparar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu amigo sabe reparar qualquer telemóvel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "7b6ad6bf-5564-5253-93e8-7974ca021e9e",
+          "translations": {
+            "pl": "Kolega umie naprawić każdy telefon.",
+            "en": "My friend can repair any phone.",
+            "es": "Mi amigo sabe reparar cualquier móvil.",
+            "de": "Mein Freund kann jedes Handy reparieren.",
+            "fr": "Mon ami sait réparer n'importe quel téléphone.",
+            "uk": "Мій друг уміє ремонтувати будь-який телефон."
+          }
+        }
+      ],
+      "id": "ac3c7c06-86b9-5565-8069-fb2baf5994af",
+      "translations": {
+        "pl": "naprawiać",
+        "en": "repair",
+        "es": "reparar",
+        "de": "reparieren",
+        "fr": "réparer",
+        "uk": "ремонтувати"
+      }
+    }
+  ]
+}

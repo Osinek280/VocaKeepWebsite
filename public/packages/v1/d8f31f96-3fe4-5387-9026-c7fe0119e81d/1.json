@@ -1,0 +1,1337 @@
+{
+  "packageId": "d8f31f96-3fe4-5387-9026-c7fe0119e81d",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el periodista",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No reveló quién le dio los documentos el periodista.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 51
+            }
+          ],
+          "id": "b17ecc57-8fa9-51f4-8a69-c952289bb47c",
+          "translations": {
+            "pl": "Dziennikarz nie zdradził, kto przekazał mu dokumenty.",
+            "en": "The journalist didn't reveal who had given him the documents.",
+            "de": "Der Journalist verriet nicht, wer ihm die Dokumente gegeben hatte.",
+            "fr": "Le journaliste n'a pas révélé qui lui avait donné les documents.",
+            "uk": "Журналіст не сказав, хто передав йому документи."
+          }
+        }
+      ],
+      "id": "bbc38fce-2317-5157-860a-58eeddf086d2",
+      "translations": {
+        "pl": "dziennikarz",
+        "en": "journalist",
+        "de": "Journalist",
+        "fr": "journaliste",
+        "uk": "журналіст"
+      }
+    },
+    {
+      "term": "el titular",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No tenía nada que ver con el artículo el titular.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 48
+            }
+          ],
+          "id": "eeb987c6-2184-59e1-9033-724a58d07235",
+          "translations": {
+            "pl": "Nagłówek nie miał nic wspólnego z treścią artykułu.",
+            "en": "The headline had nothing to do with the article.",
+            "de": "Die Schlagzeile hatte nichts mit dem Artikel zu tun.",
+            "fr": "Le gros titre n'avait rien à voir avec l'article.",
+            "uk": "Заголовок не мав нічого спільного зі статтею."
+          }
+        }
+      ],
+      "id": "761b5584-b876-5da3-9bb2-db5a8ff0869c",
+      "translations": {
+        "pl": "nagłówek",
+        "en": "headline",
+        "de": "Schlagzeile",
+        "fr": "gros titre",
+        "uk": "заголовок"
+      }
+    },
+    {
+      "term": "el artículo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Retiraron el artículo antes de que pudiera acabarlo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 21
+            }
+          ],
+          "id": "bbaea549-f790-5316-acab-055ce51a29af",
+          "translations": {
+            "pl": "Usunęli artykuł, zanim zdążyłem go doczytać.",
+            "en": "They took the article down before I could finish it.",
+            "de": "Der Artikel wurde gelöscht, bevor ich ihn zu Ende lesen konnte.",
+            "fr": "Ils ont retiré l'article avant que je puisse le finir.",
+            "uk": "Статтю прибрали, перш ніж я її дочитав."
+          }
+        }
+      ],
+      "id": "5a45c037-ffc5-578e-a9dc-4f701f7ae7c5",
+      "translations": {
+        "pl": "artykuł",
+        "en": "article",
+        "de": "Artikel",
+        "fr": "article",
+        "uk": "стаття"
+      }
+    },
+    {
+      "term": "la entrevista exclusiva",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Solo concedió una entrevista exclusiva en toda su vida.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 38
+            }
+          ],
+          "id": "db0fdfeb-0437-5067-ab34-48b811f046cb",
+          "translations": {
+            "pl": "Udzieliła tylko jednego wywiadu w życiu.",
+            "en": "She only ever gave one interview.",
+            "de": "Sie gab in ihrem Leben nur ein Interview.",
+            "fr": "Elle n'a donné qu'une interview dans sa vie.",
+            "uk": "За все життя вона дала лише одне інтерв'ю."
+          }
+        }
+      ],
+      "id": "9e23a09b-836a-54b7-a44d-20f5666b265c",
+      "translations": {
+        "pl": "wywiad",
+        "en": "interview",
+        "de": "Interview",
+        "fr": "interview",
+        "uk": "інтерв'ю"
+      }
+    },
+    {
+      "term": "el reportaje",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este reportaje provocó la dimisión del ministro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 14
+            }
+          ],
+          "id": "8cfd11dd-d5d6-5019-b0ac-c4e31df0644e",
+          "translations": {
+            "pl": "Ten reportaż doprowadził do dymisji ministra.",
+            "en": "This news report led to the minister's resignation.",
+            "de": "Diese Reportage führte zum Rücktritt des Ministers.",
+            "fr": "Ce reportage a entraîné la démission du ministre.",
+            "uk": "Цей репортаж призвів до відставки міністра."
+          }
+        }
+      ],
+      "id": "054500b7-424a-5c21-aa24-3084024aaf80",
+      "translations": {
+        "pl": "reportaż",
+        "en": "news report",
+        "de": "Reportage",
+        "fr": "reportage",
+        "uk": "репортаж"
+      }
+    },
+    {
+      "term": "el bulo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El bulo se extendió más rápido que la corrección.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 7
+            }
+          ],
+          "id": "c47c1a1c-f574-5030-9837-3a9e04a5b5cf",
+          "translations": {
+            "pl": "Fałszywa wiadomość rozeszła się szybciej niż sprostowanie.",
+            "en": "The hoax spread faster than the correction.",
+            "de": "Die Falschmeldung verbreitete sich schneller als die Korrektur.",
+            "fr": "La fausse nouvelle s'est répandue plus vite que la correction.",
+            "uk": "Фейк поширився швидше, ніж спростування."
+          }
+        }
+      ],
+      "id": "693892c7-dbf0-59ea-8143-f1d15b83c2c3",
+      "translations": {
+        "pl": "fałszywa wiadomość",
+        "en": "hoax",
+        "de": "Falschmeldung",
+        "fr": "fausse nouvelle",
+        "uk": "фейк"
+      }
+    },
+    {
+      "term": "la redacción",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nadie durmió aquella noche en la redacción.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 42
+            }
+          ],
+          "id": "e0260dfa-8da1-5626-8e90-55355b621292",
+          "translations": {
+            "pl": "W redakcji nikt nie spał tej nocy.",
+            "en": "Nobody slept in the newsroom that night.",
+            "de": "In der Redaktion schlief in jener Nacht niemand.",
+            "fr": "Personne n'a dormi à la rédaction cette nuit-là.",
+            "uk": "У редакції тієї ночі ніхто не спав."
+          }
+        }
+      ],
+      "id": "d65e6084-521b-5b5b-8d7b-992a37cd5373",
+      "translations": {
+        "pl": "redakcja",
+        "en": "newsroom",
+        "de": "Redaktion",
+        "fr": "rédaction",
+        "uk": "редакція"
+      }
+    },
+    {
+      "term": "el redactor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dejó el texto en la mitad el redactor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 37
+            }
+          ],
+          "id": "7e509f80-8744-52ac-9ca8-3c510af7fa2d",
+          "translations": {
+            "pl": "Redaktor skrócił tekst o połowę.",
+            "en": "The editor cut the text by half.",
+            "de": "Der Redakteur kürzte den Text um die Hälfte.",
+            "fr": "Le rédacteur a réduit le texte de moitié.",
+            "uk": "Редактор скоротив текст наполовину."
+          }
+        }
+      ],
+      "id": "f47fc27c-0f3f-599a-8420-1fa1c1798dfe",
+      "translations": {
+        "pl": "redaktor",
+        "en": "editor",
+        "de": "Redakteur",
+        "fr": "rédacteur",
+        "uk": "редактор"
+      }
+    },
+    {
+      "term": "la libertad de prensa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sin libertad de prensa no habríamos sabido la verdad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 22
+            }
+          ],
+          "id": "c99a00cf-c4f8-5d16-9f66-ef1f82c457fa",
+          "translations": {
+            "pl": "Bez wolności prasy nie dowiedzielibyśmy się prawdy.",
+            "en": "Without freedom of the press we would never have learned the truth.",
+            "de": "Ohne Pressefreiheit hätten wir die Wahrheit nie erfahren.",
+            "fr": "Sans liberté de la presse, nous n'aurions jamais su la vérité.",
+            "uk": "Без свободи преси ми не дізналися б правди."
+          }
+        }
+      ],
+      "id": "7e6d1830-52dc-5b34-8144-d5690982e6e5",
+      "translations": {
+        "pl": "wolność prasy",
+        "en": "freedom of the press",
+        "de": "Pressefreiheit",
+        "fr": "liberté de la presse",
+        "uk": "свобода преси"
+      }
+    },
+    {
+      "term": "la censura",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Prohibió la última escena la censura.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 36
+            }
+          ],
+          "id": "8f45f027-d5a9-5bdd-a366-cdee948483d9",
+          "translations": {
+            "pl": "Cenzura zakazała ostatniej sceny sztuki.",
+            "en": "Censorship banned the last scene of the play.",
+            "de": "Die Zensur verbot die letzte Szene des Stücks.",
+            "fr": "La censure a interdit la dernière scène de la pièce.",
+            "uk": "Цензура заборонила останню сцену п'єси."
+          }
+        }
+      ],
+      "id": "985f2191-f7e6-586f-8ce5-3c30cdf68121",
+      "translations": {
+        "pl": "cenzura",
+        "en": "censorship",
+        "de": "Zensur",
+        "fr": "censure",
+        "uk": "цензура"
+      }
+    },
+    {
+      "term": "la rueda de prensa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la rueda de prensa solo hicieron una pregunta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 21
+            }
+          ],
+          "id": "90465215-b848-5388-90cf-1be87619385b",
+          "translations": {
+            "pl": "Na konferencji prasowej padło tylko jedno pytanie.",
+            "en": "Only one question was asked at the press conference.",
+            "de": "Auf der Pressekonferenz wurde nur eine Frage gestellt.",
+            "fr": "Lors de la conférence de presse, on n'a posé qu'une question.",
+            "uk": "На пресконференції прозвучало лише одне запитання."
+          }
+        }
+      ],
+      "id": "bf9ba875-6b1c-574b-9436-b29adf2359a5",
+      "translations": {
+        "pl": "konferencja prasowa",
+        "en": "press conference",
+        "de": "Pressekonferenz",
+        "fr": "conférence de presse",
+        "uk": "пресконференція"
+      }
+    },
+    {
+      "term": "la retransmisión en directo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Durante la retransmisión en directo se fue la luz.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 35
+            }
+          ],
+          "id": "8cca075d-eb93-5447-9918-9753c98e999d",
+          "translations": {
+            "pl": "Podczas transmisji na żywo zgasło światło.",
+            "en": "The lights went out during the live broadcast.",
+            "de": "Während der Liveübertragung fiel das Licht aus.",
+            "fr": "La lumière s'est éteinte pendant la retransmission en direct.",
+            "uk": "Під час прямої трансляції згасло світло."
+          }
+        }
+      ],
+      "id": "628acd34-ac17-5fb5-915e-754ff09bb06e",
+      "translations": {
+        "pl": "transmisja na żywo",
+        "en": "live broadcast",
+        "de": "Liveübertragung",
+        "fr": "retransmission en direct",
+        "uk": "пряма трансляція"
+      }
+    },
+    {
+      "term": "el presentador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se echó a reír en antena el presentador.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 39
+            }
+          ],
+          "id": "5b2b6140-315f-52a3-93d7-5b17758bfa0c",
+          "translations": {
+            "pl": "Prezenter wybuchnął śmiechem na wizji.",
+            "en": "The presenter burst out laughing on air.",
+            "de": "Der Moderator brach vor laufender Kamera in Lachen aus.",
+            "fr": "Le présentateur a éclaté de rire à l'antenne.",
+            "uk": "Ведучий розреготався в прямому ефірі."
+          }
+        }
+      ],
+      "id": "ef87a4ad-5ce6-517d-912c-710fc52d4b68",
+      "translations": {
+        "pl": "prezenter",
+        "en": "presenter",
+        "de": "Moderator",
+        "fr": "présentateur",
+        "uk": "ведучий"
+      }
+    },
+    {
+      "term": "el canal",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pon otro canal, esto ya lo hemos visto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 14
+            }
+          ],
+          "id": "f35df652-5bbc-52db-9f5f-eefc029572ba",
+          "translations": {
+            "pl": "Przełącz na inny kanał, to już widzieliśmy.",
+            "en": "Change the channel, we've already seen this.",
+            "de": "Schalte auf einen anderen Kanal, das kennen wir schon.",
+            "fr": "Mets une autre chaîne, on a déjà vu ça.",
+            "uk": "Перемкни на інший канал, це ми вже бачили."
+          }
+        }
+      ],
+      "id": "19d85109-3959-53dc-a3c9-02ad53b3d503",
+      "translations": {
+        "pl": "kanał",
+        "en": "channel",
+        "de": "Kanal",
+        "fr": "chaîne",
+        "uk": "канал"
+      }
+    },
+    {
+      "term": "el anuncio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este anuncio dura más que el propio episodio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "07382bbd-e047-552e-81dc-ba1b0d61058b",
+          "translations": {
+            "pl": "Reklama trwała dłużej niż sam odcinek.",
+            "en": "The advertisement lasted longer than the episode.",
+            "de": "Diese Werbung dauert länger als die Folge selbst.",
+            "fr": "Cette publicité dure plus longtemps que l'épisode.",
+            "uk": "Ця реклама триває довше за саму серію."
+          }
+        }
+      ],
+      "id": "dca6054f-0ab4-545d-abbc-b0415164959c",
+      "translations": {
+        "pl": "reklama",
+        "en": "advertisement",
+        "de": "Werbung",
+        "fr": "publicité",
+        "uk": "реклама"
+      }
+    },
+    {
+      "term": "el episodio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Decepcionó a los fans el último episodio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 40
+            }
+          ],
+          "id": "dadc3b84-459e-55ee-a7eb-7f13e39aafa2",
+          "translations": {
+            "pl": "Ostatni odcinek rozczarował fanów.",
+            "en": "The final episode disappointed the fans.",
+            "de": "Die letzte Folge hat die Fans enttäuscht.",
+            "fr": "Le dernier épisode a déçu les fans.",
+            "uk": "Остання серія розчарувала фанів."
+          }
+        }
+      ],
+      "id": "3d88633e-62ea-5ee9-9684-d30673d1c601",
+      "translations": {
+        "pl": "odcinek",
+        "en": "episode",
+        "de": "Folge",
+        "fr": "épisode",
+        "uk": "серія"
+      }
+    },
+    {
+      "term": "la audiencia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El programa perdió media audiencia en un mes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 34
+            }
+          ],
+          "id": "72efafce-48b5-5b04-9801-16b5aa8892bb",
+          "translations": {
+            "pl": "Program stracił połowę widzów w miesiąc.",
+            "en": "The programme lost half its audience in a month.",
+            "de": "Die Sendung verlor in einem Monat die halbe Zuschauerschaft.",
+            "fr": "L'émission a perdu la moitié de son audience en un mois.",
+            "uk": "За місяць програма втратила половину аудиторії."
+          }
+        }
+      ],
+      "id": "323d29a8-e660-5d8d-bed0-9d326f34d7ce",
+      "translations": {
+        "pl": "publiczność (odbiorcy)",
+        "en": "audience",
+        "de": "Zuschauerschaft",
+        "fr": "audience",
+        "uk": "аудиторія"
+      }
+    },
+    {
+      "term": "el espectador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La película deja que el espectador saque sus conclusiones.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 34
+            }
+          ],
+          "id": "2c1a999b-7b32-5456-ac7b-c7e51873e3fa",
+          "translations": {
+            "pl": "Film każe widzowi samemu wyciągnąć wnioski.",
+            "en": "The film leaves the viewer to draw their own conclusions.",
+            "de": "Der Film überlässt dem Zuschauer die Schlussfolgerung.",
+            "fr": "Le film laisse le spectateur tirer ses conclusions.",
+            "uk": "Глядач сам має зробити висновки з фільму."
+          }
+        }
+      ],
+      "id": "0aec7423-998b-5643-8a9f-1b618ebf5b5a",
+      "translations": {
+        "pl": "widz",
+        "en": "viewer",
+        "de": "Zuschauer",
+        "fr": "spectateur",
+        "uk": "глядач"
+      }
+    },
+    {
+      "term": "el pódcast",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este pódcast solo lo escucho en el coche.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "5c584143-5bef-59a9-b62b-a91fa379c91b",
+          "translations": {
+            "pl": "Tego podkastu słucham tylko w samochodzie.",
+            "en": "I only listen to this podcast in the car.",
+            "de": "Diesen Podcast höre ich nur im Auto.",
+            "fr": "Ce podcast, je ne l'écoute qu'en voiture.",
+            "uk": "Цей подкаст я слухаю лише в машині."
+          }
+        }
+      ],
+      "id": "d72d9f62-6377-5aa4-aa4e-96ccc5a0c5c1",
+      "translations": {
+        "pl": "podkast",
+        "en": "podcast",
+        "de": "Podcast",
+        "fr": "podcast",
+        "uk": "подкаст"
+      }
+    },
+    {
+      "term": "la fama",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cuando ya no pensaba en ella le llegó la fama.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 45
+            }
+          ],
+          "id": "25985d97-13c7-5192-8844-841e629c122e",
+          "translations": {
+            "pl": "Sława przyszła, gdy już o niej nie myślał.",
+            "en": "Fame came when he had stopped thinking about it.",
+            "de": "Der Ruhm kam, als er nicht mehr daran dachte.",
+            "fr": "La célébrité est arrivée quand il n'y pensait plus.",
+            "uk": "Слава прийшла, коли він про неї вже не думав."
+          }
+        }
+      ],
+      "id": "49fdd4e0-061f-504c-8478-99830befdc13",
+      "translations": {
+        "pl": "sława",
+        "en": "fame",
+        "de": "Ruhm",
+        "fr": "célébrité",
+        "uk": "слава"
+      }
+    },
+    {
+      "term": "la privacidad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pagamos la comodidad con nuestra privacidad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 43
+            }
+          ],
+          "id": "c6724c19-1199-5246-b115-f7527b29b6a6",
+          "translations": {
+            "pl": "Za wygodę płacimy prywatnością.",
+            "en": "We pay for convenience with our privacy.",
+            "de": "Für Bequemlichkeit bezahlen wir mit unserer Privatsphäre.",
+            "fr": "Nous payons le confort avec notre vie privée.",
+            "uk": "За зручність ми платимо приватністю."
+          }
+        }
+      ],
+      "id": "32c2bd4d-f091-5dd2-b04e-881bbbb361c7",
+      "translations": {
+        "pl": "prywatność",
+        "en": "privacy",
+        "de": "Privatsphäre",
+        "fr": "vie privée",
+        "uk": "приватність"
+      }
+    },
+    {
+      "term": "el fotógrafo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Once días esperó esa luz el fotógrafo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 37
+            }
+          ],
+          "id": "02185bde-afa3-5879-ae85-71736bb7a158",
+          "translations": {
+            "pl": "Fotograf czekał na to światło jedenaście dni.",
+            "en": "The photographer waited eleven days for that light.",
+            "de": "Der Fotograf wartete elf Tage auf dieses Licht.",
+            "fr": "Le photographe a attendu cette lumière onze jours.",
+            "uk": "Фотограф чекав на це світло одинадцять днів."
+          }
+        }
+      ],
+      "id": "36145b4d-135e-5d78-8f35-1300856cb647",
+      "translations": {
+        "pl": "fotograf",
+        "en": "photographer",
+        "de": "Fotograf",
+        "fr": "photographe",
+        "uk": "фотограф"
+      }
+    },
+    {
+      "term": "el objetivo de la cámara",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Había una gota de agua en el objetivo de la cámara.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 50
+            }
+          ],
+          "id": "631dd1c0-f269-550a-8409-064a662b4f4f",
+          "translations": {
+            "pl": "Na obiektywie była kropla wody.",
+            "en": "There was a drop of water on the lens.",
+            "de": "Auf dem Objektiv war ein Wassertropfen.",
+            "fr": "Il y avait une goutte d'eau sur l'objectif.",
+            "uk": "На об'єктиві була крапля води."
+          }
+        }
+      ],
+      "id": "b42a656e-6bb3-522e-b6b6-44362f319a26",
+      "translations": {
+        "pl": "obiektyw",
+        "en": "lens",
+        "de": "Objektiv",
+        "fr": "objectif",
+        "uk": "об'єктив"
+      }
+    },
+    {
+      "term": "el primer plano",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En primer plano se ve a una niña con una cometa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 15
+            }
+          ],
+          "id": "5d301c3f-fdfc-53e5-9b05-5b9637498e1a",
+          "translations": {
+            "pl": "Na pierwszym planie widać dziewczynkę z latawcem.",
+            "en": "In the foreground there's a girl with a kite.",
+            "de": "Im Vordergrund sieht man ein Mädchen mit einem Drachen.",
+            "fr": "Au premier plan, on voit une fillette avec un cerf-volant.",
+            "uk": "На передньому плані видно дівчинку зі змієм."
+          }
+        }
+      ],
+      "id": "e8ea24cc-c19b-53a3-bf04-acd612701cba",
+      "translations": {
+        "pl": "pierwszy plan",
+        "en": "foreground",
+        "de": "Vordergrund",
+        "fr": "premier plan",
+        "uk": "передній план"
+      }
+    },
+    {
+      "term": "el fondo de la imagen",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el fondo de la imagen humea un volcán.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 24
+            }
+          ],
+          "id": "0e5fe17b-3e66-52a3-8718-77213df97f58",
+          "translations": {
+            "pl": "W tle dymi wulkan.",
+            "en": "A volcano is smoking in the background.",
+            "de": "Im Hintergrund raucht ein Vulkan.",
+            "fr": "À l'arrière-plan, un volcan fume.",
+            "uk": "На тлі димить вулкан."
+          }
+        }
+      ],
+      "id": "48e1f415-f1f6-5632-9401-d1af27f88674",
+      "translations": {
+        "pl": "tło",
+        "en": "background",
+        "de": "Hintergrund",
+        "fr": "arrière-plan",
+        "uk": "тло"
+      }
+    },
+    {
+      "term": "la sombra",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la foto la sombra del árbol parece una mano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 20
+            }
+          ],
+          "id": "0d93e425-d511-5256-b56e-6ad4526c2892",
+          "translations": {
+            "pl": "Cień drzewa wygląda na zdjęciu jak ręka.",
+            "en": "In the photo the tree's shadow looks like a hand.",
+            "de": "Auf dem Foto wirkt der Schatten des Baums wie eine Hand.",
+            "fr": "Sur la photo, l'ombre de l'arbre ressemble à une main.",
+            "uk": "На фото тінь дерева схожа на руку."
+          }
+        }
+      ],
+      "id": "6ef87fc1-f5f6-5d83-9664-4147a4579e7f",
+      "translations": {
+        "pl": "cień",
+        "en": "shadow",
+        "de": "Schatten",
+        "fr": "ombre",
+        "uk": "тінь"
+      }
+    },
+    {
+      "term": "el premio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Rechazó el premio como protesta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 17
+            }
+          ],
+          "id": "c7d4ecc0-1b08-51b2-b7c9-657a089de51c",
+          "translations": {
+            "pl": "Odmówił przyjęcia nagrody na znak protestu.",
+            "en": "He refused the award in protest.",
+            "de": "Aus Protest lehnte er die Auszeichnung ab.",
+            "fr": "Il a refusé le prix en signe de protestation.",
+            "uk": "На знак протесту він відмовився від нагороди."
+          }
+        }
+      ],
+      "id": "fe747941-a9a7-525f-8cda-5aaf19f34459",
+      "translations": {
+        "pl": "nagroda",
+        "en": "award",
+        "de": "Auszeichnung",
+        "fr": "prix",
+        "uk": "нагорода"
+      }
+    },
+    {
+      "term": "el concurso",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Presentaron ochenta mil fotos al concurso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 41
+            }
+          ],
+          "id": "26fee956-8278-5def-a28f-a81dd72248d6",
+          "translations": {
+            "pl": "Do konkursu zgłoszono osiemdziesiąt tysięcy zdjęć.",
+            "en": "Eighty thousand photos were entered in the contest.",
+            "de": "Beim Wettbewerb wurden achtzigtausend Fotos eingereicht.",
+            "fr": "Quatre-vingt mille photos ont été envoyées au concours.",
+            "uk": "На конкурс подали вісімдесят тисяч фото."
+          }
+        }
+      ],
+      "id": "88338a0d-81dd-5056-8301-b68efde4ef43",
+      "translations": {
+        "pl": "konkurs",
+        "en": "contest",
+        "de": "Wettbewerb",
+        "fr": "concours",
+        "uk": "конкурс"
+      }
+    },
+    {
+      "term": "captar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Consiguió captar el instante previo a la tormenta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 16
+            }
+          ],
+          "id": "51cb475f-aa1b-51cf-9839-0750f4708c87",
+          "translations": {
+            "pl": "Udało jej się uchwycić chwilę przed burzą.",
+            "en": "She managed to capture the moment before the storm.",
+            "de": "Es gelang ihr, den Moment vor dem Sturm festzuhalten.",
+            "fr": "Elle a réussi à saisir l'instant avant l'orage.",
+            "uk": "Їй вдалося схопити мить перед бурею."
+          }
+        }
+      ],
+      "id": "ea18454e-0f5c-5e6c-8838-4d1f8ae895af",
+      "translations": {
+        "pl": "uchwycić (moment)",
+        "en": "capture",
+        "de": "festhalten",
+        "fr": "saisir",
+        "uk": "схопити (мить)"
+      }
+    },
+    {
+      "term": "transmitir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una sola foto puede transmitir más que un texto largo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 30
+            }
+          ],
+          "id": "a3f42106-575d-5518-845b-e23d1e85efdd",
+          "translations": {
+            "pl": "Jedno zdjęcie może przekazać więcej niż długi tekst.",
+            "en": "A single photo can convey more than a long text.",
+            "de": "Ein einziges Foto kann mehr vermitteln als ein langer Text.",
+            "fr": "Une seule photo peut transmettre plus qu'un long texte.",
+            "uk": "Одне фото може передавати більше, ніж довгий текст."
+          }
+        }
+      ],
+      "id": "dfd7c3b0-385e-5c09-bfd0-3076da701e96",
+      "translations": {
+        "pl": "przekazywać (wiadomość)",
+        "en": "convey",
+        "de": "vermitteln",
+        "fr": "transmettre",
+        "uk": "передавати (зміст)"
+      }
+    },
+    {
+      "term": "manipular",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Es fácil manipular a quien no comprueba los datos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 18
+            }
+          ],
+          "id": "56bb44da-f6e8-5207-8544-60afc39dfecf",
+          "translations": {
+            "pl": "Łatwo manipulować ludźmi, którzy nie sprawdzają faktów.",
+            "en": "It's easy to manipulate people who don't check facts.",
+            "de": "Es ist leicht, Menschen zu manipulieren, die keine Fakten prüfen.",
+            "fr": "Il est facile de manipuler ceux qui ne vérifient pas les faits.",
+            "uk": "Легко маніпулювати тими, хто не перевіряє факти."
+          }
+        }
+      ],
+      "id": "7ebbdbd4-076a-596a-be46-d71f6bfdecc1",
+      "translations": {
+        "pl": "manipulować",
+        "en": "manipulate",
+        "de": "manipulieren",
+        "fr": "manipuler",
+        "uk": "маніпулювати"
+      }
+    },
+    {
+      "term": "informar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los medios deberían informar, no asustar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "0efe1a74-f37e-58b0-a1f6-b00da276ded1",
+          "translations": {
+            "pl": "Media powinny informować, a nie straszyć.",
+            "en": "The media should inform people, not frighten them.",
+            "de": "Medien sollten informieren, nicht erschrecken.",
+            "fr": "Les médias devraient informer, pas faire peur.",
+            "uk": "Медіа мають інформувати, а не лякати."
+          }
+        }
+      ],
+      "id": "9ca8c504-7a2b-5088-8ad5-7f7779bb56e3",
+      "translations": {
+        "pl": "informować",
+        "en": "inform",
+        "de": "informieren",
+        "fr": "informer",
+        "uk": "інформувати"
+      }
+    },
+    {
+      "term": "verificar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes de compartir algo, intenta verificar la fuente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 42
+            }
+          ],
+          "id": "b55e9df5-2fd0-5505-87b9-f49fef07eb20",
+          "translations": {
+            "pl": "Zanim coś udostępnisz, spróbuj sprawdzić źródło.",
+            "en": "Try to verify the source before you share anything.",
+            "de": "Versuch, die Quelle zu überprüfen, bevor du etwas teilst.",
+            "fr": "Essaie de vérifier la source avant de partager quelque chose.",
+            "uk": "Спробуй перевіряти джерело, перш ніж чимось ділитися."
+          }
+        }
+      ],
+      "id": "0c979a2a-4cd3-5a3f-9692-7ddbfd1a3028",
+      "translations": {
+        "pl": "sprawdzać (fakty)",
+        "en": "verify",
+        "de": "überprüfen",
+        "fr": "vérifier",
+        "uk": "перевіряти"
+      }
+    },
+    {
+      "term": "criticar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Es más fácil criticar que hacer algo uno mismo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 21
+            }
+          ],
+          "id": "684017d1-b5c8-52a3-85aa-1df702ea07cf",
+          "translations": {
+            "pl": "Łatwiej krytykować, niż zrobić coś samemu.",
+            "en": "It's easier to criticise than to do something yourself.",
+            "de": "Es ist leichter zu kritisieren, als selbst etwas zu tun.",
+            "fr": "Il est plus facile de critiquer que de faire soi-même.",
+            "uk": "Легше критикувати, ніж зробити щось самому."
+          }
+        }
+      ],
+      "id": "e187e62e-6577-519c-aa7c-5982a34acfc3",
+      "translations": {
+        "pl": "krytykować",
+        "en": "criticise",
+        "de": "kritisieren",
+        "fr": "critiquer",
+        "uk": "критикувати"
+      }
+    },
+    {
+      "term": "influir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La publicidad puede influir en la opinión de la gente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "ad1e26c0-7ac3-5031-bc27-9cf329ca9767",
+          "translations": {
+            "pl": "Reklama potrafi wpływać na opinie ludzi.",
+            "en": "Adverts can influence people's opinions.",
+            "de": "Werbung kann die Meinung der Menschen beeinflussen.",
+            "fr": "La publicité peut influencer l'opinion des gens.",
+            "uk": "Реклама може впливати на думку людей."
+          }
+        }
+      ],
+      "id": "db65aead-8b22-59b9-8f57-b71a398ebdf5",
+      "translations": {
+        "pl": "wpływać na",
+        "en": "influence people's opinions",
+        "de": "beeinflussen",
+        "fr": "influencer",
+        "uk": "впливати"
+      }
+    },
+    {
+      "term": "impactante",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El vídeo es tan impactante que no pude terminarlo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 26
+            }
+          ],
+          "id": "c67e69e7-7897-550f-9be0-fd92b77c81c3",
+          "translations": {
+            "pl": "Ten film jest tak szokujący, że nie mogłem go dokończyć.",
+            "en": "The video is so shocking that I couldn't finish it.",
+            "de": "Das Video ist so schockierend, dass ich es nicht zu Ende sehen konnte.",
+            "fr": "Le film est si choquant que je n'ai pas pu le finir.",
+            "uk": "Фільм такий шокувальний, що я його не додивився."
+          }
+        }
+      ],
+      "id": "73e62b4f-4970-5469-aaaa-85a603684422",
+      "translations": {
+        "pl": "szokujący",
+        "en": "shocking",
+        "de": "schockierend",
+        "fr": "choquant",
+        "uk": "шокувальний"
+      }
+    },
+    {
+      "term": "creíble",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El testigo no parecía creíble.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 29
+            }
+          ],
+          "id": "8908cb6c-2005-51a8-9150-126862d0dfd5",
+          "translations": {
+            "pl": "Świadek nie wydawał się wiarygodny.",
+            "en": "The witness didn't seem credible.",
+            "de": "Der Zeuge wirkte nicht glaubwürdig.",
+            "fr": "Le témoin ne semblait pas crédible.",
+            "uk": "Свідок не видавався достовірним."
+          }
+        }
+      ],
+      "id": "2d47b659-d756-5878-b5b0-779cb90107fb",
+      "translations": {
+        "pl": "wiarygodny",
+        "en": "credible",
+        "de": "glaubwürdig",
+        "fr": "crédible",
+        "uk": "достовірний"
+      }
+    },
+    {
+      "term": "parcial",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El texto era tan parcial que el diario tuvo que disculparse.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "64d5e712-20c5-51e9-9f76-ffa4a2fad8bb",
+          "translations": {
+            "pl": "Artykuł był tak stronniczy, że gazeta musiała przeprosić.",
+            "en": "The article was so biased that the paper had to apologise.",
+            "de": "Der Bericht war so voreingenommen, dass die Zeitung sich entschuldigte.",
+            "fr": "Le texte était si partial que le journal a dû s'excuser.",
+            "uk": "Текст був такий упереджений, що газета мусила вибачитися."
+          }
+        }
+      ],
+      "id": "9af7b07f-1223-54fc-92bd-4ad7c1507ed0",
+      "translations": {
+        "pl": "stronniczy",
+        "en": "biased",
+        "de": "voreingenommen",
+        "fr": "partial",
+        "uk": "упереджений"
+      }
+    }
+  ]
+}

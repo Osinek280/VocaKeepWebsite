@@ -1,0 +1,1302 @@
+{
+  "packageId": "4abd8f7a-41dd-58b3-a86d-04dee28cccd1",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el ritual",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El café de la mañana es todo un ritual para él.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "52b8f408-3f79-5a33-b5d3-1de55a99f761",
+          "translations": {
+            "pl": "Poranna kawa to dla niego prawdziwy rytuał.",
+            "en": "Morning coffee is a real ritual for him.",
+            "de": "Der Kaffee am Morgen ist für ihn ein echtes Ritual.",
+            "fr": "Le café du matin est un vrai rituel pour lui.",
+            "uk": "Ранкова кава для нього — справжній ритуал."
+          }
+        }
+      ],
+      "id": "808c2e08-b2c1-520b-b77d-57c274a9e758",
+      "translations": {
+        "pl": "rytuał",
+        "en": "ritual",
+        "de": "Ritual",
+        "fr": "rituel",
+        "uk": "ритуал"
+      }
+    },
+    {
+      "term": "la comitiva",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cruzó toda la plaza vieja la comitiva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 37
+            }
+          ],
+          "id": "08854202-6440-5eb3-a1d7-4100bd31382e",
+          "translations": {
+            "pl": "Orszak przeszedł przez cały stary rynek.",
+            "en": "The procession crossed the whole old square.",
+            "de": "Der Festzug ging über den ganzen alten Platz.",
+            "fr": "Le cortège a traversé toute la vieille place.",
+            "uk": "Святкова хода перетнула всю стару площу."
+          }
+        }
+      ],
+      "id": "260322db-098e-5b93-bc79-054561f30c68",
+      "translations": {
+        "pl": "orszak",
+        "en": "procession",
+        "de": "Festzug",
+        "fr": "cortège",
+        "uk": "хода"
+      }
+    },
+    {
+      "term": "la carroza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los niños saludaban desde una carroza con forma de dragón.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 37
+            }
+          ],
+          "id": "3fd78405-6e42-5455-a276-0b3b5ab53f16",
+          "translations": {
+            "pl": "Dzieci machały do nas z platformy w kształcie smoka.",
+            "en": "Children waved to us from a dragon-shaped carnival float.",
+            "de": "Kinder winkten uns von einem Festwagen zu.",
+            "fr": "Des enfants nous saluaient depuis un char en forme de dragon.",
+            "uk": "Діти махали нам зі святкової платформи у формі дракона."
+          }
+        }
+      ],
+      "id": "eb28474a-df17-57cd-9c5e-2049dbfed66f",
+      "translations": {
+        "pl": "platforma (w paradzie)",
+        "en": "carnival float",
+        "de": "Festwagen",
+        "fr": "char",
+        "uk": "святкова платформа"
+      }
+    },
+    {
+      "term": "el traje típico",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi bisabuela cosió a mano este traje típico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 43
+            }
+          ],
+          "id": "fc06917c-8d3a-5e80-ae5c-854011af8094",
+          "translations": {
+            "pl": "Prababcia uszyła ten strój ludowy ręcznie.",
+            "en": "My great-grandmother sewed this folk costume by hand.",
+            "de": "Meine Urgroßmutter hat diese Tracht von Hand genäht.",
+            "fr": "Mon arrière-grand-mère a cousu ce costume traditionnel.",
+            "uk": "Прабабуся вручну пошила цей народний костюм."
+          }
+        }
+      ],
+      "id": "a10a4f37-7528-5263-838e-303c1f09c1e7",
+      "translations": {
+        "pl": "strój ludowy",
+        "en": "folk costume",
+        "de": "Tracht",
+        "fr": "costume traditionnel",
+        "uk": "народний костюм"
+      }
+    },
+    {
+      "term": "la banda de música",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A las siete nos despertó una banda de música.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 44
+            }
+          ],
+          "id": "594fffe7-5181-5675-bb06-f9990734e35a",
+          "translations": {
+            "pl": "O siódmej rano obudziła nas orkiestra dęta.",
+            "en": "A brass band woke us at seven in the morning.",
+            "de": "Um sieben weckte uns eine Blaskapelle.",
+            "fr": "À sept heures, une fanfare nous a réveillés.",
+            "uk": "О сьомій ранку нас розбудив духовий оркестр."
+          }
+        }
+      ],
+      "id": "e778ffe1-5514-5860-99bd-1d946eb75e67",
+      "translations": {
+        "pl": "orkiestra dęta",
+        "en": "brass band",
+        "de": "Blaskapelle",
+        "fr": "fanfare",
+        "uk": "духовий оркестр"
+      }
+    },
+    {
+      "term": "el farolillo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sobre la calle colgaba un farolillo rojo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 35
+            }
+          ],
+          "id": "cb3d5a5d-e4f4-5a7b-bab5-2bdb35437757",
+          "translations": {
+            "pl": "Nad ulicą wisiał czerwony lampion.",
+            "en": "A red paper lantern was hanging over the street.",
+            "de": "Über der Straße hing ein roter Lampion.",
+            "fr": "Un lampion rouge était suspendu au-dessus de la rue.",
+            "uk": "Над вулицею висів червоний паперовий ліхтарик."
+          }
+        }
+      ],
+      "id": "eddbb26e-eabc-5020-88e8-50955ca86ca2",
+      "translations": {
+        "pl": "lampion",
+        "en": "paper lantern",
+        "de": "Lampion",
+        "fr": "lampion",
+        "uk": "паперовий ліхтарик"
+      }
+    },
+    {
+      "term": "el petardo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Alguien tiró un petardo bajo la ventana.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "e9d383d9-4b7e-50c6-9abb-a004d694d0b3",
+          "translations": {
+            "pl": "Ktoś rzucił petardę tuż pod oknem.",
+            "en": "Someone threw a firecracker right under the window.",
+            "de": "Jemand warf einen Böller unters Fenster.",
+            "fr": "Quelqu'un a lancé un pétard sous la fenêtre.",
+            "uk": "Хтось кинув петарду під вікно."
+          }
+        }
+      ],
+      "id": "3c0b1873-8ccf-5e6c-902a-d46031248a63",
+      "translations": {
+        "pl": "petarda",
+        "en": "firecracker",
+        "de": "Böller",
+        "fr": "pétard",
+        "uk": "петарда"
+      }
+    },
+    {
+      "term": "el tambor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Solo se oía un tambor a lo lejos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "90ed0a43-7fbe-55bc-b18d-0b2a4f7effb5",
+          "translations": {
+            "pl": "Słychać było tylko jeden bęben.",
+            "en": "All we could hear was a single drum.",
+            "de": "Man hörte nur eine einzige Trommel.",
+            "fr": "On n'entendait qu'un tambour au loin.",
+            "uk": "Удалині було чути лише барабан."
+          }
+        }
+      ],
+      "id": "0bc7dca7-3f92-59f3-9e99-b299b5a1ba7d",
+      "translations": {
+        "pl": "bęben",
+        "en": "drum",
+        "de": "Trommel",
+        "fr": "tambour",
+        "uk": "барабан"
+      }
+    },
+    {
+      "term": "la feria",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la feria compré una olla de barro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "e1a8e434-4e42-50b6-a74c-2cd401ef2ad7",
+          "translations": {
+            "pl": "Na jarmarku kupiłem gliniany garnek.",
+            "en": "I bought a clay pot at the street fair.",
+            "de": "Auf dem Jahrmarkt kaufte ich einen Tontopf.",
+            "fr": "À la fête foraine, j'ai acheté un pot en terre.",
+            "uk": "На ярмарку я купив глиняний горщик."
+          }
+        }
+      ],
+      "id": "a96ef7a2-3f26-5e4b-9319-858153b31684",
+      "translations": {
+        "pl": "jarmark",
+        "en": "street fair",
+        "de": "Jahrmarkt",
+        "fr": "fête foraine",
+        "uk": "ярмарок"
+      }
+    },
+    {
+      "term": "el confeti",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una semana después aún encontraba confeti en los zapatos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 41
+            }
+          ],
+          "id": "fa8970ae-cfaa-5afb-a0d3-790a358ad090",
+          "translations": {
+            "pl": "Jeszcze tydzień później znajdowałem konfetti w butach.",
+            "en": "A week later I was still finding confetti in my shoes.",
+            "de": "Noch eine Woche später fand ich Konfetti in den Schuhen.",
+            "fr": "Une semaine après, je trouvais encore des confettis dans mes chaussures.",
+            "uk": "Ще за тиждень я знаходив у взутті конфеті."
+          }
+        }
+      ],
+      "id": "60106219-d2e7-52ba-85fd-9815cc2a1f15",
+      "translations": {
+        "pl": "konfetti",
+        "en": "confetti",
+        "de": "Konfetti",
+        "fr": "confettis",
+        "uk": "конфеті"
+      }
+    },
+    {
+      "term": "la Cuaresma",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En Cuaresma mi abuelo no come dulces.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "1133e0d4-1dc3-57b9-a8a6-fd562a68fea5",
+          "translations": {
+            "pl": "W Wielkim Poście dziadek nie je słodyczy.",
+            "en": "My grandfather gives up sweets for Lent.",
+            "de": "In der Fastenzeit isst mein Opa nichts Süßes.",
+            "fr": "Pendant le Carême, mon grand-père ne mange pas de sucreries.",
+            "uk": "У Великий піст дідусь не їсть солодкого."
+          }
+        }
+      ],
+      "id": "826bd447-1767-5a1b-8851-02f8ed60ba18",
+      "translations": {
+        "pl": "Wielki Post",
+        "en": "Lent",
+        "de": "Fastenzeit",
+        "fr": "Carême",
+        "uk": "Великий піст"
+      }
+    },
+    {
+      "term": "la Semana Santa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los hoteles se llenan en Semana Santa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 37
+            }
+          ],
+          "id": "4dddeb7a-34bb-5949-a10d-097db40cbe70",
+          "translations": {
+            "pl": "W Wielkim Tygodniu hotele są pełne.",
+            "en": "Hotels are full during Holy Week.",
+            "de": "In der Karwoche sind die Hotels voll.",
+            "fr": "Pendant la Semaine sainte, les hôtels sont pleins.",
+            "uk": "У Страсний тиждень готелі повні."
+          }
+        }
+      ],
+      "id": "2008a1c1-e44d-5371-b0e2-46439df923a0",
+      "translations": {
+        "pl": "Wielki Tydzień",
+        "en": "Holy Week",
+        "de": "Karwoche",
+        "fr": "Semaine sainte",
+        "uk": "Страсний тиждень"
+      }
+    },
+    {
+      "term": "la procesión",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con la lluvia no salió la procesión.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 35
+            }
+          ],
+          "id": "184b3d73-cdac-5148-8f87-1315dbee112a",
+          "translations": {
+            "pl": "Z powodu deszczu procesja nie wyszła z kościoła.",
+            "en": "The religious procession was called off because of the rain.",
+            "de": "Wegen des Regens fiel die Prozession aus.",
+            "fr": "À cause de la pluie, la procession n'est pas sortie.",
+            "uk": "Через дощ процесія не вийшла з церкви."
+          }
+        }
+      ],
+      "id": "10afea30-30d8-5d6e-b558-032ddff2383f",
+      "translations": {
+        "pl": "procesja",
+        "en": "religious procession",
+        "de": "Prozession",
+        "fr": "procession",
+        "uk": "процесія"
+      }
+    },
+    {
+      "term": "la misa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Más de una hora duró la misa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 28
+            }
+          ],
+          "id": "bd377c10-c9c1-534f-abea-8518cdb22620",
+          "translations": {
+            "pl": "Msza o północy trwała ponad godzinę.",
+            "en": "The midnight mass lasted over an hour.",
+            "de": "Die Messe um Mitternacht dauerte über eine Stunde.",
+            "fr": "La messe de minuit a duré plus d'une heure.",
+            "uk": "Опівнічна меса тривала понад годину."
+          }
+        }
+      ],
+      "id": "7fe06eca-81a3-5e22-80d4-a4d9cff038f4",
+      "translations": {
+        "pl": "msza",
+        "en": "mass",
+        "de": "Messe",
+        "fr": "messe",
+        "uk": "меса"
+      }
+    },
+    {
+      "term": "el cura",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Conoce a todos por su nombre el cura.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 36
+            }
+          ],
+          "id": "c3d60d8f-b2ab-5f4a-bd9f-5cd9d8be051b",
+          "translations": {
+            "pl": "Ksiądz zna tu każdego po imieniu.",
+            "en": "The priest knows everyone here by name.",
+            "de": "Der Priester kennt hier jeden mit Namen.",
+            "fr": "Le prêtre connaît tout le monde par son nom.",
+            "uk": "Священник знає тут кожного на ім'я."
+          }
+        }
+      ],
+      "id": "833ad3cf-178b-5424-92b5-e9fc67997f6c",
+      "translations": {
+        "pl": "ksiądz",
+        "en": "priest",
+        "de": "Priester",
+        "fr": "prêtre",
+        "uk": "священник"
+      }
+    },
+    {
+      "term": "el patrón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "San Jorge es patrón de la ciudad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "c6bd6d65-f816-5244-965c-b9e8c5cfad2f",
+          "translations": {
+            "pl": "Świętego Jerzego uważa się za patrona miasta.",
+            "en": "Saint George is the patron saint of the city.",
+            "de": "Der heilige Georg ist Schutzpatron der Stadt.",
+            "fr": "Saint Georges est le saint patron de la ville.",
+            "uk": "Юрій — святий покровитель міста."
+          }
+        }
+      ],
+      "id": "6ffc98b1-422a-58c5-a876-ae1a7a52b924",
+      "translations": {
+        "pl": "patron (święty)",
+        "en": "patron saint",
+        "de": "Schutzpatron",
+        "fr": "saint patron",
+        "uk": "святий покровитель"
+      }
+    },
+    {
+      "term": "la peregrinación",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hicieron a pie toda la peregrinación.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 36
+            }
+          ],
+          "id": "f6a579ea-5f82-50e8-85b8-2d98b7ceef63",
+          "translations": {
+            "pl": "Całą pielgrzymkę odbyli pieszo.",
+            "en": "They did the whole pilgrimage on foot.",
+            "de": "Sie machten die ganze Pilgerfahrt zu Fuß.",
+            "fr": "Ils ont fait tout le pèlerinage à pied.",
+            "uk": "Вони здійснили паломництво пішки."
+          }
+        }
+      ],
+      "id": "dbfe0cfd-5524-522a-8b80-95baa2f6bf3e",
+      "translations": {
+        "pl": "pielgrzymka",
+        "en": "pilgrimage",
+        "de": "Pilgerfahrt",
+        "fr": "pèlerinage",
+        "uk": "паломництво"
+      }
+    },
+    {
+      "term": "la fe",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En los peores años la sostuvo su fe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 35
+            }
+          ],
+          "id": "c111dd90-10cf-5f66-8bb0-b2de32d699d1",
+          "translations": {
+            "pl": "Wiara pomogła jej przetrwać najgorsze lata.",
+            "en": "Faith helped her through the worst years.",
+            "de": "Der Glaube half ihr durch die schlimmsten Jahre.",
+            "fr": "La foi l'a aidée pendant les pires années.",
+            "uk": "У найгірші роки їй допомагала віра."
+          }
+        }
+      ],
+      "id": "5e349935-64f3-5c82-b549-f372fbfd83a8",
+      "translations": {
+        "pl": "wiara",
+        "en": "faith",
+        "de": "Glaube",
+        "fr": "foi",
+        "uk": "віра"
+      }
+    },
+    {
+      "term": "la oración",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes de comer dicen una breve oración.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 38
+            }
+          ],
+          "id": "7ef3c826-5d9a-5f28-9c06-0f68437e416f",
+          "translations": {
+            "pl": "Przed posiłkiem odmawiają krótką modlitwę.",
+            "en": "They say a short prayer before meals.",
+            "de": "Vor dem Essen sprechen sie ein kurzes Gebet.",
+            "fr": "Avant le repas, ils disent une courte prière.",
+            "uk": "Перед їжею звучить коротка молитва."
+          }
+        }
+      ],
+      "id": "b45f3839-badb-5d7f-9b14-198852e712d7",
+      "translations": {
+        "pl": "modlitwa",
+        "en": "prayer",
+        "de": "Gebet",
+        "fr": "prière",
+        "uk": "молитва"
+      }
+    },
+    {
+      "term": "el bautizo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El bebé se pasó durmiendo todo el bautizo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 41
+            }
+          ],
+          "id": "f423bfcd-0765-5c00-b107-a528df12e2ea",
+          "translations": {
+            "pl": "Na chrzcinach dziecko przespało całą uroczystość.",
+            "en": "The baby slept right through the christening.",
+            "de": "Das Baby hat die ganze Taufe verschlafen.",
+            "fr": "Le bébé a dormi pendant tout le baptême.",
+            "uk": "Малюк проспав усі свої хрестини."
+          }
+        }
+      ],
+      "id": "14e38450-e232-53a2-b59f-60b08da8e1a3",
+      "translations": {
+        "pl": "chrzciny",
+        "en": "christening",
+        "de": "Taufe",
+        "fr": "baptême",
+        "uk": "хрестини"
+      }
+    },
+    {
+      "term": "la primera comunión",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por su primera comunión le regalaron un reloj.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 23
+            }
+          ],
+          "id": "61242362-9df9-52f4-9e95-4bf625d4fb35",
+          "translations": {
+            "pl": "Na pierwszą komunię dostał od chrzestnej zegarek.",
+            "en": "His godmother gave him a watch for his first communion.",
+            "de": "Zur Erstkommunion bekam er eine Uhr.",
+            "fr": "Pour sa première communion, il a reçu une montre.",
+            "uk": "На перше причастя йому подарували годинник."
+          }
+        }
+      ],
+      "id": "b16a68e2-82d7-5f30-9640-89bfbfa7af10",
+      "translations": {
+        "pl": "pierwsza komunia",
+        "en": "first communion",
+        "de": "Erstkommunion",
+        "fr": "première communion",
+        "uk": "перше причастя"
+      }
+    },
+    {
+      "term": "el funeral",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el funeral sonó su canción favorita.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 13
+            }
+          ],
+          "id": "ab4a67bd-cd3c-5afe-844f-7bef4a67f8f5",
+          "translations": {
+            "pl": "Na pogrzebie grała jego ulubiona piosenka.",
+            "en": "They played his favourite song at the funeral.",
+            "de": "Bei der Beerdigung lief sein Lieblingslied.",
+            "fr": "À l'enterrement, on a passé sa chanson préférée.",
+            "uk": "На похороні грала його улюблена пісня."
+          }
+        }
+      ],
+      "id": "dff1dfec-de1a-5425-adc5-ac35df90d1ea",
+      "translations": {
+        "pl": "pogrzeb",
+        "en": "funeral",
+        "de": "Beerdigung",
+        "fr": "enterrement",
+        "uk": "похорон"
+      }
+    },
+    {
+      "term": "el difunto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Encienden una luz por cada difunto de la familia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 34
+            }
+          ],
+          "id": "e926823b-1ead-55ad-a55b-f05775cc3ce4",
+          "translations": {
+            "pl": "Za każdego zmarłego z rodziny zapalają światło.",
+            "en": "They light a candle for each deceased person in the family.",
+            "de": "Für jeden Verstorbenen der Familie zünden sie ein Licht an.",
+            "fr": "On allume une lumière pour chaque défunt de la famille.",
+            "uk": "За кожного померлого з родини запалюють світло."
+          }
+        }
+      ],
+      "id": "b6e7dfbb-e974-598f-9556-6de6900b0c83",
+      "translations": {
+        "pl": "zmarły",
+        "en": "deceased person",
+        "de": "Verstorbener",
+        "fr": "défunt",
+        "uk": "померлий"
+      }
+    },
+    {
+      "term": "el compromiso de boda",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cenando anunciaron su compromiso de boda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 40
+            }
+          ],
+          "id": "67e556e6-27eb-5058-b19b-9d76ba4726ee",
+          "translations": {
+            "pl": "Zaręczyny ogłosili przy kolacji.",
+            "en": "They announced their engagement over dinner.",
+            "de": "Beim Abendessen gaben sie ihre Verlobung bekannt.",
+            "fr": "Ils ont annoncé leurs fiançailles au dîner.",
+            "uk": "За вечерею вони оголосили про свої заручини."
+          }
+        }
+      ],
+      "id": "82caf59c-51cf-5890-9436-c7ca03e31cd1",
+      "translations": {
+        "pl": "zaręczyny",
+        "en": "engagement",
+        "de": "Verlobung",
+        "fr": "fiançailles",
+        "uk": "заручини"
+      }
+    },
+    {
+      "term": "el vestido de novia",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Su hermana le prestó el vestido de novia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 40
+            }
+          ],
+          "id": "d265d800-e884-5a4c-b053-9598da2750dd",
+          "translations": {
+            "pl": "Suknię ślubną pożyczyła od siostry.",
+            "en": "She borrowed her sister's wedding dress.",
+            "de": "Das Hochzeitskleid lieh sie sich von ihrer Schwester.",
+            "fr": "Elle a emprunté la robe de mariée de sa sœur.",
+            "uk": "Весільну сукню вона позичила в сестри."
+          }
+        }
+      ],
+      "id": "741db51c-73d7-53bf-ad51-009080937d0c",
+      "translations": {
+        "pl": "suknia ślubna",
+        "en": "wedding dress",
+        "de": "Hochzeitskleid",
+        "fr": "robe de mariée",
+        "uk": "весільна сукня"
+      }
+    },
+    {
+      "term": "el brindis",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi tío hizo un brindis larguísimo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 22
+            }
+          ],
+          "id": "8b34859b-c433-5b7b-b0b6-faef2a26cc10",
+          "translations": {
+            "pl": "Wujek wygłosił toast, który trwał kwadrans.",
+            "en": "My uncle raised a toast to the newlyweds.",
+            "de": "Mein Onkel hielt einen langen Trinkspruch.",
+            "fr": "Mon oncle a porté un toast interminable.",
+            "uk": "Дядько виголосив дуже довгий тост."
+          }
+        }
+      ],
+      "id": "745c6a67-86f4-5c85-b3f1-ac87c11dc8c0",
+      "translations": {
+        "pl": "toast",
+        "en": "toast to the newlyweds",
+        "de": "Trinkspruch",
+        "fr": "toast",
+        "uk": "тост"
+      }
+    },
+    {
+      "term": "el antepasado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un antepasado mío vino de Génova.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 13
+            }
+          ],
+          "id": "d8e90200-1c16-5d7b-b32f-fd936024f838",
+          "translations": {
+            "pl": "Mój przodek przypłynął tu z Genui.",
+            "en": "An ancestor of mine came here from Genoa.",
+            "de": "Ein Vorfahre von mir kam aus Genua.",
+            "fr": "Un ancêtre à moi est venu de Gênes.",
+            "uk": "Мій предок приплив сюди з Генуї."
+          }
+        }
+      ],
+      "id": "7733356f-37d8-5b4d-a7b6-f74518b329bd",
+      "translations": {
+        "pl": "przodek",
+        "en": "ancestor",
+        "de": "Vorfahre",
+        "fr": "ancêtre",
+        "uk": "предок"
+      }
+    },
+    {
+      "term": "la bendición",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes del viaje la abuela les dio su bendición.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 46
+            }
+          ],
+          "id": "6d4dbac2-86c1-57bb-8def-a08f352b89e8",
+          "translations": {
+            "pl": "Przed podróżą babcia dała im błogosławieństwo.",
+            "en": "Their grandmother gave them her blessing before the trip.",
+            "de": "Vor der Reise gab ihnen die Oma ihren Segen.",
+            "fr": "Avant le voyage, la grand-mère leur a donné sa bénédiction.",
+            "uk": "Перед подорожжю бабуся дала їм благословення."
+          }
+        }
+      ],
+      "id": "f6e8127c-bf50-55a1-a3b1-b6d0396208fb",
+      "translations": {
+        "pl": "błogosławieństwo",
+        "en": "blessing",
+        "de": "Segen",
+        "fr": "bénédiction",
+        "uk": "благословення"
+      }
+    },
+    {
+      "term": "el baile regional",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De pequeños aprenden algún baile regional.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 41
+            }
+          ],
+          "id": "465571a8-1d94-57dd-b503-8a602b172e67",
+          "translations": {
+            "pl": "Uczą się tańca ludowego od przedszkola.",
+            "en": "They learn folk dance from nursery school.",
+            "de": "Den Volkstanz lernen sie schon im Kindergarten.",
+            "fr": "Ils apprennent la danse folklorique dès la maternelle.",
+            "uk": "Цей народний танець вони вчать із дитсадка."
+          }
+        }
+      ],
+      "id": "e5e02e8c-76bc-5786-be57-3bb7f39b968f",
+      "translations": {
+        "pl": "taniec ludowy",
+        "en": "folk dance",
+        "de": "Volkstanz",
+        "fr": "danse folklorique",
+        "uk": "народний танець"
+      }
+    },
+    {
+      "term": "honrar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En noviembre vuelven al pueblo para honrar a sus muertos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 42
+            }
+          ],
+          "id": "b158cacf-d134-5f33-8081-d112370330c6",
+          "translations": {
+            "pl": "W listopadzie jadą na wieś, żeby uczcić zmarłych.",
+            "en": "In November they go back to their village to honour the dead.",
+            "de": "Im November fahren sie aufs Dorf, um die Toten zu ehren.",
+            "fr": "En novembre, ils rentrent au village pour honorer leurs morts.",
+            "uk": "У листопаді вони їдуть у село, щоб шанувати померлих."
+          }
+        }
+      ],
+      "id": "320258c6-c450-5b54-8fb6-bdac136092b7",
+      "translations": {
+        "pl": "czcić",
+        "en": "honour",
+        "de": "ehren",
+        "fr": "honorer",
+        "uk": "шанувати"
+      }
+    },
+    {
+      "term": "rezar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi abuela va a rezar a la misma capilla cada tarde.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "acb74254-5910-5238-b6e6-db31f8f79bfa",
+          "translations": {
+            "pl": "Babcia codziennie idzie się pomodlić do tej samej kaplicy.",
+            "en": "My grandmother goes to pray in the same chapel every day.",
+            "de": "Meine Oma geht jeden Tag in dieselbe Kapelle beten.",
+            "fr": "Ma grand-mère va prier chaque jour dans la même chapelle.",
+            "uk": "Бабуся щодня ходить молитися до тієї самої каплиці."
+          }
+        }
+      ],
+      "id": "cd65fe93-c1af-5c51-9e61-92c4752564a5",
+      "translations": {
+        "pl": "modlić się",
+        "en": "pray",
+        "de": "beten",
+        "fr": "prier",
+        "uk": "молитися"
+      }
+    },
+    {
+      "term": "conmemorar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Levantaron un monumento para conmemorar aquel día.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 39
+            }
+          ],
+          "id": "8413e220-26f1-52dd-ae7e-05cc7c86fb41",
+          "translations": {
+            "pl": "Postawili pomnik, żeby upamiętnić ofiary powodzi.",
+            "en": "They put up a monument to commemorate the flood victims.",
+            "de": "Mit dem Denkmal wollen sie der Opfer gedenken.",
+            "fr": "Ils ont érigé un monument pour commémorer ce jour.",
+            "uk": "Пам'ятник поставили, щоб вшановувати жертв повені."
+          }
+        }
+      ],
+      "id": "f823e16e-d134-5636-a0f8-3341e0c2009b",
+      "translations": {
+        "pl": "upamiętniać",
+        "en": "commemorate",
+        "de": "gedenken",
+        "fr": "commémorer",
+        "uk": "вшановувати"
+      }
+    },
+    {
+      "term": "heredar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No todos quieren heredar muebles viejos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 24
+            }
+          ],
+          "id": "606004cb-1446-5486-ba76-c8ceaacf7671",
+          "translations": {
+            "pl": "Nie każdy chce dziedziczyć stare meble.",
+            "en": "Not everyone wants to inherit old furniture.",
+            "de": "Nicht jeder will alte Möbel erben.",
+            "fr": "Tout le monde ne veut pas hériter de vieux meubles.",
+            "uk": "Не всі хочуть успадковувати старі меблі."
+          }
+        }
+      ],
+      "id": "5782ce7e-0d8e-5be2-a086-074b746ff0ac",
+      "translations": {
+        "pl": "dziedziczyć",
+        "en": "inherit",
+        "de": "erben",
+        "fr": "hériter",
+        "uk": "успадковувати"
+      }
+    },
+    {
+      "term": "congregarse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los vecinos van a congregarse en la plaza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 29
+            }
+          ],
+          "id": "5e4eacee-c43d-5a61-b381-33c6c2e86ae1",
+          "translations": {
+            "pl": "Wieczorem wszyscy mają się zgromadzić na rynku.",
+            "en": "Everyone will gather in the square this evening.",
+            "de": "Abends sollen alle auf den Platz kommen und sich versammeln.",
+            "fr": "Les voisins vont se rassembler sur la place.",
+            "uk": "Увечері всі мають збиратися на площі."
+          }
+        }
+      ],
+      "id": "8dba753d-1581-5f1a-b933-a5a66a58c8a4",
+      "translations": {
+        "pl": "gromadzić się",
+        "en": "gather",
+        "de": "sich versammeln",
+        "fr": "se rassembler",
+        "uk": "збиратися"
+      }
+    },
+    {
+      "term": "solemne",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El tono del discurso fue muy solemne.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 36
+            }
+          ],
+          "id": "979b980a-f431-5a22-a16e-ec8199987003",
+          "translations": {
+            "pl": "Ton przemówienia był bardzo uroczysty.",
+            "en": "The tone of the speech was very solemn.",
+            "de": "Der Ton der Rede war sehr feierlich.",
+            "fr": "Le ton du discours était très solennel.",
+            "uk": "Тон промови був дуже урочистий."
+          }
+        }
+      ],
+      "id": "1186d32e-ccfd-5820-81be-a5c28612006f",
+      "translations": {
+        "pl": "uroczysty",
+        "en": "solemn",
+        "de": "feierlich",
+        "fr": "solennel",
+        "uk": "урочистий"
+      }
+    },
+    {
+      "term": "sagrado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Para ellos este monte es sagrado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 32
+            }
+          ],
+          "id": "310bdd25-1eb9-5693-84e6-a49ef866de7b",
+          "translations": {
+            "pl": "Dla nich ten szczyt jest święty.",
+            "en": "To them, this peak is sacred.",
+            "de": "Für sie ist dieser Berg heilig.",
+            "fr": "Pour eux, ce mont est sacré.",
+            "uk": "Для них цей ліс — священний."
+          }
+        }
+      ],
+      "id": "38b64d7a-3475-50b1-a130-739e09192ec8",
+      "translations": {
+        "pl": "święty",
+        "en": "sacred",
+        "de": "heilig",
+        "fr": "sacré",
+        "uk": "священний"
+      }
+    },
+    {
+      "term": "pagano",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El rito tiene un origen pagano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "7795254a-a928-5aee-add5-566bb1745617",
+          "translations": {
+            "pl": "Ten obrzęd ma pogański rodowód.",
+            "en": "This ritual has a pagan origin.",
+            "de": "Der Ursprung dieses Fests ist heidnisch.",
+            "fr": "Ce rite a un passé païen.",
+            "uk": "Цей обряд має язичницький корінь."
+          }
+        }
+      ],
+      "id": "597f5ab9-f7e2-5183-b201-6dbaa575fc7f",
+      "translations": {
+        "pl": "pogański",
+        "en": "pagan",
+        "de": "heidnisch",
+        "fr": "païen",
+        "uk": "язичницький"
+      }
+    }
+  ]
+}

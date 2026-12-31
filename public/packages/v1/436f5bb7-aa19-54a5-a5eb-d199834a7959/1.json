@@ -1,0 +1,1337 @@
+{
+  "packageId": "436f5bb7-aa19-54a5-a5eb-d199834a7959",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el sentimiento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Es difícil describir con palabras este sentimiento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 50
+            }
+          ],
+          "id": "cde3cc2b-da41-53c5-a9cf-a5b258f83471",
+          "translations": {
+            "pl": "Trudno opisać to uczucie słowami.",
+            "en": "It's hard to describe this feeling in words.",
+            "de": "Es ist schwer, dieses Gefühl in Worte zu fassen.",
+            "fr": "C'est difficile de décrire ce sentiment avec des mots.",
+            "uk": "Важко описати це почуття словами."
+          }
+        }
+      ],
+      "id": "d3463204-e062-58a2-a896-ac1786abd64e",
+      "translations": {
+        "pl": "uczucie",
+        "en": "feeling",
+        "de": "Gefühl",
+        "fr": "sentiment",
+        "uk": "почуття"
+      }
+    },
+    {
+      "term": "la alegría",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Al oír la nota saltó de alegría.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "d409795c-d798-50bb-93e2-001f4741e5ea",
+          "translations": {
+            "pl": "Kiedy usłyszała wynik, skoczyła z radości.",
+            "en": "When she heard the result, she jumped for joy.",
+            "de": "Als sie das Ergebnis hörte, sprang sie vor Freude in die Luft.",
+            "fr": "En apprenant le résultat, elle a sauté de joie.",
+            "uk": "Почувши результат, вона підстрибнула від радості."
+          }
+        }
+      ],
+      "id": "b9344645-1b66-5b2e-8627-0f19a71bad4f",
+      "translations": {
+        "pl": "radość",
+        "en": "joy",
+        "de": "Freude",
+        "fr": "joie",
+        "uk": "радість"
+      }
+    },
+    {
+      "term": "la tristeza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En su voz había cierta tristeza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "87446154-69f2-521b-ba6e-1e0a131fbde4",
+          "translations": {
+            "pl": "W jej głosie był jakiś smutek.",
+            "en": "There was some sadness in her voice.",
+            "de": "In ihrer Stimme lag eine gewisse Traurigkeit.",
+            "fr": "Il y avait une certaine tristesse dans sa voix.",
+            "uk": "У її голосі був якийсь смуток."
+          }
+        }
+      ],
+      "id": "6e9b971e-7d8f-52b0-9bd6-8cdafdb74de5",
+      "translations": {
+        "pl": "smutek",
+        "en": "sadness",
+        "de": "Traurigkeit",
+        "fr": "tristesse",
+        "uk": "смуток"
+      }
+    },
+    {
+      "term": "el miedo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde niño le dura el miedo a los perros.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 27
+            }
+          ],
+          "id": "95787e05-94d5-5b32-9986-51935252b7d4",
+          "translations": {
+            "pl": "Strach przed psami został mu z dzieciństwa.",
+            "en": "His fear of dogs goes back to childhood.",
+            "de": "Seine Angst vor Hunden hat er seit der Kindheit.",
+            "fr": "Sa peur des chiens date de l'enfance.",
+            "uk": "Страх перед собаками лишився в нього з дитинства."
+          }
+        }
+      ],
+      "id": "33a51648-146c-5f5b-a7ff-422acd021423",
+      "translations": {
+        "pl": "strach",
+        "en": "fear",
+        "de": "Angst",
+        "fr": "peur",
+        "uk": "страх"
+      }
+    },
+    {
+      "term": "la vergüenza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se puso rojo de vergüenza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 25
+            }
+          ],
+          "id": "da2ebb29-ea8c-57d7-88a9-920a5f84d6d0",
+          "translations": {
+            "pl": "Ze wstydu zrobił się czerwony jak pomidor.",
+            "en": "He went as red as a tomato with embarrassment.",
+            "de": "Er wurde rot vor Scham.",
+            "fr": "Il est devenu rouge de honte.",
+            "uk": "Він почервонів від сорому."
+          }
+        }
+      ],
+      "id": "414e7666-1a5f-5c21-b209-cb36b009e94b",
+      "translations": {
+        "pl": "wstyd",
+        "en": "embarrassment",
+        "de": "Scham",
+        "fr": "honte",
+        "uk": "сором"
+      }
+    },
+    {
+      "term": "la rabia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cuenta hasta diez hasta que se te pase la rabia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 47
+            }
+          ],
+          "id": "b0fdd3b8-54a7-53c1-b104-b51d0aa31a77",
+          "translations": {
+            "pl": "Policz do dziesięciu, aż minie ci złość.",
+            "en": "Count to ten until your anger passes.",
+            "de": "Zähl bis zehn, bis deine Wut verfliegt.",
+            "fr": "Compte jusqu'à dix pour que ta colère passe.",
+            "uk": "Порахуй до десяти, доки мине злість."
+          }
+        }
+      ],
+      "id": "0532e7eb-9294-5416-b552-2833b3e043fd",
+      "translations": {
+        "pl": "złość",
+        "en": "anger",
+        "de": "Wut",
+        "fr": "colère",
+        "uk": "злість"
+      }
+    },
+    {
+      "term": "los celos",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El hermano mayor sintió celos cuando nació el bebé.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "ac99a906-d943-51c2-a7eb-686a3d415c1d",
+          "translations": {
+            "pl": "Starszy brat czuł zazdrość, gdy urodziło się dziecko.",
+            "en": "The older brother felt jealousy when the baby was born.",
+            "de": "Der ältere Bruder spürte Eifersucht, als das Baby kam.",
+            "fr": "Le grand frère a ressenti de la jalousie à la naissance du bébé.",
+            "uk": "Старший брат відчув ревнощі, коли народилося немовля."
+          }
+        }
+      ],
+      "id": "bd96e85f-357a-5d8a-a6c9-304fa7348856",
+      "translations": {
+        "pl": "zazdrość",
+        "en": "jealousy",
+        "de": "Eifersucht",
+        "fr": "jalousie",
+        "uk": "ревнощі"
+      }
+    },
+    {
+      "term": "la esperanza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No pierdas la esperanza, el viernes salen los resultados.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 23
+            }
+          ],
+          "id": "d7d54638-b42d-5dc8-a58d-0fceb4332d69",
+          "translations": {
+            "pl": "Nie trać nadziei, wyniki będą w piątek.",
+            "en": "Don't lose hope, the results come out on Friday.",
+            "de": "Verlier nicht die Hoffnung, die Ergebnisse kommen am Freitag.",
+            "fr": "Ne perds pas espoir, les résultats sortent vendredi.",
+            "uk": "Не втрачай надії, результати будуть у п'ятницю."
+          }
+        }
+      ],
+      "id": "1a146df9-9734-5a41-a541-5cf2b433de82",
+      "translations": {
+        "pl": "nadzieja",
+        "en": "hope",
+        "de": "Hoffnung",
+        "fr": "espoir",
+        "uk": "надія"
+      }
+    },
+    {
+      "term": "el aburrimiento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aprendí a hacer malabares por puro aburrimiento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 47
+            }
+          ],
+          "id": "3651f170-9792-5cf1-8fde-19e5a08fc5d9",
+          "translations": {
+            "pl": "Z nudów nauczyłem się żonglować.",
+            "en": "Out of boredom I learned to juggle.",
+            "de": "Aus Langeweile habe ich jonglieren gelernt.",
+            "fr": "Par ennui, j'ai appris à jongler.",
+            "uk": "Від нудьги я навчився жонглювати."
+          }
+        }
+      ],
+      "id": "095b101a-ddca-5ea0-98ac-b627b4d96753",
+      "translations": {
+        "pl": "nuda",
+        "en": "boredom",
+        "de": "Langeweile",
+        "fr": "ennui",
+        "uk": "нудьга"
+      }
+    },
+    {
+      "term": "la felicidad",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿De verdad el dinero da la felicidad?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 36
+            }
+          ],
+          "id": "2868ffc6-1911-5067-b3eb-d661f33e945b",
+          "translations": {
+            "pl": "Czy pieniądze naprawdę dają szczęście?",
+            "en": "Does money really bring happiness?",
+            "de": "Bringt Geld wirklich Glück?",
+            "fr": "L'argent fait-il vraiment le bonheur ?",
+            "uk": "Чи гроші справді дають щастя?"
+          }
+        }
+      ],
+      "id": "e246bf74-7769-5f19-94d8-048f607bb8d9",
+      "translations": {
+        "pl": "szczęście",
+        "en": "happiness",
+        "de": "Glück",
+        "fr": "bonheur",
+        "uk": "щастя"
+      }
+    },
+    {
+      "term": "el amor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Escribió una canción sobre un amor imposible.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 34
+            }
+          ],
+          "id": "66dee200-e088-58a7-a01b-215188f51a14",
+          "translations": {
+            "pl": "Napisał piosenkę o niemożliwej miłości.",
+            "en": "He wrote a song about impossible love.",
+            "de": "Er schrieb ein Lied über eine unmögliche Liebe.",
+            "fr": "Il a écrit une chanson sur un amour impossible.",
+            "uk": "Він написав пісню про неможливе кохання."
+          }
+        }
+      ],
+      "id": "0466684a-7ee6-55d0-83c2-1d9dba5b9eef",
+      "translations": {
+        "pl": "miłość",
+        "en": "love",
+        "de": "Liebe",
+        "fr": "amour",
+        "uk": "кохання"
+      }
+    },
+    {
+      "term": "enfadado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No sé por qué está enfadado conmigo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 27
+            }
+          ],
+          "id": "9f5a4363-0d5b-5c1d-b59a-894f76a91a73",
+          "translations": {
+            "pl": "Nie wiem, dlaczego jest na mnie zły.",
+            "en": "I don't know why he's angry with me.",
+            "de": "Ich weiß nicht, warum er so wütend auf mich ist.",
+            "fr": "Je ne sais pas pourquoi il est fâché contre moi.",
+            "uk": "Не знаю, чому він на мене сердитий."
+          }
+        }
+      ],
+      "id": "bc291b0c-47b6-55a0-b918-ee9d412ddc5f",
+      "translations": {
+        "pl": "zły; rozgniewany",
+        "en": "angry",
+        "de": "wütend",
+        "fr": "fâché",
+        "uk": "сердитий"
+      }
+    },
+    {
+      "term": "preocupado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Papá estaba preocupado porque no contestabas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 22
+            }
+          ],
+          "id": "6376cd71-211f-5d61-872d-fc6c6ab493ff",
+          "translations": {
+            "pl": "Tata był zmartwiony, bo nie odbierałaś telefonu.",
+            "en": "Dad was worried because you didn't answer the phone.",
+            "de": "Papa war besorgt, weil du nicht ans Telefon gingst.",
+            "fr": "Papa était inquiet parce que tu ne répondais pas.",
+            "uk": "Тато був стурбований, бо ти не відповідала."
+          }
+        }
+      ],
+      "id": "e6403be1-93e6-53c0-8ce9-d01259758b23",
+      "translations": {
+        "pl": "zmartwiony",
+        "en": "worried",
+        "de": "besorgt",
+        "fr": "inquiet",
+        "uk": "стурбований"
+      }
+    },
+    {
+      "term": "sorprendido",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se quedó sorprendido de que nos acordáramos de su cumpleaños.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 20
+            }
+          ],
+          "id": "cd792268-6395-5b61-be17-33ec7253d8c6",
+          "translations": {
+            "pl": "Był zaskoczony, że pamiętaliśmy o jego urodzinach.",
+            "en": "He was surprised that we remembered his birthday.",
+            "de": "Er war überrascht, dass wir an seinen Geburtstag dachten.",
+            "fr": "Il a été surpris que nous pensions à son anniversaire.",
+            "uk": "Він був здивований, що ми пам'ятали про його день народження."
+          }
+        }
+      ],
+      "id": "e0bb864c-2c86-511f-8b73-27f268a53b18",
+      "translations": {
+        "pl": "zaskoczony",
+        "en": "surprised",
+        "de": "überrascht",
+        "fr": "surpris",
+        "uk": "здивований"
+      }
+    },
+    {
+      "term": "orgulloso",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El abuelo estaría orgulloso de ti.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "43fd2329-2e11-5b87-be98-e5f860e2f615",
+          "translations": {
+            "pl": "Dziadek byłby z ciebie dumny.",
+            "en": "Grandpa would be proud of you.",
+            "de": "Opa wäre stolz auf dich.",
+            "fr": "Grand-père serait fier de toi.",
+            "uk": "Дідусь був би гордий за тебе."
+          }
+        }
+      ],
+      "id": "0cbedc2c-503e-5b9b-84cb-1f2161ee713b",
+      "translations": {
+        "pl": "dumny",
+        "en": "proud",
+        "de": "stolz",
+        "fr": "fier",
+        "uk": "гордий"
+      }
+    },
+    {
+      "term": "celoso",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Lo dejó porque era demasiado celoso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 35
+            }
+          ],
+          "id": "7c91b0a7-06d9-595d-8173-a73d1479d86b",
+          "translations": {
+            "pl": "Zerwała z nim, bo był zbyt zazdrosny.",
+            "en": "She left him because he was too jealous.",
+            "de": "Sie verließ ihn, weil er zu eifersüchtig war.",
+            "fr": "Elle l'a quitté parce qu'il était trop jaloux.",
+            "uk": "Вона пішла від нього, бо він був надто ревнивий."
+          }
+        }
+      ],
+      "id": "067a8ba7-1246-5321-b5c0-00cb4d864381",
+      "translations": {
+        "pl": "zazdrosny",
+        "en": "jealous",
+        "de": "eifersüchtig",
+        "fr": "jaloux",
+        "uk": "ревнивий"
+      }
+    },
+    {
+      "term": "solitario",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde que se jubiló es un hombre solitario.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 42
+            }
+          ],
+          "id": "dcaa0f4f-6434-5798-9da1-a21d37f6e81e",
+          "translations": {
+            "pl": "Od przejścia na emeryturę jest bardzo samotny.",
+            "en": "He has been very lonely since he retired.",
+            "de": "Seit der Rente ist er sehr einsam.",
+            "fr": "Depuis sa retraite, il est très solitaire.",
+            "uk": "Відколи він на пенсії, він дуже самотній."
+          }
+        }
+      ],
+      "id": "ec743123-227b-58a9-8b07-a4fd5b7716fd",
+      "translations": {
+        "pl": "samotny",
+        "en": "lonely",
+        "de": "einsam",
+        "fr": "solitaire",
+        "uk": "самотній"
+      }
+    },
+    {
+      "term": "tranquilo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El piloto estuvo tranquilo hasta el final.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 26
+            }
+          ],
+          "id": "520b01b2-cc9d-5bb3-971b-6a82ae424b1a",
+          "translations": {
+            "pl": "Pilot pozostał spokojny aż do końca.",
+            "en": "The pilot stayed calm until the end.",
+            "de": "Der Pilot blieb bis zum Schluss ruhig.",
+            "fr": "Le pilote est resté calme jusqu'à la fin.",
+            "uk": "Пілот залишався спокійний до кінця."
+          }
+        }
+      ],
+      "id": "10e52046-7687-5fd6-b400-370e7d06d962",
+      "translations": {
+        "pl": "spokojny",
+        "en": "calm",
+        "de": "ruhig",
+        "fr": "calme",
+        "uk": "спокійний"
+      }
+    },
+    {
+      "term": "enamorado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se nota que está enamorado, no deja de sonreír.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 26
+            }
+          ],
+          "id": "2d31e1c3-3d14-598a-8a2f-623a021282b4",
+          "translations": {
+            "pl": "Widać, że jest zakochany, ciągle się uśmiecha.",
+            "en": "You can tell he's in love, he never stops smiling.",
+            "de": "Man merkt, dass er verliebt ist, er lächelt ständig.",
+            "fr": "Ça se voit qu'il est amoureux, il sourit tout le temps.",
+            "uk": "Видно, що він закоханий, бо постійно усміхається."
+          }
+        }
+      ],
+      "id": "d50a267d-ec3e-5e23-85ee-c092d7f8c922",
+      "translations": {
+        "pl": "zakochany",
+        "en": "in love",
+        "de": "verliebt",
+        "fr": "amoureux",
+        "uk": "закоханий"
+      }
+    },
+    {
+      "term": "decepcionado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Si esperas un milagro, acabarás decepcionado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 44
+            }
+          ],
+          "id": "42647620-3bcd-51e4-8eae-debc4cf5e285",
+          "translations": {
+            "pl": "Jeśli spodziewasz się cudu, będziesz rozczarowany.",
+            "en": "If you expect a miracle, you'll be disappointed.",
+            "de": "Wenn du ein Wunder erwartest, wirst du enttäuscht sein.",
+            "fr": "Si tu attends un miracle, tu seras déçu.",
+            "uk": "Якщо чекаєш на диво, будеш розчарований."
+          }
+        }
+      ],
+      "id": "6cffb5a1-d771-5331-8c0d-a95490db299c",
+      "translations": {
+        "pl": "rozczarowany",
+        "en": "disappointed",
+        "de": "enttäuscht",
+        "fr": "déçu",
+        "uk": "розчарований"
+      }
+    },
+    {
+      "term": "aburrido",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Después de una hora de discurso ya estaba aburrido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 42,
+              "endExclusive": 50
+            }
+          ],
+          "id": "e65588ef-a5c4-5682-adc4-c0895d7080bf",
+          "translations": {
+            "pl": "Po godzinie prezentacji byłem już znudzony.",
+            "en": "After an hour of slides I was bored.",
+            "de": "Nach einer Stunde Rede war ich gelangweilt.",
+            "fr": "Après une heure de discours, j'étais lassé.",
+            "uk": "Після години промов я був уже знуджений."
+          }
+        }
+      ],
+      "id": "2a091889-5b5e-54b1-9987-d455901aa2d9",
+      "translations": {
+        "pl": "znudzony",
+        "en": "bored",
+        "de": "gelangweilt",
+        "fr": "lassé",
+        "uk": "знуджений"
+      }
+    },
+    {
+      "term": "la sonrisa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con una sonrisa lo consigue todo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "b0303dae-91b8-57f6-8f16-557ac2b4f776",
+          "translations": {
+            "pl": "Jednym uśmiechem potrafi wszystko załatwić.",
+            "en": "He can fix anything with a smile.",
+            "de": "Mit einem Lächeln erreicht sie alles.",
+            "fr": "Avec un sourire, elle obtient tout.",
+            "uk": "Однією усмішкою вона може все залагодити."
+          }
+        }
+      ],
+      "id": "89b7c486-d8fe-5019-ac28-a8a9547c81bc",
+      "translations": {
+        "pl": "uśmiech",
+        "en": "smile",
+        "de": "Lächeln",
+        "fr": "sourire",
+        "uk": "усмішка"
+      }
+    },
+    {
+      "term": "la lágrima",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una lágrima le cayó por la mejilla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "922852d3-8e80-5756-a5a8-893d0344b05f",
+          "translations": {
+            "pl": "Po policzku spłynęła mu łza.",
+            "en": "A tear ran down his cheek.",
+            "de": "Eine Träne lief ihm über die Wange.",
+            "fr": "Une larme a coulé sur sa joue.",
+            "uk": "По його щоці скотилася сльоза."
+          }
+        }
+      ],
+      "id": "30b672d9-8091-5f6b-ba3f-8bee29ff2289",
+      "translations": {
+        "pl": "łza",
+        "en": "tear",
+        "de": "Träne",
+        "fr": "larme",
+        "uk": "сльоза"
+      }
+    },
+    {
+      "term": "la broma",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No te ofendas, solo era una broma.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 33
+            }
+          ],
+          "id": "021b0cdc-6c5d-55f0-990d-3f5a49a36e4c",
+          "translations": {
+            "pl": "Nie obrażaj się, to był tylko żart.",
+            "en": "Don't be offended, it was only a joke.",
+            "de": "Sei nicht beleidigt, das war nur ein Scherz.",
+            "fr": "Ne te vexe pas, c'était juste une blague.",
+            "uk": "Не ображайся, це був лише жарт."
+          }
+        }
+      ],
+      "id": "f20be114-dd9f-506a-b7a5-9ec57dca6279",
+      "translations": {
+        "pl": "żart",
+        "en": "joke",
+        "de": "Scherz",
+        "fr": "blague",
+        "uk": "жарт"
+      }
+    },
+    {
+      "term": "reírse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sabe reírse de sí mismo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 11
+            }
+          ],
+          "id": "1cf45a4a-da8a-5680-b2ee-cdaad9018b9a",
+          "translations": {
+            "pl": "Umie śmiać się z samego siebie.",
+            "en": "He knows how to laugh at himself.",
+            "de": "Er kann über sich selbst lachen.",
+            "fr": "Il sait rire de lui-même.",
+            "uk": "Він уміє сміятися із себе."
+          }
+        }
+      ],
+      "id": "17e45baa-69ba-5ac1-be00-24227d370f40",
+      "translations": {
+        "pl": "śmiać się",
+        "en": "laugh",
+        "de": "lachen",
+        "fr": "rire",
+        "uk": "сміятися"
+      }
+    },
+    {
+      "term": "llorar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Al final de la película todos se pusieron a llorar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 44,
+              "endExclusive": 50
+            }
+          ],
+          "id": "1a25bee9-2b8b-576f-8d91-d23e9442e8e1",
+          "translations": {
+            "pl": "Na końcu filmu wszyscy zaczęli płakać.",
+            "en": "Everyone started to cry at the end of the film.",
+            "de": "Am Ende des Films fingen alle an zu weinen.",
+            "fr": "À la fin du film, tout le monde s'est mis à pleurer.",
+            "uk": "Наприкінці фільму всі почали плакати."
+          }
+        }
+      ],
+      "id": "78de52c9-00a4-519b-84f6-6e850344de13",
+      "translations": {
+        "pl": "płakać",
+        "en": "cry",
+        "de": "weinen",
+        "fr": "pleurer",
+        "uk": "плакати"
+      }
+    },
+    {
+      "term": "preocuparse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No hay motivo para preocuparse.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 30
+            }
+          ],
+          "id": "74676977-7949-5442-9067-72d253ac5682",
+          "translations": {
+            "pl": "Nie ma powodu, żeby się martwić.",
+            "en": "There's no reason to worry.",
+            "de": "Es gibt keinen Grund, sich Sorgen zu machen.",
+            "fr": "Il n'y a pas de raison de s'inquiéter.",
+            "uk": "Немає причини хвилюватися."
+          }
+        }
+      ],
+      "id": "6319ee16-0218-52ad-bd74-512097b9004c",
+      "translations": {
+        "pl": "martwić się",
+        "en": "worry",
+        "de": "sich Sorgen machen",
+        "fr": "s'inquiéter",
+        "uk": "хвилюватися"
+      }
+    },
+    {
+      "term": "enfadarse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No vale la pena enfadarse por tan poco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 25
+            }
+          ],
+          "id": "53d0b0e8-803b-5441-81a0-b969ae95c211",
+          "translations": {
+            "pl": "Nie warto się złościć o takie drobiazgi.",
+            "en": "It's not worth it to get angry over such little things.",
+            "de": "Man sollte sich nicht über Kleinigkeiten ärgern.",
+            "fr": "Ça ne sert à rien de se fâcher pour si peu.",
+            "uk": "Не варто сердитися через такі дрібниці."
+          }
+        }
+      ],
+      "id": "678c49bb-2f1a-518e-98bd-24b4671c3ac7",
+      "translations": {
+        "pl": "złościć się",
+        "en": "get angry",
+        "de": "sich ärgern",
+        "fr": "se fâcher",
+        "uk": "сердитися"
+      }
+    },
+    {
+      "term": "calmarse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Necesitó una hora para calmarse.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "61625407-788a-5d78-9767-1f6a9df1e4ba",
+          "translations": {
+            "pl": "Potrzebował godziny, żeby się uspokoić.",
+            "en": "It took him an hour to calm down.",
+            "de": "Er brauchte eine Stunde, um sich zu beruhigen.",
+            "fr": "Il lui a fallu une heure pour se calmer.",
+            "uk": "Йому знадобилася година, щоб заспокоїтися."
+          }
+        }
+      ],
+      "id": "8eab1072-b9a7-561d-b625-438d3cfe02e9",
+      "translations": {
+        "pl": "uspokoić się",
+        "en": "calm down",
+        "de": "sich beruhigen",
+        "fr": "se calmer",
+        "uk": "заспокоїтися"
+      }
+    },
+    {
+      "term": "sorprender",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No es difícil sorprender a alguien con un truco sencillo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 24
+            }
+          ],
+          "id": "d5de43de-e8db-5c00-849e-0386c9cd34de",
+          "translations": {
+            "pl": "Nietrudno zaskoczyć kogoś prostą sztuczką.",
+            "en": "It isn't hard to surprise someone with a simple trick.",
+            "de": "Es ist nicht schwer, jemanden mit einem einfachen Trick zu überraschen.",
+            "fr": "Il n'est pas difficile de surprendre quelqu'un avec un tour simple.",
+            "uk": "Неважко здивувати когось простим фокусом."
+          }
+        }
+      ],
+      "id": "9f7c6b3b-3b08-5702-b702-e1e29ea253ab",
+      "translations": {
+        "pl": "zaskakiwać",
+        "en": "surprise someone",
+        "de": "überraschen",
+        "fr": "surprendre",
+        "uk": "дивувати"
+      }
+    },
+    {
+      "term": "echar de menos",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Empiezo a echar de menos mi casa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 24
+            }
+          ],
+          "id": "d749d645-a2dc-5d0c-a906-0c954c797b85",
+          "translations": {
+            "pl": "Zaczynam tęsknić za domem.",
+            "en": "It's normal to miss someone who lives far away.",
+            "de": "Ich fange an, mein Zuhause zu vermissen.",
+            "fr": "Je commence à avoir la nostalgie de la maison.",
+            "uk": "Я починаю сумувати за домом."
+          }
+        }
+      ],
+      "id": "9b9a93d3-a9df-5d56-930e-092772f0cf6f",
+      "translations": {
+        "pl": "tęsknić",
+        "en": "miss someone",
+        "de": "vermissen",
+        "fr": "avoir la nostalgie",
+        "uk": "сумувати"
+      }
+    },
+    {
+      "term": "odiar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se puede odiar el invierno y adorar la nieve.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 14
+            }
+          ],
+          "id": "65f0500a-9bb7-5a6a-a8b8-f52b706c7f06",
+          "translations": {
+            "pl": "Można nienawidzić zimy, a kochać śnieg.",
+            "en": "You can hate winter and still love snow.",
+            "de": "Man kann den Winter hassen und Schnee lieben.",
+            "fr": "On peut détester l'hiver et adorer la neige.",
+            "uk": "Можна ненавидіти зиму й любити сніг."
+          }
+        }
+      ],
+      "id": "f807bcd7-0d30-5b7d-8375-aa5b8ff3dab2",
+      "translations": {
+        "pl": "nienawidzić",
+        "en": "hate",
+        "de": "hassen",
+        "fr": "détester",
+        "uk": "ненавидіти"
+      }
+    },
+    {
+      "term": "pedir perdón",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Deberías llamarla y pedir perdón.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 32
+            }
+          ],
+          "id": "efa1078b-5143-5d11-a506-98f323ef8db3",
+          "translations": {
+            "pl": "Powinieneś zadzwonić i ją przeprosić.",
+            "en": "You should call her and apologise.",
+            "de": "Er sollte anrufen und sich entschuldigen.",
+            "fr": "Il devrait l'appeler et s'excuser.",
+            "uk": "Тобі варто зателефонувати їй і перепросити."
+          }
+        }
+      ],
+      "id": "5ff0f00c-d532-5009-aa2a-fb54153a5223",
+      "translations": {
+        "pl": "przepraszać",
+        "en": "apologise",
+        "de": "sich entschuldigen",
+        "fr": "s'excuser",
+        "uk": "перепрошувати"
+      }
+    },
+    {
+      "term": "perdonar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cuesta perdonar a quien no se arrepiente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 15
+            }
+          ],
+          "id": "21558d22-ba36-5e4e-94b3-637afcd2bc9a",
+          "translations": {
+            "pl": "Trudno wybaczyć komuś, kto nie żałuje.",
+            "en": "It's hard to forgive someone who isn't sorry.",
+            "de": "Es fällt schwer, jemandem zu verzeihen, der nichts bereut.",
+            "fr": "Il est difficile de pardonner à quelqu'un qui ne regrette rien.",
+            "uk": "Важко пробачати тому, хто не шкодує."
+          }
+        }
+      ],
+      "id": "4cee253d-83f1-57e2-8bfb-d25e7317d698",
+      "translations": {
+        "pl": "wybaczać",
+        "en": "forgive",
+        "de": "verzeihen",
+        "fr": "pardonner",
+        "uk": "пробачати"
+      }
+    },
+    {
+      "term": "abrazar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ahora mismo me gustaría abrazar a mi familia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 31
+            }
+          ],
+          "id": "9cdcb807-302d-5fd5-90a6-c073e2b7434b",
+          "translations": {
+            "pl": "Chciałbym teraz przytulić moją rodzinę.",
+            "en": "I'd love to hug my family right now.",
+            "de": "Ich würde jetzt gern meine Familie umarmen.",
+            "fr": "Là, j'aimerais serrer dans mes bras toute ma famille.",
+            "uk": "Зараз я хотів би обіймати свою родину."
+          }
+        }
+      ],
+      "id": "a982299d-f1d9-56c4-a94e-2509563fffd0",
+      "translations": {
+        "pl": "przytulać",
+        "en": "hug",
+        "de": "umarmen",
+        "fr": "serrer dans ses bras",
+        "uk": "обіймати"
+      }
+    },
+    {
+      "term": "estar de buen humor",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoy el jefe parece estar de buen humor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 38
+            }
+          ],
+          "id": "6746c7b0-2d72-5144-a66f-f03888095a0d",
+          "translations": {
+            "pl": "Szef wydaje się być w dobrym humorze.",
+            "en": "The boss seems to be in a good mood.",
+            "de": "Der Chef scheint heute gute Laune zu haben.",
+            "fr": "Le chef semble être de bonne humeur aujourd'hui.",
+            "uk": "Здається, шеф сьогодні може бути в доброму гуморі."
+          }
+        }
+      ],
+      "id": "c003c1a2-6798-5697-8442-ea4ab074775a",
+      "translations": {
+        "pl": "być w dobrym humorze",
+        "en": "be in a good mood",
+        "de": "gute Laune haben",
+        "fr": "être de bonne humeur",
+        "uk": "бути в доброму гуморі"
+      }
+    },
+    {
+      "term": "Me da igual.",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Cine o teatro? Me da igual.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 28
+            }
+          ],
+          "id": "04e7678d-45bf-5edb-be91-8401d1bdb637",
+          "translations": {
+            "pl": "Kino albo teatr? Jest mi wszystko jedno.",
+            "en": "Cinema or theatre? I don't mind.",
+            "de": "Kino oder Theater? Das ist mir egal.",
+            "fr": "Cinéma ou théâtre ? Ça m'est égal.",
+            "uk": "Кіно чи театр? Мені байдуже."
+          }
+        }
+      ],
+      "id": "cf6f144a-b528-5c70-bc39-f4e466d97e08",
+      "translations": {
+        "pl": "Jest mi wszystko jedno.",
+        "en": "I don't mind.",
+        "de": "Das ist mir egal.",
+        "fr": "Ça m'est égal.",
+        "uk": "Мені байдуже."
+      }
+    },
+    {
+      "term": "¡Qué lástima!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿No podéis venir? ¡Qué lástima!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 31
+            }
+          ],
+          "id": "25551917-9b7b-5910-8c8d-a107b93b7650",
+          "translations": {
+            "pl": "Nie możecie przyjść? Jaka szkoda!",
+            "en": "You can't come? What a pity!",
+            "de": "Ihr könnt nicht kommen? Wie schade!",
+            "fr": "Vous ne pouvez pas venir ? Quel dommage !",
+            "uk": "Ви не можете прийти? Як шкода!"
+          }
+        }
+      ],
+      "id": "251838d0-cbfc-50d0-9f81-e15f427dd484",
+      "translations": {
+        "pl": "Jaka szkoda!",
+        "en": "What a pity!",
+        "de": "Wie schade!",
+        "fr": "Quel dommage !",
+        "uk": "Як шкода!"
+      }
+    }
+  ]
+}

@@ -27,7 +27,7 @@ Workflow GitHub Actions publikuje `dev` na GitHub Pages, a `main` na hosting SEO
 5. Zapisz zmiany na `dev` i wykonaj push. Po przejściu kontroli GitHub Actions opublikuje stronę i pakiety na GitHub Pages. Sprawdź podgląd, następnie scal `dev` do `main` i wykonaj push. Workflow produkcyjny automatycznie prześle stronę i pakiety na `vocakeep.com`; nowe pliki treści wysyła przed katalogiem. Osobny upload pakietów przez FTP nie jest potrzebny.
 6. Po zakończeniu produkcyjnego workflow sprawdź odpowiedzi HTTP 200 dla `https://vocakeep.com/packages/v1/catalog.json` i pliku nowej wersji. Wyjdź z ekranu gotowych pakietów w aplikacji, wejdź ponownie i otwórz zmieniony pakiet.
 
-Starsze pliki mogą być potrzebne urządzeniom z zapisanym wcześniejszym katalogiem. Publisher nie usuwa plików z hostingu, w tym starych wersji pakietów i katalogu `api/`. Aplikacja Android korzysta z `vocakeep.com`; publikacja pakietów na podglądzie GitHub Pages nie aktualizuje katalogu produkcyjnego aplikacji.
+Starsze pliki mogą być potrzebne urządzeniom z zapisanym wcześniejszym katalogiem. Publisher nie usuwa plików z hostingu, w tym starych wersji pakietów i katalogu `api/`. Wersja aplikacji z Google Play korzysta z `vocakeep.com`, a wersja debug z podglądu GitHub Pages (`https://osinek280.github.io/VocaKeepWebsite/packages/v1/`). Publikacja pakietów na `dev` nie aktualizuje katalogu produkcyjnego.
 
 ## Dodanie nowego pakietu
 

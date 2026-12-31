@@ -1,0 +1,1442 @@
+{
+  "packageId": "169717a3-ffd9-5ae7-8473-ee747a88f31d",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el perro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Debajo de mi mesa duerme el perro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 33
+            }
+          ],
+          "id": "00061acf-12ea-5580-b470-9bb5db0cc483",
+          "translations": {
+            "pl": "Pies śpi pod moim biurkiem.",
+            "en": "The dog sleeps under my desk.",
+            "de": "Der Hund schläft unter meinem Schreibtisch.",
+            "fr": "Le chien dort sous mon bureau.",
+            "uk": "Собака спить під моїм столом."
+          }
+        }
+      ],
+      "id": "af99793d-800d-5313-8d84-24c9942669f6",
+      "translations": {
+        "pl": "pies",
+        "en": "dog",
+        "de": "Hund",
+        "fr": "chien",
+        "uk": "собака"
+      }
+    },
+    {
+      "term": "el gato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Buscamos una casa para este gato.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 32
+            }
+          ],
+          "id": "58796d66-29ae-55be-b16f-466a374cf07d",
+          "translations": {
+            "pl": "Szukamy domu dla tego kota.",
+            "en": "We're looking for a home for this cat.",
+            "de": "Wir suchen ein Zuhause für diese Katze.",
+            "fr": "Nous cherchons une maison pour ce chat.",
+            "uk": "Ми шукаємо дім для цього кота."
+          }
+        }
+      ],
+      "id": "71bd0518-8951-5074-b311-a530dd454842",
+      "translations": {
+        "pl": "kot",
+        "en": "cat",
+        "de": "Katze",
+        "fr": "chat",
+        "uk": "кіт"
+      }
+    },
+    {
+      "term": "el pájaro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada mañana un pájaro pequeño canta en el balcón.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "74bd1afa-05e8-5a27-a6b5-586f5f2a047a",
+          "translations": {
+            "pl": "Co rano mały ptak śpiewa na balkonie.",
+            "en": "Every morning a little bird sings on the balcony.",
+            "de": "Jeden Morgen singt ein kleiner Vogel auf dem Balkon.",
+            "fr": "Chaque matin, un petit oiseau chante sur le balcon.",
+            "uk": "Щоранку маленький птах співає на балконі."
+          }
+        }
+      ],
+      "id": "841546ea-b0f7-535a-a317-8d842ee2c2e4",
+      "translations": {
+        "pl": "ptak",
+        "en": "bird",
+        "de": "Vogel",
+        "fr": "oiseau",
+        "uk": "птах"
+      }
+    },
+    {
+      "term": "el conejo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se ha comido todas las zanahorias el conejo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 43
+            }
+          ],
+          "id": "892363f3-1b42-56d5-b31f-c92cf159282a",
+          "translations": {
+            "pl": "Królik zjadł wszystkie marchewki.",
+            "en": "The rabbit has eaten all the carrots.",
+            "de": "Das Kaninchen hat alle Karotten gefressen.",
+            "fr": "Le lapin a mangé toutes les carottes.",
+            "uk": "Кролик з'їв усю моркву."
+          }
+        }
+      ],
+      "id": "85923d45-428c-5d25-bf37-33deb62e8260",
+      "translations": {
+        "pl": "królik",
+        "en": "rabbit",
+        "de": "Kaninchen",
+        "fr": "lapin",
+        "uk": "кролик"
+      }
+    },
+    {
+      "term": "el loro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El loro de la vecina dice buenos días.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 7
+            }
+          ],
+          "id": "02b60414-b47d-5a83-9955-16d65be74a70",
+          "translations": {
+            "pl": "Papuga sąsiadki mówi dzień dobry.",
+            "en": "My neighbour's parrot says good morning.",
+            "de": "Der Papagei der Nachbarin sagt guten Morgen.",
+            "fr": "Le perroquet de la voisine dit bonjour.",
+            "uk": "Папуга сусідки каже добрий день."
+          }
+        }
+      ],
+      "id": "69ba4d92-d1ed-5396-8281-8ec1b09abdd6",
+      "translations": {
+        "pl": "papuga",
+        "en": "parrot",
+        "de": "Papagei",
+        "fr": "perroquet",
+        "uk": "папуга"
+      }
+    },
+    {
+      "term": "el caballo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hija aprende a montar a caballo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 34
+            }
+          ],
+          "id": "71f72f67-81e7-5336-887d-040555bd755e",
+          "translations": {
+            "pl": "Moja córka uczy się jeździć na koniu.",
+            "en": "My daughter is learning to ride a horse.",
+            "de": "Meine Tochter lernt, auf einem Pferd zu reiten.",
+            "fr": "Ma fille apprend à monter à cheval.",
+            "uk": "Моя донька вчиться їздити на коні."
+          }
+        }
+      ],
+      "id": "012e14ae-9751-58f9-8ba0-bcda74ba254e",
+      "translations": {
+        "pl": "koń",
+        "en": "horse",
+        "de": "Pferd",
+        "fr": "cheval",
+        "uk": "кінь"
+      }
+    },
+    {
+      "term": "la vaca",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con la leche de esta vaca hacen queso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 25
+            }
+          ],
+          "id": "edff7380-8954-55da-b0e2-97f26fad4578",
+          "translations": {
+            "pl": "Mleko tej krowy idzie na ser.",
+            "en": "The milk from this cow is used to make cheese.",
+            "de": "Aus der Milch dieser Kuh wird Käse gemacht.",
+            "fr": "Avec le lait de cette vache, on fait du fromage.",
+            "uk": "З молока цієї корови роблять сир."
+          }
+        }
+      ],
+      "id": "5d7e98ca-9590-5e4e-895e-150abb9ca7b5",
+      "translations": {
+        "pl": "krowa",
+        "en": "cow",
+        "de": "Kuh",
+        "fr": "vache",
+        "uk": "корова"
+      }
+    },
+    {
+      "term": "el cerdo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dicen que el cerdo es muy inteligente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 18
+            }
+          ],
+          "id": "6721dc03-d30b-535a-bbe6-d8cabc07fe7b",
+          "translations": {
+            "pl": "Świnia jest bardzo inteligentnym zwierzęciem.",
+            "en": "The pig is a very intelligent animal.",
+            "de": "Das Schwein ist ein sehr intelligentes Tier.",
+            "fr": "Le cochon est un animal très intelligent.",
+            "uk": "Свиня дуже розумна тварина."
+          }
+        }
+      ],
+      "id": "f1d5b691-1d40-52b8-9399-690e3a5ba70d",
+      "translations": {
+        "pl": "świnia",
+        "en": "pig",
+        "de": "Schwein",
+        "fr": "cochon",
+        "uk": "свиня"
+      }
+    },
+    {
+      "term": "la oveja",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una oveja se escapó a la carretera.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "a431ba44-0b66-54a2-973b-21918c6221df",
+          "translations": {
+            "pl": "Jedna owca uciekła na drogę.",
+            "en": "One sheep escaped onto the road.",
+            "de": "Ein Schaf ist auf die Straße gelaufen.",
+            "fr": "Un mouton s'est échappé sur la route.",
+            "uk": "Одна вівця втекла на дорогу."
+          }
+        }
+      ],
+      "id": "dbe7a973-0c2a-55f5-9678-c988f44a1bfd",
+      "translations": {
+        "pl": "owca",
+        "en": "sheep",
+        "de": "Schaf",
+        "fr": "mouton",
+        "uk": "вівця"
+      }
+    },
+    {
+      "term": "la cabra",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Al techo del coche se subió la cabra.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 36
+            }
+          ],
+          "id": "b6ff5a9f-391d-56d0-999d-c9f26b96a55b",
+          "translations": {
+            "pl": "Koza weszła na dach samochodu.",
+            "en": "The goat climbed onto the roof of the car.",
+            "de": "Die Ziege ist auf das Autodach geklettert.",
+            "fr": "La chèvre est montée sur le toit de la voiture.",
+            "uk": "Коза залізла на дах машини."
+          }
+        }
+      ],
+      "id": "11c40479-1bd8-5452-a2a8-e5a90814f0c3",
+      "translations": {
+        "pl": "koza",
+        "en": "goat",
+        "de": "Ziege",
+        "fr": "chèvre",
+        "uk": "коза"
+      }
+    },
+    {
+      "term": "la gallina",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nuestra gallina pone un huevo al día.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "e660e8fa-b815-5eb9-a78a-2a7fc027c737",
+          "translations": {
+            "pl": "Nasza kura znosi jedno jajko dziennie.",
+            "en": "Our hen lays one egg a day.",
+            "de": "Unsere Henne legt ein Ei pro Tag.",
+            "fr": "Notre poule pond un œuf par jour.",
+            "uk": "Наша курка несе одне яйце на день."
+          }
+        }
+      ],
+      "id": "95c12581-5197-58f0-bff1-94bc3317bd1f",
+      "translations": {
+        "pl": "kura",
+        "en": "hen",
+        "de": "Henne",
+        "fr": "poule",
+        "uk": "курка"
+      }
+    },
+    {
+      "term": "el pato",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el lago nada un pato solo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 23
+            }
+          ],
+          "id": "24bd383e-7bcb-5171-91fd-6bc56658f537",
+          "translations": {
+            "pl": "Na jeziorze pływa samotna kaczka.",
+            "en": "A lonely duck is swimming on the lake.",
+            "de": "Auf dem See schwimmt eine einsame Ente.",
+            "fr": "Un canard solitaire nage sur le lac.",
+            "uk": "На озері плаває самотня качка."
+          }
+        }
+      ],
+      "id": "c3b65428-0165-5fc7-aa8d-9c2a4ebc32ca",
+      "translations": {
+        "pl": "kaczka",
+        "en": "duck",
+        "de": "Ente",
+        "fr": "canard",
+        "uk": "качка"
+      }
+    },
+    {
+      "term": "el león",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De día el león duerme casi todo el tiempo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 14
+            }
+          ],
+          "id": "ca593cc4-9347-5e5d-9f1c-2c90d4641f80",
+          "translations": {
+            "pl": "W dzień lew prawie cały czas śpi.",
+            "en": "During the day the lion sleeps almost all the time.",
+            "de": "Tagsüber schläft der Löwe fast die ganze Zeit.",
+            "fr": "Le jour, le lion dort presque tout le temps.",
+            "uk": "Удень лев майже весь час спить."
+          }
+        }
+      ],
+      "id": "d024821d-d7f4-5c44-9562-312e9cb4f7d8",
+      "translations": {
+        "pl": "lew",
+        "en": "lion",
+        "de": "Löwe",
+        "fr": "lion",
+        "uk": "лев"
+      }
+    },
+    {
+      "term": "el tigre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Muy pocos saben que el tigre nada bien.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "1dd01e93-c91e-5d6e-9cde-787492a944e2",
+          "translations": {
+            "pl": "Tygrys dobrze pływa.",
+            "en": "The tiger is a good swimmer.",
+            "de": "Der Tiger kann gut schwimmen.",
+            "fr": "Le tigre nage bien.",
+            "uk": "Тигр добре плаває."
+          }
+        }
+      ],
+      "id": "be8db3e4-24d3-538d-8d3e-b93214a0be94",
+      "translations": {
+        "pl": "tygrys",
+        "en": "tiger",
+        "de": "Tiger",
+        "fr": "tigre",
+        "uk": "тигр"
+      }
+    },
+    {
+      "term": "el elefante",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con la trompa el elefante toma agua.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 25
+            }
+          ],
+          "id": "c4569ef3-fcb5-597a-be8c-9107f3235577",
+          "translations": {
+            "pl": "Słoń pije wodę trąbą.",
+            "en": "The elephant drinks water with its trunk.",
+            "de": "Der Elefant nimmt Wasser mit dem Rüssel auf.",
+            "fr": "L'éléphant prend l'eau avec sa trompe.",
+            "uk": "Слон набирає воду хоботом."
+          }
+        }
+      ],
+      "id": "bf65cccc-c7a9-5d94-8e4e-bbfdf1ebfd10",
+      "translations": {
+        "pl": "słoń",
+        "en": "elephant",
+        "de": "Elefant",
+        "fr": "éléphant",
+        "uk": "слон"
+      }
+    },
+    {
+      "term": "el mono",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un mono le robó las gafas al turista.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 7
+            }
+          ],
+          "id": "32441bf6-9437-555c-937f-8823a3476f72",
+          "translations": {
+            "pl": "Małpa ukradła turyście okulary.",
+            "en": "A monkey stole the tourist's glasses.",
+            "de": "Ein Affe hat dem Touristen die Brille gestohlen.",
+            "fr": "Un singe a volé les lunettes du touriste.",
+            "uk": "Мавпа вкрала в туриста окуляри."
+          }
+        }
+      ],
+      "id": "2c2fa0a9-aec5-5a36-93a7-a69a71a24017",
+      "translations": {
+        "pl": "małpa",
+        "en": "monkey",
+        "de": "Affe",
+        "fr": "singe",
+        "uk": "мавпа"
+      }
+    },
+    {
+      "term": "el oso",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En invierno el oso duerme en una cueva.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "2fd1330f-ac8c-5dbb-83d1-ca8034230a84",
+          "translations": {
+            "pl": "Zimą niedźwiedź śpi w jaskini.",
+            "en": "In winter the bear sleeps in a cave.",
+            "de": "Im Winter schläft der Bär in einer Höhle.",
+            "fr": "En hiver, l'ours dort dans une grotte.",
+            "uk": "Узимку ведмідь спить у печері."
+          }
+        }
+      ],
+      "id": "fe9f7ec6-f863-5b08-b59b-7273c6a2ee5f",
+      "translations": {
+        "pl": "niedźwiedź",
+        "en": "bear",
+        "de": "Bär",
+        "fr": "ours",
+        "uk": "ведмідь"
+      }
+    },
+    {
+      "term": "el lobo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la noche oímos a un lobo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 28
+            }
+          ],
+          "id": "eae86da3-62b3-515a-afec-451dc616f3cc",
+          "translations": {
+            "pl": "W nocy słyszeliśmy wilka.",
+            "en": "We heard a wolf during the night.",
+            "de": "In der Nacht haben wir einen Wolf gehört.",
+            "fr": "La nuit, nous avons entendu un loup.",
+            "uk": "Уночі ми чули вовка."
+          }
+        }
+      ],
+      "id": "4e9ff684-7d24-5eae-ac87-c775e89fd9eb",
+      "translations": {
+        "pl": "wilk",
+        "en": "wolf",
+        "de": "Wolf",
+        "fr": "loup",
+        "uk": "вовк"
+      }
+    },
+    {
+      "term": "el zorro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Un zorro vive cerca de nuestro jardín.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 8
+            }
+          ],
+          "id": "b5c0ecc3-2c16-5574-a816-6d649e713eac",
+          "translations": {
+            "pl": "Lis mieszka blisko naszego ogrodu.",
+            "en": "A fox lives near our garden.",
+            "de": "Ein Fuchs lebt in der Nähe unseres Gartens.",
+            "fr": "Un renard vit près de notre jardin.",
+            "uk": "Лис живе біля нашого саду."
+          }
+        }
+      ],
+      "id": "5b6f3dfb-be00-5ea2-9653-c923776247d3",
+      "translations": {
+        "pl": "lis",
+        "en": "fox",
+        "de": "Fuchs",
+        "fr": "renard",
+        "uk": "лис"
+      }
+    },
+    {
+      "term": "la jirafa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De los árboles más altos come la jirafa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 39
+            }
+          ],
+          "id": "c4b2d636-e400-5dee-94f1-b82da1a9372a",
+          "translations": {
+            "pl": "Żyrafa je liście z najwyższych drzew.",
+            "en": "The giraffe eats leaves from the tallest trees.",
+            "de": "Die Giraffe frisst Blätter von den höchsten Bäumen.",
+            "fr": "La girafe mange les feuilles des plus grands arbres.",
+            "uk": "Жирафа їсть листя з найвищих дерев."
+          }
+        }
+      ],
+      "id": "07950895-2a4e-5924-a92a-90d0987df389",
+      "translations": {
+        "pl": "żyrafa",
+        "en": "giraffe",
+        "de": "Giraffe",
+        "fr": "girafe",
+        "uk": "жирафа"
+      }
+    },
+    {
+      "term": "la cebra",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada cebra tiene unas rayas diferentes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 10
+            }
+          ],
+          "id": "af4f6224-8ff2-5afe-b056-3fec8faa9b4f",
+          "translations": {
+            "pl": "Każda zebra ma inne paski.",
+            "en": "Every zebra has different stripes.",
+            "de": "Jedes Zebra hat andere Streifen.",
+            "fr": "Chaque zèbre a des rayures différentes.",
+            "uk": "Кожна зебра має інші смуги."
+          }
+        }
+      ],
+      "id": "bf241939-8230-5e88-b28c-3e341809f4fe",
+      "translations": {
+        "pl": "zebra",
+        "en": "zebra",
+        "de": "Zebra",
+        "fr": "zèbre",
+        "uk": "зебра"
+      }
+    },
+    {
+      "term": "el cocodrilo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este río vieron un cocodrilo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 31
+            }
+          ],
+          "id": "be0b250d-d4fc-55f8-a7a0-0a8355a1a07f",
+          "translations": {
+            "pl": "W tej rzece widziano krokodyla.",
+            "en": "A crocodile was seen in this river.",
+            "de": "In diesem Fluss hat man ein Krokodil gesehen.",
+            "fr": "On a vu un crocodile dans cette rivière.",
+            "uk": "У цій річці бачили крокодила."
+          }
+        }
+      ],
+      "id": "3cee0870-6b4d-5c70-b51c-c3a675ded76b",
+      "translations": {
+        "pl": "krokodyl",
+        "en": "crocodile",
+        "de": "Krokodil",
+        "fr": "crocodile",
+        "uk": "крокодил"
+      }
+    },
+    {
+      "term": "la serpiente",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No toques esa serpiente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 23
+            }
+          ],
+          "id": "240c71d7-b6aa-5831-af63-65af050403ad",
+          "translations": {
+            "pl": "Nie dotykaj tego węża.",
+            "en": "Don't touch that snake.",
+            "de": "Fass diese Schlange nicht an.",
+            "fr": "Ne touche pas à ce serpent.",
+            "uk": "Не чіпай цієї змії."
+          }
+        }
+      ],
+      "id": "72b80a52-9d01-5e27-a3ed-fec72f7702ee",
+      "translations": {
+        "pl": "wąż",
+        "en": "snake",
+        "de": "Schlange",
+        "fr": "serpent",
+        "uk": "змія"
+      }
+    },
+    {
+      "term": "la rana",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una rana verde saltó al agua.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "2171caf4-c5da-54ba-bd92-f2d96f292a9f",
+          "translations": {
+            "pl": "Mała zielona żaba wskoczyła do wody.",
+            "en": "A little green frog jumped into the water.",
+            "de": "Ein kleiner grüner Frosch sprang ins Wasser.",
+            "fr": "Une petite grenouille verte a sauté dans l'eau.",
+            "uk": "Маленька зелена жаба стрибнула у воду."
+          }
+        }
+      ],
+      "id": "1a7a233d-81f3-5d15-8884-9e2d5803a8a9",
+      "translations": {
+        "pl": "żaba",
+        "en": "frog",
+        "de": "Frosch",
+        "fr": "grenouille",
+        "uk": "жаба"
+      }
+    },
+    {
+      "term": "la tortuga",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta tortuga tiene más de cien años.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "c4a61d3c-124b-5db1-b862-29bc677dbecd",
+          "translations": {
+            "pl": "Ten żółw ma ponad sto lat.",
+            "en": "This turtle is more than a hundred years old.",
+            "de": "Diese Schildkröte ist über hundert Jahre alt.",
+            "fr": "Cette tortue a plus de cent ans.",
+            "uk": "Цій черепасі понад сто років."
+          }
+        }
+      ],
+      "id": "67f90abb-6473-544f-b39e-63df29a0268b",
+      "translations": {
+        "pl": "żółw",
+        "en": "turtle",
+        "de": "Schildkröte",
+        "fr": "tortue",
+        "uk": "черепаха"
+      }
+    },
+    {
+      "term": "el ratón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¡Hay un ratón en la cocina!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "f3120bf6-f2ac-5604-a75c-dd7b24468322",
+          "translations": {
+            "pl": "W kuchni jest mysz!",
+            "en": "There's a mouse in the kitchen!",
+            "de": "In der Küche ist eine Maus!",
+            "fr": "Il y a une souris dans la cuisine !",
+            "uk": "На кухні миша!"
+          }
+        }
+      ],
+      "id": "ced5118a-bf8c-501d-8765-3d7a4c95f1e5",
+      "translations": {
+        "pl": "mysz",
+        "en": "mouse",
+        "de": "Maus",
+        "fr": "souris",
+        "uk": "миша"
+      }
+    },
+    {
+      "term": "el delfín",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde el barco vimos un delfín.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "ace5bd51-264f-5576-8c63-e600bdbfd41d",
+          "translations": {
+            "pl": "Z łodzi zobaczyliśmy delfina.",
+            "en": "We saw a dolphin from the boat.",
+            "de": "Vom Boot aus haben wir einen Delfin gesehen.",
+            "fr": "Du bateau, nous avons vu un dauphin.",
+            "uk": "З човна ми побачили дельфіна."
+          }
+        }
+      ],
+      "id": "88cbe226-b936-5301-8291-ec87e5b7696d",
+      "translations": {
+        "pl": "delfin",
+        "en": "dolphin",
+        "de": "Delfin",
+        "fr": "dauphin",
+        "uk": "дельфін"
+      }
+    },
+    {
+      "term": "el tiburón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta película trata de un tiburón y un surfista.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "70a02704-58de-5fdc-b84e-bc3e278099b2",
+          "translations": {
+            "pl": "Ten film jest o rekinie i surferze.",
+            "en": "This film is about a shark and a surfer.",
+            "de": "In diesem Film geht es um einen Hai und einen Surfer.",
+            "fr": "Ce film parle d'un requin et d'un surfeur.",
+            "uk": "Цей фільм про акулу та серфера."
+          }
+        }
+      ],
+      "id": "a8ff9f9e-b17a-5037-88c6-b423d97252d5",
+      "translations": {
+        "pl": "rekin",
+        "en": "shark",
+        "de": "Hai",
+        "fr": "requin",
+        "uk": "акула"
+      }
+    },
+    {
+      "term": "la ballena",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La gente cree que la ballena es un pez.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 28
+            }
+          ],
+          "id": "00172630-c7f6-516c-a767-c3848c534eb8",
+          "translations": {
+            "pl": "Wieloryb nie jest rybą.",
+            "en": "A whale is not a fish.",
+            "de": "Der Wal ist kein Fisch.",
+            "fr": "La baleine n'est pas un poisson.",
+            "uk": "Кит не є рибою."
+          }
+        }
+      ],
+      "id": "17bd7254-4e5c-5456-a765-3207608de1d5",
+      "translations": {
+        "pl": "wieloryb",
+        "en": "whale",
+        "de": "Wal",
+        "fr": "baleine",
+        "uk": "кит"
+      }
+    },
+    {
+      "term": "el águila",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sobre la montaña vuela un águila.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 32
+            }
+          ],
+          "id": "749fad7e-737d-5770-9d2a-ca0d978d233e",
+          "translations": {
+            "pl": "Nad górą leci orzeł.",
+            "en": "An eagle is flying over the mountain.",
+            "de": "Ein Adler fliegt über den Berg.",
+            "fr": "Un aigle vole au-dessus de la montagne.",
+            "uk": "Над горою летить орел."
+          }
+        }
+      ],
+      "id": "90acd00d-3438-55f2-a2fb-eaa51e34d7e1",
+      "translations": {
+        "pl": "orzeł",
+        "en": "eagle",
+        "de": "Adler",
+        "fr": "aigle",
+        "uk": "орел"
+      }
+    },
+    {
+      "term": "la mariposa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hay una mariposa azul en la flor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 16
+            }
+          ],
+          "id": "af57791c-b50a-5274-85a7-7945b037f2fe",
+          "translations": {
+            "pl": "Na kwiecie siedzi niebieski motyl.",
+            "en": "There's a blue butterfly on the flower.",
+            "de": "Auf der Blume sitzt ein blauer Schmetterling.",
+            "fr": "Il y a un papillon bleu sur la fleur.",
+            "uk": "На квітці сидить блакитний метелик."
+          }
+        }
+      ],
+      "id": "8605fc82-a25d-5736-ada2-735e50c7c11c",
+      "translations": {
+        "pl": "motyl",
+        "en": "butterfly",
+        "de": "Schmetterling",
+        "fr": "papillon",
+        "uk": "метелик"
+      }
+    },
+    {
+      "term": "la abeja",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Me ha picado una abeja.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "9bfb8acd-b748-524f-ba5f-e040cc710743",
+          "translations": {
+            "pl": "Ukłuła mnie pszczoła.",
+            "en": "I was stung by a bee.",
+            "de": "Mich hat eine Biene gestochen.",
+            "fr": "Une abeille m'a piqué.",
+            "uk": "Мене вжалила бджола."
+          }
+        }
+      ],
+      "id": "b4dad75e-8b26-5a4e-ac6c-ae55736e4ec9",
+      "translations": {
+        "pl": "pszczoła",
+        "en": "bee",
+        "de": "Biene",
+        "fr": "abeille",
+        "uk": "бджола"
+      }
+    },
+    {
+      "term": "el mosquito",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hay un mosquito en la habitación y no puedo dormir.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 15
+            }
+          ],
+          "id": "a14b6cbe-ac77-5bc2-be85-965440825352",
+          "translations": {
+            "pl": "W pokoju jest komar i nie mogę spać.",
+            "en": "There's a mosquito in the room and I can't sleep.",
+            "de": "Im Zimmer ist eine Mücke und ich kann nicht schlafen.",
+            "fr": "Il y a un moustique dans la chambre et je n'arrive pas à dormir.",
+            "uk": "У кімнаті комар, і я не можу спати."
+          }
+        }
+      ],
+      "id": "d3bc1bf7-43e7-5d24-b4b4-12bed42c5697",
+      "translations": {
+        "pl": "komar",
+        "en": "mosquito",
+        "de": "Mücke",
+        "fr": "moustique",
+        "uk": "комар"
+      }
+    },
+    {
+      "term": "la araña",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A mi hermano le da miedo hasta una araña pequeña.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 40
+            }
+          ],
+          "id": "4dda7198-7dee-5476-b83b-9c5e23f16226",
+          "translations": {
+            "pl": "Mój brat boi się nawet małego pająka.",
+            "en": "My brother is scared of even a small spider.",
+            "de": "Mein Bruder hat sogar vor einer kleinen Spinne Angst.",
+            "fr": "Mon frère a peur même d'une petite araignée.",
+            "uk": "Мій брат боїться навіть маленького павука."
+          }
+        }
+      ],
+      "id": "f4228520-c77a-56df-87d5-0e2acccbb4b9",
+      "translations": {
+        "pl": "pająk",
+        "en": "spider",
+        "de": "Spinne",
+        "fr": "araignée",
+        "uk": "павук"
+      }
+    },
+    {
+      "term": "el animal",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Cuál es tu animal favorito?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "0aebc2eb-9feb-506a-8342-61cbcbffdf27",
+          "translations": {
+            "pl": "Jakie jest twoje ulubione zwierzę?",
+            "en": "What's your favourite animal?",
+            "de": "Was ist dein Lieblingstier?",
+            "fr": "Quel est ton animal préféré ?",
+            "uk": "Яка твоя улюблена тварина?"
+          }
+        }
+      ],
+      "id": "c982ad6c-c963-5efa-9f46-c677f34ffd89",
+      "translations": {
+        "pl": "zwierzę",
+        "en": "animal",
+        "de": "Tier",
+        "fr": "animal",
+        "uk": "тварина"
+      }
+    },
+    {
+      "term": "la cola",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El perro mueve la cola cuando me ve.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 22
+            }
+          ],
+          "id": "9d5d104b-4497-587e-a914-590178ff146c",
+          "translations": {
+            "pl": "Pies macha ogonem, kiedy mnie widzi.",
+            "en": "The dog wags its tail when it sees me.",
+            "de": "Der Hund wedelt mit dem Schwanz, wenn er mich sieht.",
+            "fr": "Le chien remue la queue quand il me voit.",
+            "uk": "Собака махає хвостом, коли бачить мене."
+          }
+        }
+      ],
+      "id": "b8a6b475-32cf-56c4-9104-c93e2526fc79",
+      "translations": {
+        "pl": "ogon",
+        "en": "tail",
+        "de": "Schwanz",
+        "fr": "queue",
+        "uk": "хвіст"
+      }
+    },
+    {
+      "term": "el ala",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El pájaro tiene un ala rota.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 22
+            }
+          ],
+          "id": "fb530fad-8cac-5276-bad8-06fde608c458",
+          "translations": {
+            "pl": "Ptak ma złamane skrzydło.",
+            "en": "The bird has a broken wing.",
+            "de": "Der Vogel hat einen gebrochenen Flügel.",
+            "fr": "L'oiseau a une aile cassée.",
+            "uk": "У птаха зламане крило."
+          }
+        }
+      ],
+      "id": "abf2e647-09cb-59a3-911b-7f4dae197395",
+      "translations": {
+        "pl": "skrzydło",
+        "en": "wing",
+        "de": "Flügel",
+        "fr": "aile",
+        "uk": "крило"
+      }
+    },
+    {
+      "term": "la granja",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la granja de mi tío hay caballos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 12
+            }
+          ],
+          "id": "d3306f2c-e167-5847-9a98-e465087ba081",
+          "translations": {
+            "pl": "Na farmie mojego wujka są konie.",
+            "en": "There are horses on my uncle's farm.",
+            "de": "Auf dem Bauernhof meines Onkels gibt es Pferde.",
+            "fr": "Il y a des chevaux dans la ferme de mon oncle.",
+            "uk": "На фермі мого дядька є коні."
+          }
+        }
+      ],
+      "id": "01be2182-b2f6-5b8e-acbf-5a265ddf1101",
+      "translations": {
+        "pl": "gospodarstwo rolne",
+        "en": "farm",
+        "de": "Bauernhof",
+        "fr": "ferme",
+        "uk": "ферма"
+      }
+    },
+    {
+      "term": "el zoológico",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El domingo vamos con la clase al zoológico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 42
+            }
+          ],
+          "id": "262822ea-496f-57be-a9dd-f410d9befb7b",
+          "translations": {
+            "pl": "W niedzielę idziemy z klasą do zoo.",
+            "en": "On Sunday we're going to the zoo with our class.",
+            "de": "Am Sonntag gehen wir mit der Klasse in den Zoo.",
+            "fr": "Dimanche, nous allons au zoo avec la classe.",
+            "uk": "У неділю ми йдемо з класом до зоопарку."
+          }
+        }
+      ],
+      "id": "54351422-55d2-57fb-8840-72fb2ee27ade",
+      "translations": {
+        "pl": "zoo",
+        "en": "zoo",
+        "de": "Zoo",
+        "fr": "zoo",
+        "uk": "зоопарк"
+      }
+    },
+    {
+      "term": "salvaje",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No le des comida, es un gato salvaje.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 36
+            }
+          ],
+          "id": "ad928529-785c-552e-a5c1-2d63e633c27e",
+          "translations": {
+            "pl": "Nie karm go, to dziki kot.",
+            "en": "Don't feed it, it's a wild cat.",
+            "de": "Füttere sie nicht, das ist eine wilde Katze.",
+            "fr": "Ne le nourris pas, c'est un chat sauvage.",
+            "uk": "Не годуй його, це дикий кіт."
+          }
+        }
+      ],
+      "id": "5239f330-7bd8-5da2-8f59-6c39510dada0",
+      "translations": {
+        "pl": "dziki",
+        "en": "wild",
+        "de": "wild",
+        "fr": "sauvage",
+        "uk": "дикий"
+      }
+    },
+    {
+      "term": "peligroso",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este perro es grande, pero no es peligroso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 42
+            }
+          ],
+          "id": "e67fee5c-3d68-5624-bcc6-6b1b15b7375c",
+          "translations": {
+            "pl": "Ten pies jest duży, ale nie jest niebezpieczny.",
+            "en": "This dog is big, but it isn't dangerous.",
+            "de": "Dieser Hund ist groß, aber nicht gefährlich.",
+            "fr": "Ce chien est grand, mais il n'est pas dangereux.",
+            "uk": "Цей собака великий, але не небезпечний."
+          }
+        }
+      ],
+      "id": "3d6ca919-b4d3-5055-895f-c2309167702e",
+      "translations": {
+        "pl": "niebezpieczny",
+        "en": "dangerous",
+        "de": "gefährlich",
+        "fr": "dangereux",
+        "uk": "небезпечний"
+      }
+    }
+  ]
+}

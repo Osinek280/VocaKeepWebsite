@@ -1,0 +1,1413 @@
+{
+  "packageId": "31b3437f-8193-5f41-9e9a-c814c0430c6a",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a opinião",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ainda não tenho opinião sobre isto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "8e7c1603-2291-5117-b8fe-c240738fa7f4",
+          "translations": {
+            "pl": "W tej sprawie nie mam jeszcze opinii.",
+            "en": "I don't have an opinion on this yet.",
+            "es": "Todavía no tengo opinión sobre esto.",
+            "de": "Dazu habe ich noch keine Meinung.",
+            "fr": "Je n'ai pas encore d'opinion là-dessus.",
+            "uk": "У мене ще не склалася думка про це."
+          }
+        }
+      ],
+      "id": "68e4d707-5a56-5bad-87ce-dd705d886ff2",
+      "translations": {
+        "pl": "opinia",
+        "en": "opinion",
+        "es": "opinión",
+        "de": "Meinung",
+        "fr": "opinion",
+        "uk": "думка"
+      }
+    },
+    {
+      "term": "o debate",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Até à meia-noite durou o debate.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 31
+            }
+          ],
+          "id": "6b8829c5-ad89-5bbe-a0f0-4b990cf64e6e",
+          "translations": {
+            "pl": "Debata trwała do północy i nic nie dała.",
+            "en": "The debate went on until midnight and led nowhere.",
+            "es": "Hasta medianoche duró el debate.",
+            "de": "Die Debatte dauerte bis Mitternacht.",
+            "fr": "Le débat a duré jusqu'à minuit.",
+            "uk": "Дебати тривали до півночі."
+          }
+        }
+      ],
+      "id": "7877bad6-3e4e-5fda-879b-ba8969ae475f",
+      "translations": {
+        "pl": "debata",
+        "en": "debate",
+        "es": "debate",
+        "de": "Debatte",
+        "fr": "débat",
+        "uk": "дебати"
+      }
+    },
+    {
+      "term": "a comparação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Essa comparação não faz sentido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "8025a7b7-55c6-5fda-bf3e-cdc580d8d96a",
+          "translations": {
+            "pl": "To porównanie nie ma sensu.",
+            "en": "That comparison makes no sense.",
+            "es": "Esa comparación no tiene sentido.",
+            "de": "Dieser Vergleich ergibt keinen Sinn.",
+            "fr": "Cette comparaison n'a pas de sens.",
+            "uk": "Це порівняння не має сенсу."
+          }
+        }
+      ],
+      "id": "cb2203c5-3544-5eff-9156-8addbc96fe50",
+      "translations": {
+        "pl": "porównanie",
+        "en": "comparison",
+        "es": "comparación",
+        "de": "Vergleich",
+        "fr": "comparaison",
+        "uk": "порівняння"
+      }
+    },
+    {
+      "term": "o ponto de vista",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenta ver isso do ponto de vista dela.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 32
+            }
+          ],
+          "id": "ca9d9b04-10b1-59e7-8497-15c4b5f99902",
+          "translations": {
+            "pl": "Spróbuj spojrzeć na to z jej punktu widzenia.",
+            "en": "Try to see it from her point of view.",
+            "es": "Intenta verlo desde su punto de vista.",
+            "de": "Versuch, ihren Standpunkt zu verstehen.",
+            "fr": "Essaie de comprendre son point de vue.",
+            "uk": "Спробуй зрозуміти, яка в неї точка зору."
+          }
+        }
+      ],
+      "id": "ef4af74f-29b1-5ce3-9f17-0febe84ede7c",
+      "translations": {
+        "pl": "punkt widzenia",
+        "en": "point of view",
+        "es": "punto de vista",
+        "de": "Standpunkt",
+        "fr": "point de vue",
+        "uk": "точка зору"
+      }
+    },
+    {
+      "term": "a vantagem",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A grande vantagem desta casa é o silêncio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "05c987cc-8e18-5758-8de2-b8d77cf05fe6",
+          "translations": {
+            "pl": "Główną zaletą tego mieszkania jest cisza.",
+            "en": "The main advantage of this flat is the quiet.",
+            "es": "La gran ventaja de este piso es el silencio.",
+            "de": "Der größte Vorteil dieser Wohnung ist die Ruhe.",
+            "fr": "Le grand avantage de cet appartement, c'est le calme.",
+            "uk": "Головна перевага цієї квартири — тиша."
+          }
+        }
+      ],
+      "id": "89252963-82be-52fe-983d-e63f42463302",
+      "translations": {
+        "pl": "zaleta",
+        "en": "advantage",
+        "es": "ventaja",
+        "de": "Vorteil",
+        "fr": "avantage",
+        "uk": "перевага"
+      }
+    },
+    {
+      "term": "a desvantagem",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A única desvantagem é o preço.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 19
+            }
+          ],
+          "id": "5b98771d-1595-533e-bdcd-a0572f3c7e2c",
+          "translations": {
+            "pl": "Jedyną wadą jest cena.",
+            "en": "The only disadvantage is the price.",
+            "es": "El único inconveniente es el precio.",
+            "de": "Der einzige Nachteil ist der Preis.",
+            "fr": "Le seul inconvénient, c'est le prix.",
+            "uk": "Єдиний недолік — ціна."
+          }
+        }
+      ],
+      "id": "5dd6e4d1-36b3-5db1-a560-12428811a80a",
+      "translations": {
+        "pl": "wada",
+        "en": "disadvantage",
+        "es": "inconveniente",
+        "de": "Nachteil",
+        "fr": "inconvénient",
+        "uk": "недолік"
+      }
+    },
+    {
+      "term": "a disputa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por causa de uma árvore começou a disputa entre vizinhos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 41
+            }
+          ],
+          "id": "5340f760-977b-5ddd-a2b6-4acf0a6b3af7",
+          "translations": {
+            "pl": "Spór między sąsiadami zaczął się od drzewa.",
+            "en": "The dispute between the neighbours started over a tree.",
+            "es": "Por un árbol empezó la disputa entre los vecinos.",
+            "de": "Der Streit zwischen den Nachbarn begann wegen eines Baums.",
+            "fr": "La dispute entre voisins a commencé à cause d'un arbre.",
+            "uk": "Суперечка між сусідами почалася через дерево."
+          }
+        }
+      ],
+      "id": "8c6178ae-1fec-5db0-ab5b-8b98c17e859a",
+      "translations": {
+        "pl": "spór",
+        "en": "dispute",
+        "es": "disputa",
+        "de": "Streit",
+        "fr": "dispute",
+        "uk": "суперечка"
+      }
+    },
+    {
+      "term": "o acordo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Após três dias de reuniões chegaram a um acordo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 41,
+              "endExclusive": 47
+            }
+          ],
+          "id": "3153c377-ecd1-5a65-9675-3d728707ae8d",
+          "translations": {
+            "pl": "Po trzech dniach rozmów osiągnięto porozumienie.",
+            "en": "After three days of talks they reached an agreement.",
+            "es": "Tras tres días de reuniones llegaron a un acuerdo.",
+            "de": "Nach drei Tagen kam es zu einer Einigung.",
+            "fr": "Après trois jours de réunions, ils ont trouvé un accord.",
+            "uk": "Після трьох днів переговорів нарешті настала згода."
+          }
+        }
+      ],
+      "id": "8305b2f5-4cfa-59d7-95c4-a3683d4cf2f7",
+      "translations": {
+        "pl": "porozumienie",
+        "en": "agreement",
+        "es": "acuerdo",
+        "de": "Einigung",
+        "fr": "accord",
+        "uk": "згода"
+      }
+    },
+    {
+      "term": "o mal-entendido",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Foi um simples mal-entendido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 28
+            }
+          ],
+          "id": "2bff5477-4ce3-51ba-8048-b3a31e004306",
+          "translations": {
+            "pl": "To było zwykłe nieporozumienie.",
+            "en": "It was a simple misunderstanding.",
+            "es": "Fue un simple malentendido.",
+            "de": "Es war ein einfaches Missverständnis.",
+            "fr": "C'était un simple malentendu.",
+            "uk": "Це було звичайне непорозуміння."
+          }
+        }
+      ],
+      "id": "f477ecac-bff6-583d-bc43-8fbc5f1463a4",
+      "translations": {
+        "pl": "nieporozumienie",
+        "en": "misunderstanding",
+        "es": "malentendido",
+        "de": "Missverständnis",
+        "fr": "malentendu",
+        "uk": "непорозуміння"
+      }
+    },
+    {
+      "term": "o exemplo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dá-me pelo menos um exemplo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "2319077f-22e1-5908-976a-835ea2920998",
+          "translations": {
+            "pl": "Podaj mi chociaż jeden przykład.",
+            "en": "Give me at least one example.",
+            "es": "Dame al menos un ejemplo.",
+            "de": "Nenn mir wenigstens ein Beispiel.",
+            "fr": "Donne-moi au moins un exemple.",
+            "uk": "Наведи мені хоча б один приклад."
+          }
+        }
+      ],
+      "id": "cbc2e0a1-4b42-5e22-8b45-055aa76b30c3",
+      "translations": {
+        "pl": "przykład",
+        "en": "example",
+        "es": "ejemplo",
+        "de": "Beispiel",
+        "fr": "exemple",
+        "uk": "приклад"
+      }
+    },
+    {
+      "term": "concordar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não é preciso concordar para nos darmos bem.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 23
+            }
+          ],
+          "id": "2229c49d-8619-5ce3-8eb8-792654cbc4c5",
+          "translations": {
+            "pl": "Nie trzeba się zgadzać, żeby się lubić.",
+            "en": "You don't have to agree to like each other.",
+            "es": "No hace falta estar de acuerdo para llevarse bien.",
+            "de": "Man muss nicht zustimmen, um sich zu mögen.",
+            "fr": "Pas besoin d'être d'accord pour s'apprécier.",
+            "uk": "Не обов'язково погоджуватися, щоб дружити."
+          }
+        }
+      ],
+      "id": "2da7f07d-69a0-5a1b-b2b7-113ef3d4ad49",
+      "translations": {
+        "pl": "zgadzać się",
+        "en": "agree",
+        "es": "estar de acuerdo",
+        "de": "zustimmen",
+        "fr": "être d'accord",
+        "uk": "погоджуватися"
+      }
+    },
+    {
+      "term": "negar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não se pode negar que tinha razão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 17
+            }
+          ],
+          "id": "683192b1-45fc-5308-acb8-74b074f7dc09",
+          "translations": {
+            "pl": "Nie można zaprzeczyć, że miał rację.",
+            "en": "You can't deny that he was right.",
+            "es": "No se puede negar que tenía razón.",
+            "de": "Man kann nicht leugnen, dass er recht hatte.",
+            "fr": "On ne peut pas nier qu'il avait raison.",
+            "uk": "Не можна заперечувати, що він мав рацію."
+          }
+        }
+      ],
+      "id": "85620ff8-9b15-5744-af56-38d931ca283f",
+      "translations": {
+        "pl": "zaprzeczać",
+        "en": "deny",
+        "es": "negar",
+        "de": "leugnen",
+        "fr": "nier",
+        "uk": "заперечувати"
+      }
+    },
+    {
+      "term": "convencer",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não é fácil convencer o meu pai.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 21
+            }
+          ],
+          "id": "34d7c2ba-43c9-5e06-a7ad-a47175706376",
+          "translations": {
+            "pl": "Mojego ojca niełatwo przekonać.",
+            "en": "It isn't easy to convince my father.",
+            "es": "No es fácil convencer a mi padre.",
+            "de": "Mein Vater ist schwer zu überzeugen.",
+            "fr": "Il n'est pas facile de convaincre mon père.",
+            "uk": "Мого батька нелегко переконувати."
+          }
+        }
+      ],
+      "id": "0548e3b4-7b42-57d7-ade1-1d015281099f",
+      "translations": {
+        "pl": "przekonywać",
+        "en": "convince",
+        "es": "convencer",
+        "de": "überzeugen",
+        "fr": "convaincre",
+        "uk": "переконувати"
+      }
+    },
+    {
+      "term": "discutir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não quero discutir por dinheiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 18
+            }
+          ],
+          "id": "06047c82-dfb5-55f9-bbb0-b6a7f315ee18",
+          "translations": {
+            "pl": "Nie chcę się kłócić o pieniądze.",
+            "en": "I don't want to argue about money.",
+            "es": "No quiero discutir por dinero.",
+            "de": "Ich will nicht über Geld streiten.",
+            "fr": "On ne va pas se disputer pour de l'argent.",
+            "uk": "Я не хочу сперечатися через гроші."
+          }
+        }
+      ],
+      "id": "7ea2003f-355c-591b-b577-aae671a54661",
+      "translations": {
+        "pl": "kłócić się",
+        "en": "argue",
+        "es": "discutir",
+        "de": "streiten",
+        "fr": "se disputer",
+        "uk": "сперечатися"
+      }
+    },
+    {
+      "term": "interromper",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desculpe interromper, mas há uma chamada para si.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 20
+            }
+          ],
+          "id": "51ecd98d-a1bd-5314-b23a-331feb400588",
+          "translations": {
+            "pl": "Przepraszam, że przerywam, ale dzwonią do pana.",
+            "en": "Sorry to interrupt, but there's a call for you.",
+            "es": "Perdone por interrumpir, pero lo llaman.",
+            "de": "Entschuldigung, ich muss kurz unterbrechen: Telefon für Sie.",
+            "fr": "Désolé d'interrompre, mais on vous demande au téléphone.",
+            "uk": "Вибачте, що мушу перебивати, але вам телефонують."
+          }
+        }
+      ],
+      "id": "ab0cf18f-489e-50c7-b5b9-b2fbcc2cd9af",
+      "translations": {
+        "pl": "przerywać (komuś)",
+        "en": "interrupt",
+        "es": "interrumpir",
+        "de": "unterbrechen",
+        "fr": "interrompre",
+        "uk": "перебивати"
+      }
+    },
+    {
+      "term": "explicar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Podes explicar isso com palavras mais simples?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "371b7c42-c8dc-5633-860c-90fd22a2abd2",
+          "translations": {
+            "pl": "Czy możesz to wyjaśnić prostszymi słowami?",
+            "en": "Can you explain that in simpler words?",
+            "es": "¿Lo puedes explicar con palabras más sencillas?",
+            "de": "Kannst du das einfacher erklären?",
+            "fr": "Tu peux expliquer ça plus simplement ?",
+            "uk": "Можеш пояснювати простішими словами?"
+          }
+        }
+      ],
+      "id": "84325943-0723-5f07-8eb2-f67c6c1f35ae",
+      "translations": {
+        "pl": "wyjaśniać",
+        "en": "explain",
+        "es": "explicar",
+        "de": "erklären",
+        "fr": "expliquer",
+        "uk": "пояснювати"
+      }
+    },
+    {
+      "term": "propor",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Para quê propor o mesmo que ontem?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "aea0c1f6-3473-5409-a719-48c04775bcd3",
+          "translations": {
+            "pl": "Po co proponować to samo co wczoraj?",
+            "en": "Why suggest the same thing as yesterday?",
+            "es": "¿Para qué proponer lo mismo que ayer?",
+            "de": "Warum dasselbe vorschlagen wie gestern?",
+            "fr": "Pourquoi proposer la même chose qu'hier ?",
+            "uk": "Нащо пропонувати те саме, що й учора?"
+          }
+        }
+      ],
+      "id": "6493a46a-1e15-5e06-9811-3a3a58193b41",
+      "translations": {
+        "pl": "proponować",
+        "en": "suggest",
+        "es": "proponer",
+        "de": "vorschlagen",
+        "fr": "proposer",
+        "uk": "пропонувати"
+      }
+    },
+    {
+      "term": "sublinhar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quero sublinhar que ninguém ficou ferido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 15
+            }
+          ],
+          "id": "cfc40b17-4975-5b8b-a7a3-be81eb36000f",
+          "translations": {
+            "pl": "Chcę podkreślić, że nikt nie ucierpiał.",
+            "en": "I want to emphasise that nobody was hurt.",
+            "es": "Quiero subrayar que nadie resultó herido.",
+            "de": "Ich möchte betonen, dass niemand verletzt wurde.",
+            "fr": "Je tiens à souligner que personne n'a été blessé.",
+            "uk": "Мушу підкреслювати: ніхто не постраждав."
+          }
+        }
+      ],
+      "id": "75140caf-c952-5b80-8ad2-0fb0829ae5b2",
+      "translations": {
+        "pl": "podkreślać",
+        "en": "emphasise",
+        "es": "subrayar",
+        "de": "betonen",
+        "fr": "souligner",
+        "uk": "підкреслювати"
+      }
+    },
+    {
+      "term": "rejeitar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A comissão pode rejeitar um projeto sem explicações.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 24
+            }
+          ],
+          "id": "23a26568-537b-50f0-b1b3-f1a5230d0925",
+          "translations": {
+            "pl": "Komisja może odrzucić projekt bez podania przyczyny.",
+            "en": "The committee can reject a project without giving a reason.",
+            "es": "El comité puede rechazar un proyecto sin explicaciones.",
+            "de": "Der Ausschuss kann ein Projekt ohne Begründung ablehnen.",
+            "fr": "Le comité peut rejeter un projet sans explication.",
+            "uk": "Комісія може відхиляти проєкти без пояснень."
+          }
+        }
+      ],
+      "id": "9c3fd547-fb7a-5408-807d-a5233adf5b20",
+      "translations": {
+        "pl": "odrzucać (propozycję)",
+        "en": "reject",
+        "es": "rechazar",
+        "de": "ablehnen",
+        "fr": "rejeter",
+        "uk": "відхиляти"
+      }
+    },
+    {
+      "term": "duvidar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Começo a duvidar de que seja boa ideia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "11392634-418c-56db-822d-900261bcf4de",
+          "translations": {
+            "pl": "Zaczynam wątpić, czy to dobry pomysł.",
+            "en": "I'm starting to doubt whether it's a good idea.",
+            "es": "Empiezo a dudar de que sea buena idea.",
+            "de": "Ich beginne zu zweifeln, ob das eine gute Idee ist.",
+            "fr": "Je commence à douter que ce soit une bonne idée.",
+            "uk": "Я починаю сумніватися, чи це добра ідея."
+          }
+        }
+      ],
+      "id": "45845c1b-e723-59ec-b1f0-c44f8034d4d8",
+      "translations": {
+        "pl": "wątpić",
+        "en": "doubt",
+        "es": "dudar",
+        "de": "zweifeln",
+        "fr": "douter",
+        "uk": "сумніватися"
+      }
+    },
+    {
+      "term": "admitir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Custa admitir que nos enganámos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 13
+            }
+          ],
+          "id": "bc8323a7-09b7-575f-9ec4-411bb1e0a62a",
+          "translations": {
+            "pl": "Trudno przyznać, że się pomyliliśmy.",
+            "en": "It's hard to admit that we were wrong.",
+            "es": "Cuesta admitir que nos equivocamos.",
+            "de": "Wir müssen zugeben, dass wir uns geirrt haben.",
+            "fr": "Il est dur d'admettre qu'on s'est trompés.",
+            "uk": "Важко визнавати, що ми помилилися."
+          }
+        }
+      ],
+      "id": "85038eae-d9ef-5231-82f9-38029de93cf8",
+      "translations": {
+        "pl": "przyznawać (rację)",
+        "en": "admit",
+        "es": "admitir",
+        "de": "zugeben",
+        "fr": "admettre",
+        "uk": "визнавати"
+      }
+    },
+    {
+      "term": "na minha opinião",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O livro, na minha opinião, supera o filme.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 25
+            }
+          ],
+          "id": "4b6072a7-0ee0-5425-9903-6c4955af9fd9",
+          "translations": {
+            "pl": "Moim zdaniem książka jest lepsza od filmu.",
+            "en": "In my view, the book is better than the film.",
+            "es": "El libro, en mi opinión, supera a la película.",
+            "de": "Das Buch ist meiner Meinung nach besser als der Film.",
+            "fr": "Le livre est, à mon avis, meilleur que le film.",
+            "uk": "Книжка, на мою думку, краща за фільм."
+          }
+        }
+      ],
+      "id": "f28c1cfb-95d7-57ef-9c05-c26b1edf4dd9",
+      "translations": {
+        "pl": "moim zdaniem",
+        "en": "in my view",
+        "es": "en mi opinión",
+        "de": "meiner Meinung nach",
+        "fr": "à mon avis",
+        "uk": "на мою думку"
+      }
+    },
+    {
+      "term": "por um lado",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quero ir, por um lado, mas também tenho medo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 21
+            }
+          ],
+          "id": "0046b73a-f081-55ac-8033-2fe5cf662d61",
+          "translations": {
+            "pl": "Z jednej strony chcę jechać, z drugiej się boję.",
+            "en": "I want to go, on the one hand, but I'm also scared.",
+            "es": "Quiero ir, por un lado, pero también me da miedo.",
+            "de": "Ich will einerseits fahren, habe aber auch Angst.",
+            "fr": "J'ai envie d'y aller, d'un côté, mais j'ai peur aussi.",
+            "uk": "Я, з одного боку, хочу їхати, але й боюся."
+          }
+        }
+      ],
+      "id": "028b9650-c121-53b9-9e6a-e23a3a9bf909",
+      "translations": {
+        "pl": "z jednej strony",
+        "en": "on the one hand",
+        "es": "por un lado",
+        "de": "einerseits",
+        "fr": "d'un côté",
+        "uk": "з одного боку"
+      }
+    },
+    {
+      "term": "por outro lado",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É caro, mas por outro lado fica perto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 26
+            }
+          ],
+          "id": "581bdd56-58e1-5fc2-bb15-4d0fddd725f6",
+          "translations": {
+            "pl": "Jest drogo, ale z drugiej strony mamy blisko.",
+            "en": "It's expensive but, on the other hand, it's close by.",
+            "es": "Es caro, pero por otro lado nos queda cerca.",
+            "de": "Es ist teuer, aber andererseits ganz in der Nähe.",
+            "fr": "C'est cher mais, d'un autre côté, c'est tout près.",
+            "uk": "Це дорого, але з іншого боку, це поруч."
+          }
+        }
+      ],
+      "id": "349111d8-f486-5cdb-8dc1-a49863b6a2c1",
+      "translations": {
+        "pl": "z drugiej strony",
+        "en": "on the other hand",
+        "es": "por otro lado",
+        "de": "andererseits",
+        "fr": "d'un autre côté",
+        "uk": "з іншого боку"
+      }
+    },
+    {
+      "term": "no entanto",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O plano era bom; no entanto, faltou-nos tempo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 27
+            }
+          ],
+          "id": "1f764876-53f4-576e-a67e-bf70c4376d89",
+          "translations": {
+            "pl": "Plan był dobry, jednak zabrakło nam czasu.",
+            "en": "The plan was good; however, we ran out of time.",
+            "es": "El plan era bueno; sin embargo, nos faltó tiempo.",
+            "de": "Der Plan war gut, jedoch fehlte uns die Zeit.",
+            "fr": "Le plan était bon ; cependant, le temps nous a manqué.",
+            "uk": "План був добрий, однак нам забракло часу."
+          }
+        }
+      ],
+      "id": "3549626f-8695-5e55-9cd0-1aae4c92179f",
+      "translations": {
+        "pl": "jednak",
+        "en": "however",
+        "es": "sin embargo",
+        "de": "jedoch",
+        "fr": "cependant",
+        "uk": "однак"
+      }
+    },
+    {
+      "term": "portanto",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não há luz; portanto, as aulas estão canceladas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "62b99d6d-105e-502c-a901-c0291308ea33",
+          "translations": {
+            "pl": "Nie ma prądu, dlatego odwołujemy lekcje.",
+            "en": "There's no power; therefore classes are cancelled.",
+            "es": "No hay luz; por lo tanto, se cancelan las clases.",
+            "de": "Der Strom ist weg, deshalb fällt der Unterricht aus.",
+            "fr": "Il n'y a pas de courant ; par conséquent, les cours sont annulés.",
+            "uk": "Немає світла, тому уроки скасовано."
+          }
+        }
+      ],
+      "id": "7feaee45-d357-59fd-b42c-51072172938e",
+      "translations": {
+        "pl": "dlatego",
+        "en": "therefore",
+        "es": "por lo tanto",
+        "de": "deshalb",
+        "fr": "par conséquent",
+        "uk": "тому"
+      }
+    },
+    {
+      "term": "apesar de",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Saímos apesar de estar a chover.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 16
+            }
+          ],
+          "id": "d44d73b9-0c31-52df-877b-16c72f657381",
+          "translations": {
+            "pl": "Wyszliśmy, chociaż padało.",
+            "en": "We went out even though it was raining.",
+            "es": "Salimos a pesar de que llovía.",
+            "de": "Wir gingen raus, obwohl es regnete.",
+            "fr": "Nous sommes sortis bien qu'il pleuve.",
+            "uk": "Ми вийшли, хоча йшов дощ."
+          }
+        }
+      ],
+      "id": "78030515-9522-5df2-b4e1-d4fabd7fe4eb",
+      "translations": {
+        "pl": "chociaż",
+        "en": "even though",
+        "es": "a pesar de que",
+        "de": "obwohl",
+        "fr": "bien que",
+        "uk": "хоча"
+      }
+    },
+    {
+      "term": "além disso",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O hotel estava sujo e, além disso, havia barulho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 33
+            }
+          ],
+          "id": "f58ac70e-a76f-5ecb-8e69-f33c066037b4",
+          "translations": {
+            "pl": "Hotel był brudny, a ponadto bardzo głośny.",
+            "en": "The hotel was dirty and, moreover, very noisy.",
+            "es": "El hotel estaba sucio y, además, había ruido.",
+            "de": "Das Hotel war schmutzig und außerdem laut.",
+            "fr": "L'hôtel était sale et, de plus, bruyant.",
+            "uk": "Готель був брудний і, крім того, гучний."
+          }
+        }
+      ],
+      "id": "8ec5a0d9-1f9b-5691-ae83-d462851bc698",
+      "translations": {
+        "pl": "ponadto",
+        "en": "moreover",
+        "es": "además",
+        "de": "außerdem",
+        "fr": "de plus",
+        "uk": "крім того"
+      }
+    },
+    {
+      "term": "em vez de",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Liga-me em vez de escreveres mensagens longas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 17
+            }
+          ],
+          "id": "cbf33198-41c3-57b0-8d14-058df3e1e39d",
+          "translations": {
+            "pl": "Zadzwoń, zamiast pisać długie wiadomości.",
+            "en": "Call me instead of writing long messages.",
+            "es": "Llámame en vez de escribirme mensajes largos.",
+            "de": "Ruf an, anstatt lange Nachrichten zu schreiben.",
+            "fr": "Appelle-moi au lieu d'écrire de longs messages.",
+            "uk": "Подзвони замість довгих повідомлень."
+          }
+        }
+      ],
+      "id": "9f9cc473-c658-5569-a37d-7762f630460f",
+      "translations": {
+        "pl": "zamiast",
+        "en": "instead of",
+        "es": "en vez de",
+        "de": "anstatt",
+        "fr": "au lieu de",
+        "uk": "замість"
+      }
+    },
+    {
+      "term": "em todo o caso",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Talvez chegue tarde, mas em todo o caso vou.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 39
+            }
+          ],
+          "id": "7b056e98-ff96-5e7f-a9ec-30557bf65907",
+          "translations": {
+            "pl": "Może się spóźnię, w każdym razie przyjdę.",
+            "en": "I might be late, but in any case I'll come.",
+            "es": "Quizá llegue tarde, pero en cualquier caso iré.",
+            "de": "Vielleicht komme ich spät, aber jedenfalls komme ich.",
+            "fr": "Je serai peut-être en retard mais, en tout cas, je viendrai.",
+            "uk": "Може, я спізнюся, але у будь-якому разі прийду."
+          }
+        }
+      ],
+      "id": "a33f2a6c-23d6-53ab-921e-c5b427b9cbb9",
+      "translations": {
+        "pl": "w każdym razie",
+        "en": "in any case",
+        "es": "en cualquier caso",
+        "de": "jedenfalls",
+        "fr": "en tout cas",
+        "uk": "у будь-якому разі"
+      }
+    },
+    {
+      "term": "por outras palavras",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O orçamento acabou; por outras palavras, não há dinheiro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 39
+            }
+          ],
+          "id": "19dda9a7-d561-5e4b-8077-5d35d9918754",
+          "translations": {
+            "pl": "Budżet się skończył, innymi słowy: nie ma pieniędzy.",
+            "en": "The budget is spent; in other words, there's no money.",
+            "es": "El presupuesto se agotó; en otras palabras, no hay dinero.",
+            "de": "Das Budget ist aufgebraucht, mit anderen Worten: Es gibt kein Geld.",
+            "fr": "Le budget est épuisé ; autrement dit, il n'y a plus d'argent.",
+            "uk": "Бюджет вичерпано, іншими словами: грошей немає."
+          }
+        }
+      ],
+      "id": "e1e9b587-f5c5-5424-84c7-12b11594b00e",
+      "translations": {
+        "pl": "innymi słowy",
+        "en": "in other words",
+        "es": "en otras palabras",
+        "de": "mit anderen Worten",
+        "fr": "autrement dit",
+        "uk": "іншими словами"
+      }
+    },
+    {
+      "term": "pelo contrário",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não estou zangado, pelo contrário.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 33
+            }
+          ],
+          "id": "84b288ed-f4d8-53f8-a6b1-a2f986c0056d",
+          "translations": {
+            "pl": "Nie jestem zły, wręcz przeciwnie.",
+            "en": "I'm not angry; on the contrary, I'm pleased.",
+            "es": "No estoy enfadado, al contrario.",
+            "de": "Ich bin nicht böse, im Gegenteil.",
+            "fr": "Je ne suis pas fâché, au contraire.",
+            "uk": "Я не злюся, навпаки."
+          }
+        }
+      ],
+      "id": "fa958a68-9f87-55a0-b3ef-5285162fe6be",
+      "translations": {
+        "pl": "wręcz przeciwnie",
+        "en": "on the contrary",
+        "es": "al contrario",
+        "de": "im Gegenteil",
+        "fr": "au contraire",
+        "uk": "навпаки"
+      }
+    },
+    {
+      "term": "depende",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Montanha ou mar? Bem, depende do tempo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 29
+            }
+          ],
+          "id": "5723a31e-43f1-5a87-91d4-b6d1a7767aed",
+          "translations": {
+            "pl": "Czy wolę góry, czy morze? To zależy od pogody.",
+            "en": "Mountains or sea? Well, it depends on the weather.",
+            "es": "¿Montaña o mar? Pues depende del tiempo.",
+            "de": "Berge oder Meer? Na ja, es kommt darauf an.",
+            "fr": "Montagne ou mer ? Eh bien, ça dépend.",
+            "uk": "Гори чи море? Та як коли."
+          }
+        }
+      ],
+      "id": "e956c5d8-8dfc-5072-8e3a-48a478bf5f2b",
+      "translations": {
+        "pl": "to zależy",
+        "en": "it depends",
+        "es": "depende",
+        "de": "es kommt darauf an",
+        "fr": "ça dépend",
+        "uk": "як коли"
+      }
+    },
+    {
+      "term": "polémico",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O realizador voltou a fazer algo polémico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 41
+            }
+          ],
+          "id": "3b6b756e-c6d8-5dfd-b7cf-1a51bc22d2cf",
+          "translations": {
+            "pl": "Reżyser znów nakręcił kontrowersyjny film.",
+            "en": "The director has made another controversial film.",
+            "es": "El director ha vuelto a hacer algo polémico.",
+            "de": "Der neue Film ist sehr umstritten.",
+            "fr": "Son dernier film est très controversé.",
+            "uk": "Його новий фільм дуже суперечливий."
+          }
+        }
+      ],
+      "id": "c5b976b2-b038-5060-9f19-e3975db156bb",
+      "translations": {
+        "pl": "kontrowersyjny",
+        "en": "controversial",
+        "es": "polémico",
+        "de": "umstritten",
+        "fr": "controversé",
+        "uk": "суперечливий"
+      }
+    },
+    {
+      "term": "razoável",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Parece-me um compromisso razoável.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 33
+            }
+          ],
+          "id": "c7ea3413-6d16-596f-9d67-41678b4a83dc",
+          "translations": {
+            "pl": "To brzmi jak rozsądny kompromis.",
+            "en": "That sounds like a reasonable compromise.",
+            "es": "Me parece un trato razonable.",
+            "de": "Das klingt ganz vernünftig.",
+            "fr": "Ça me paraît raisonnable.",
+            "uk": "Це звучить як розумний компроміс."
+          }
+        }
+      ],
+      "id": "5bf6274c-fdfe-5625-9f4b-350ccbba9541",
+      "translations": {
+        "pl": "rozsądny",
+        "en": "reasonable",
+        "es": "razonable",
+        "de": "vernünftig",
+        "fr": "raisonnable",
+        "uk": "розумний"
+      }
+    },
+    {
+      "term": "absurdo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É absurdo, nesse dia eu estava a trabalhar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "be50c9c6-59e0-5314-ad4a-925a25034946",
+          "translations": {
+            "pl": "Ten zarzut jest absurdalny, byłem wtedy w pracy.",
+            "en": "The idea is absurd, I was at work that day.",
+            "es": "Es absurdo, ese día yo estaba trabajando.",
+            "de": "Das ist absurd, an dem Tag war ich arbeiten.",
+            "fr": "C'est absurde, ce jour-là je travaillais.",
+            "uk": "Цей закид абсурдний, я тоді працював."
+          }
+        }
+      ],
+      "id": "c81bada0-d822-5032-b470-6da6b1d6fb50",
+      "translations": {
+        "pl": "absurdalny",
+        "en": "absurd",
+        "es": "absurdo",
+        "de": "absurd",
+        "fr": "absurde",
+        "uk": "абсурдний"
+      }
+    },
+    {
+      "term": "eficaz",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O método mais simples revelou-se muito eficaz.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 45
+            }
+          ],
+          "id": "1bddb980-e477-5ec9-89dc-51a9e00a0c66",
+          "translations": {
+            "pl": "Najprostszy sposób okazał się najskuteczniejszy.",
+            "en": "The simplest method proved very effective.",
+            "es": "El método más simple resultó muy eficaz.",
+            "de": "Die einfachste Methode war sehr wirksam.",
+            "fr": "La méthode la plus simple s'est révélée très efficace.",
+            "uk": "Найпростіший спосіб виявився дуже ефективний."
+          }
+        }
+      ],
+      "id": "e5bfc9a6-bfb0-50a5-907d-5b095a11e7f7",
+      "translations": {
+        "pl": "skuteczny",
+        "en": "effective",
+        "es": "eficaz",
+        "de": "wirksam",
+        "fr": "efficace",
+        "uk": "ефективний"
+      }
+    },
+    {
+      "term": "evidente",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O motivo parece-me evidente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 27
+            }
+          ],
+          "id": "8eb085e3-2828-5c0c-9853-fae43944f2d7",
+          "translations": {
+            "pl": "Powód wydaje mi się oczywisty.",
+            "en": "The reason seems obvious to me.",
+            "es": "El motivo me parece evidente.",
+            "de": "Der Grund scheint mir offensichtlich.",
+            "fr": "Le motif me paraît évident.",
+            "uk": "Мотив тут цілком очевидний."
+          }
+        }
+      ],
+      "id": "35972454-3515-55a6-afd0-211f256646c3",
+      "translations": {
+        "pl": "oczywisty",
+        "en": "obvious",
+        "es": "evidente",
+        "de": "offensichtlich",
+        "fr": "évident",
+        "uk": "очевидний"
+      }
+    }
+  ]
+}

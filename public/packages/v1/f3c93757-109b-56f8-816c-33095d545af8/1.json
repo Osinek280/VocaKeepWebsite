@@ -1,0 +1,1372 @@
+{
+  "packageId": "f3c93757-109b-56f8-816c-33095d545af8",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "summit",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It took us six hours to reach the summit.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 40
+            }
+          ],
+          "id": "edda2a54-966d-556d-8576-a9c2eff84517",
+          "translations": {
+            "pl": "Na szczyt dotarliśmy dopiero po sześciu godzinach.",
+            "es": "Tardamos seis horas en llegar a la cima.",
+            "de": "Wir brauchten sechs Stunden bis zum Gipfel.",
+            "fr": "Il nous a fallu six heures pour atteindre le sommet.",
+            "uk": "До вершини ми йшли шість годин."
+          }
+        }
+      ],
+      "id": "11afc3ee-c484-5071-9c49-c43992191161",
+      "translations": {
+        "pl": "szczyt",
+        "es": "cima",
+        "de": "Gipfel",
+        "fr": "sommet",
+        "uk": "вершина"
+      }
+    },
+    {
+      "term": "valley",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In the morning fog covers the whole valley.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 42
+            }
+          ],
+          "id": "4e6ff5ec-5ac3-5c1f-8630-c92a89ff58df",
+          "translations": {
+            "pl": "Rano całą dolinę zakrywa mgła.",
+            "es": "Por la mañana la niebla cubre todo el valle.",
+            "de": "Morgens bedeckt Nebel das ganze Tal.",
+            "fr": "Le matin, le brouillard couvre toute la vallée.",
+            "uk": "Уранці всю долину вкриває туман."
+          }
+        }
+      ],
+      "id": "c6b2ac3a-1d98-53e1-875d-4d76a0be1abe",
+      "translations": {
+        "pl": "dolina",
+        "es": "valle",
+        "de": "Tal",
+        "fr": "vallée",
+        "uk": "долина"
+      }
+    },
+    {
+      "term": "cave",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Drawings thousands of years old were found in the cave.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 50,
+              "endExclusive": 54
+            }
+          ],
+          "id": "b4b5ec41-7dbb-591a-908c-1aa01c457b90",
+          "translations": {
+            "pl": "W jaskini znaleziono rysunki sprzed tysięcy lat.",
+            "es": "En la cueva encontraron dibujos de hace miles de años.",
+            "de": "In der Höhle fand man jahrtausendealte Zeichnungen.",
+            "fr": "On a trouvé dans la grotte des dessins vieux de milliers d'années.",
+            "uk": "У печері знайшли малюнки, яким тисячі років."
+          }
+        }
+      ],
+      "id": "7fd0bb42-e66e-5634-b336-d1981ebbcbe6",
+      "translations": {
+        "pl": "jaskinia",
+        "es": "cueva",
+        "de": "Höhle",
+        "fr": "grotte",
+        "uk": "печера"
+      }
+    },
+    {
+      "term": "waterfall",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's a hidden passage behind the waterfall.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 45
+            }
+          ],
+          "id": "90150d8a-a691-5f5e-8660-ed70da2d3bb0",
+          "translations": {
+            "pl": "Za wodospadem jest ukryte przejście.",
+            "es": "Detrás de la cascada hay un paso escondido.",
+            "de": "Hinter dem Wasserfall ist ein versteckter Durchgang.",
+            "fr": "Il y a un passage caché derrière la cascade.",
+            "uk": "За водоспадом є прихований прохід."
+          }
+        }
+      ],
+      "id": "0606de8b-b6bc-590d-9906-6e3e4c37852e",
+      "translations": {
+        "pl": "wodospad",
+        "es": "cascada",
+        "de": "Wasserfall",
+        "fr": "cascade",
+        "uk": "водоспад"
+      }
+    },
+    {
+      "term": "stream",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We crossed the stream by jumping from stone to stone.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "027c51af-1194-5d67-bf53-9e5e8b85d5ae",
+          "translations": {
+            "pl": "Przeszliśmy przez strumień, skacząc po kamieniach.",
+            "es": "Cruzamos el arroyo saltando de piedra en piedra.",
+            "de": "Wir überquerten den Bach, indem wir von Stein zu Stein sprangen.",
+            "fr": "Nous avons traversé le ruisseau en sautant de pierre en pierre.",
+            "uk": "Ми перейшли струмок, стрибаючи по каменях."
+          }
+        }
+      ],
+      "id": "e3f084a0-2140-54d3-910b-b1b29d9c6b77",
+      "translations": {
+        "pl": "strumień",
+        "es": "arroyo",
+        "de": "Bach",
+        "fr": "ruisseau",
+        "uk": "струмок"
+      }
+    },
+    {
+      "term": "stone",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I've got a stone in my shoe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 16
+            }
+          ],
+          "id": "0a4a3d61-721f-55e8-b8b8-4fe28a38e8e4",
+          "translations": {
+            "pl": "Mam kamień w bucie.",
+            "es": "Tengo una piedra en el zapato.",
+            "de": "Ich habe einen Stein im Schuh.",
+            "fr": "J'ai une pierre dans ma chaussure.",
+            "uk": "У мене камінь у черевику."
+          }
+        }
+      ],
+      "id": "999c239e-e3e9-5b6a-a624-c9d57dafff2c",
+      "translations": {
+        "pl": "kamień",
+        "es": "piedra",
+        "de": "Stein",
+        "fr": "pierre",
+        "uk": "камінь"
+      }
+    },
+    {
+      "term": "slope",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The snow melts faster on the southern slope.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 43
+            }
+          ],
+          "id": "91264da2-011f-590c-9396-84f16c18f0d1",
+          "translations": {
+            "pl": "Po południowym zboczu śnieg topnieje szybciej.",
+            "es": "En la ladera sur la nieve se derrite antes.",
+            "de": "Am südlichen Hang schmilzt der Schnee schneller.",
+            "fr": "Sur le versant sud, la neige fond plus vite.",
+            "uk": "На південному схилі сніг тане швидше."
+          }
+        }
+      ],
+      "id": "59329b1a-ffbc-55a9-92ab-418a5ab5efb4",
+      "translations": {
+        "pl": "zbocze",
+        "es": "ladera",
+        "de": "Hang",
+        "fr": "versant",
+        "uk": "схил"
+      }
+    },
+    {
+      "term": "landscape",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The landscape changes round every bend.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "70be5e1e-b73a-541a-a5a4-61adaa0bd4b5",
+          "translations": {
+            "pl": "Za każdym zakrętem krajobraz się zmienia.",
+            "es": "En cada curva cambia el paisaje.",
+            "de": "Hinter jeder Kurve ändert sich die Landschaft.",
+            "fr": "Le paysage change à chaque virage.",
+            "uk": "За кожним поворотом краєвид змінюється."
+          }
+        }
+      ],
+      "id": "6aaa388a-92df-5409-9754-55198212b2c1",
+      "translations": {
+        "pl": "krajobraz",
+        "es": "paisaje",
+        "de": "Landschaft",
+        "fr": "paysage",
+        "uk": "краєвид"
+      }
+    },
+    {
+      "term": "view",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's a beautiful view of the lake from the tower.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 24
+            }
+          ],
+          "id": "61ffec4d-1eca-5c6f-a313-01a8955f53df",
+          "translations": {
+            "pl": "Z wieży jest piękny widok na jezioro.",
+            "es": "Desde la torre hay una vista preciosa del lago.",
+            "de": "Vom Turm hat man eine schöne Aussicht auf den See.",
+            "fr": "De la tour, on a une belle vue sur le lac.",
+            "uk": "З вежі відкривається гарний вид на озеро."
+          }
+        }
+      ],
+      "id": "822345e2-9e01-56e3-82b7-14c588cf7afd",
+      "translations": {
+        "pl": "widok",
+        "es": "vista",
+        "de": "Aussicht",
+        "fr": "vue",
+        "uk": "вид"
+      }
+    },
+    {
+      "term": "national park",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You aren't allowed to light fires in the national park.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 41,
+              "endExclusive": 54
+            }
+          ],
+          "id": "5cdddf9f-eafa-5775-86c5-932559e0f403",
+          "translations": {
+            "pl": "W parku narodowym nie wolno rozpalać ognisk.",
+            "es": "En el parque nacional está prohibido hacer fuego.",
+            "de": "Im Nationalpark darf man kein Feuer machen.",
+            "fr": "Il est interdit de faire du feu dans le parc national.",
+            "uk": "У національному парку заборонено розводити вогонь."
+          }
+        }
+      ],
+      "id": "883a687a-d09d-55bd-bcfc-e0ffcfe51a8a",
+      "translations": {
+        "pl": "park narodowy",
+        "es": "parque nacional",
+        "de": "Nationalpark",
+        "fr": "parc national",
+        "uk": "національний парк"
+      }
+    },
+    {
+      "term": "trail",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "If you lose the trail, go back to the last sign.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "98a80d93-023f-5c4e-b7ee-10408d30a322",
+          "translations": {
+            "pl": "Jeśli zgubisz szlak, wróć do ostatniego znaku.",
+            "es": "Si pierdes el sendero, vuelve a la última señal.",
+            "de": "Wenn du den Wanderweg verlierst, geh zum letzten Schild zurück.",
+            "fr": "Si tu perds le sentier, reviens au dernier panneau.",
+            "uk": "Якщо загубиш стежку, повернися до останнього знака."
+          }
+        }
+      ],
+      "id": "23e5f1e6-1463-5974-93bc-8695e3c9c07b",
+      "translations": {
+        "pl": "szlak",
+        "es": "sendero",
+        "de": "Wanderweg",
+        "fr": "sentier",
+        "uk": "стежка"
+      }
+    },
+    {
+      "term": "hike",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It was the longest hike of my life.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 23
+            }
+          ],
+          "id": "77e654b5-7654-5839-83b1-ad6ee0eff7a8",
+          "translations": {
+            "pl": "To była najdłuższa wędrówka w moim życiu.",
+            "es": "Fue la caminata más larga de mi vida.",
+            "de": "Das war die längste Wanderung meines Lebens.",
+            "fr": "C'était la plus longue randonnée de ma vie.",
+            "uk": "Це був найдовший похід у моєму житті."
+          }
+        }
+      ],
+      "id": "219a49c2-59c7-5d17-9112-d3d6da09e02e",
+      "translations": {
+        "pl": "wędrówka",
+        "es": "caminata",
+        "de": "Wanderung",
+        "fr": "randonnée",
+        "uk": "похід"
+      }
+    },
+    {
+      "term": "pilgrim",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A pilgrim from Korea had been walking in silence for a month.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "c9755ab9-31c5-5fda-beae-ef31a3b3f2f5",
+          "translations": {
+            "pl": "Pielgrzym z Korei szedł w ciszy od miesiąca.",
+            "es": "Un peregrino de Corea llevaba un mes caminando en silencio.",
+            "de": "Ein Pilger aus Korea ging seit einem Monat schweigend.",
+            "fr": "Un pèlerin de Corée marchait en silence depuis un mois.",
+            "uk": "Паломник із Кореї вже місяць ішов у тиші."
+          }
+        }
+      ],
+      "id": "8f844d29-2dee-5452-9270-2217f1d539d3",
+      "translations": {
+        "pl": "pielgrzym",
+        "es": "peregrino",
+        "de": "Pilger",
+        "fr": "pèlerin",
+        "uk": "паломник"
+      }
+    },
+    {
+      "term": "mountain hut",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We have to get to the mountain hut before dark.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 34
+            }
+          ],
+          "id": "b9b479a5-1ac2-5295-aeb7-77921e3a1bce",
+          "translations": {
+            "pl": "Zanim zapadnie noc, musimy dojść do schroniska.",
+            "es": "Tenemos que llegar al refugio antes de que anochezca.",
+            "de": "Wir müssen vor Einbruch der Dunkelheit an der Berghütte sein.",
+            "fr": "Il faut arriver au refuge avant la nuit.",
+            "uk": "Ми маємо дійти до гірського притулку, поки не стемніло."
+          }
+        }
+      ],
+      "id": "d500e0dd-58a2-58fc-a8be-29d578fe70ae",
+      "translations": {
+        "pl": "schronisko",
+        "es": "refugio",
+        "de": "Berghütte",
+        "fr": "refuge",
+        "uk": "гірський притулок"
+      }
+    },
+    {
+      "term": "stage",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The last stage is the easiest.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 14
+            }
+          ],
+          "id": "ed56187a-f54a-5bf7-92df-0e7055a9d9cc",
+          "translations": {
+            "pl": "Ostatni etap jest najłatwiejszy.",
+            "es": "La última etapa es la más fácil.",
+            "de": "Die letzte Etappe ist die leichteste.",
+            "fr": "La dernière étape est la plus facile.",
+            "uk": "Останній етап найлегший."
+          }
+        }
+      ],
+      "id": "b8e4d387-6c9e-57a4-80ad-4e7877568c47",
+      "translations": {
+        "pl": "etap",
+        "es": "etapa",
+        "de": "Etappe",
+        "fr": "étape",
+        "uk": "етап"
+      }
+    },
+    {
+      "term": "blister",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My new boots gave me a blister.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 30
+            }
+          ],
+          "id": "740308ee-decc-5078-ab67-118a7568a8b7",
+          "translations": {
+            "pl": "Od nowych butów zrobił mi się pęcherz.",
+            "es": "Las botas nuevas me hicieron una ampolla.",
+            "de": "Von den neuen Stiefeln habe ich eine Blase bekommen.",
+            "fr": "Mes nouvelles chaussures m'ont fait une cloque.",
+            "uk": "Від нових черевиків у мене з'явився мозоль."
+          }
+        }
+      ],
+      "id": "07cdde4a-d52f-5efb-bc46-91fea80543f5",
+      "translations": {
+        "pl": "pęcherz",
+        "es": "ampolla",
+        "de": "Blase",
+        "fr": "cloque",
+        "uk": "мозоль"
+      }
+    },
+    {
+      "term": "signpost",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Someone had turned the signpost and we went the wrong way.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "92ba9113-8811-550c-b405-9e4ee0ce2dfe",
+          "translations": {
+            "pl": "Ktoś obrócił drogowskaz i poszliśmy w złą stronę.",
+            "es": "Alguien giró el poste indicador y nos perdimos.",
+            "de": "Jemand hatte den Wegweiser gedreht und wir gingen falsch.",
+            "fr": "Quelqu'un avait tourné le panneau indicateur et nous nous sommes trompés.",
+            "uk": "Хтось повернув вказівник, і ми пішли не туди."
+          }
+        }
+      ],
+      "id": "8f38fc77-cd35-5db4-a954-164f6d0b7315",
+      "translations": {
+        "pl": "drogowskaz",
+        "es": "poste indicador",
+        "de": "Wegweiser",
+        "fr": "panneau indicateur",
+        "uk": "вказівник"
+      }
+    },
+    {
+      "term": "torch",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Take a torch in case we come back in the dark.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "b1b1edbf-00bb-5597-b539-da43562494a6",
+          "translations": {
+            "pl": "Weź latarkę na wypadek, gdybyśmy wracali po ciemku.",
+            "es": "Coge una linterna por si volvemos de noche.",
+            "de": "Nimm eine Taschenlampe mit, falls wir im Dunkeln zurückkommen.",
+            "fr": "Prends une lampe de poche au cas où on rentrerait de nuit.",
+            "uk": "Візьми ліхтарик на випадок, якщо повертатимемося затемна."
+          }
+        }
+      ],
+      "id": "7b80cbd5-8fdb-5827-a4f7-4a57c870502f",
+      "translations": {
+        "pl": "latarka",
+        "es": "linterna",
+        "de": "Taschenlampe",
+        "fr": "lampe de poche",
+        "uk": "ліхтарик"
+      }
+    },
+    {
+      "term": "rope",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No one should go up there without a rope.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 40
+            }
+          ],
+          "id": "f05a5fba-f5f9-59b4-a416-ba2eb3af00bd",
+          "translations": {
+            "pl": "Bez liny nikt nie powinien tam wchodzić.",
+            "es": "Nadie debería subir ahí sin cuerda.",
+            "de": "Ohne Seil sollte da niemand hochklettern.",
+            "fr": "Personne ne devrait monter là-haut sans corde.",
+            "uk": "Без мотузки туди ніхто не має лізти."
+          }
+        }
+      ],
+      "id": "dc12cfa3-0be4-596a-b00e-781edc73ab52",
+      "translations": {
+        "pl": "lina",
+        "es": "cuerda",
+        "de": "Seil",
+        "fr": "corde",
+        "uk": "мотузка"
+      }
+    },
+    {
+      "term": "climb",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She started to climb when she was forty.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "6ad37163-a184-5ed2-83d0-394d946f73d7",
+          "translations": {
+            "pl": "Zaczęła się wspinać, mając czterdzieści lat.",
+            "es": "Empezó a escalar a los cuarenta años.",
+            "de": "Mit vierzig fing sie an zu klettern.",
+            "fr": "Elle a commencé à escalader à quarante ans.",
+            "uk": "Вона почала лазити по скелях у сорок років."
+          }
+        }
+      ],
+      "id": "c18cd5b0-635b-5915-a0cb-c2e430b8493f",
+      "translations": {
+        "pl": "wspinać się",
+        "es": "escalar",
+        "de": "klettern",
+        "fr": "escalader",
+        "uk": "лазити по скелях"
+      }
+    },
+    {
+      "term": "get lost",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "With this map you can't get lost.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 32
+            }
+          ],
+          "id": "ee31c543-e87e-5bb0-8d1e-f13ee8126955",
+          "translations": {
+            "pl": "Z tą mapą nie da się zgubić.",
+            "es": "Con este mapa es imposible perderse.",
+            "de": "Mit dieser Karte kann man sich nicht verlaufen.",
+            "fr": "Avec cette carte, impossible de se perdre.",
+            "uk": "Із цією картою неможливо заблукати."
+          }
+        }
+      ],
+      "id": "f61c538a-bfe8-5a53-9b31-0410d5b0b6d3",
+      "translations": {
+        "pl": "zgubić się",
+        "es": "perderse",
+        "de": "sich verlaufen",
+        "fr": "se perdre",
+        "uk": "заблукати"
+      }
+    },
+    {
+      "term": "reach",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They want to reach the top before dawn.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 18
+            }
+          ],
+          "id": "68342d2f-668e-531b-88a2-3997477252a8",
+          "translations": {
+            "pl": "Chcą dotrzeć do szczytu przed świtem.",
+            "es": "Quieren alcanzar la cumbre antes del amanecer.",
+            "de": "Sie wollen die Spitze vor Sonnenaufgang erreichen.",
+            "fr": "Ils veulent atteindre la crête avant l'aube.",
+            "uk": "Вони хочуть досягати гребеня ще до світанку."
+          }
+        }
+      ],
+      "id": "9c5e43f3-4e09-54d0-b0ae-df51ff6bf8f9",
+      "translations": {
+        "pl": "dotrzeć",
+        "es": "alcanzar",
+        "de": "erreichen",
+        "fr": "atteindre",
+        "uk": "досягати"
+      }
+    },
+    {
+      "term": "cross",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can't cross the river here.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "a3835187-b095-586b-b806-872fb3d76e05",
+          "translations": {
+            "pl": "Tu nie da się przejść przez rzekę.",
+            "es": "Aquí no se puede cruzar el río.",
+            "de": "Hier kann man den Fluss nicht überqueren.",
+            "fr": "On ne peut pas traverser la rivière ici.",
+            "uk": "Тут не можна переходити річку."
+          }
+        }
+      ],
+      "id": "b666e5d3-2427-5d62-aaab-95680d39035e",
+      "translations": {
+        "pl": "przechodzić przez",
+        "es": "cruzar",
+        "de": "überqueren",
+        "fr": "traverser",
+        "uk": "переходити"
+      }
+    },
+    {
+      "term": "steep",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The last kilometre is very steep.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 32
+            }
+          ],
+          "id": "0157f942-e515-5e97-b6cd-c6625468dd58",
+          "translations": {
+            "pl": "Ostatni kilometr jest bardzo stromy.",
+            "es": "El último kilómetro es muy empinado.",
+            "de": "Der letzte Kilometer ist sehr steil.",
+            "fr": "Le dernier kilomètre est très raide.",
+            "uk": "Останній кілометр дуже крутий."
+          }
+        }
+      ],
+      "id": "0ad99fb8-14e9-5843-86a1-5d4dc9a73dc7",
+      "translations": {
+        "pl": "stromy",
+        "es": "empinado",
+        "de": "steil",
+        "fr": "raide",
+        "uk": "крутий"
+      }
+    },
+    {
+      "term": "exhausted",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My father arrived exhausted but happy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "2fb60ca5-9fc9-51d9-b8a5-71175c1fb018",
+          "translations": {
+            "pl": "Mój ojciec dotarł na miejsce wyczerpany, ale szczęśliwy.",
+            "es": "Mi padre llegó agotado, pero feliz.",
+            "de": "Mein Vater kam erschöpft, aber glücklich an.",
+            "fr": "Mon père est arrivé épuisé mais heureux.",
+            "uk": "Мій батько дійшов виснажений, але щасливий."
+          }
+        }
+      ],
+      "id": "ffb3da77-4562-53d8-912f-bef8ac8572f3",
+      "translations": {
+        "pl": "wyczerpany",
+        "es": "agotado",
+        "de": "erschöpft",
+        "fr": "épuisé",
+        "uk": "виснажений"
+      }
+    },
+    {
+      "term": "campsite",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There was no hot water at the campsite.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 38
+            }
+          ],
+          "id": "a1ace0b3-5038-57d1-bfba-25b673a7ab3e",
+          "translations": {
+            "pl": "Na kempingu nie było ciepłej wody.",
+            "es": "No había agua caliente en el camping.",
+            "de": "Auf dem Campingplatz gab es kein warmes Wasser.",
+            "fr": "Il n'y avait pas d'eau chaude au camping.",
+            "uk": "На кемпінгу не було теплої води."
+          }
+        }
+      ],
+      "id": "e483a753-f290-5442-b1e0-c44c8a4d0332",
+      "translations": {
+        "pl": "kemping",
+        "es": "camping",
+        "de": "Campingplatz",
+        "fr": "camping",
+        "uk": "кемпінг"
+      }
+    },
+    {
+      "term": "tent",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Let's put up the tent before it starts raining.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "1a608e9b-d416-5279-89fb-24defe038788",
+          "translations": {
+            "pl": "Rozbijmy namiot, zanim zacznie padać.",
+            "es": "Montemos la tienda de campaña antes de que llueva.",
+            "de": "Bauen wir das Zelt auf, bevor es regnet.",
+            "fr": "Montons la tente avant qu'il pleuve.",
+            "uk": "Поставмо намет, перш ніж піде дощ."
+          }
+        }
+      ],
+      "id": "02c90b04-e1b0-5339-b207-794c10801bfd",
+      "translations": {
+        "pl": "namiot",
+        "es": "tienda de campaña",
+        "de": "Zelt",
+        "fr": "tente",
+        "uk": "намет"
+      }
+    },
+    {
+      "term": "sleeping bag",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My sleeping bag is good down to minus five.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 15
+            }
+          ],
+          "id": "e94ebc60-148e-5ebc-9566-26e5ed3fd18b",
+          "translations": {
+            "pl": "Mój śpiwór wytrzymuje do minus pięciu stopni.",
+            "es": "Hasta cinco bajo cero aguanta el saco de dormir.",
+            "de": "Mein Schlafsack hält bis minus fünf Grad warm.",
+            "fr": "Mon sac de couchage résiste jusqu'à moins cinq.",
+            "uk": "Мій спальник витримує до мінус п'яти."
+          }
+        }
+      ],
+      "id": "0572a816-80dd-5b14-9e35-41e317f5c70f",
+      "translations": {
+        "pl": "śpiwór",
+        "es": "saco de dormir",
+        "de": "Schlafsack",
+        "fr": "sac de couchage",
+        "uk": "спальник"
+      }
+    },
+    {
+      "term": "campfire",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We told scary stories around the campfire.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 41
+            }
+          ],
+          "id": "80801ffe-d80d-58e2-a386-7bcdd3dbcce0",
+          "translations": {
+            "pl": "Przy ognisku opowiadaliśmy straszne historie.",
+            "es": "Contamos historias de miedo alrededor de la hoguera.",
+            "de": "Am Lagerfeuer erzählten wir uns Gruselgeschichten.",
+            "fr": "Nous avons raconté des histoires effrayantes autour du feu de camp.",
+            "uk": "Біля багаття ми розповідали страшні історії."
+          }
+        }
+      ],
+      "id": "168d6c1c-1ab8-551b-8d98-bdb03e6a2332",
+      "translations": {
+        "pl": "ognisko",
+        "es": "hoguera",
+        "de": "Lagerfeuer",
+        "fr": "feu de camp",
+        "uk": "багаття"
+      }
+    },
+    {
+      "term": "matches",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The matches got wet and we couldn't light a fire.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "220cf68c-fcb4-517a-a2a0-4a70e2ce6756",
+          "translations": {
+            "pl": "Zapałki zamokły i nie dało się rozpalić ognia.",
+            "es": "Se mojaron las cerillas y no pudimos hacer fuego.",
+            "de": "Die Streichhölzer wurden nass und wir konnten kein Feuer machen.",
+            "fr": "Les allumettes ont pris l'eau et nous n'avons pas pu faire de feu.",
+            "uk": "Сірники намокли, і ми не змогли розпалити вогонь."
+          }
+        }
+      ],
+      "id": "38eb701e-983c-55ac-a888-f2fa153e0a5f",
+      "translations": {
+        "pl": "zapałki",
+        "es": "cerillas",
+        "de": "Streichhölzer",
+        "fr": "allumettes",
+        "uk": "сірники"
+      }
+    },
+    {
+      "term": "penknife",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A good penknife comes in handy everywhere.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 15
+            }
+          ],
+          "id": "2799d37d-aea6-5718-996d-b29966c6eaeb",
+          "translations": {
+            "pl": "Dobry scyzoryk przydaje się wszędzie.",
+            "es": "Una buena navaja sirve para todo.",
+            "de": "Ein gutes Taschenmesser ist überall nützlich.",
+            "fr": "Un bon canif sert partout.",
+            "uk": "Добрий складаний ніж стане в пригоді всюди."
+          }
+        }
+      ],
+      "id": "49add60a-ec66-5c34-914d-54db9a447ed7",
+      "translations": {
+        "pl": "scyzoryk",
+        "es": "navaja",
+        "de": "Taschenmesser",
+        "fr": "canif",
+        "uk": "складаний ніж"
+      }
+    },
+    {
+      "term": "first-aid kit",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Did you put the first-aid kit in your backpack?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 29
+            }
+          ],
+          "id": "317a3c96-06b4-5d04-8bc7-4107d69c17d0",
+          "translations": {
+            "pl": "Zapakowałaś apteczkę do plecaka?",
+            "es": "¿Has metido en la mochila el botiquín?",
+            "de": "Hast du das Erste-Hilfe-Set in den Rucksack gepackt?",
+            "fr": "Tu as mis la trousse de secours dans ton sac ?",
+            "uk": "Ти поклала аптечку в рюкзак?"
+          }
+        }
+      ],
+      "id": "380095b7-2c9f-55b0-98bf-7842a95ce91c",
+      "translations": {
+        "pl": "apteczka",
+        "es": "botiquín",
+        "de": "Erste-Hilfe-Set",
+        "fr": "trousse de secours",
+        "uk": "аптечка"
+      }
+    },
+    {
+      "term": "countryside",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I prefer the peace of the countryside to city comforts.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 37
+            }
+          ],
+          "id": "027193ce-9453-532b-a45f-34691f533948",
+          "translations": {
+            "pl": "Wolę ciszę wsi od wygód miasta.",
+            "es": "Prefiero la calma del campo a la ciudad.",
+            "de": "Ich ziehe die Ruhe auf dem Land dem Stadtleben vor.",
+            "fr": "Je préfère le calme de la campagne au confort de la ville.",
+            "uk": "Я волію тишу сільської місцевості, а не міські вигоди."
+          }
+        }
+      ],
+      "id": "d2a8afe8-fd98-512e-aac0-545e189e6023",
+      "translations": {
+        "pl": "wieś (tereny wiejskie)",
+        "es": "campo",
+        "de": "Land",
+        "fr": "campagne",
+        "uk": "сільська місцевість"
+      }
+    },
+    {
+      "term": "country cottage",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We rented a country cottage for the long weekend.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 27
+            }
+          ],
+          "id": "1e0602a1-4f84-50ad-80df-31fa79b92986",
+          "translations": {
+            "pl": "Na długi weekend wynajęliśmy dom na wsi.",
+            "es": "Para el puente alquilamos una casa rural.",
+            "de": "Für das lange Wochenende mieteten wir ein Landhaus.",
+            "fr": "Pour le week-end prolongé, nous avons loué un gîte rural.",
+            "uk": "На довгі вихідні ми винайняли сільський будиночок."
+          }
+        }
+      ],
+      "id": "2ea28d96-2162-5ba2-b4f3-4fa19892a7cb",
+      "translations": {
+        "pl": "dom na wsi",
+        "es": "casa rural",
+        "de": "Landhaus",
+        "fr": "gîte rural",
+        "uk": "сільський будиночок"
+      }
+    },
+    {
+      "term": "fireplace",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We spent the evenings by the fireplace.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 38
+            }
+          ],
+          "id": "8793099e-609f-52aa-af5e-94c1585ce54f",
+          "translations": {
+            "pl": "Wieczory spędzaliśmy przy kominku.",
+            "es": "Pasábamos las noches junto a la chimenea.",
+            "de": "Die Abende verbrachten wir am Kamin.",
+            "fr": "Nous passions les soirées près de la cheminée.",
+            "uk": "Вечори ми проводили біля каміна."
+          }
+        }
+      ],
+      "id": "65ebd83d-b67e-5ce3-8ce7-8ff825f8d6ae",
+      "translations": {
+        "pl": "kominek",
+        "es": "chimenea",
+        "de": "Kamin",
+        "fr": "cheminée",
+        "uk": "камін"
+      }
+    },
+    {
+      "term": "plot of land",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The neighbours want to sell their plot of land by the forest.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 46
+            }
+          ],
+          "id": "b97df022-6500-5836-9c4a-31faf8418346",
+          "translations": {
+            "pl": "Sąsiedzi chcą sprzedać swoją działkę pod lasem.",
+            "es": "Los vecinos quieren vender su terreno junto al bosque.",
+            "de": "Die Nachbarn wollen ihr Grundstück am Wald verkaufen.",
+            "fr": "Les voisins veulent vendre leur terrain près de la forêt.",
+            "uk": "Сусіди хочуть продати свою ділянку біля лісу."
+          }
+        }
+      ],
+      "id": "386f7a36-f3ac-57bb-b6f3-209d92c31a3c",
+      "translations": {
+        "pl": "działka",
+        "es": "terreno",
+        "de": "Grundstück",
+        "fr": "terrain",
+        "uk": "ділянка"
+      }
+    },
+    {
+      "term": "vegetable garden",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Everything in this vegetable garden grows without chemicals.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 35
+            }
+          ],
+          "id": "d72c99b8-cd3c-58c9-9839-a81011e20890",
+          "translations": {
+            "pl": "W tym ogrodzie warzywnym wszystko rośnie bez chemii.",
+            "es": "En este huerto todo crece sin productos químicos.",
+            "de": "In diesem Gemüsegarten wächst alles ohne Chemie.",
+            "fr": "Dans ce potager, tout pousse sans produits chimiques.",
+            "uk": "У цьому городі все росте без хімії."
+          }
+        }
+      ],
+      "id": "829a32ec-0ee7-52de-909d-69408e194681",
+      "translations": {
+        "pl": "ogród warzywny",
+        "es": "huerto",
+        "de": "Gemüsegarten",
+        "fr": "potager",
+        "uk": "город"
+      }
+    },
+    {
+      "term": "plant",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In March we start to plant onions.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "11453474-f681-521a-b5fa-3b4c0d22c47b",
+          "translations": {
+            "pl": "W marcu zaczynamy sadzić cebulę.",
+            "es": "En marzo empezamos a plantar cebollas.",
+            "de": "Im März fangen wir an, Zwiebeln zu pflanzen.",
+            "fr": "En mars, nous commençons à planter des oignons.",
+            "uk": "У березні ми починаємо садити цибулю."
+          }
+        }
+      ],
+      "id": "ca514596-74b2-56db-abc3-4028d9dfad04",
+      "translations": {
+        "pl": "sadzić",
+        "es": "plantar",
+        "de": "pflanzen",
+        "fr": "planter",
+        "uk": "садити"
+      }
+    },
+    {
+      "term": "pick",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Every autumn we go to pick apples.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 26
+            }
+          ],
+          "id": "d1ff89ce-0d27-55c4-8a9b-11b6edc98613",
+          "translations": {
+            "pl": "Każdej jesieni jeździmy zbierać jabłka.",
+            "es": "Cada otoño vamos a recoger fruta al pueblo.",
+            "de": "Jeden Herbst fahren wir Äpfel pflücken.",
+            "fr": "Chaque automne, nous allons cueillir des pommes.",
+            "uk": "Щоосені ми їздимо збирати яблука."
+          }
+        }
+      ],
+      "id": "06a4c2a6-1f4c-5e7a-8f2d-a1e9cb0a0a61",
+      "translations": {
+        "pl": "zbierać (owoce)",
+        "es": "recoger fruta",
+        "de": "pflücken",
+        "fr": "cueillir",
+        "uk": "збирати"
+      }
+    }
+  ]
+}

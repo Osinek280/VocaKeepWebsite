@@ -1,0 +1,1337 @@
+{
+  "packageId": "996f0f6c-d714-5be6-a4cc-1d590fee9602",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el casco antiguo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No se puede circular en coche por el casco antiguo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 50
+            }
+          ],
+          "id": "81da9056-9c96-5d62-b54a-1483d1b0a900",
+          "translations": {
+            "pl": "Na starym mieście nie wolno jeździć samochodem.",
+            "en": "Cars aren't allowed in the old town.",
+            "de": "In der Altstadt darf man nicht Auto fahren.",
+            "fr": "Les voitures sont interdites dans la vieille ville.",
+            "uk": "У старому місті не можна їздити машиною."
+          }
+        }
+      ],
+      "id": "2291ab1c-ab3c-50b2-94eb-3185a8feaad0",
+      "translations": {
+        "pl": "stare miasto",
+        "en": "old town",
+        "de": "Altstadt",
+        "fr": "vieille ville",
+        "uk": "старе місто"
+      }
+    },
+    {
+      "term": "el castillo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dicen que en este castillo hay un fantasma.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 26
+            }
+          ],
+          "id": "0cb66bfc-4ae8-57b8-9ea1-a170b675febc",
+          "translations": {
+            "pl": "Podobno w tym zamku straszy.",
+            "en": "They say this castle is haunted.",
+            "de": "In dieser Burg soll es spuken.",
+            "fr": "On dit que ce château fort est hanté.",
+            "uk": "Кажуть, що в цьому замку живе привид."
+          }
+        }
+      ],
+      "id": "075aca10-c99d-53eb-8c5a-eaa6b1ee0563",
+      "translations": {
+        "pl": "zamek; twierdza",
+        "en": "castle",
+        "de": "Burg",
+        "fr": "château fort",
+        "uk": "замок"
+      }
+    },
+    {
+      "term": "el palacio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este palacio pasaba el rey los veranos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 15
+            }
+          ],
+          "id": "a66c0261-bba0-547f-8a87-9d62d8efd9ee",
+          "translations": {
+            "pl": "Król spędzał w tym pałacu lato.",
+            "en": "The king used to spend the summer in this palace.",
+            "de": "In diesem Palast verbrachte der König den Sommer.",
+            "fr": "Le roi passait l'été dans ce palais.",
+            "uk": "У цьому палаці король проводив літо."
+          }
+        }
+      ],
+      "id": "7f56a725-615f-54df-96f7-0fadf523e68a",
+      "translations": {
+        "pl": "pałac",
+        "en": "palace",
+        "de": "Palast",
+        "fr": "palais",
+        "uk": "палац"
+      }
+    },
+    {
+      "term": "la torre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Para subir a la torre hay trescientos escalones.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 21
+            }
+          ],
+          "id": "ece97db5-3a7b-5e84-9dc2-4d212ed520fc",
+          "translations": {
+            "pl": "Na wieżę prowadzi trzysta schodów.",
+            "en": "There are three hundred steps up the tower.",
+            "de": "Auf den Turm führen dreihundert Stufen.",
+            "fr": "Il y a trois cents marches pour monter dans la tour.",
+            "uk": "На вежу веде триста сходинок."
+          }
+        }
+      ],
+      "id": "48c19593-5f3c-5129-a454-9c66717711e0",
+      "translations": {
+        "pl": "wieża",
+        "en": "tower",
+        "de": "Turm",
+        "fr": "tour",
+        "uk": "вежа"
+      }
+    },
+    {
+      "term": "la muralla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se puede dar la vuelta a la ciudad por la muralla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 49
+            }
+          ],
+          "id": "76d77250-bbe6-567c-8df7-327a84315ee6",
+          "translations": {
+            "pl": "Można przejść dookoła miasta po murach.",
+            "en": "You can walk right round the town on the city walls.",
+            "de": "Man kann auf der Stadtmauer um die Stadt gehen.",
+            "fr": "On peut faire le tour de la ville sur les remparts.",
+            "uk": "Можна обійти місто міським муром."
+          }
+        }
+      ],
+      "id": "058929b7-c09e-551b-a883-6e6426603b85",
+      "translations": {
+        "pl": "mury miejskie",
+        "en": "city walls",
+        "de": "Stadtmauer",
+        "fr": "remparts",
+        "uk": "міський мур"
+      }
+    },
+    {
+      "term": "el ayuntamiento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la plaza están arreglando el ayuntamiento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 44
+            }
+          ],
+          "id": "2f284715-56d0-5e51-958a-23128ff42b03",
+          "translations": {
+            "pl": "Na rynku remontują ratusz.",
+            "en": "They're renovating the town hall in the square.",
+            "de": "Am Platz wird das Rathaus renoviert.",
+            "fr": "Sur la place, on rénove la mairie.",
+            "uk": "На площі ремонтують ратушу."
+          }
+        }
+      ],
+      "id": "5aa473e8-eda8-5c7f-9fb8-6a3901faef6b",
+      "translations": {
+        "pl": "ratusz",
+        "en": "town hall",
+        "de": "Rathaus",
+        "fr": "mairie",
+        "uk": "ратуша"
+      }
+    },
+    {
+      "term": "la fuente",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tira una moneda a la fuente y pide un deseo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "133350a7-3347-54ad-b581-07200d56c12b",
+          "translations": {
+            "pl": "Wrzuć monetę do fontanny i pomyśl życzenie.",
+            "en": "Throw a coin into the fountain and make a wish.",
+            "de": "Wirf eine Münze in den Springbrunnen und wünsch dir etwas.",
+            "fr": "Jette une pièce dans la fontaine et fais un vœu.",
+            "uk": "Кинь монету у фонтан і загадай бажання."
+          }
+        }
+      ],
+      "id": "065b2e84-3a37-57e9-8abc-b0a4eb5341d8",
+      "translations": {
+        "pl": "fontanna",
+        "en": "fountain",
+        "de": "Springbrunnen",
+        "fr": "fontaine",
+        "uk": "фонтан"
+      }
+    },
+    {
+      "term": "la estatua",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los novios quedan siempre junto a la estatua.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 44
+            }
+          ],
+          "id": "81ccf11e-eb3e-5542-9a9a-6b67aa7c675a",
+          "translations": {
+            "pl": "Pod pomnikiem zawsze umawiają się zakochani.",
+            "en": "Couples always meet by the statue.",
+            "de": "Verliebte treffen sich immer an der Statue.",
+            "fr": "Les amoureux se retrouvent toujours devant la statue.",
+            "uk": "Закохані завжди зустрічаються біля статуї."
+          }
+        }
+      ],
+      "id": "1cf8e264-6bed-5afb-9ae3-0636189d032a",
+      "translations": {
+        "pl": "pomnik",
+        "en": "statue",
+        "de": "Statue",
+        "fr": "statue",
+        "uk": "статуя"
+      }
+    },
+    {
+      "term": "el barrio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este barrio vivían antes los pescadores.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "bcdad0a3-8fd6-5086-b044-df7119c9cf7e",
+          "translations": {
+            "pl": "W tej dzielnicy kiedyś mieszkali rybacy.",
+            "en": "Fishermen used to live in this neighbourhood.",
+            "de": "In diesem Viertel wohnten früher Fischer.",
+            "fr": "Autrefois, des pêcheurs vivaient dans ce quartier.",
+            "uk": "У цьому районі колись жили рибалки."
+          }
+        }
+      ],
+      "id": "6ec417bc-f3e8-5bf7-b79e-7ffec6bd7b38",
+      "translations": {
+        "pl": "dzielnica",
+        "en": "neighbourhood",
+        "de": "Viertel",
+        "fr": "quartier",
+        "uk": "район"
+      }
+    },
+    {
+      "term": "las afueras",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En las afueras son más bajos los alquileres.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 14
+            }
+          ],
+          "id": "49287764-4cc0-5670-b1bc-cb5f30f16455",
+          "translations": {
+            "pl": "Na przedmieściach czynsze są niższe.",
+            "en": "Rents are lower in the suburbs.",
+            "de": "Im Vorort sind die Mieten niedriger.",
+            "fr": "En banlieue, les loyers sont moins chers.",
+            "uk": "У передмісті оренда дешевша."
+          }
+        }
+      ],
+      "id": "493cab14-4d3e-518c-871a-1b64bc1375bc",
+      "translations": {
+        "pl": "przedmieścia",
+        "en": "suburbs",
+        "de": "Vorort",
+        "fr": "banlieue",
+        "uk": "передмістя"
+      }
+    },
+    {
+      "term": "la avenida",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Han plantado castaños en la avenida.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 35
+            }
+          ],
+          "id": "e0eac29a-4c19-5c91-a55f-689fd9f485ec",
+          "translations": {
+            "pl": "Na alei posadzono kasztanowce.",
+            "en": "They have planted chestnut trees along the avenue.",
+            "de": "An der Allee wurden Kastanien gepflanzt.",
+            "fr": "On a planté des marronniers sur l'avenue.",
+            "uk": "На проспекті посадили каштани."
+          }
+        }
+      ],
+      "id": "0313905d-a1bb-5a16-b3ef-00fd67f4a4a7",
+      "translations": {
+        "pl": "aleja",
+        "en": "avenue",
+        "de": "Allee",
+        "fr": "avenue",
+        "uk": "проспект"
+      }
+    },
+    {
+      "term": "el callejón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este callejón está el mejor café de la ciudad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 16
+            }
+          ],
+          "id": "5198c0b0-f8ab-51b4-9156-c36ac4a5d8d8",
+          "translations": {
+            "pl": "W tym zaułku jest najlepsza kawiarnia w mieście.",
+            "en": "The best café in town is in this alley.",
+            "de": "In dieser Gasse ist das beste Café der Stadt.",
+            "fr": "Le meilleur café de la ville est dans cette ruelle.",
+            "uk": "У цьому провулку найкраща кав'ярня міста."
+          }
+        }
+      ],
+      "id": "5436a558-1746-5d40-b6cb-b584c08d03a9",
+      "translations": {
+        "pl": "uliczka; zaułek",
+        "en": "alley",
+        "de": "Gasse",
+        "fr": "ruelle",
+        "uk": "провулок"
+      }
+    },
+    {
+      "term": "la esquina",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hay un quiosco en la esquina.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 28
+            }
+          ],
+          "id": "437bd9cb-43a3-5413-9991-e75b2f13be78",
+          "translations": {
+            "pl": "Kiosk stoi na rogu.",
+            "en": "There's a kiosk on the corner of the street.",
+            "de": "An der Straßenecke steht ein Kiosk.",
+            "fr": "Il y a un kiosque au coin de rue suivant.",
+            "uk": "На розі вулиці стоїть кіоск."
+          }
+        }
+      ],
+      "id": "7c8d6587-171f-5d9e-9164-4e785610805d",
+      "translations": {
+        "pl": "róg",
+        "en": "corner of the street",
+        "de": "Straßenecke",
+        "fr": "coin de rue",
+        "uk": "ріг вулиці"
+      }
+    },
+    {
+      "term": "el banco de madera",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nos sentamos en un banco de madera a descansar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 34
+            }
+          ],
+          "id": "feac0215-36b1-504c-919c-3980c35dfbbb",
+          "translations": {
+            "pl": "Usiedliśmy na ławce, żeby odpocząć.",
+            "en": "We sat down on a bench to rest.",
+            "de": "Wir setzten uns auf eine Parkbank, um uns auszuruhen.",
+            "fr": "Nous nous sommes assis sur un banc pour nous reposer.",
+            "uk": "Ми сіли на лавку відпочити."
+          }
+        }
+      ],
+      "id": "64b5fa36-4695-5f5c-bdc5-d451df91ac7b",
+      "translations": {
+        "pl": "ławka",
+        "en": "bench",
+        "de": "Parkbank",
+        "fr": "banc",
+        "uk": "лавка"
+      }
+    },
+    {
+      "term": "el mirador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde el mirador verás de golpe toda la ciudad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 16
+            }
+          ],
+          "id": "80772834-94e5-58c0-89ec-eae7aff7c6e8",
+          "translations": {
+            "pl": "Z punktu widokowego zobaczysz całe miasto naraz.",
+            "en": "From the viewpoint you can see the whole city at once.",
+            "de": "Vom Aussichtspunkt siehst du die ganze Stadt auf einmal.",
+            "fr": "Du point de vue, tu verras toute la ville d'un coup.",
+            "uk": "З оглядового майданчика побачиш одразу все місто."
+          }
+        }
+      ],
+      "id": "bc35c34a-3fe0-598b-b5cc-f6f7280c347e",
+      "translations": {
+        "pl": "punkt widokowy",
+        "en": "viewpoint",
+        "de": "Aussichtspunkt",
+        "fr": "point de vue",
+        "uk": "оглядовий майданчик"
+      }
+    },
+    {
+      "term": "la oficina de turismo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pide un mapa gratis en cualquier oficina de turismo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 51
+            }
+          ],
+          "id": "62555b15-146f-5a95-a165-306966791700",
+          "translations": {
+            "pl": "Poproś o darmową mapę w informacji turystycznej.",
+            "en": "Ask for a free map at the tourist office.",
+            "de": "Frag in der Touristeninformation nach einem kostenlosen Plan.",
+            "fr": "Demande un plan gratuit à l'office de tourisme.",
+            "uk": "Попроси безкоштовну мапу в туристичному центрі."
+          }
+        }
+      ],
+      "id": "23307753-2534-5348-a768-a8fe44da7e10",
+      "translations": {
+        "pl": "informacja turystyczna",
+        "en": "tourist office",
+        "de": "Touristeninformation",
+        "fr": "office de tourisme",
+        "uk": "туристичний центр"
+      }
+    },
+    {
+      "term": "la visita guiada",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A las once hay otra visita guiada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 33
+            }
+          ],
+          "id": "67dad0c9-7722-5077-bfa4-7bc0d9b450fa",
+          "translations": {
+            "pl": "Następna wycieczka z przewodnikiem jest o jedenastej.",
+            "en": "The next guided tour is at eleven.",
+            "de": "Um elf gibt es die nächste Führung.",
+            "fr": "À onze heures, il y a une autre visite guidée.",
+            "uk": "Об одинадцятій буде наступна екскурсія з гідом."
+          }
+        }
+      ],
+      "id": "0db1ca37-01cc-54e1-b0d9-f11eb04267d6",
+      "translations": {
+        "pl": "wycieczka z przewodnikiem",
+        "en": "guided tour",
+        "de": "Führung",
+        "fr": "visite guidée",
+        "uk": "екскурсія з гідом"
+      }
+    },
+    {
+      "term": "la entrada al museo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Compra por internet la entrada al museo y no harás cola.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 39
+            }
+          ],
+          "id": "e0ee764b-a461-5b30-876c-d4dcec510765",
+          "translations": {
+            "pl": "Kup bilet wstępu przez internet, unikniesz kolejki.",
+            "en": "Buy your admission ticket online and you'll skip the queue.",
+            "de": "Kauf die Eintrittskarte online, dann musst du nicht anstehen.",
+            "fr": "Achète ton billet d'entrée en ligne, tu éviteras la queue.",
+            "uk": "Купи вхідний квиток онлайн — і не стоятимеш у черзі."
+          }
+        }
+      ],
+      "id": "358ebf11-ed11-5f3b-b7f4-88309d16e2d5",
+      "translations": {
+        "pl": "bilet wstępu",
+        "en": "admission ticket",
+        "de": "Eintrittskarte",
+        "fr": "billet d'entrée",
+        "uk": "вхідний квиток"
+      }
+    },
+    {
+      "term": "la entrada gratuita",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El primer domingo del mes hay entrada gratuita.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 46
+            }
+          ],
+          "id": "73edbff3-ade8-5f8c-96ff-83dad19a8e7c",
+          "translations": {
+            "pl": "W pierwszą niedzielę miesiąca jest wstęp wolny.",
+            "en": "There's free admission on the first Sunday of the month.",
+            "de": "Am ersten Sonntag im Monat ist freier Eintritt.",
+            "fr": "Le premier dimanche du mois, c'est l'entrée gratuite.",
+            "uk": "У першу неділю місяця безкоштовний вхід."
+          }
+        }
+      ],
+      "id": "3065d9fa-4ca6-5976-8610-a3d357d383c6",
+      "translations": {
+        "pl": "wstęp wolny",
+        "en": "free admission",
+        "de": "freier Eintritt",
+        "fr": "entrée gratuite",
+        "uk": "безкоштовний вхід"
+      }
+    },
+    {
+      "term": "el horario de apertura",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En invierno cambia el horario de apertura.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 41
+            }
+          ],
+          "id": "0a9986cf-4e4d-5cb5-ba0d-d7c805ce9812",
+          "translations": {
+            "pl": "Godziny otwarcia zmieniają się w zimie.",
+            "en": "The opening hours are different in winter.",
+            "de": "Im Winter ändern sich die Öffnungszeiten.",
+            "fr": "Les horaires d'ouverture changent en hiver.",
+            "uk": "Узимку години роботи змінюються."
+          }
+        }
+      ],
+      "id": "fe2ffb7a-66bb-550b-b748-7d7beac7061a",
+      "translations": {
+        "pl": "godziny otwarcia",
+        "en": "opening hours",
+        "de": "Öffnungszeiten",
+        "fr": "horaires d'ouverture",
+        "uk": "години роботи"
+      }
+    },
+    {
+      "term": "el plano",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Márcame el hotel en el plano.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "9c28accf-2782-55c2-a4de-7a1417359a35",
+          "translations": {
+            "pl": "Zaznacz mi hotel na planie miasta.",
+            "en": "Mark the hotel on the street map for me.",
+            "de": "Zeichne mir das Hotel im Stadtplan ein.",
+            "fr": "Montre-moi l'hôtel sur le plan de la ville.",
+            "uk": "Познач мені готель на плані міста."
+          }
+        }
+      ],
+      "id": "d715e184-8ea7-565c-bee7-5aa77e10fb8b",
+      "translations": {
+        "pl": "plan miasta",
+        "en": "street map",
+        "de": "Stadtplan",
+        "fr": "plan de la ville",
+        "uk": "план міста"
+      }
+    },
+    {
+      "term": "el transporte público",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aquí funciona muy bien el transporte público.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 44
+            }
+          ],
+          "id": "fb8d05eb-db67-5dbb-8835-952c9e453999",
+          "translations": {
+            "pl": "Komunikacja miejska jest tu tania i punktualna.",
+            "en": "Public transport is cheap and punctual here.",
+            "de": "Hier sind öffentliche Verkehrsmittel billig und pünktlich.",
+            "fr": "Ici, les transports en commun marchent très bien.",
+            "uk": "Тут громадський транспорт дешевий і пунктуальний."
+          }
+        }
+      ],
+      "id": "26961d05-ceba-5aba-9e22-298e22f79acd",
+      "translations": {
+        "pl": "komunikacja miejska",
+        "en": "public transport",
+        "de": "öffentliche Verkehrsmittel",
+        "fr": "transports en commun",
+        "uk": "громадський транспорт"
+      }
+    },
+    {
+      "term": "el itinerario",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cambiamos el itinerario para ver el acueducto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 23
+            }
+          ],
+          "id": "60755c08-3ecd-5f76-83ad-de05d55c2462",
+          "translations": {
+            "pl": "Zmieniliśmy trasę, żeby zobaczyć akwedukt.",
+            "en": "We changed our route to see the aqueduct.",
+            "de": "Wir änderten die Route, um das Aquädukt zu sehen.",
+            "fr": "Nous avons changé d'itinéraire pour voir l'aqueduc.",
+            "uk": "Ми змінили маршрут, щоб побачити акведук."
+          }
+        }
+      ],
+      "id": "04f5525a-7f09-50cb-9617-3aafe96cd87d",
+      "translations": {
+        "pl": "trasa",
+        "en": "route",
+        "de": "Route",
+        "fr": "itinéraire",
+        "uk": "маршрут"
+      }
+    },
+    {
+      "term": "el albergue",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este albergue está incluido el desayuno.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 16
+            }
+          ],
+          "id": "aaa4a4f7-9784-5ba1-9b5f-bb1e5d3c64e0",
+          "translations": {
+            "pl": "W tym hostelu śniadanie jest wliczone w cenę.",
+            "en": "Breakfast is included at this hostel.",
+            "de": "In dieser Jugendherberge ist das Frühstück inbegriffen.",
+            "fr": "Dans cette auberge de jeunesse, le petit déjeuner est compris.",
+            "uk": "У цьому хостелі сніданок входить у вартість."
+          }
+        }
+      ],
+      "id": "8633ea50-60e5-51a5-8e39-1e3ec7a217f9",
+      "translations": {
+        "pl": "hostel",
+        "en": "hostel",
+        "de": "Jugendherberge",
+        "fr": "auberge de jeunesse",
+        "uk": "хостел"
+      }
+    },
+    {
+      "term": "el habitante",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada habitante del pueblo conoce esta leyenda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 14
+            }
+          ],
+          "id": "2078f050-feec-583d-a6e9-e803f0a916fa",
+          "translations": {
+            "pl": "Każdy mieszkaniec zna tę legendę.",
+            "en": "Every local resident knows this legend.",
+            "de": "Jeder Einwohner kennt diese Legende.",
+            "fr": "Chaque habitant connaît cette légende.",
+            "uk": "Кожен мешканець знає цю легенду."
+          }
+        }
+      ],
+      "id": "1ffc36f1-1aa7-505c-9289-d6dda2a21593",
+      "translations": {
+        "pl": "mieszkaniec",
+        "en": "local resident",
+        "de": "Einwohner",
+        "fr": "habitant",
+        "uk": "мешканець"
+      }
+    },
+    {
+      "term": "la vida nocturna",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La ciudad es conocida por su vida nocturna.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 42
+            }
+          ],
+          "id": "389b114a-d363-5fa3-aceb-7cacc9dab914",
+          "translations": {
+            "pl": "Miasto słynie z życia nocnego.",
+            "en": "The city is known for its nightlife.",
+            "de": "Die Stadt ist für ihr Nachtleben bekannt.",
+            "fr": "La ville est connue pour sa vie nocturne.",
+            "uk": "Місто славиться нічним життям."
+          }
+        }
+      ],
+      "id": "896c0438-7376-53ce-baf6-68ef7e9b08b8",
+      "translations": {
+        "pl": "życie nocne",
+        "en": "nightlife",
+        "de": "Nachtleben",
+        "fr": "vie nocturne",
+        "uk": "нічне життя"
+      }
+    },
+    {
+      "term": "la leyenda",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Según la leyenda, bajo el puente vive un dragón.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 16
+            }
+          ],
+          "id": "262b7a34-e3ca-5dd0-98cb-28271126ac25",
+          "translations": {
+            "pl": "Według legendy pod mostem mieszka smok.",
+            "en": "According to legend, a dragon lives under the bridge.",
+            "de": "Der Legende nach lebt unter der Brücke ein Drache.",
+            "fr": "Selon la légende, un dragon vit sous le pont.",
+            "uk": "За легендою, під мостом живе дракон."
+          }
+        }
+      ],
+      "id": "104d2b93-0d1d-544d-88d4-151a71ce3b27",
+      "translations": {
+        "pl": "legenda",
+        "en": "legend",
+        "de": "Legende",
+        "fr": "légende",
+        "uk": "легенда"
+      }
+    },
+    {
+      "term": "pasear",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Lo mejor es pasear por aquí al amanecer.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "f0c53144-dfc8-500b-a6b3-df841c79eace",
+          "translations": {
+            "pl": "Najlepiej spacerować tu o świcie.",
+            "en": "It's best to stroll here at dawn.",
+            "de": "Am besten kann man hier im Morgengrauen spazieren gehen.",
+            "fr": "Le mieux est de se balader ici à l'aube.",
+            "uk": "Найкраще гуляти тут на світанку."
+          }
+        }
+      ],
+      "id": "1f9b7321-07c3-5a50-92f7-e2cd6efb8608",
+      "translations": {
+        "pl": "spacerować",
+        "en": "stroll",
+        "de": "spazieren gehen",
+        "fr": "se balader",
+        "uk": "гуляти"
+      }
+    },
+    {
+      "term": "descubrir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Andando se pueden descubrir los mejores rincones.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "58fc1ad0-410e-5820-bb10-e1c6b333fce7",
+          "translations": {
+            "pl": "Pieszo można odkryć najciekawsze miejsca.",
+            "en": "On foot you can discover the most interesting places.",
+            "de": "Zu Fuß kann man die schönsten Ecken entdecken.",
+            "fr": "À pied, on peut découvrir les plus beaux endroits.",
+            "uk": "Пішки можна відкривати для себе найкращі куточки."
+          }
+        }
+      ],
+      "id": "c082fef0-e3c2-5f31-850e-af7b881ac07f",
+      "translations": {
+        "pl": "poznawać; odkrywać",
+        "en": "discover",
+        "de": "entdecken",
+        "fr": "découvrir",
+        "uk": "відкривати для себе"
+      }
+    },
+    {
+      "term": "alojarse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el centro es más barato alojarse en un hostal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 35
+            }
+          ],
+          "id": "a383a65c-da28-5c89-a269-720a15618243",
+          "translations": {
+            "pl": "W centrum taniej jest zatrzymać się w hostelu.",
+            "en": "It's cheaper to stay in a hostel in the centre.",
+            "de": "Im Zentrum ist es billiger, im Hostel zu übernachten.",
+            "fr": "Dans le centre, c'est moins cher de loger en auberge.",
+            "uk": "У центрі дешевше зупинятися в хостелі."
+          }
+        }
+      ],
+      "id": "3a2287c5-d4f8-5ae4-9663-773e15ea0238",
+      "translations": {
+        "pl": "zatrzymać się (w hotelu)",
+        "en": "stay",
+        "de": "übernachten",
+        "fr": "loger",
+        "uk": "зупинятися"
+      }
+    },
+    {
+      "term": "preguntar el camino",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No te dé vergüenza preguntar el camino.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 38
+            }
+          ],
+          "id": "0611ba97-965d-5c5d-8c88-ca29150a2f83",
+          "translations": {
+            "pl": "Nie wstydź się zapytać o drogę.",
+            "en": "Don't be shy, just ask for directions.",
+            "de": "Man sollte sich nicht schämen, nach dem Weg zu fragen.",
+            "fr": "Il ne faut pas avoir honte de demander son chemin.",
+            "uk": "Не соромся питати дорогу."
+          }
+        }
+      ],
+      "id": "d057fea7-11f5-53ca-8360-78ded530ebb0",
+      "translations": {
+        "pl": "pytać o drogę",
+        "en": "ask for directions",
+        "de": "nach dem Weg fragen",
+        "fr": "demander son chemin",
+        "uk": "питати дорогу"
+      }
+    },
+    {
+      "term": "hacerse un selfi",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Todos quieren hacerse un selfi aquí.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 30
+            }
+          ],
+          "id": "cfcc212f-0e0e-56d8-ac01-9c239c615efe",
+          "translations": {
+            "pl": "Wszyscy chcą zrobić sobie tu selfie.",
+            "en": "Everybody wants to take a selfie here.",
+            "de": "Alle wollen hier ein Selfie machen.",
+            "fr": "Tout le monde veut prendre un selfie ici.",
+            "uk": "Усі хочуть робити тут селфі."
+          }
+        }
+      ],
+      "id": "8bf06d13-baa0-5e12-965e-86aae10cfa2b",
+      "translations": {
+        "pl": "robić sobie selfie",
+        "en": "take a selfie",
+        "de": "ein Selfie machen",
+        "fr": "prendre un selfie",
+        "uk": "робити селфі"
+      }
+    },
+    {
+      "term": "merecer la pena",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tiene que merecer la pena si viene tanta gente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 25
+            }
+          ],
+          "id": "aee7e382-2bdb-58b3-9d0d-9e09fdcb6731",
+          "translations": {
+            "pl": "To musi być tego warte, skoro przyjeżdża tylu ludzi.",
+            "en": "It must be worth it if so many people come.",
+            "de": "Es muss sich lohnen, wenn so viele Leute kommen.",
+            "fr": "Ça doit valoir la peine si tant de gens viennent.",
+            "uk": "Це має бути вартим того, якщо приїздить стільки людей."
+          }
+        }
+      ],
+      "id": "7343415d-6c0c-55b5-9df5-dc20fc6bd753",
+      "translations": {
+        "pl": "warto",
+        "en": "be worth it",
+        "de": "sich lohnen",
+        "fr": "valoir la peine",
+        "uk": "бути вартим того"
+      }
+    },
+    {
+      "term": "histórico",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Delante del banco hay un tranvía histórico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 42
+            }
+          ],
+          "id": "89b8eee5-f38a-5756-a153-18b15432fcc6",
+          "translations": {
+            "pl": "Przed bankiem stoi zabytkowy tramwaj.",
+            "en": "There is a historic tram in front of the bank.",
+            "de": "Vor der Bank steht eine Straßenbahn, die historisch ist.",
+            "fr": "Devant la banque, il y a un tramway historique.",
+            "uk": "Перед банком стоїть історичний трамвай."
+          }
+        }
+      ],
+      "id": "ec80ab27-5b5c-52b8-9dc4-f78c1923ecfc",
+      "translations": {
+        "pl": "zabytkowy",
+        "en": "historic",
+        "de": "historisch",
+        "fr": "historique",
+        "uk": "історичний"
+      }
+    },
+    {
+      "term": "animado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la noche el puerto está muy animado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 39
+            }
+          ],
+          "id": "272d0804-cc36-5296-9e7b-486ffede6afe",
+          "translations": {
+            "pl": "Wieczorem port tętni życiem.",
+            "en": "The harbour is very lively in the evening.",
+            "de": "Abends ist der Hafen sehr lebhaft.",
+            "fr": "Le soir, le port est très animé.",
+            "uk": "Увечері порт дуже жвавий."
+          }
+        }
+      ],
+      "id": "7fdac25d-cd17-5608-936b-9738257dd549",
+      "translations": {
+        "pl": "tętniący życiem",
+        "en": "lively",
+        "de": "lebhaft",
+        "fr": "animé",
+        "uk": "жвавий"
+      }
+    },
+    {
+      "term": "encantador",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Encontramos un hotel encantador de tres habitaciones.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 31
+            }
+          ],
+          "id": "94507abb-c887-5da4-a319-2e87d7a88bbb",
+          "translations": {
+            "pl": "Trafiliśmy do uroczego hotelu na trzy pokoje.",
+            "en": "We found a charming hotel with three rooms.",
+            "de": "Das kleine Hotel mit drei Zimmern ist reizend.",
+            "fr": "Nous avons trouvé un hôtel charmant de trois chambres.",
+            "uk": "Ми знайшли чарівний готель на три номери."
+          }
+        }
+      ],
+      "id": "09abfa11-aa19-5b02-9c87-8bab23bb9d28",
+      "translations": {
+        "pl": "uroczy",
+        "en": "charming",
+        "de": "reizend",
+        "fr": "charmant",
+        "uk": "чарівний"
+      }
+    },
+    {
+      "term": "moderno",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El edificio moderno no pega con los demás.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "60af44db-3014-56a4-b4cc-bef28463f6e9",
+          "translations": {
+            "pl": "Nowoczesny budynek nie pasuje do pozostałych.",
+            "en": "The modern building doesn't fit in with the others.",
+            "de": "Das Gebäude ist zu modern und passt nicht zu den anderen.",
+            "fr": "Le bâtiment moderne ne va pas avec les autres.",
+            "uk": "Сучасний будинок не пасує до інших."
+          }
+        }
+      ],
+      "id": "6f350487-f064-5ba8-84de-f6590bbe56da",
+      "translations": {
+        "pl": "nowoczesny",
+        "en": "modern",
+        "de": "modern",
+        "fr": "moderne",
+        "uk": "сучасний"
+      }
+    },
+    {
+      "term": "contaminado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este río todavía está contaminado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 33
+            }
+          ],
+          "id": "21a8588a-29c2-5229-85ed-847fada014a2",
+          "translations": {
+            "pl": "Ta rzeka jest wciąż zanieczyszczona.",
+            "en": "This river is still polluted.",
+            "de": "Dieser Fluss ist noch immer verschmutzt.",
+            "fr": "Ce fleuve est encore pollué.",
+            "uk": "Цей канал досі забруднений."
+          }
+        }
+      ],
+      "id": "4c85d2fe-d10b-5744-b339-584e39c67dd9",
+      "translations": {
+        "pl": "zanieczyszczony",
+        "en": "polluted",
+        "de": "verschmutzt",
+        "fr": "pollué",
+        "uk": "забруднений"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1407 @@
+{
+  "packageId": "852d541f-a32f-5e76-82f2-f0524fc8ce2b",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el tiempo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Qué tal está hoy el tiempo en la montaña?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "ff8d355d-dfe1-5714-8287-5ee0b4db856e",
+          "translations": {
+            "pl": "Jaka jest dziś pogoda w górach?",
+            "en": "What's the weather like in the mountains today?",
+            "de": "Wie ist heute das Wetter in den Bergen?",
+            "fr": "Quelle est la météo en montagne aujourd'hui ?",
+            "uk": "Яка сьогодні погода в горах?"
+          }
+        }
+      ],
+      "id": "7519d558-0fea-543a-a0f2-2a78e426f343",
+      "translations": {
+        "pl": "pogoda",
+        "en": "weather",
+        "de": "Wetter",
+        "fr": "météo",
+        "uk": "погода"
+      }
+    },
+    {
+      "term": "el sol",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la tarde el sol entra por mi ventana.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "43888cf4-edce-50c2-a31f-aaffc4568738",
+          "translations": {
+            "pl": "Po południu słońce świeci prosto w moje okno.",
+            "en": "In the afternoon the sun shines straight into my window.",
+            "de": "Am Nachmittag scheint die Sonne direkt in mein Fenster.",
+            "fr": "L'après-midi, le soleil entre par ma fenêtre.",
+            "uk": "Після обіду сонце світить просто в моє вікно."
+          }
+        }
+      ],
+      "id": "e03e3f9c-2441-568c-ad7f-1836847860a3",
+      "translations": {
+        "pl": "słońce",
+        "en": "sun",
+        "de": "Sonne",
+        "fr": "soleil",
+        "uk": "сонце"
+      }
+    },
+    {
+      "term": "la lluvia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No fuimos al parque por la lluvia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 33
+            }
+          ],
+          "id": "3621fca7-7b9a-5361-94a4-6366facb88aa",
+          "translations": {
+            "pl": "Przez deszcz nie poszliśmy do parku.",
+            "en": "We didn't go to the park because of the rain.",
+            "de": "Wegen des Regens sind wir nicht in den Park gegangen.",
+            "fr": "Nous ne sommes pas allés au parc à cause de la pluie.",
+            "uk": "Через дощ ми не пішли до парку."
+          }
+        }
+      ],
+      "id": "b2e38eec-a8f4-557b-9ec7-d72e631ea637",
+      "translations": {
+        "pl": "deszcz",
+        "en": "rain",
+        "de": "Regen",
+        "fr": "pluie",
+        "uk": "дощ"
+      }
+    },
+    {
+      "term": "la nieve",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los niños están contentos porque hay nieve en las calles.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 37,
+              "endExclusive": 42
+            }
+          ],
+          "id": "a1c7eeb4-880e-52c9-b01f-501e97f875ba",
+          "translations": {
+            "pl": "Dzieci cieszą się, bo na ulicach leży śnieg.",
+            "en": "The children are happy because there is snow in the streets.",
+            "de": "Die Kinder freuen sich, weil Schnee auf den Straßen liegt.",
+            "fr": "Les enfants sont contents parce qu'il y a de la neige dans les rues.",
+            "uk": "Діти радіють, бо на вулицях лежить сніг."
+          }
+        }
+      ],
+      "id": "e7690c97-a008-599f-bde9-9c75aa527459",
+      "translations": {
+        "pl": "śnieg",
+        "en": "snow",
+        "de": "Schnee",
+        "fr": "neige",
+        "uk": "сніг"
+      }
+    },
+    {
+      "term": "el viento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se me voló la gorra con el viento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 33
+            }
+          ],
+          "id": "520c7d1e-9119-5dd1-884a-5bd661d38a31",
+          "translations": {
+            "pl": "Wiatr zabrał mi czapkę.",
+            "en": "The wind blew my cap away.",
+            "de": "Der Wind hat mir die Mütze weggeweht.",
+            "fr": "Le vent a emporté ma casquette.",
+            "uk": "Вітер зірвав із мене кепку."
+          }
+        }
+      ],
+      "id": "fd59b9a7-7dca-590a-b6e3-ecffbf7daace",
+      "translations": {
+        "pl": "wiatr",
+        "en": "wind",
+        "de": "Wind",
+        "fr": "vent",
+        "uk": "вітер"
+      }
+    },
+    {
+      "term": "la nube",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esa nube parece un elefante.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "93109caa-4511-5b75-aa56-7e9e877c298e",
+          "translations": {
+            "pl": "Ta chmura wygląda jak słoń.",
+            "en": "That cloud looks like an elephant.",
+            "de": "Diese Wolke sieht aus wie ein Elefant.",
+            "fr": "Ce nuage ressemble à un éléphant.",
+            "uk": "Ця хмара схожа на слона."
+          }
+        }
+      ],
+      "id": "d7894fee-c9fb-5d7f-aa00-106a7bb06379",
+      "translations": {
+        "pl": "chmura",
+        "en": "cloud",
+        "de": "Wolke",
+        "fr": "nuage",
+        "uk": "хмара"
+      }
+    },
+    {
+      "term": "la tormenta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi perro tiene miedo de la tormenta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 35
+            }
+          ],
+          "id": "77d4f7ab-ac2b-56dd-83ed-99971529b61b",
+          "translations": {
+            "pl": "Mój pies boi się burzy.",
+            "en": "My dog is afraid of the storm.",
+            "de": "Mein Hund hat Angst vor dem Gewitter.",
+            "fr": "Mon chien a peur de l'orage.",
+            "uk": "Мій собака боїться грози."
+          }
+        }
+      ],
+      "id": "7ded20fe-120b-5628-801d-bfa068f728d9",
+      "translations": {
+        "pl": "burza",
+        "en": "storm",
+        "de": "Gewitter",
+        "fr": "orage",
+        "uk": "гроза"
+      }
+    },
+    {
+      "term": "la niebla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Conduce despacio, con la niebla no se ve casi nada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 31
+            }
+          ],
+          "id": "0079b63f-adf1-5783-ac9c-c7433030346b",
+          "translations": {
+            "pl": "Jedź powoli, w mgle prawie nic nie widać.",
+            "en": "Drive slowly, you can hardly see anything in the fog.",
+            "de": "Fahr langsam, im Nebel sieht man fast nichts.",
+            "fr": "Roule doucement, on ne voit presque rien dans le brouillard.",
+            "uk": "Їдь повільно, у тумані майже нічого не видно."
+          }
+        }
+      ],
+      "id": "49572164-48f8-58c9-be5e-757f1f604e3b",
+      "translations": {
+        "pl": "mgła",
+        "en": "fog",
+        "de": "Nebel",
+        "fr": "brouillard",
+        "uk": "туман"
+      }
+    },
+    {
+      "term": "el hielo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cuidado con el hielo delante de la puerta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "973aa03d-0fc7-56c0-a0a9-4b330bc29171",
+          "translations": {
+            "pl": "Uważaj na lód przed drzwiami.",
+            "en": "Watch out for the ice in front of the door.",
+            "de": "Pass auf das Eis vor der Tür auf.",
+            "fr": "Attention à la glace devant la porte.",
+            "uk": "Обережно, перед дверима лід."
+          }
+        }
+      ],
+      "id": "d4c3093a-d7f2-5038-a503-b37177b87cef",
+      "translations": {
+        "pl": "lód",
+        "en": "ice",
+        "de": "Eis",
+        "fr": "glace",
+        "uk": "лід"
+      }
+    },
+    {
+      "term": "el calor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No puedo dormir con este calor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 30
+            }
+          ],
+          "id": "ae1dd8a0-01f7-5088-82e8-39ba38a94bab",
+          "translations": {
+            "pl": "Przez ten upał nie mogę spać.",
+            "en": "I can't sleep because of this heat.",
+            "de": "Bei dieser Hitze kann ich nicht schlafen.",
+            "fr": "Je n'arrive pas à dormir avec cette chaleur.",
+            "uk": "Через цю спеку я не можу спати."
+          }
+        }
+      ],
+      "id": "dae920c7-c05a-50ef-970e-9d8ee0ec4991",
+      "translations": {
+        "pl": "upał",
+        "en": "heat",
+        "de": "Hitze",
+        "fr": "chaleur",
+        "uk": "спека"
+      }
+    },
+    {
+      "term": "la helada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "La helada de anoche estropeó las flores.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 9
+            }
+          ],
+          "id": "33c395c3-8609-54f6-8bc0-88649959ff4d",
+          "translations": {
+            "pl": "Nocny przymrozek zniszczył kwiaty.",
+            "en": "The frost last night ruined the flowers.",
+            "de": "Der Frost letzte Nacht hat die Blumen zerstört.",
+            "fr": "La gelée de cette nuit a abîmé les fleurs.",
+            "uk": "Нічний заморозок знищив квіти."
+          }
+        }
+      ],
+      "id": "8d7f1221-558c-5c73-96be-d1d67e6c4242",
+      "translations": {
+        "pl": "przymrozek",
+        "en": "frost",
+        "de": "Frost",
+        "fr": "gelée",
+        "uk": "заморозок"
+      }
+    },
+    {
+      "term": "la temperatura",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la noche la temperatura baja a cero.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 27
+            }
+          ],
+          "id": "2ef4021a-7b5d-50f7-8768-69aea11dfffc",
+          "translations": {
+            "pl": "W nocy temperatura spada do zera.",
+            "en": "At night the temperature drops to zero.",
+            "de": "Nachts sinkt die Temperatur auf null.",
+            "fr": "La nuit, la température descend à zéro.",
+            "uk": "Уночі температура падає до нуля."
+          }
+        }
+      ],
+      "id": "78e121e2-815b-5872-9b54-86fcc86fa606",
+      "translations": {
+        "pl": "temperatura",
+        "en": "temperature",
+        "de": "Temperatur",
+        "fr": "température",
+        "uk": "температура"
+      }
+    },
+    {
+      "term": "el grado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El agua está solo un grado más caliente que el aire.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "3f1d8d4e-2f91-5338-8210-4a2561b9021b",
+          "translations": {
+            "pl": "Woda ma tylko jeden stopień więcej niż powietrze.",
+            "en": "The water is only one degree warmer than the air.",
+            "de": "Das Wasser ist nur ein Grad wärmer als die Luft.",
+            "fr": "L'eau n'a qu'un degré de plus que l'air.",
+            "uk": "Вода лише на один градус тепліша за повітря."
+          }
+        }
+      ],
+      "id": "fdedecca-c506-5e40-9276-791a9c54e089",
+      "translations": {
+        "pl": "stopień",
+        "en": "degree",
+        "de": "Grad",
+        "fr": "degré",
+        "uk": "градус"
+      }
+    },
+    {
+      "term": "llover",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mañana va a llover mucho.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "5a124dc9-08e3-573c-a470-898129966664",
+          "translations": {
+            "pl": "Jutro ma mocno padać.",
+            "en": "It's going to rain heavily tomorrow.",
+            "de": "Morgen soll es stark regnen.",
+            "fr": "Demain, il va beaucoup pleuvoir.",
+            "uk": "Завтра має сильно дощити."
+          }
+        }
+      ],
+      "id": "48c888d6-f2c1-5d00-9922-b5cff027438c",
+      "translations": {
+        "pl": "padać (o deszczu)",
+        "en": "rain heavily",
+        "de": "regnen",
+        "fr": "pleuvoir",
+        "uk": "дощити"
+      }
+    },
+    {
+      "term": "nevar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Anoche empezó a nevar y todo está blanco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "1ed5cac5-cede-566e-b493-9e96ead7d066",
+          "translations": {
+            "pl": "W nocy zaczęło padać i wszystko jest białe.",
+            "en": "It started to snow last night and everything is white.",
+            "de": "Gestern Nacht hat es angefangen zu schneien und alles ist weiß.",
+            "fr": "Il a commencé à neiger hier soir et tout est blanc.",
+            "uk": "Уночі почало сніжити, і все стало білим."
+          }
+        }
+      ],
+      "id": "c9d732fd-a773-562b-9046-2bd45c81ce98",
+      "translations": {
+        "pl": "padać (o śniegu)",
+        "en": "to snow",
+        "de": "schneien",
+        "fr": "neiger",
+        "uk": "сніжити"
+      }
+    },
+    {
+      "term": "brillar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Después de la tormenta el sol volvió a brillar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 39,
+              "endExclusive": 46
+            }
+          ],
+          "id": "51e2759e-10ab-59c2-9a49-95c1f8bc51d3",
+          "translations": {
+            "pl": "Po burzy słońce znów zaczęło świecić.",
+            "en": "After the storm the sun began to shine again.",
+            "de": "Nach dem Gewitter begann die Sonne wieder zu scheinen.",
+            "fr": "Après l'orage, le soleil s'est remis à briller.",
+            "uk": "Після грози сонце знову почало світити."
+          }
+        }
+      ],
+      "id": "3f89dae4-71db-56bc-80dd-2ebd2c7bc84e",
+      "translations": {
+        "pl": "świecić",
+        "en": "shine",
+        "de": "scheinen",
+        "fr": "briller",
+        "uk": "світити"
+      }
+    },
+    {
+      "term": "soleado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Es un día soleado, perfecto para un pícnic.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 17
+            }
+          ],
+          "id": "92c580b6-7c46-52f6-858f-8340d5c30aba",
+          "translations": {
+            "pl": "To idealny, słoneczny dzień na piknik.",
+            "en": "It's a perfect sunny day for a picnic.",
+            "de": "Es ist ein sonniger Tag, perfekt für ein Picknick.",
+            "fr": "C'est une journée ensoleillée, parfaite pour un pique-nique.",
+            "uk": "Це сонячний день, ідеальний для пікніка."
+          }
+        }
+      ],
+      "id": "55ec5a40-95af-5a7d-a6d4-5513b5a099b3",
+      "translations": {
+        "pl": "słoneczny",
+        "en": "sunny",
+        "de": "sonnig",
+        "fr": "ensoleillé",
+        "uk": "сонячний"
+      }
+    },
+    {
+      "term": "nublado",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El cielo está nublado, pero no llueve.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "191329c9-177f-5187-8cc9-52d0c75b4fa6",
+          "translations": {
+            "pl": "Niebo jest pochmurne, ale nie pada.",
+            "en": "The sky is cloudy, but it isn't raining.",
+            "de": "Der Himmel ist bewölkt, aber es regnet nicht.",
+            "fr": "Le ciel est nuageux, mais il ne pleut pas.",
+            "uk": "Небо хмарне, але дощу немає."
+          }
+        }
+      ],
+      "id": "4accc824-5d8b-5e45-ac1d-e4cc7adfd420",
+      "translations": {
+        "pl": "pochmurny",
+        "en": "cloudy",
+        "de": "bewölkt",
+        "fr": "nuageux",
+        "uk": "хмарний"
+      }
+    },
+    {
+      "term": "cálido",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El clima de la isla es cálido todo el año.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 29
+            }
+          ],
+          "id": "1574431e-2ea6-5386-904b-ec9768355d58",
+          "translations": {
+            "pl": "Klimat na wyspie jest ciepły przez cały rok.",
+            "en": "The climate on the island is warm all year round.",
+            "de": "Das Klima auf der Insel ist das ganze Jahr warm.",
+            "fr": "Le climat de l'île est doux toute l'année.",
+            "uk": "Клімат на острові теплий цілий рік."
+          }
+        }
+      ],
+      "id": "d3d87100-66ac-5a1b-846f-a62556862f3a",
+      "translations": {
+        "pl": "ciepły",
+        "en": "warm",
+        "de": "warm",
+        "fr": "doux",
+        "uk": "теплий"
+      }
+    },
+    {
+      "term": "fresco",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Llévate un jersey, el aire está fresco.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 38
+            }
+          ],
+          "id": "146841ee-e006-5842-9e61-ae4dc795529b",
+          "translations": {
+            "pl": "Weź sweter, wieczór będzie chłodny.",
+            "en": "Take a jumper, the evening will be cool.",
+            "de": "Nimm einen Pullover mit, der Abend wird kühl.",
+            "fr": "Prends un pull, l'air est frais.",
+            "uk": "Візьми светр, вечір буде прохолодний."
+          }
+        }
+      ],
+      "id": "d0fb284f-4c58-5ac2-90e6-e8a079e8caa8",
+      "translations": {
+        "pl": "chłodny",
+        "en": "cool",
+        "de": "kühl",
+        "fr": "frais",
+        "uk": "прохолодний"
+      }
+    },
+    {
+      "term": "húmedo",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la costa el clima es húmedo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "fdfd5219-80e9-5ce4-a2c2-38a740e495fc",
+          "translations": {
+            "pl": "Klimat na wybrzeżu jest wilgotny.",
+            "en": "The climate on the coast is humid.",
+            "de": "Das Klima an der Küste ist feucht.",
+            "fr": "Sur la côte, le climat est humide.",
+            "uk": "Клімат на узбережжі вологий."
+          }
+        }
+      ],
+      "id": "2f81a874-8567-535b-9bc3-74b32ec761ff",
+      "translations": {
+        "pl": "wilgotny",
+        "en": "humid",
+        "de": "feucht",
+        "fr": "humide",
+        "uk": "вологий"
+      }
+    },
+    {
+      "term": "hace calor",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Abre la ventana, aquí hace calor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 32
+            }
+          ],
+          "id": "7280ac3d-a329-56c0-9d2b-7b67227c2904",
+          "translations": {
+            "pl": "Otwórz okno, w pokoju jest gorąco.",
+            "en": "Open the window, it's hot in this room.",
+            "de": "Mach das Fenster auf, es ist heiß hier.",
+            "fr": "Ouvre la fenêtre, il fait chaud ici.",
+            "uk": "Відчини вікно, у кімнаті спекотно."
+          }
+        }
+      ],
+      "id": "f164b599-759c-50c1-bccd-e1dfa4324c57",
+      "translations": {
+        "pl": "jest gorąco",
+        "en": "it's hot",
+        "de": "es ist heiß",
+        "fr": "il fait chaud",
+        "uk": "спекотно"
+      }
+    },
+    {
+      "term": "hace frío",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ponte los guantes, fuera hace frío.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 34
+            }
+          ],
+          "id": "91ad97a6-6792-5dcb-a592-d43da193ee56",
+          "translations": {
+            "pl": "Załóż rękawiczki, na dworze jest zimno.",
+            "en": "Put your gloves on, it's cold outside.",
+            "de": "Zieh Handschuhe an, es ist kalt draußen.",
+            "fr": "Mets tes gants, il fait froid dehors.",
+            "uk": "Одягни рукавички, надворі холодно."
+          }
+        }
+      ],
+      "id": "513367b8-919f-55f3-83d3-b2ece0217707",
+      "translations": {
+        "pl": "jest zimno",
+        "en": "it's cold",
+        "de": "es ist kalt",
+        "fr": "il fait froid",
+        "uk": "холодно"
+      }
+    },
+    {
+      "term": "hace buen tiempo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cuando hace buen tiempo, comemos en la terraza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 23
+            }
+          ],
+          "id": "ae6dc463-07b7-57b8-9f35-f540cf0c38d5",
+          "translations": {
+            "pl": "Kiedy jest ładna pogoda, jemy na tarasie.",
+            "en": "When the weather is nice, we eat on the terrace.",
+            "de": "Wenn das Wetter schön ist, essen wir auf der Terrasse.",
+            "fr": "Quand il fait beau, nous mangeons sur la terrasse.",
+            "uk": "Коли гарна погода, ми їмо на терасі."
+          }
+        }
+      ],
+      "id": "c6efd6fc-203f-5f1c-9045-39aab166c101",
+      "translations": {
+        "pl": "jest ładna pogoda",
+        "en": "the weather is nice",
+        "de": "das Wetter ist schön",
+        "fr": "il fait beau",
+        "uk": "гарна погода"
+      }
+    },
+    {
+      "term": "el pronóstico del tiempo",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes de salir mira el pronóstico del tiempo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 44
+            }
+          ],
+          "id": "a9f4747b-d3f5-599e-bbb2-759b48a2b94c",
+          "translations": {
+            "pl": "Przed wyjazdem sprawdź prognozę pogody.",
+            "en": "Check the weather forecast before you leave.",
+            "de": "Schau dir vor der Abfahrt die Wettervorhersage an.",
+            "fr": "Regarde les prévisions météo avant de partir.",
+            "uk": "Перед виїздом подивися прогноз погоди."
+          }
+        }
+      ],
+      "id": "6fe47ebb-e666-5e88-b14d-70e77e4d6ab7",
+      "translations": {
+        "pl": "prognoza pogody",
+        "en": "weather forecast",
+        "de": "Wettervorhersage",
+        "fr": "prévisions météo",
+        "uk": "прогноз погоди"
+      }
+    },
+    {
+      "term": "el cielo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la noche el cielo del pueblo está lleno de estrellas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 21
+            }
+          ],
+          "id": "093e1e50-6f11-524b-8e55-966195b0caf6",
+          "translations": {
+            "pl": "W nocy niebo nad wsią jest pełne gwiazd.",
+            "en": "At night the sky above the village is full of stars.",
+            "de": "Nachts ist der Himmel über dem Dorf voller Sterne.",
+            "fr": "La nuit, le ciel du village est plein d'étoiles.",
+            "uk": "Уночі небо над селом повне зірок."
+          }
+        }
+      ],
+      "id": "2872efb1-7a51-509b-8eb4-e8b86d0996a3",
+      "translations": {
+        "pl": "niebo",
+        "en": "sky",
+        "de": "Himmel",
+        "fr": "ciel",
+        "uk": "небо"
+      }
+    },
+    {
+      "term": "la luna",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta noche la luna está grande y amarilla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 18
+            }
+          ],
+          "id": "e8e6d98d-914c-5f88-bbaa-e708830fbca6",
+          "translations": {
+            "pl": "Dziś księżyc jest wielki i żółty.",
+            "en": "The moon is big and yellow tonight.",
+            "de": "Heute Nacht ist der Mond groß und gelb.",
+            "fr": "Ce soir, la lune est grande et jaune.",
+            "uk": "Сьогодні місяць великий і жовтий."
+          }
+        }
+      ],
+      "id": "910e79dc-ad66-544f-a397-2f6cfc58dd17",
+      "translations": {
+        "pl": "księżyc",
+        "en": "moon",
+        "de": "Mond",
+        "fr": "lune",
+        "uk": "місяць"
+      }
+    },
+    {
+      "term": "la estrella",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "¿Ves esa estrella tan brillante sobre el árbol?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 17
+            }
+          ],
+          "id": "4e16a24e-1cd8-5d94-9af7-7145c7ea5fed",
+          "translations": {
+            "pl": "Widzisz tę jasną gwiazdę nad drzewem?",
+            "en": "Can you see that bright star above the tree?",
+            "de": "Siehst du den hellen Stern über dem Baum?",
+            "fr": "Tu vois cette étoile brillante au-dessus de l'arbre ?",
+            "uk": "Бачиш ту яскраву зірку над деревом?"
+          }
+        }
+      ],
+      "id": "22b2ba15-b2a5-5584-b906-ac1ef6ed33be",
+      "translations": {
+        "pl": "gwiazda",
+        "en": "star",
+        "de": "Stern",
+        "fr": "étoile",
+        "uk": "зірка"
+      }
+    },
+    {
+      "term": "la tierra",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la maceta la tierra está seca.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 22
+            }
+          ],
+          "id": "6dc1f5f8-73ae-572a-99b2-f6cc67153d67",
+          "translations": {
+            "pl": "Ziemia w doniczce jest sucha.",
+            "en": "The soil in the flowerpot is dry.",
+            "de": "Die Erde im Blumentopf ist trocken.",
+            "fr": "La terre du pot de fleurs est sèche.",
+            "uk": "Земля у вазоні суха."
+          }
+        }
+      ],
+      "id": "7dffd63f-d032-530f-aff3-065c798b5cd4",
+      "translations": {
+        "pl": "ziemia",
+        "en": "soil",
+        "de": "Erde",
+        "fr": "terre",
+        "uk": "земля"
+      }
+    },
+    {
+      "term": "el bosque",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En otoño buscamos setas en el bosque.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 36
+            }
+          ],
+          "id": "46eb8c5c-00d8-511c-884d-f76e770c160d",
+          "translations": {
+            "pl": "Jesienią zbieramy grzyby w lesie.",
+            "en": "In autumn we pick mushrooms in the forest.",
+            "de": "Im Herbst sammeln wir Pilze im Wald.",
+            "fr": "En automne, nous cueillons des champignons dans la forêt.",
+            "uk": "Восени ми збираємо гриби в лісі."
+          }
+        }
+      ],
+      "id": "0473ba7b-2782-52c3-9d1d-d3f666545ad1",
+      "translations": {
+        "pl": "las",
+        "en": "forest",
+        "de": "Wald",
+        "fr": "forêt",
+        "uk": "ліс"
+      }
+    },
+    {
+      "term": "el árbol",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi abuelo plantó este árbol.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 27
+            }
+          ],
+          "id": "ba3a6c7f-8f21-5333-b439-0ebb9ac8bb9f",
+          "translations": {
+            "pl": "Mój dziadek posadził to drzewo.",
+            "en": "My grandfather planted this tree.",
+            "de": "Mein Großvater hat diesen Baum gepflanzt.",
+            "fr": "Mon grand-père a planté cet arbre.",
+            "uk": "Мій дідусь посадив це дерево."
+          }
+        }
+      ],
+      "id": "4a6a10f5-1cc6-5a55-b74c-81abc953b9b2",
+      "translations": {
+        "pl": "drzewo",
+        "en": "tree",
+        "de": "Baum",
+        "fr": "arbre",
+        "uk": "дерево"
+      }
+    },
+    {
+      "term": "la flor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta flor roja huele a miel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 9
+            }
+          ],
+          "id": "326aa434-e9f6-50fe-b656-4f58146d0f3a",
+          "translations": {
+            "pl": "Ten czerwony kwiat pachnie miodem.",
+            "en": "This red flower smells of honey.",
+            "de": "Diese rote Blume riecht nach Honig.",
+            "fr": "Cette fleur rouge sent le miel.",
+            "uk": "Ця червона квітка пахне медом."
+          }
+        }
+      ],
+      "id": "c6cb1389-4290-5bbe-b347-67a7be801069",
+      "translations": {
+        "pl": "kwiat",
+        "en": "flower",
+        "de": "Blume",
+        "fr": "fleur",
+        "uk": "квітка"
+      }
+    },
+    {
+      "term": "la hierba",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Me gusta andar descalzo por la hierba.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 37
+            }
+          ],
+          "id": "6e61347d-68df-5255-b8e5-efd2c757d13c",
+          "translations": {
+            "pl": "Lubię chodzić boso po trawie.",
+            "en": "I like walking barefoot on the grass.",
+            "de": "Ich laufe gern barfuß über das Gras.",
+            "fr": "J'aime marcher pieds nus dans l'herbe.",
+            "uk": "Я люблю ходити босоніж по траві."
+          }
+        }
+      ],
+      "id": "ffd6db5f-02e4-5b06-8edc-2857b1f7d077",
+      "translations": {
+        "pl": "trawa",
+        "en": "grass",
+        "de": "Gras",
+        "fr": "herbe",
+        "uk": "трава"
+      }
+    },
+    {
+      "term": "la hoja",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Una hoja amarilla cayó sobre mi cuaderno.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "4b8e600f-fb31-5b92-8038-469cc24256b1",
+          "translations": {
+            "pl": "Na mój zeszyt spadł żółty liść.",
+            "en": "A yellow leaf fell on my notebook.",
+            "de": "Ein gelbes Blatt fiel auf mein Heft.",
+            "fr": "Une feuille jaune est tombée sur mon cahier.",
+            "uk": "Жовтий листок упав на мій зошит."
+          }
+        }
+      ],
+      "id": "513c999e-87a8-5362-919a-6573a37bcce3",
+      "translations": {
+        "pl": "liść",
+        "en": "leaf",
+        "de": "Blatt",
+        "fr": "feuille",
+        "uk": "листок"
+      }
+    },
+    {
+      "term": "el río",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este río se puede nadar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 11
+            }
+          ],
+          "id": "5342fcbe-9efe-5161-875e-3e6edbfd887d",
+          "translations": {
+            "pl": "W tej rzece można się kąpać.",
+            "en": "You can swim in this river.",
+            "de": "In diesem Fluss kann man baden.",
+            "fr": "On peut se baigner dans cette rivière.",
+            "uk": "У цій річці можна купатися."
+          }
+        }
+      ],
+      "id": "cc3c4cf5-89a1-543e-9538-5bf57dae5456",
+      "translations": {
+        "pl": "rzeka",
+        "en": "river",
+        "de": "Fluss",
+        "fr": "rivière",
+        "uk": "річка"
+      }
+    },
+    {
+      "term": "el lago",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En invierno el lago se congela del todo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "170f2c92-67ec-5751-89e2-985dd32352eb",
+          "translations": {
+            "pl": "Zimą jezioro całkiem zamarza.",
+            "en": "In winter the lake freezes completely.",
+            "de": "Im Winter friert der See ganz zu.",
+            "fr": "En hiver, le lac gèle complètement.",
+            "uk": "Узимку озеро повністю замерзає."
+          }
+        }
+      ],
+      "id": "d420ca3f-2f48-5b59-8445-0c0a14105499",
+      "translations": {
+        "pl": "jezioro",
+        "en": "lake",
+        "de": "See",
+        "fr": "lac",
+        "uk": "озеро"
+      }
+    },
+    {
+      "term": "la isla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En barco se tarda dos horas en llegar a la isla.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 47
+            }
+          ],
+          "id": "186f1635-cf06-512d-bfa4-6cb5ea6eb0af",
+          "translations": {
+            "pl": "Na wyspę płynie się dwie godziny.",
+            "en": "It takes two hours by boat to reach the island.",
+            "de": "Mit dem Schiff braucht man zwei Stunden bis zur Insel.",
+            "fr": "Il faut deux heures de bateau pour arriver sur l'île.",
+            "uk": "До острова треба плисти дві години."
+          }
+        }
+      ],
+      "id": "e3e9a759-ecb6-51d6-b3d6-220b8c0c046d",
+      "translations": {
+        "pl": "wyspa",
+        "en": "island",
+        "de": "Insel",
+        "fr": "île",
+        "uk": "острів"
+      }
+    },
+    {
+      "term": "la roca",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nos sentamos en una roca a mirar el mar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 24
+            }
+          ],
+          "id": "39afbdcf-4fb3-590a-a00d-6dd4618bd51d",
+          "translations": {
+            "pl": "Usiedliśmy na skale i patrzyliśmy na morze.",
+            "en": "We sat on a rock and looked at the sea.",
+            "de": "Wir setzten uns auf einen Felsen und schauten aufs Meer.",
+            "fr": "Nous nous sommes assis sur un rocher pour regarder la mer.",
+            "uk": "Ми сіли на скелю й дивилися на море."
+          }
+        }
+      ],
+      "id": "e6d39a94-3c15-5a66-bfc8-ac28e8017f09",
+      "translations": {
+        "pl": "skała",
+        "en": "rock",
+        "de": "Felsen",
+        "fr": "rocher",
+        "uk": "скеля"
+      }
+    },
+    {
+      "term": "el aire",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En el campo el aire es más limpio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "70dc15b3-f930-5385-af2f-ad61a73849c0",
+          "translations": {
+            "pl": "Na wsi powietrze jest czystsze.",
+            "en": "The air is cleaner in the countryside.",
+            "de": "Auf dem Land ist die Luft sauberer.",
+            "fr": "À la campagne, l'air est plus pur.",
+            "uk": "У селі повітря чистіше."
+          }
+        }
+      ],
+      "id": "d9f08b3c-8858-57d6-bc35-d80f6d0744c8",
+      "translations": {
+        "pl": "powietrze",
+        "en": "air",
+        "de": "Luft",
+        "fr": "air",
+        "uk": "повітря"
+      }
+    },
+    {
+      "term": "la naturaleza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los fines de semana salimos a disfrutar de la naturaleza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 43,
+              "endExclusive": 56
+            }
+          ],
+          "id": "2e013b9f-fa13-585b-9536-8b08cf1c8dce",
+          "translations": {
+            "pl": "W weekendy uciekamy od miasta do przyrody.",
+            "en": "At weekends we leave the city to enjoy nature.",
+            "de": "Am Wochenende fahren wir aus der Stadt in die Natur.",
+            "fr": "Le week-end, nous sortons profiter de la nature.",
+            "uk": "На вихідних ми виїжджаємо з міста на природу."
+          }
+        }
+      ],
+      "id": "83e1899a-adef-5a5b-9858-4dda6e7f83ed",
+      "translations": {
+        "pl": "przyroda",
+        "en": "nature",
+        "de": "Natur",
+        "fr": "nature",
+        "uk": "природа"
+      }
+    }
+  ]
+}

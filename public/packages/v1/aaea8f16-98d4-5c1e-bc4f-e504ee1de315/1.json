@@ -1,0 +1,1302 @@
+{
+  "packageId": "aaea8f16-98d4-5c1e-bc4f-e504ee1de315",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "novel",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This novel has been translated into thirty languages.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 10
+            }
+          ],
+          "id": "2db3bea3-2748-5be5-b5e5-7ae69f2386d5",
+          "translations": {
+            "pl": "Tę powieść przetłumaczono na trzydzieści języków.",
+            "es": "Esta novela se ha traducido a treinta idiomas.",
+            "de": "Dieser Roman wurde in dreißig Sprachen übersetzt.",
+            "fr": "Ce roman a été traduit en trente langues.",
+            "uk": "Цей роман переклали тридцятьма мовами."
+          }
+        }
+      ],
+      "id": "fc9d3342-6c94-57da-bef0-531123b20dc8",
+      "translations": {
+        "pl": "powieść",
+        "es": "novela",
+        "de": "Roman",
+        "fr": "roman",
+        "uk": "роман"
+      }
+    },
+    {
+      "term": "writer",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This writer only works at night.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 11
+            }
+          ],
+          "id": "7031621a-3873-5770-9121-230b5f7cd73a",
+          "translations": {
+            "pl": "Ten pisarz pracuje tylko nocą.",
+            "es": "Este escritor solo trabaja de noche.",
+            "de": "Dieser Schriftsteller arbeitet nur nachts.",
+            "fr": "Cet écrivain ne travaille que la nuit.",
+            "uk": "Цей письменник працює лише вночі."
+          }
+        }
+      ],
+      "id": "47c69edd-17b8-509e-aa90-98fb05017890",
+      "translations": {
+        "pl": "pisarz",
+        "es": "escritor",
+        "de": "Schriftsteller",
+        "fr": "écrivain",
+        "uk": "письменник"
+      }
+    },
+    {
+      "term": "poem",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I've known this poem by heart since I was eight.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "41672a4d-5cf6-5519-9dc8-999b29ffa003",
+          "translations": {
+            "pl": "Znam ten wiersz na pamięć, odkąd skończyłem osiem lat.",
+            "es": "Me sé de memoria este poema desde los ocho años.",
+            "de": "Dieses Gedicht kann ich auswendig, seit ich acht bin.",
+            "fr": "Je connais ce poème par cœur depuis mes huit ans.",
+            "uk": "Я знаю цей вірш напам'ять із восьми років."
+          }
+        }
+      ],
+      "id": "a344fead-e1fa-5e5e-aa15-376ad485ae5b",
+      "translations": {
+        "pl": "wiersz",
+        "es": "poema",
+        "de": "Gedicht",
+        "fr": "poème",
+        "uk": "вірш"
+      }
+    },
+    {
+      "term": "tale",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Every night Grandma made up a new tale for us.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 38
+            }
+          ],
+          "id": "35e9b3f3-e53b-527b-ab52-c061ecd0c7d2",
+          "translations": {
+            "pl": "Babcia co wieczór wymyślała dla nas nową bajkę.",
+            "es": "Cada noche la abuela inventaba un cuento nuevo.",
+            "de": "Jeden Abend erfand Oma ein neues Märchen.",
+            "fr": "Chaque soir, grand-mère inventait un nouveau conte.",
+            "uk": "Щовечора бабуся вигадувала нову казку."
+          }
+        }
+      ],
+      "id": "02d2f39a-d0a3-5cbb-a411-cd1ea747d8ad",
+      "translations": {
+        "pl": "opowieść; bajka",
+        "es": "cuento",
+        "de": "Märchen",
+        "fr": "conte",
+        "uk": "казка"
+      }
+    },
+    {
+      "term": "chapter",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I fell asleep before the end of the first chapter.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 42,
+              "endExclusive": 49
+            }
+          ],
+          "id": "86c8c751-b703-559f-a8f2-69426e51dacb",
+          "translations": {
+            "pl": "Zasnęłam przed końcem pierwszego rozdziału.",
+            "es": "Me dormí antes de acabar el primer capítulo.",
+            "de": "Ich schlief ein, bevor das erste Kapitel zu Ende war.",
+            "fr": "Je me suis endormie avant la fin du premier chapitre.",
+            "uk": "Я заснула, не дочитавши першого розділу."
+          }
+        }
+      ],
+      "id": "e73d36b3-86a2-56fc-84df-4019361fa9e3",
+      "translations": {
+        "pl": "rozdział",
+        "es": "capítulo",
+        "de": "Kapitel",
+        "fr": "chapitre",
+        "uk": "розділ"
+      }
+    },
+    {
+      "term": "page",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's a page missing from this old book.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 14
+            }
+          ],
+          "id": "884b5da6-e96f-503c-a33c-919e474cd5f7",
+          "translations": {
+            "pl": "W tej starej książce brakuje jednej strony.",
+            "es": "A este libro viejo le falta una página.",
+            "de": "In diesem alten Buch fehlt eine Seite.",
+            "fr": "Il manque une page à ce vieux livre.",
+            "uk": "У цій старій книжці бракує однієї сторінки."
+          }
+        }
+      ],
+      "id": "67490ccc-88a4-5235-91d2-e992cd061c4a",
+      "translations": {
+        "pl": "strona",
+        "es": "página",
+        "de": "Seite",
+        "fr": "page",
+        "uk": "сторінка"
+      }
+    },
+    {
+      "term": "cover",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I only bought it for the cover.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 30
+            }
+          ],
+          "id": "a62ba94e-9538-59b6-b683-0a4205c592c7",
+          "translations": {
+            "pl": "Kupiłem ją tylko ze względu na okładkę.",
+            "es": "Solo lo compré por la portada.",
+            "de": "Ich habe es nur wegen des Umschlags gekauft.",
+            "fr": "Je ne l'ai acheté que pour la couverture.",
+            "uk": "Я купив її лише через обкладинку."
+          }
+        }
+      ],
+      "id": "aea4f795-3533-5ea5-8b5c-046c681b6383",
+      "translations": {
+        "pl": "okładka",
+        "es": "portada",
+        "de": "Umschlag",
+        "fr": "couverture",
+        "uk": "обкладинка"
+      }
+    },
+    {
+      "term": "main character",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The main character dies in the last act.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 18
+            }
+          ],
+          "id": "1dde47b9-e19a-5c17-8fca-e89aa272d389",
+          "translations": {
+            "pl": "Bohater ginie w ostatnim akcie.",
+            "es": "En el último acto muere el protagonista.",
+            "de": "Die Hauptfigur stirbt im letzten Akt.",
+            "fr": "Le personnage principal meurt au dernier acte.",
+            "uk": "Головний герой гине в останньому акті."
+          }
+        }
+      ],
+      "id": "0a7c7a77-2ece-5915-ba48-a918115c2e2f",
+      "translations": {
+        "pl": "bohater",
+        "es": "protagonista",
+        "de": "Hauptfigur",
+        "fr": "personnage principal",
+        "uk": "головний герой"
+      }
+    },
+    {
+      "term": "plot",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The plot is simple but gripping.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "2c8fbac2-9f2b-5865-bcea-d5eafcb9e2c4",
+          "translations": {
+            "pl": "Fabuła jest prosta, ale wciąga.",
+            "es": "Es sencillo el argumento, pero engancha.",
+            "de": "Die Handlung ist einfach, aber fesselnd.",
+            "fr": "L'intrigue est simple mais prenante.",
+            "uk": "Сюжет простий, але захопливий."
+          }
+        }
+      ],
+      "id": "881ed5c3-2d02-568b-b424-ea2bdcf7cda1",
+      "translations": {
+        "pl": "fabuła",
+        "es": "argumento",
+        "de": "Handlung",
+        "fr": "intrigue",
+        "uk": "сюжет"
+      }
+    },
+    {
+      "term": "comic",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He drew his first comic in a school notebook.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "269fd1ff-7dd2-5c41-add4-fde037c6b77d",
+          "translations": {
+            "pl": "Pierwszy komiks narysował w szkolnym zeszycie.",
+            "es": "Dibujó su primer cómic en un cuaderno del colegio.",
+            "de": "Seinen ersten Comic zeichnete er in ein Schulheft.",
+            "fr": "Il a dessiné sa première bande dessinée dans un cahier d'école.",
+            "uk": "Свій перший комікс він намалював у шкільному зошиті."
+          }
+        }
+      ],
+      "id": "e2c62984-7a63-5915-9852-8be621408caa",
+      "translations": {
+        "pl": "komiks",
+        "es": "cómic",
+        "de": "Comic",
+        "fr": "bande dessinée",
+        "uk": "комікс"
+      }
+    },
+    {
+      "term": "reader",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A careful reader will find three mistakes in the text.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 16
+            }
+          ],
+          "id": "1d83baec-dca9-5d27-b1fb-deb243cc9bd0",
+          "translations": {
+            "pl": "Uważny czytelnik znajdzie w tekście trzy błędy.",
+            "es": "Un lector atento encontrará tres errores en el texto.",
+            "de": "Ein aufmerksamer Leser findet drei Fehler im Text.",
+            "fr": "Un lecteur attentif trouvera trois erreurs dans le texte.",
+            "uk": "Уважний читач знайде в тексті три помилки."
+          }
+        }
+      ],
+      "id": "eacb9ff8-5280-5669-9314-938fcd2a9e38",
+      "translations": {
+        "pl": "czytelnik",
+        "es": "lector",
+        "de": "Leser",
+        "fr": "lecteur",
+        "uk": "читач"
+      }
+    },
+    {
+      "term": "newspaper",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Grandpa reads the newspaper from back to front.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 27
+            }
+          ],
+          "id": "6393a3bc-f97e-54eb-9ddc-b53840a2b438",
+          "translations": {
+            "pl": "Dziadek czyta gazetę od ostatniej strony.",
+            "es": "El abuelo lee el periódico empezando por el final.",
+            "de": "Opa liest die Zeitung von hinten nach vorn.",
+            "fr": "Grand-père lit le journal en commençant par la fin.",
+            "uk": "Дідусь читає газету з кінця."
+          }
+        }
+      ],
+      "id": "3487310f-3360-53b7-a2c1-8966652fde73",
+      "translations": {
+        "pl": "gazeta",
+        "es": "periódico",
+        "de": "Zeitung",
+        "fr": "journal",
+        "uk": "газета"
+      }
+    },
+    {
+      "term": "magazine",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There was a year-old magazine in the waiting room.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 29
+            }
+          ],
+          "id": "d530941c-0a88-5076-aa57-475f8e056b20",
+          "translations": {
+            "pl": "W poczekalni leżało czasopismo sprzed roku.",
+            "es": "En la sala había una revista de hace un año.",
+            "de": "Im Wartezimmer lag eine ein Jahr alte Zeitschrift.",
+            "fr": "Dans la salle, il y avait un magazine de l'an dernier.",
+            "uk": "У почекальні лежав торішній журнал."
+          }
+        }
+      ],
+      "id": "742b6a78-acdf-5289-82a6-508ba6b60b17",
+      "translations": {
+        "pl": "czasopismo",
+        "es": "revista",
+        "de": "Zeitschrift",
+        "fr": "magazine",
+        "uk": "журнал"
+      }
+    },
+    {
+      "term": "song",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This song has been in my head since this morning.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 9
+            }
+          ],
+          "id": "85bdc230-1451-5972-b5a2-93916df1127d",
+          "translations": {
+            "pl": "Od rana chodzi mi po głowie ta piosenka.",
+            "es": "Desde esta mañana tengo esta canción en la cabeza.",
+            "de": "Dieses Lied geht mir seit heute Morgen nicht aus dem Kopf.",
+            "fr": "J'ai cette chanson dans la tête depuis ce matin.",
+            "uk": "Ця пісня з ранку крутиться в мене в голові."
+          }
+        }
+      ],
+      "id": "7e56f1b1-1a46-58bd-82b3-db52277faedc",
+      "translations": {
+        "pl": "piosenka",
+        "es": "canción",
+        "de": "Lied",
+        "fr": "chanson",
+        "uk": "пісня"
+      }
+    },
+    {
+      "term": "lyrics",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The tune is cheerful, but the lyrics are sad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 36
+            }
+          ],
+          "id": "389a67cc-795d-5d22-b5c1-985914c43673",
+          "translations": {
+            "pl": "Melodia jest wesoła, a słowa smutne.",
+            "es": "La música es alegre, pero es triste la letra.",
+            "de": "Die Melodie ist fröhlich, der Liedtext aber traurig.",
+            "fr": "La mélodie est gaie, mais les paroles sont tristes.",
+            "uk": "Мелодія весела, а слова пісні сумні."
+          }
+        }
+      ],
+      "id": "ea66a1d6-f48a-59e8-92e7-fcc9d45f579d",
+      "translations": {
+        "pl": "słowa piosenki",
+        "es": "letra",
+        "de": "Liedtext",
+        "fr": "paroles",
+        "uk": "слова пісні"
+      }
+    },
+    {
+      "term": "band",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I had a rock band at secondary school.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 17
+            }
+          ],
+          "id": "ba135cd4-4364-5054-9d9e-94f4ab696835",
+          "translations": {
+            "pl": "W liceum miałem zespół rockowy.",
+            "es": "En el instituto toqué en un grupo de música.",
+            "de": "In der Schule spielte ich in einer Band.",
+            "fr": "Au lycée, je jouais dans un groupe de musique.",
+            "uk": "У школі я грав у музичному гурті."
+          }
+        }
+      ],
+      "id": "1d1f6dfe-f1a0-5495-b8f7-b03dab299e9a",
+      "translations": {
+        "pl": "zespół",
+        "es": "grupo de música",
+        "de": "Band",
+        "fr": "groupe de musique",
+        "uk": "музичний гурт"
+      }
+    },
+    {
+      "term": "singer",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The singer forgot the words, so the audience sang for him.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 10
+            }
+          ],
+          "id": "530e3117-2c98-590f-97ff-bb88b8cd4240",
+          "translations": {
+            "pl": "Piosenkarz zapomniał tekstu, więc publiczność śpiewała za niego.",
+            "es": "Se olvidó del texto el cantante y siguió el público.",
+            "de": "Der Sänger vergaß den Text, also sang das Publikum weiter.",
+            "fr": "Le chanteur a oublié son texte et le public a continué.",
+            "uk": "Співак забув текст, тож за нього співала публіка."
+          }
+        }
+      ],
+      "id": "b2298abc-08fd-5d83-873c-b8fad99a430c",
+      "translations": {
+        "pl": "piosenkarz",
+        "es": "cantante",
+        "de": "Sänger",
+        "fr": "chanteur",
+        "uk": "співак"
+      }
+    },
+    {
+      "term": "violin",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She's learning the violin, and the neighbours are suffering.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 25
+            }
+          ],
+          "id": "b1e91c5d-a63b-57ff-a22b-ed23d2cf607a",
+          "translations": {
+            "pl": "Uczy się grać na skrzypcach, a sąsiedzi cierpią.",
+            "es": "Está aprendiendo a tocar el violín y sufren los vecinos.",
+            "de": "Sie lernt Geige und die Nachbarn leiden.",
+            "fr": "Elle apprend le violon et les voisins souffrent.",
+            "uk": "Вона вчиться грати на скрипці, а сусіди страждають."
+          }
+        }
+      ],
+      "id": "907e5d26-338c-5b5e-96c5-1d926ed5d45b",
+      "translations": {
+        "pl": "skrzypce",
+        "es": "violín",
+        "de": "Geige",
+        "fr": "violon",
+        "uk": "скрипка"
+      }
+    },
+    {
+      "term": "piano",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nobody has tuned this piano for years.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 27
+            }
+          ],
+          "id": "d7a8682f-fea0-5b85-86bd-97bd7b278ac7",
+          "translations": {
+            "pl": "Nikt nie stroił tego fortepianu od lat.",
+            "es": "Hace años que nadie afina este piano.",
+            "de": "Dieses Klavier hat seit Jahren niemand gestimmt.",
+            "fr": "Personne n'a accordé ce piano depuis des années.",
+            "uk": "Це фортепіано роками ніхто не настроював."
+          }
+        }
+      ],
+      "id": "767a378f-3cab-54d7-920a-bb83d552722b",
+      "translations": {
+        "pl": "fortepian",
+        "es": "piano",
+        "de": "Klavier",
+        "fr": "piano",
+        "uk": "фортепіано"
+      }
+    },
+    {
+      "term": "flute",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Someone was playing the flute in the square.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "fd3b9ab3-7161-5e64-9a23-61ad951c897b",
+          "translations": {
+            "pl": "Na rynku ktoś grał na flecie.",
+            "es": "Alguien tocaba la flauta en la plaza.",
+            "de": "Auf dem Platz spielte jemand Flöte.",
+            "fr": "Quelqu'un jouait de la flûte sur la place.",
+            "uk": "На площі хтось грав на флейті."
+          }
+        }
+      ],
+      "id": "77a344df-58d5-5f17-9e2a-a7fd3f6d441a",
+      "translations": {
+        "pl": "flet",
+        "es": "flauta",
+        "de": "Flöte",
+        "fr": "flûte",
+        "uk": "флейта"
+      }
+    },
+    {
+      "term": "album",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Their best album came out before I was born.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 16
+            }
+          ],
+          "id": "9f7ac2df-7074-506f-9952-0db75f81eae7",
+          "translations": {
+            "pl": "Ich najlepsza płyta wyszła przed moim urodzeniem.",
+            "es": "Su mejor disco salió antes de que yo naciera.",
+            "de": "Ihre beste Schallplatte erschien, bevor ich geboren wurde.",
+            "fr": "Leur meilleur disque est sorti avant ma naissance.",
+            "uk": "Їхня найкраща платівка вийшла ще до мого народження."
+          }
+        }
+      ],
+      "id": "d3431835-ca45-56b6-ab8d-534bc5be00ed",
+      "translations": {
+        "pl": "płyta",
+        "es": "disco",
+        "de": "Schallplatte",
+        "fr": "disque",
+        "uk": "платівка"
+      }
+    },
+    {
+      "term": "concert stage",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She walked onto the concert stage barefoot.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 33
+            }
+          ],
+          "id": "d9ed9f93-95d0-53aa-9d00-f3228e5d6a64",
+          "translations": {
+            "pl": "Weszła na scenę boso.",
+            "es": "Salió descalza al escenario.",
+            "de": "Sie betrat barfuß die Bühne.",
+            "fr": "Elle est montée sur scène pieds nus.",
+            "uk": "Вона вийшла на сцену боса."
+          }
+        }
+      ],
+      "id": "37c5c9c9-8193-5a6b-9344-ac724e621d14",
+      "translations": {
+        "pl": "scena",
+        "es": "escenario",
+        "de": "Bühne",
+        "fr": "scène",
+        "uk": "сцена"
+      }
+    },
+    {
+      "term": "festival",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The festival will go ahead even if it rains.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 12
+            }
+          ],
+          "id": "35f38de5-be3d-50ad-bcce-aca5f3a55f02",
+          "translations": {
+            "pl": "Festiwal odbędzie się, nawet jeśli będzie padać.",
+            "es": "Aunque llueva, se celebrará el festival.",
+            "de": "Das Festival findet statt, auch wenn es regnet.",
+            "fr": "Le festival aura lieu même s'il pleut.",
+            "uk": "Фестиваль відбудеться, навіть якщо буде дощ."
+          }
+        }
+      ],
+      "id": "cd89e925-d645-5d30-9344-2ea53965b708",
+      "translations": {
+        "pl": "festiwal",
+        "es": "festival",
+        "de": "Festival",
+        "fr": "festival",
+        "uk": "фестиваль"
+      }
+    },
+    {
+      "term": "street musician",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He gave two euros to a street musician.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 38
+            }
+          ],
+          "id": "bd0eb178-10be-5371-ad76-61905486eb6a",
+          "translations": {
+            "pl": "Dał dwa euro muzykowi ulicznemu.",
+            "es": "Le dio dos euros a un músico callejero.",
+            "de": "Er gab einem Straßenmusiker zwei Euro.",
+            "fr": "Il a donné deux euros à un musicien de rue.",
+            "uk": "Він дав два євро вуличному музикантові."
+          }
+        }
+      ],
+      "id": "f5cba105-aab1-54aa-a873-473299c63067",
+      "translations": {
+        "pl": "muzyk uliczny",
+        "es": "músico callejero",
+        "de": "Straßenmusiker",
+        "fr": "musicien de rue",
+        "uk": "вуличний музикант"
+      }
+    },
+    {
+      "term": "film director",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He wants to be a film director when he grows up.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 30
+            }
+          ],
+          "id": "1dfc5a6e-7271-5ef0-a0be-d6c9034001af",
+          "translations": {
+            "pl": "Jako dorosły chce zostać reżyserem.",
+            "es": "De mayor quiere ser director de cine.",
+            "de": "Er will später Regisseur werden.",
+            "fr": "Plus tard, il veut devenir réalisateur.",
+            "uk": "Коли він виросте, хоче стати режисером."
+          }
+        }
+      ],
+      "id": "2a5b73ab-93ae-598a-9c35-22cc5c2462b8",
+      "translations": {
+        "pl": "reżyser",
+        "es": "director de cine",
+        "de": "Regisseur",
+        "fr": "réalisateur",
+        "uk": "режисер"
+      }
+    },
+    {
+      "term": "series",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We watched the whole series in one weekend.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 27
+            }
+          ],
+          "id": "d274674f-bd7a-5087-b0b2-0a8a99bb9739",
+          "translations": {
+            "pl": "Obejrzeliśmy cały serial w jeden weekend.",
+            "es": "Vimos la serie entera en un fin de semana.",
+            "de": "Wir haben die ganze Fernsehserie an einem Wochenende gesehen.",
+            "fr": "Nous avons regardé toute la série en un week-end.",
+            "uk": "Ми подивилися весь серіал за одні вихідні."
+          }
+        }
+      ],
+      "id": "08a8ec2b-1e61-5e1b-8bec-9ab49acb1a01",
+      "translations": {
+        "pl": "serial",
+        "es": "serie",
+        "de": "Fernsehserie",
+        "fr": "série",
+        "uk": "серіал"
+      }
+    },
+    {
+      "term": "comedy",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It was supposed to be a comedy, but everyone cried.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 30
+            }
+          ],
+          "id": "24357287-c511-5507-8034-a25000b440e9",
+          "translations": {
+            "pl": "To miała być komedia, a wszyscy płakali.",
+            "es": "Se suponía que era una comedia, pero lloramos todos.",
+            "de": "Es sollte eine Komödie sein, aber alle weinten.",
+            "fr": "C'était censé être une comédie, mais tout le monde a pleuré.",
+            "uk": "Це мала бути комедія, а всі плакали."
+          }
+        }
+      ],
+      "id": "1d0b8de2-f8b1-5ce6-a4b3-b0c309712643",
+      "translations": {
+        "pl": "komedia",
+        "es": "comedia",
+        "de": "Komödie",
+        "fr": "comédie",
+        "uk": "комедія"
+      }
+    },
+    {
+      "term": "exhibition",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The exhibition is open until the end of May.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 14
+            }
+          ],
+          "id": "fa888ed1-e0ed-5337-a5c5-a39a7ac91bcd",
+          "translations": {
+            "pl": "Wystawa jest otwarta do końca maja.",
+            "es": "Hasta finales de mayo se puede ver la exposición.",
+            "de": "Die Ausstellung ist bis Ende Mai geöffnet.",
+            "fr": "L'exposition est ouverte jusqu'à fin mai.",
+            "uk": "Виставка відкрита до кінця травня."
+          }
+        }
+      ],
+      "id": "6db5d627-1b55-5937-9eb3-2129433e4efa",
+      "translations": {
+        "pl": "wystawa",
+        "es": "exposición",
+        "de": "Ausstellung",
+        "fr": "exposition",
+        "uk": "виставка"
+      }
+    },
+    {
+      "term": "artist",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "An unknown artist painted the whole wall in one night.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "38d27ade-35ac-5569-90fd-3491db35a0dd",
+          "translations": {
+            "pl": "Nieznany artysta pomalował całą ścianę w jedną noc.",
+            "es": "Un artista desconocido pintó toda la pared en una noche.",
+            "de": "Ein unbekannter Künstler bemalte die ganze Wand in einer Nacht.",
+            "fr": "Un artiste inconnu a peint tout le mur en une nuit.",
+            "uk": "Невідомий митець розмалював усю стіну за одну ніч."
+          }
+        }
+      ],
+      "id": "4ac7d20f-374f-58b8-be73-f984f259b4a1",
+      "translations": {
+        "pl": "artysta",
+        "es": "artista",
+        "de": "Künstler",
+        "fr": "artiste",
+        "uk": "митець"
+      }
+    },
+    {
+      "term": "painting",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It turned out that the painting was a fake.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "46006513-0ca4-5f60-a31a-ef9bccf45258",
+          "translations": {
+            "pl": "Okazało się, że obraz jest fałszywy.",
+            "es": "Resultó que era falso el cuadro.",
+            "de": "Es stellte sich heraus, dass das Gemälde eine Fälschung war.",
+            "fr": "On a découvert que le tableau était un faux.",
+            "uk": "Виявилося, що картина підроблена."
+          }
+        }
+      ],
+      "id": "eeafadd8-2e8c-554a-887b-eef002dad32c",
+      "translations": {
+        "pl": "obraz",
+        "es": "cuadro",
+        "de": "Gemälde",
+        "fr": "tableau",
+        "uk": "картина"
+      }
+    },
+    {
+      "term": "autograph",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "She waited two hours for an autograph.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 37
+            }
+          ],
+          "id": "bf71c28b-5643-5cff-9c63-b85640351bde",
+          "translations": {
+            "pl": "Dwie godziny czekała na autograf.",
+            "es": "Esperó dos horas por un autógrafo.",
+            "de": "Sie wartete zwei Stunden auf ein Autogramm.",
+            "fr": "Elle a attendu deux heures pour un autographe.",
+            "uk": "Вона дві години чекала на автограф."
+          }
+        }
+      ],
+      "id": "c45a9e1a-0da3-55db-8a17-77d086d538df",
+      "translations": {
+        "pl": "autograf",
+        "es": "autógrafo",
+        "de": "Autogramm",
+        "fr": "autographe",
+        "uk": "автограф"
+      }
+    },
+    {
+      "term": "act",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He has always wanted to act.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 27
+            }
+          ],
+          "id": "9ae05f96-cef7-54ce-a019-ab32084b4c32",
+          "translations": {
+            "pl": "Zawsze chciał grać w teatrze.",
+            "es": "Siempre ha querido actuar en el teatro.",
+            "de": "Schon als Kind wollte er schauspielern.",
+            "fr": "Il a toujours voulu jouer la comédie.",
+            "uk": "Він завжди хотів грати на сцені."
+          }
+        }
+      ],
+      "id": "adf895f4-e1b4-5255-be70-010c29f4a7d4",
+      "translations": {
+        "pl": "grać (rolę)",
+        "es": "actuar",
+        "de": "schauspielern",
+        "fr": "jouer la comédie",
+        "uk": "грати на сцені"
+      }
+    },
+    {
+      "term": "translate",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Jokes are the hardest thing to translate.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 40
+            }
+          ],
+          "id": "1e522df2-6714-5619-80da-78875203de33",
+          "translations": {
+            "pl": "Dowcipy najtrudniej przetłumaczyć.",
+            "es": "Lo más difícil de traducir son los chistes.",
+            "de": "Witze sind am schwersten zu übersetzen.",
+            "fr": "Le plus difficile à traduire, ce sont les blagues.",
+            "uk": "Найважче перекладати анекдоти."
+          }
+        }
+      ],
+      "id": "e140f841-1a22-553d-a357-46e00613f39b",
+      "translations": {
+        "pl": "tłumaczyć",
+        "es": "traducir",
+        "de": "übersetzen",
+        "fr": "traduire",
+        "uk": "перекладати"
+      }
+    },
+    {
+      "term": "tell a story",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nobody can tell a story the way she does.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 23
+            }
+          ],
+          "id": "c10908a7-d8c8-5fdc-b36b-46ffa6d5c61a",
+          "translations": {
+            "pl": "Nikt nie umie tak opowiadać jak ona.",
+            "es": "Nadie sabe contar anécdotas como ella.",
+            "de": "Niemand kann so gut erzählen wie sie.",
+            "fr": "Personne ne sait raconter comme elle.",
+            "uk": "Ніхто не вміє так розповідати, як вона."
+          }
+        }
+      ],
+      "id": "35b7ba26-aec4-52ef-b9a6-bbcd868933cc",
+      "translations": {
+        "pl": "opowiadać",
+        "es": "contar",
+        "de": "erzählen",
+        "fr": "raconter",
+        "uk": "розповідати"
+      }
+    },
+    {
+      "term": "publish",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's hard to publish your first book.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 20
+            }
+          ],
+          "id": "7d3c2712-0d2f-55c9-85f5-9342c376166e",
+          "translations": {
+            "pl": "Trudno wydać pierwszą książkę.",
+            "es": "Es difícil publicar el primer libro.",
+            "de": "Es ist schwer, das erste Buch zu veröffentlichen.",
+            "fr": "C'est difficile de publier son premier livre.",
+            "uk": "Важко видавати свою першу книжку."
+          }
+        }
+      ],
+      "id": "357f7895-6df8-50fe-a131-663f5f0683ed",
+      "translations": {
+        "pl": "wydawać (książkę)",
+        "es": "publicar",
+        "de": "veröffentlichen",
+        "fr": "publier",
+        "uk": "видавати"
+      }
+    },
+    {
+      "term": "moving",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The ending is really moving.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 27
+            }
+          ],
+          "id": "886e9954-037a-52f8-932e-41249f4bab5f",
+          "translations": {
+            "pl": "Zakończenie jest naprawdę wzruszające.",
+            "es": "El final es realmente conmovedor.",
+            "de": "Das Ende ist wirklich rührend.",
+            "fr": "Le final est vraiment émouvant.",
+            "uk": "Фінал справді зворушливий."
+          }
+        }
+      ],
+      "id": "29d35ee0-6b5f-5554-bde8-fe9e8d04038d",
+      "translations": {
+        "pl": "wzruszający",
+        "es": "conmovedor",
+        "de": "rührend",
+        "fr": "émouvant",
+        "uk": "зворушливий"
+      }
+    },
+    {
+      "term": "famous",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He only became famous after his death.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "d8593eb4-4c6d-5afa-9e64-17279ca0cba8",
+          "translations": {
+            "pl": "Stał się sławny dopiero po śmierci.",
+            "es": "No se hizo famoso hasta después de morir.",
+            "de": "Er wurde erst nach seinem Tod berühmt.",
+            "fr": "Il n'est devenu célèbre qu'après sa mort.",
+            "uk": "Він став відомий лише після смерті."
+          }
+        }
+      ],
+      "id": "062f6797-4ee6-5850-958d-7ce5eadbfd34",
+      "translations": {
+        "pl": "sławny",
+        "es": "famoso",
+        "de": "berühmt",
+        "fr": "célèbre",
+        "uk": "відомий"
+      }
+    }
+  ]
+}

@@ -233,8 +233,9 @@ submitting them has the same effects as submitting on `vocakeep.com`.
 
 Production PHP files and the private Brevo configuration are managed separately;
 this static deployment does not overwrite them. See [form deployment](docs/forms.md).
-The Android app currently fetches packages from `vocakeep.com`; packages published
-on GitHub Pages are preview copies and do not change the app's production catalog.
+Release builds of the Android app fetch packages from `vocakeep.com`; debug builds
+fetch them from the GitHub Pages preview. Packages published on GitHub Pages do not
+change the app's production catalog.
 
 Local builds continue to default to the domain root. To reproduce either environment,
 set the matching `SITE_URL` and `BASE_PATH` before running `npm test`.

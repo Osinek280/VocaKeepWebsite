@@ -1,0 +1,1337 @@
+{
+  "packageId": "0d0d64a3-6ff1-5646-b015-5044975ea4e5",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "law",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The law comes into force on the first of January.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 7
+            }
+          ],
+          "id": "28dd7c8a-8ccc-566a-8261-c27bc8fc8cf9",
+          "translations": {
+            "pl": "Ustawa wchodzi w życie pierwszego stycznia.",
+            "es": "El uno de enero entra en vigor la ley.",
+            "de": "Das Gesetz tritt am ersten Januar in Kraft.",
+            "fr": "La loi entre en vigueur le premier janvier.",
+            "uk": "Закон набуває чинності першого січня."
+          }
+        }
+      ],
+      "id": "0a4b8974-ae16-5ace-83e6-d7d885739ed3",
+      "translations": {
+        "pl": "prawo; ustawa",
+        "es": "ley",
+        "de": "Gesetz",
+        "fr": "loi",
+        "uk": "закон"
+      }
+    },
+    {
+      "term": "legal right",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Expressing your opinion is a legal right.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 40
+            }
+          ],
+          "id": "f8a07e25-94d3-5e0a-b630-5a8c9398ed0b",
+          "translations": {
+            "pl": "Każdy ma prawo wyrazić swoje zdanie.",
+            "es": "Todos tienen derecho a expresar su opinión.",
+            "de": "Jeder hat das Recht, seine Meinung zu sagen.",
+            "fr": "Chacun a le droit d'exprimer son opinion.",
+            "uk": "Кожен має право висловити свою думку."
+          }
+        }
+      ],
+      "id": "0f40d893-4dbe-58b5-bc24-ddd9f0c8bb80",
+      "translations": {
+        "pl": "prawo (do czegoś)",
+        "es": "derecho",
+        "de": "Recht",
+        "fr": "droit",
+        "uk": "право"
+      }
+    },
+    {
+      "term": "obligation",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Voting is an obligation there, not a privilege.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 23
+            }
+          ],
+          "id": "ca1af94c-00cd-5cf7-8132-79894addb607",
+          "translations": {
+            "pl": "Głosowanie jest tam obowiązkiem, nie przywilejem.",
+            "es": "Votar allí es una obligación, no un privilegio.",
+            "de": "Wählen ist dort eine Pflicht, kein Privileg.",
+            "fr": "Là-bas, voter est une obligation, pas un privilège.",
+            "uk": "Голосування там — обов'язок, а не привілей."
+          }
+        }
+      ],
+      "id": "831c7947-7d45-517e-8724-08df43b9a750",
+      "translations": {
+        "pl": "obowiązek",
+        "es": "obligación",
+        "de": "Pflicht",
+        "fr": "obligation",
+        "uk": "обов'язок"
+      }
+    },
+    {
+      "term": "ban",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The smoking ban covers restaurant terraces too.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 15
+            }
+          ],
+          "id": "a249a0eb-c284-57eb-a4f2-993edd04826a",
+          "translations": {
+            "pl": "Zakaz palenia obejmuje też ogródki restauracyjne.",
+            "es": "También afecta a las terrazas la prohibición de fumar.",
+            "de": "Das Verbot zu rauchen gilt auch für Terrassen.",
+            "fr": "L'interdiction de fumer concerne aussi les terrasses.",
+            "uk": "Заборона куріння стосується й літніх терас."
+          }
+        }
+      ],
+      "id": "7a1e7a79-c64a-5129-bffa-b387d9b1b657",
+      "translations": {
+        "pl": "zakaz",
+        "es": "prohibición",
+        "de": "Verbot",
+        "fr": "interdiction",
+        "uk": "заборона"
+      }
+    },
+    {
+      "term": "permit",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can't film here without a permit.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 36
+            }
+          ],
+          "id": "0b854586-d161-56e9-88d1-deae3b45bf3f",
+          "translations": {
+            "pl": "Bez zezwolenia nie można tu filmować.",
+            "es": "Sin permiso no se puede grabar aquí.",
+            "de": "Ohne Genehmigung darf man hier nicht filmen.",
+            "fr": "Sans autorisation, on ne peut pas filmer ici.",
+            "uk": "Без дозволу тут не можна знімати."
+          }
+        }
+      ],
+      "id": "c694e0a7-fe75-5369-86a3-0e5473b9826d",
+      "translations": {
+        "pl": "zezwolenie",
+        "es": "permiso",
+        "de": "Genehmigung",
+        "fr": "autorisation",
+        "uk": "дозвіл"
+      }
+    },
+    {
+      "term": "regulation",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This regulation has only one exception.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "a46cac01-6193-5646-bc67-b8bc49497b36",
+          "translations": {
+            "pl": "Ten przepis ma tylko jeden wyjątek.",
+            "es": "Esta norma solo tiene una excepción.",
+            "de": "Diese Regel hat nur eine Ausnahme.",
+            "fr": "Cette règle n'a qu'une exception.",
+            "uk": "Це правило має лише один виняток."
+          }
+        }
+      ],
+      "id": "83827220-4afa-51c6-b441-39691feb183a",
+      "translations": {
+        "pl": "przepis (prawny)",
+        "es": "norma",
+        "de": "Regel",
+        "fr": "règle",
+        "uk": "правило"
+      }
+    },
+    {
+      "term": "constitution",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The constitution guarantees free education.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 16
+            }
+          ],
+          "id": "40c74335-e5a7-5808-a2c7-59bfb7b81016",
+          "translations": {
+            "pl": "Konstytucja gwarantuje bezpłatną edukację.",
+            "es": "Garantiza la educación gratuita la Constitución.",
+            "de": "Die Verfassung garantiert kostenlose Bildung.",
+            "fr": "La constitution garantit l'éducation gratuite.",
+            "uk": "Конституція гарантує безкоштовну освіту."
+          }
+        }
+      ],
+      "id": "f73f1fb0-91b2-5e6f-825b-43c20e4917fe",
+      "translations": {
+        "pl": "konstytucja",
+        "es": "Constitución",
+        "de": "Verfassung",
+        "fr": "constitution",
+        "uk": "конституція"
+      }
+    },
+    {
+      "term": "form",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You have to fill in this form in triplicate.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 29
+            }
+          ],
+          "id": "c77b8caa-9c0f-5007-818b-692e5080ebaf",
+          "translations": {
+            "pl": "Ten formularz trzeba wypełnić w trzech egzemplarzach.",
+            "es": "Hay que rellenar tres veces este formulario.",
+            "de": "Dieses Formular muss man dreimal ausfüllen.",
+            "fr": "Il faut remplir ce formulaire en trois exemplaires.",
+            "uk": "Цей бланк треба заповнити у трьох примірниках."
+          }
+        }
+      ],
+      "id": "64a85882-d8b4-5856-8c47-2354b5882b70",
+      "translations": {
+        "pl": "formularz",
+        "es": "formulario",
+        "de": "Formular",
+        "fr": "formulaire",
+        "uk": "бланк"
+      }
+    },
+    {
+      "term": "signature",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Without a signature the document isn't valid.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 19
+            }
+          ],
+          "id": "eb7d2746-4888-5ed5-b0cd-ffe90dde01d2",
+          "translations": {
+            "pl": "Bez podpisu dokument jest nieważny.",
+            "es": "Sin firma el documento no es válido.",
+            "de": "Ohne Unterschrift ist das Dokument ungültig.",
+            "fr": "Sans signature, le document n'est pas valable.",
+            "uk": "Без підпису документ недійсний."
+          }
+        }
+      ],
+      "id": "7a74d0a3-9710-56a9-8a3f-809622f8f3fd",
+      "translations": {
+        "pl": "podpis",
+        "es": "firma",
+        "de": "Unterschrift",
+        "fr": "signature",
+        "uk": "підпис"
+      }
+    },
+    {
+      "term": "citizenship",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He was granted citizenship after ten years.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 26
+            }
+          ],
+          "id": "53c50dcc-aced-52f4-acee-b8a02043dbe8",
+          "translations": {
+            "pl": "Po dziesięciu latach dostał obywatelstwo.",
+            "es": "A los diez años le dieron la ciudadanía.",
+            "de": "Nach zehn Jahren bekam er die Staatsbürgerschaft.",
+            "fr": "Au bout de dix ans, il a obtenu la citoyenneté.",
+            "uk": "За десять років він отримав громадянство."
+          }
+        }
+      ],
+      "id": "b3b7af7b-f0f4-576b-bb69-080dd4b709b4",
+      "translations": {
+        "pl": "obywatelstwo",
+        "es": "ciudadanía",
+        "de": "Staatsbürgerschaft",
+        "fr": "citoyenneté",
+        "uk": "громадянство"
+      }
+    },
+    {
+      "term": "court",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The court ruled that the contract was invalid.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "db04b443-f0fb-5e6b-a536-e081aa562681",
+          "translations": {
+            "pl": "Sąd uznał umowę za nieważną.",
+            "es": "Declaró nulo el contrato el tribunal.",
+            "de": "Das Gericht erklärte den Vertrag für ungültig.",
+            "fr": "Le tribunal a déclaré le contrat nul.",
+            "uk": "Суд визнав договір недійсним."
+          }
+        }
+      ],
+      "id": "2c5f2126-b342-5878-97fa-b099ab9a8535",
+      "translations": {
+        "pl": "sąd",
+        "es": "tribunal",
+        "de": "Gericht",
+        "fr": "tribunal",
+        "uk": "суд"
+      }
+    },
+    {
+      "term": "judge",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The judge asked for silence in the room.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "e4da71fa-83a5-5fdd-b7d2-2e1befcc6dfc",
+          "translations": {
+            "pl": "Sędzia poprosił o ciszę na sali.",
+            "es": "Pidió silencio en la sala el juez.",
+            "de": "Der Richter bat um Ruhe im Saal.",
+            "fr": "Le juge a demandé le silence dans la salle.",
+            "uk": "Суддя попросив тиші в залі."
+          }
+        }
+      ],
+      "id": "37a9e6ef-d1c0-572f-847b-c7f4a46befad",
+      "translations": {
+        "pl": "sędzia (w sądzie)",
+        "es": "juez",
+        "de": "Richter",
+        "fr": "juge",
+        "uk": "суддя"
+      }
+    },
+    {
+      "term": "trial",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The trial was postponed because someone fell ill.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "3a6bb058-06d3-5755-afa8-bd1ff37e9d26",
+          "translations": {
+            "pl": "Proces odroczono, bo zachorował świadek.",
+            "es": "Aplazaron el juicio porque alguien enfermó.",
+            "de": "Der Prozess wurde wegen einer Erkrankung verschoben.",
+            "fr": "Le procès a été reporté à cause d'un malade.",
+            "uk": "Судовий процес відклали через хворобу."
+          }
+        }
+      ],
+      "id": "66dde0ed-0c53-5b11-b5da-5b081723109d",
+      "translations": {
+        "pl": "proces",
+        "es": "juicio",
+        "de": "Prozess",
+        "fr": "procès",
+        "uk": "судовий процес"
+      }
+    },
+    {
+      "term": "witness",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The only witness can't remember the man's face.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "224531b0-f258-57b4-b4cc-5816e2b75f2a",
+          "translations": {
+            "pl": "Jedyny świadek nie pamięta twarzy sprawcy.",
+            "es": "El único testigo no recuerda la cara del hombre.",
+            "de": "Der einzige Zeuge erinnert sich nicht an das Gesicht.",
+            "fr": "Le seul témoin ne se souvient pas du visage.",
+            "uk": "Єдиний свідок не пам'ятає обличчя."
+          }
+        }
+      ],
+      "id": "baf93938-26df-5ad6-92cb-772321f34feb",
+      "translations": {
+        "pl": "świadek",
+        "es": "testigo",
+        "de": "Zeuge",
+        "fr": "témoin",
+        "uk": "свідок"
+      }
+    },
+    {
+      "term": "piece of evidence",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "One piece of evidence was enough.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 21
+            }
+          ],
+          "id": "afa8aa10-b58f-52f6-9cb2-9ab589eb8983",
+          "translations": {
+            "pl": "Wystarczył jeden dowód.",
+            "es": "Bastó una prueba para resolver el caso.",
+            "de": "Ein einziger Beweis genügte.",
+            "fr": "Une seule preuve a suffi.",
+            "uk": "Вистачило одного доказу."
+          }
+        }
+      ],
+      "id": "2a254da7-4dcb-51b0-ab57-dbddca69e75d",
+      "translations": {
+        "pl": "dowód",
+        "es": "prueba",
+        "de": "Beweis",
+        "fr": "preuve",
+        "uk": "доказ"
+      }
+    },
+    {
+      "term": "verdict",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The verdict will be announced on Monday.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "eed95c7f-ed41-573d-98fe-57d09a89cbbf",
+          "translations": {
+            "pl": "Wyrok ogłoszą w poniedziałek.",
+            "es": "El lunes se conocerá la sentencia.",
+            "de": "Das Urteil wird am Montag verkündet.",
+            "fr": "Le verdict sera annoncé lundi.",
+            "uk": "Вирок оголосять у понеділок."
+          }
+        }
+      ],
+      "id": "57363ad0-47ab-5e0a-994d-8aeebd3275fa",
+      "translations": {
+        "pl": "wyrok",
+        "es": "sentencia",
+        "de": "Urteil",
+        "fr": "verdict",
+        "uk": "вирок"
+      }
+    },
+    {
+      "term": "guilt",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He never admitted his guilt.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 27
+            }
+          ],
+          "id": "c056749c-5987-5652-a2fe-95565596e25d",
+          "translations": {
+            "pl": "Nigdy nie przyznał się do winy.",
+            "es": "Nunca reconoció su culpa.",
+            "de": "Er hat seine Schuld nie eingestanden.",
+            "fr": "Il n'a jamais reconnu sa culpabilité.",
+            "uk": "Він так і не визнав своєї вини."
+          }
+        }
+      ],
+      "id": "0ace34dd-a8f6-598d-b8c1-693eea8d7750",
+      "translations": {
+        "pl": "wina",
+        "es": "culpa",
+        "de": "Schuld",
+        "fr": "culpabilité",
+        "uk": "вина"
+      }
+    },
+    {
+      "term": "justice",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The victims' families are demanding justice.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 43
+            }
+          ],
+          "id": "47d923d3-1d2f-5ea9-8775-87d8ff2178e7",
+          "translations": {
+            "pl": "Rodziny ofiar domagają się sprawiedliwości.",
+            "es": "Las familias de las víctimas piden justicia.",
+            "de": "Die Familien der Opfer fordern Gerechtigkeit.",
+            "fr": "Les familles des victimes réclament justice.",
+            "uk": "Родини жертв вимагають справедливості."
+          }
+        }
+      ],
+      "id": "d16e9a58-06d5-551f-b0bb-bf25fdc412a1",
+      "translations": {
+        "pl": "sprawiedliwość",
+        "es": "justicia",
+        "de": "Gerechtigkeit",
+        "fr": "justice",
+        "uk": "справедливість"
+      }
+    },
+    {
+      "term": "guilty",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He felt guilty although he had done nothing wrong.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 14
+            }
+          ],
+          "id": "b6341170-0f79-5eff-a3bc-d3657aa6d19e",
+          "translations": {
+            "pl": "Czuł się winny, choć nic złego nie zrobił.",
+            "es": "Se sentía culpable aunque no había hecho nada malo.",
+            "de": "Er fühlte sich schuldig, obwohl er nichts getan hatte.",
+            "fr": "Il se sentait coupable alors qu'il n'avait rien fait.",
+            "uk": "Він почувався винний, хоч нічого не зробив."
+          }
+        }
+      ],
+      "id": "91287cc5-43b6-56da-9ef4-9db82b43bad2",
+      "translations": {
+        "pl": "winny",
+        "es": "culpable",
+        "de": "schuldig",
+        "fr": "coupable",
+        "uk": "винний"
+      }
+    },
+    {
+      "term": "innocent",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Years later it turned out he was innocent.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 41
+            }
+          ],
+          "id": "438abe60-e905-5ed9-a6c0-b24f776b37a5",
+          "translations": {
+            "pl": "Po latach okazało się, że był niewinny.",
+            "es": "Años después se supo que era inocente.",
+            "de": "Jahre später stellte sich heraus, dass er unschuldig war.",
+            "fr": "Des années plus tard, on a su qu'il était innocent.",
+            "uk": "Через роки з'ясувалося, що він невинний."
+          }
+        }
+      ],
+      "id": "1a774f90-2b82-533e-8c62-c10bc7f23fd8",
+      "translations": {
+        "pl": "niewinny",
+        "es": "inocente",
+        "de": "unschuldig",
+        "fr": "innocent",
+        "uk": "невинний"
+      }
+    },
+    {
+      "term": "crime",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Lying isn't always a crime.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "4073fdfd-47ac-5e44-a9ce-955ad98b341e",
+          "translations": {
+            "pl": "Kłamstwo to nie zawsze przestępstwo.",
+            "es": "No toda mentira es un delito.",
+            "de": "Nicht jede Lüge ist ein Verbrechen.",
+            "fr": "Tout mensonge n'est pas un crime.",
+            "uk": "Не кожна брехня — злочин."
+          }
+        }
+      ],
+      "id": "e820005c-a7eb-51be-83b2-a2ed6f040ec9",
+      "translations": {
+        "pl": "przestępstwo",
+        "es": "delito",
+        "de": "Verbrechen",
+        "fr": "crime",
+        "uk": "злочин"
+      }
+    },
+    {
+      "term": "theft",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The theft wasn't reported until a week later.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "c8a32a15-bda7-5102-b4f0-d8c28e18f6da",
+          "translations": {
+            "pl": "Kradzież zgłoszono dopiero po tygodniu.",
+            "es": "Tardaron una semana en denunciar el robo.",
+            "de": "Der Diebstahl wurde erst nach einer Woche gemeldet.",
+            "fr": "Le vol n'a été signalé qu'une semaine plus tard.",
+            "uk": "Про крадіжку повідомили лише за тиждень."
+          }
+        }
+      ],
+      "id": "e564e649-4210-5545-b8f6-0990136afdf5",
+      "translations": {
+        "pl": "kradzież",
+        "es": "robo",
+        "de": "Diebstahl",
+        "fr": "vol",
+        "uk": "крадіжка"
+      }
+    },
+    {
+      "term": "thief",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The thief left his own phone behind.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 9
+            }
+          ],
+          "id": "2865ed8b-461f-50b7-8c78-94f219dd9e7a",
+          "translations": {
+            "pl": "Złodziej zostawił na miejscu swój telefon.",
+            "es": "Se dejó allí el móvil el ladrón.",
+            "de": "Der Dieb ließ sein eigenes Handy zurück.",
+            "fr": "Le voleur a oublié son téléphone sur place.",
+            "uk": "Злодій залишив на місці свій телефон."
+          }
+        }
+      ],
+      "id": "48c7f27a-0356-5f6b-90d6-4323750a9196",
+      "translations": {
+        "pl": "złodziej",
+        "es": "ladrón",
+        "de": "Dieb",
+        "fr": "voleur",
+        "uk": "злодій"
+      }
+    },
+    {
+      "term": "fraud",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Beware of that text message, it's fraud.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 39
+            }
+          ],
+          "id": "9440ad6f-4ae5-5fa7-8444-613f301b5eff",
+          "translations": {
+            "pl": "Uwaga na ten SMS, to oszustwo.",
+            "es": "Cuidado con ese SMS, es una estafa.",
+            "de": "Vorsicht vor dieser SMS, das ist Betrug.",
+            "fr": "Attention à ce SMS, c'est une escroquerie.",
+            "uk": "Обережно з цим повідомленням, це шахрайство."
+          }
+        }
+      ],
+      "id": "8328be35-23c0-59bc-8b29-4d7cc7d8ce0f",
+      "translations": {
+        "pl": "oszustwo",
+        "es": "estafa",
+        "de": "Betrug",
+        "fr": "escroquerie",
+        "uk": "шахрайство"
+      }
+    },
+    {
+      "term": "violence",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Violence is never the answer.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 8
+            }
+          ],
+          "id": "0e7b91f9-9a56-5a58-b296-058b3c227dfa",
+          "translations": {
+            "pl": "Przemoc nigdy nie jest rozwiązaniem.",
+            "es": "No es nunca la solución la violencia.",
+            "de": "Gewalt ist nie eine Lösung.",
+            "fr": "La violence n'est jamais la solution.",
+            "uk": "Насильство ніколи не є виходом."
+          }
+        }
+      ],
+      "id": "7f20586e-74cf-5dc2-a1b8-de203ab19c52",
+      "translations": {
+        "pl": "przemoc",
+        "es": "violencia",
+        "de": "Gewalt",
+        "fr": "violence",
+        "uk": "насильство"
+      }
+    },
+    {
+      "term": "punishment",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The punishment seems too light to me.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 14
+            }
+          ],
+          "id": "63358dc9-7b57-515f-864d-33b821761258",
+          "translations": {
+            "pl": "Kara wydaje mi się zbyt łagodna.",
+            "es": "Me parece demasiado leve el castigo.",
+            "de": "Die Strafe scheint mir zu mild.",
+            "fr": "La punition me paraît trop légère.",
+            "uk": "Покарання здається мені надто м'яким."
+          }
+        }
+      ],
+      "id": "b81b8da3-e2c7-54cd-a79e-ef9e3d959e7f",
+      "translations": {
+        "pl": "kara",
+        "es": "castigo",
+        "de": "Strafe",
+        "fr": "punition",
+        "uk": "покарання"
+      }
+    },
+    {
+      "term": "prison",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He learned three languages in prison.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 36
+            }
+          ],
+          "id": "c204b1d4-d8a7-5333-b5ad-e95fd52cb870",
+          "translations": {
+            "pl": "W więzieniu nauczył się trzech języków.",
+            "es": "En la cárcel aprendió tres idiomas.",
+            "de": "Im Gefängnis lernte er drei Sprachen.",
+            "fr": "En prison, il a appris trois langues.",
+            "uk": "У в'язниці він вивчив три мови."
+          }
+        }
+      ],
+      "id": "b39fb8eb-f1d4-56ed-af79-b3220a774603",
+      "translations": {
+        "pl": "więzienie",
+        "es": "cárcel",
+        "de": "Gefängnis",
+        "fr": "prison",
+        "uk": "в'язниця"
+      }
+    },
+    {
+      "term": "police report",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They filed a police report after the break-in.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 26
+            }
+          ],
+          "id": "10133089-16e2-583c-911d-c821aacd3e64",
+          "translations": {
+            "pl": "Po włamaniu złożyli zgłoszenie na policję.",
+            "es": "Tras el robo pusieron una denuncia.",
+            "de": "Nach dem Einbruch erstatteten sie Anzeige.",
+            "fr": "Après le cambriolage, ils ont porté plainte.",
+            "uk": "Після пограбування вони подали заяву в поліцію."
+          }
+        }
+      ],
+      "id": "47ae015a-51c0-5825-a10e-4617464435d0",
+      "translations": {
+        "pl": "zgłoszenie na policję",
+        "es": "denuncia",
+        "de": "Anzeige",
+        "fr": "plainte",
+        "uk": "заява в поліцію"
+      }
+    },
+    {
+      "term": "steal",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They caught him trying to steal a bike.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 31
+            }
+          ],
+          "id": "c7d4630b-6acb-5299-a79f-0481d31c9aed",
+          "translations": {
+            "pl": "Przyłapali go, kiedy próbował ukraść rower.",
+            "es": "Lo pillaron intentando robar una bici.",
+            "de": "Man erwischte ihn beim Versuch, ein Rad zu stehlen.",
+            "fr": "On l'a surpris en train de voler un vélo.",
+            "uk": "Його спіймали, коли він намагався вкрасти велосипед."
+          }
+        }
+      ],
+      "id": "66bcf867-6aae-59c0-abd9-913495149ed0",
+      "translations": {
+        "pl": "kraść",
+        "es": "robar",
+        "de": "stehlen",
+        "fr": "voler",
+        "uk": "красти"
+      }
+    },
+    {
+      "term": "lie",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I can't lie, I go red straight away.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 11
+            }
+          ],
+          "id": "f078c0ad-d7f6-555e-9b33-f744cf262641",
+          "translations": {
+            "pl": "Nie umiem kłamać, od razu się czerwienię.",
+            "es": "No sé mentir, enseguida me pongo rojo.",
+            "de": "Ich kann nicht lügen, ich werde sofort rot.",
+            "fr": "Je ne sais pas mentir, je rougis tout de suite.",
+            "uk": "Я не вмію брехати, одразу червонію."
+          }
+        }
+      ],
+      "id": "efcf0f04-ced6-57b9-a848-0ed6c30f9e75",
+      "translations": {
+        "pl": "kłamać",
+        "es": "mentir",
+        "de": "lügen",
+        "fr": "mentir",
+        "uk": "брехати"
+      }
+    },
+    {
+      "term": "arrest",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The police had to arrest half the team.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 24
+            }
+          ],
+          "id": "31411481-4e4f-5b6a-81b9-e56b7347228e",
+          "translations": {
+            "pl": "Policja musiała aresztować pół drużyny.",
+            "es": "La policía tuvo que detener a medio equipo.",
+            "de": "Die Polizei musste die halbe Mannschaft verhaften.",
+            "fr": "La police a dû arrêter la moitié de l'équipe.",
+            "uk": "Поліція мусила заарештувати пів команди."
+          }
+        }
+      ],
+      "id": "73644c4b-6119-5ea5-8cc7-d9053dfabb2f",
+      "translations": {
+        "pl": "aresztować",
+        "es": "detener",
+        "de": "verhaften",
+        "fr": "arrêter",
+        "uk": "заарештувати"
+      }
+    },
+    {
+      "term": "accuse",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You mustn't accuse anyone without proof.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 18
+            }
+          ],
+          "id": "4e97196a-1064-57ea-afc3-81a40cba8f94",
+          "translations": {
+            "pl": "Nie wolno nikogo oskarżać bez dowodów.",
+            "es": "No se puede acusar a nadie sin pruebas.",
+            "de": "Man darf niemanden ohne Beweise beschuldigen.",
+            "fr": "On ne peut accuser personne sans preuves.",
+            "uk": "Не можна нікого звинувачувати без доказів."
+          }
+        }
+      ],
+      "id": "b9655783-409c-50e5-adbe-7aa9b37751d1",
+      "translations": {
+        "pl": "oskarżać",
+        "es": "acusar",
+        "de": "beschuldigen",
+        "fr": "accuser",
+        "uk": "звинувачувати"
+      }
+    },
+    {
+      "term": "forbid",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The mayor wants to forbid scooters in the centre.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 25
+            }
+          ],
+          "id": "641a8805-1061-548b-aabe-72c26559d185",
+          "translations": {
+            "pl": "Burmistrz chce zabronić hulajnóg w centrum.",
+            "es": "El alcalde quiere prohibir los patinetes en el centro.",
+            "de": "Der Bürgermeister will Roller im Zentrum verbieten.",
+            "fr": "Le maire veut interdire les trottinettes dans le centre.",
+            "uk": "Мер хоче забороняти самокати в центрі."
+          }
+        }
+      ],
+      "id": "4dc6c0be-abe9-596c-b198-8f04d4b000c8",
+      "translations": {
+        "pl": "zabraniać",
+        "es": "prohibir",
+        "de": "verbieten",
+        "fr": "interdire",
+        "uk": "забороняти"
+      }
+    },
+    {
+      "term": "allow",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I can't allow that to happen again.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "52d67fd5-b0c1-58b0-b292-72afabb22730",
+          "translations": {
+            "pl": "Nie mogę pozwolić, żeby to się powtórzyło.",
+            "es": "No puedo permitir que vuelva a pasar.",
+            "de": "Ich kann nicht erlauben, dass das noch einmal passiert.",
+            "fr": "Je ne peux pas permettre que ça se reproduise.",
+            "uk": "Я не можу дозволяти, щоб це повторилося."
+          }
+        }
+      ],
+      "id": "c5ff3f82-2629-5abc-a072-1f4933d27cfc",
+      "translations": {
+        "pl": "pozwalać",
+        "es": "permitir",
+        "de": "erlauben",
+        "fr": "permettre",
+        "uk": "дозволяти"
+      }
+    },
+    {
+      "term": "comply with",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Everyone must comply with the rules, politicians included.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 25
+            }
+          ],
+          "id": "03876dcc-58e8-573d-a940-f42563afa10c",
+          "translations": {
+            "pl": "Wszyscy muszą przestrzegać przepisów, politycy też.",
+            "es": "Todos deben cumplir las normas, también los políticos.",
+            "de": "Alle müssen die Regeln einhalten, auch Politiker.",
+            "fr": "Tout le monde doit respecter les règles, les élus aussi.",
+            "uk": "Усі мають дотримуватися правил, і політики теж."
+          }
+        }
+      ],
+      "id": "302589ab-93ea-58ac-85f4-d875f5a1862c",
+      "translations": {
+        "pl": "przestrzegać",
+        "es": "cumplir",
+        "de": "einhalten",
+        "fr": "respecter",
+        "uk": "дотримуватися"
+      }
+    },
+    {
+      "term": "defend",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Who will defend those who have no voice?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "6fd0bf52-9c7d-5123-bea8-b57ae9843fa3",
+          "translations": {
+            "pl": "Kto będzie bronił tych, którzy nie mają głosu?",
+            "es": "¿Quién va a defender a los que no tienen voz?",
+            "de": "Wer wird die verteidigen, die keine Stimme haben?",
+            "fr": "Qui va défendre ceux qui n'ont pas de voix ?",
+            "uk": "Хто буде захищати тих, хто не має голосу?"
+          }
+        }
+      ],
+      "id": "b5e3d352-7a66-59b8-864b-ae6023d402f4",
+      "translations": {
+        "pl": "bronić",
+        "es": "defender",
+        "de": "verteidigen",
+        "fr": "défendre",
+        "uk": "захищати"
+      }
+    },
+    {
+      "term": "compulsory",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A helmet is compulsory for passengers too.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 22
+            }
+          ],
+          "id": "452b547e-0bde-556d-adb5-fbe6b1e6277b",
+          "translations": {
+            "pl": "Kask jest obowiązkowy także dla pasażera.",
+            "es": "El casco también es obligatorio para el pasajero.",
+            "de": "Ein Helm ist auch für Beifahrer obligatorisch.",
+            "fr": "Le casque est aussi obligatoire pour le passager.",
+            "uk": "Шолом обов'язковий і для пасажира."
+          }
+        }
+      ],
+      "id": "5bc41385-6863-5635-9a5b-f51aa599ae62",
+      "translations": {
+        "pl": "obowiązkowy",
+        "es": "obligatorio",
+        "de": "obligatorisch",
+        "fr": "obligatoire",
+        "uk": "обов'язковий"
+      }
+    },
+    {
+      "term": "illegal",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The ivory trade is illegal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 26
+            }
+          ],
+          "id": "82ffec03-5ee9-5e1c-8c1c-6cee9b38c443",
+          "translations": {
+            "pl": "Handel kością słoniową jest nielegalny.",
+            "es": "El comercio de marfil es ilegal.",
+            "de": "Der Handel mit Elfenbein ist illegal.",
+            "fr": "Le commerce de l'ivoire est illégal.",
+            "uk": "Продаж слонової кістки — незаконний."
+          }
+        }
+      ],
+      "id": "68544438-2261-591a-aa87-51a963ad8b7e",
+      "translations": {
+        "pl": "nielegalny",
+        "es": "ilegal",
+        "de": "illegal",
+        "fr": "illégal",
+        "uk": "незаконний"
+      }
+    }
+  ]
+}

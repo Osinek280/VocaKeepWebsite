@@ -1,0 +1,1524 @@
+{
+  "packageId": "fa59a57e-367c-56d2-bb09-ce40ecbb371c",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a saúde",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Caminhar faz bem à saúde.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 24
+            }
+          ],
+          "id": "691a1529-c953-50d4-b3af-35567f9be648",
+          "translations": {
+            "pl": "Spacery są dobre dla zdrowia.",
+            "en": "Walking is good for your health.",
+            "es": "Caminar es bueno para la salud.",
+            "de": "Spazierengehen ist gut für die Gesundheit.",
+            "fr": "Marcher est bon pour la santé.",
+            "uk": "Прогулянки корисні для здоров'я."
+          }
+        }
+      ],
+      "id": "5a08e8b8-e5be-5f01-87f7-8a4dfe832d96",
+      "translations": {
+        "pl": "zdrowie",
+        "en": "health",
+        "es": "salud",
+        "de": "Gesundheit",
+        "fr": "santé",
+        "uk": "здоров'я"
+      }
+    },
+    {
+      "term": "a doença",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não é uma doença grave.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 16
+            }
+          ],
+          "id": "1524ed11-02a9-58cd-a572-d0eeb13f9dc8",
+          "translations": {
+            "pl": "To nie jest poważna choroba.",
+            "en": "It isn't a serious illness.",
+            "es": "No es una enfermedad grave.",
+            "de": "Es ist keine schwere Krankheit.",
+            "fr": "Ce n'est pas une maladie grave.",
+            "uk": "Це не серйозна хвороба."
+          }
+        }
+      ],
+      "id": "df4657eb-3bd8-58b0-b89c-d5809a5fd5f4",
+      "translations": {
+        "pl": "choroba",
+        "en": "illness",
+        "es": "enfermedad",
+        "de": "Krankheit",
+        "fr": "maladie",
+        "uk": "хвороба"
+      }
+    },
+    {
+      "term": "a dor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com o comprimido passou-me a dor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 32
+            }
+          ],
+          "id": "0792c92e-93dd-501f-b30c-082e0ecb997d",
+          "translations": {
+            "pl": "Po tabletce ból minął.",
+            "en": "The pain went away after I took the tablet.",
+            "es": "Con la pastilla se me pasó el dolor.",
+            "de": "Nach der Tablette war der Schmerz weg.",
+            "fr": "La douleur est passée avec le comprimé.",
+            "uk": "Після таблетки біль минув."
+          }
+        }
+      ],
+      "id": "0266d68d-dfa1-5169-85c6-f401ce0629d4",
+      "translations": {
+        "pl": "ból",
+        "en": "pain",
+        "es": "dolor",
+        "de": "Schmerz",
+        "fr": "douleur",
+        "uk": "біль"
+      }
+    },
+    {
+      "term": "a febre",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O menino está com a febre muito alta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 25
+            }
+          ],
+          "id": "7b65bb95-1cbe-5242-b93b-efeafec3c18f",
+          "translations": {
+            "pl": "Dziecko ma wysoką gorączkę.",
+            "en": "The child has a high fever.",
+            "es": "El niño tiene la fiebre muy alta.",
+            "de": "Das Kind hat hohes Fieber.",
+            "fr": "L'enfant a une forte fièvre.",
+            "uk": "У дитини висока температура."
+          }
+        }
+      ],
+      "id": "bb9c981d-9de9-5b88-b49b-3a154a2ed631",
+      "translations": {
+        "pl": "gorączka",
+        "en": "fever",
+        "es": "fiebre",
+        "de": "Fieber",
+        "fr": "fièvre",
+        "uk": "температура (хвороба)"
+      }
+    },
+    {
+      "term": "a tosse",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Esta tosse não me deixa dormir.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 10
+            }
+          ],
+          "id": "2a55cf2b-c6af-5a76-8f82-c6954cae6436",
+          "translations": {
+            "pl": "Ten kaszel nie daje mi spać.",
+            "en": "This cough keeps me awake.",
+            "es": "Esta tos no me deja dormir.",
+            "de": "Dieser Husten lässt mich nicht schlafen.",
+            "fr": "Cette toux m'empêche de dormir.",
+            "uk": "Цей кашель не дає мені спати."
+          }
+        }
+      ],
+      "id": "7e9adba1-fb67-52e8-9719-0006ce608b18",
+      "translations": {
+        "pl": "kaszel",
+        "en": "cough",
+        "es": "tos",
+        "de": "Husten",
+        "fr": "toux",
+        "uk": "кашель"
+      }
+    },
+    {
+      "term": "o ranho",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O menino está com ranho e precisa de um lenço.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "144b93de-d0e2-5207-b5b1-680fdb3f4b84",
+          "translations": {
+            "pl": "Dziecko ma katar i potrzebuje chusteczki.",
+            "en": "The child has a runny nose and needs a tissue.",
+            "es": "Al niño le molestan los mocos y necesita un pañuelo.",
+            "de": "Das Kind hat Schnupfen und braucht ein Taschentuch.",
+            "fr": "L'enfant a le nez qui coule et a besoin d'un mouchoir.",
+            "uk": "У дитини нежить, їй потрібна серветка."
+          }
+        }
+      ],
+      "id": "040b701d-5824-50e8-9643-18d727377723",
+      "translations": {
+        "pl": "katar",
+        "en": "runny nose",
+        "es": "mocos",
+        "de": "Schnupfen",
+        "fr": "nez qui coule",
+        "uk": "нежить"
+      }
+    },
+    {
+      "term": "a constipação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É só uma constipação, daqui a uns dias estás melhor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 20
+            }
+          ],
+          "id": "916fe3c6-885c-5214-8261-1a7b23551829",
+          "translations": {
+            "pl": "To zwykłe przeziębienie, za kilka dni będzie lepiej.",
+            "en": "It's just a common cold, you'll be better in a few days.",
+            "es": "Es solo un resfriado, en unos días estarás mejor.",
+            "de": "Das ist nur eine Erkältung, in ein paar Tagen geht es dir besser.",
+            "fr": "Ce n'est qu'un rhume, tu iras mieux dans quelques jours.",
+            "uk": "Це звичайна застуда, за кілька днів стане краще."
+          }
+        }
+      ],
+      "id": "040fd735-73aa-5181-a767-86437edc330d",
+      "translations": {
+        "pl": "przeziębienie",
+        "en": "common cold",
+        "es": "resfriado",
+        "de": "Erkältung",
+        "fr": "rhume",
+        "uk": "застуда"
+      }
+    },
+    {
+      "term": "a gripe",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Metade da turma ficou em casa por causa da gripe.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 43,
+              "endExclusive": 48
+            }
+          ],
+          "id": "60f11b3a-7aea-53fd-a105-ab4ed0b006c6",
+          "translations": {
+            "pl": "Pół klasy zostało w domu z powodu grypy.",
+            "en": "Half the class stayed at home because of the flu.",
+            "es": "Media clase se quedó en casa por la gripe.",
+            "de": "Die halbe Klasse blieb wegen der Grippe zu Hause.",
+            "fr": "La moitié de la classe est restée à la maison à cause de la grippe.",
+            "uk": "Пів класу залишилося вдома через грип."
+          }
+        }
+      ],
+      "id": "fbca8c8f-dfa0-558c-a6eb-639b064b1431",
+      "translations": {
+        "pl": "grypa",
+        "en": "flu",
+        "es": "gripe",
+        "de": "Grippe",
+        "fr": "grippe",
+        "uk": "грип"
+      }
+    },
+    {
+      "term": "a alergia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tenho alergia aos gatos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 13
+            }
+          ],
+          "id": "3813100d-c9b6-5563-b897-6800fb9ac159",
+          "translations": {
+            "pl": "Mam alergię na koty.",
+            "en": "I have an allergy to cats.",
+            "es": "Tengo alergia a los gatos.",
+            "de": "Ich habe eine Allergie gegen Katzen.",
+            "fr": "J'ai une allergie aux chats.",
+            "uk": "У мене алергія на котів."
+          }
+        }
+      ],
+      "id": "f009b36e-20e0-50c0-aca2-c53dd3f133b6",
+      "translations": {
+        "pl": "alergia",
+        "en": "allergy",
+        "es": "alergia",
+        "de": "Allergie",
+        "fr": "allergie",
+        "uk": "алергія"
+      }
+    },
+    {
+      "term": "a ferida",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Primeiro lava a ferida com água.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 22
+            }
+          ],
+          "id": "d050c5ea-d9b7-5f40-9bda-96c3ec15f433",
+          "translations": {
+            "pl": "Najpierw umyj ranę wodą.",
+            "en": "First wash the wound with water.",
+            "es": "Primero lava la herida con agua.",
+            "de": "Wasch die Wunde zuerst mit Wasser.",
+            "fr": "Lave d'abord la plaie à l'eau.",
+            "uk": "Спершу промий рану водою."
+          }
+        }
+      ],
+      "id": "13263eee-5001-520d-8f89-14fc86022f29",
+      "translations": {
+        "pl": "rana",
+        "en": "wound",
+        "es": "herida",
+        "de": "Wunde",
+        "fr": "plaie",
+        "uk": "рана"
+      }
+    },
+    {
+      "term": "o sangue",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não posso ver sangue.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 20
+            }
+          ],
+          "id": "4714deab-3c3b-51e6-ab00-95ff955ca9c7",
+          "translations": {
+            "pl": "Nie mogę patrzeć na krew.",
+            "en": "I can't stand the sight of blood.",
+            "es": "No puedo ver la sangre.",
+            "de": "Ich kann kein Blut sehen.",
+            "fr": "Je ne supporte pas la vue du sang.",
+            "uk": "Я не можу дивитися на кров."
+          }
+        }
+      ],
+      "id": "e7b0c2e1-8206-5c81-966c-28b659dbead7",
+      "translations": {
+        "pl": "krew",
+        "en": "blood",
+        "es": "sangre",
+        "de": "Blut",
+        "fr": "sang",
+        "uk": "кров"
+      }
+    },
+    {
+      "term": "doente",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O meu chefe está doente e não vem.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 23
+            }
+          ],
+          "id": "cc8cfffd-7ebd-58c0-b528-7bf861478d32",
+          "translations": {
+            "pl": "Mój szef jest chory i nie przyjdzie.",
+            "en": "My boss is ill and won't be coming.",
+            "es": "Mi jefe está enfermo y no viene.",
+            "de": "Mein Chef ist krank und kommt nicht.",
+            "fr": "Mon chef est malade et ne vient pas.",
+            "uk": "Мій начальник хворий і не прийде."
+          }
+        }
+      ],
+      "id": "d131bda9-6106-535e-bf28-8dbe1c73fd23",
+      "translations": {
+        "pl": "chory",
+        "en": "ill",
+        "es": "enfermo",
+        "de": "krank",
+        "fr": "malade",
+        "uk": "хворий"
+      }
+    },
+    {
+      "term": "saudável",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O avô tem oitenta anos e está muito saudável.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 44
+            }
+          ],
+          "id": "f811173c-9cf3-5cdf-8d2d-7a66484850b9",
+          "translations": {
+            "pl": "Dziadek ma osiemdziesiąt lat i jest całkiem zdrowy.",
+            "en": "Grandpa is eighty and perfectly healthy.",
+            "es": "El abuelo tiene ochenta años y está muy sano.",
+            "de": "Opa ist achtzig und ganz gesund.",
+            "fr": "Grand-père a quatre-vingts ans et il est parfaitement sain.",
+            "uk": "Дідусеві вісімдесят років, і він цілком здоровий."
+          }
+        }
+      ],
+      "id": "bdeb5321-3b5d-50b3-b3b3-02f66ecbdf89",
+      "translations": {
+        "pl": "zdrowy",
+        "en": "healthy",
+        "es": "sano",
+        "de": "gesund",
+        "fr": "sain",
+        "uk": "здоровий"
+      }
+    },
+    {
+      "term": "ter dor de cabeça",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com tanto barulho é normal ter dor de cabeça.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 44
+            }
+          ],
+          "id": "b2c5df48-bb77-589a-9dc0-717ac0ce6d6c",
+          "translations": {
+            "pl": "Przy takim hałasie łatwo mieć ból głowy.",
+            "en": "With all this noise it's normal to have a headache.",
+            "es": "Con tanto ruido es normal tener dolor de cabeza.",
+            "de": "Bei so viel Lärm ist es normal, Kopfschmerzen zu haben.",
+            "fr": "Avec tout ce bruit, c'est normal d'avoir mal à la tête.",
+            "uk": "При такому шумі нормально мати головний біль."
+          }
+        }
+      ],
+      "id": "748b7e2e-fbe0-56e1-b535-24d4390ea04b",
+      "translations": {
+        "pl": "mieć ból głowy",
+        "en": "have a headache",
+        "es": "tener dolor de cabeza",
+        "de": "Kopfschmerzen haben",
+        "fr": "avoir mal à la tête",
+        "uk": "мати головний біль"
+      }
+    },
+    {
+      "term": "sentir-se mal",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "É fácil sentir-se mal depois de uma viagem longa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 21
+            }
+          ],
+          "id": "34d4b506-d84f-5e96-8f58-76444495797c",
+          "translations": {
+            "pl": "Można czuć się źle po długiej podróży.",
+            "en": "You can feel unwell after a long journey.",
+            "es": "Es fácil encontrarse mal después de un viaje largo.",
+            "de": "Nach einer langen Reise kann man sich schlecht fühlen.",
+            "fr": "On peut se sentir mal après un long voyage.",
+            "uk": "Після довгої подорожі можна почуватися погано."
+          }
+        }
+      ],
+      "id": "ead5ecef-3289-5c79-9a7f-6c1978c8ae40",
+      "translations": {
+        "pl": "czuć się źle",
+        "en": "feel unwell",
+        "es": "encontrarse mal",
+        "de": "sich schlecht fühlen",
+        "fr": "se sentir mal",
+        "uk": "почуватися погано"
+      }
+    },
+    {
+      "term": "o paciente",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na sala de espera só há um paciente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 35
+            }
+          ],
+          "id": "0179b1b7-562d-550d-9bde-8d385faaac3b",
+          "translations": {
+            "pl": "W poczekalni siedzi tylko jeden pacjent.",
+            "en": "There is only one patient in the waiting room.",
+            "es": "En la sala de espera solo hay un paciente.",
+            "de": "Im Wartezimmer sitzt nur ein Patient.",
+            "fr": "Il n'y a qu'un patient dans la salle d'attente.",
+            "uk": "У почекальні сидить лише один пацієнт."
+          }
+        }
+      ],
+      "id": "18e6d222-f558-5c13-8482-4f2eec909510",
+      "translations": {
+        "pl": "pacjent",
+        "en": "patient",
+        "es": "paciente",
+        "de": "Patient",
+        "fr": "patient",
+        "uk": "пацієнт"
+      }
+    },
+    {
+      "term": "a consulta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Na quinta-feira tenho uma consulta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 34
+            }
+          ],
+          "id": "a983b0b6-bb68-5f92-ad1a-60fa8c4db508",
+          "translations": {
+            "pl": "W czwartek mam wizytę u lekarza.",
+            "en": "I have a doctor's appointment on Thursday.",
+            "es": "El jueves es la cita con el médico.",
+            "de": "Am Donnerstag habe ich einen Arzttermin.",
+            "fr": "Jeudi, j'ai un rendez-vous chez le médecin.",
+            "uk": "У четвер у мене візит до лікаря."
+          }
+        }
+      ],
+      "id": "3422afc3-bc4b-521a-b5c0-77ae800de92a",
+      "translations": {
+        "pl": "wizyta u lekarza",
+        "en": "doctor's appointment",
+        "es": "cita con el médico",
+        "de": "Arzttermin",
+        "fr": "rendez-vous chez le médecin",
+        "uk": "візит до лікаря"
+      }
+    },
+    {
+      "term": "o centro de saúde",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Às oito abre o centro de saúde.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 30
+            }
+          ],
+          "id": "0d5cf224-2324-5061-9df8-b6d8a8130c81",
+          "translations": {
+            "pl": "Przychodnię otwierają o ósmej.",
+            "en": "The health centre opens at eight.",
+            "es": "A las ocho abre el centro de salud.",
+            "de": "Das Gesundheitszentrum öffnet um acht.",
+            "fr": "Le centre de santé ouvre à huit heures.",
+            "uk": "Поліклініка відчиняється о восьмій."
+          }
+        }
+      ],
+      "id": "9aa06989-1dcb-5acb-af4d-cfac18fe8bbf",
+      "translations": {
+        "pl": "przychodnia",
+        "en": "health centre",
+        "es": "centro de salud",
+        "de": "Gesundheitszentrum",
+        "fr": "centre de santé",
+        "uk": "поліклініка"
+      }
+    },
+    {
+      "term": "o medicamento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este medicamento sabe muito mal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 16
+            }
+          ],
+          "id": "29a7fe89-27c6-527f-9b75-87f352cbba82",
+          "translations": {
+            "pl": "To lekarstwo ma okropny smak.",
+            "en": "This medicine tastes awful.",
+            "es": "Esta medicina sabe fatal.",
+            "de": "Dieses Medikament schmeckt furchtbar.",
+            "fr": "Ce médicament a un goût horrible.",
+            "uk": "Ці ліки жахливі на смак."
+          }
+        }
+      ],
+      "id": "b7a29126-5751-5560-958d-068f6ab47bdb",
+      "translations": {
+        "pl": "lekarstwo",
+        "en": "medicine",
+        "es": "medicina",
+        "de": "Medikament",
+        "fr": "médicament",
+        "uk": "ліки"
+      }
+    },
+    {
+      "term": "o comprimido",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Basta um comprimido depois do pequeno-almoço.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 19
+            }
+          ],
+          "id": "95b2e1ff-41d7-5c8f-877d-5375eb8d4ade",
+          "translations": {
+            "pl": "Jedna tabletka po śniadaniu wystarczy.",
+            "en": "One tablet after breakfast is enough.",
+            "es": "Con una pastilla después del desayuno es suficiente.",
+            "de": "Eine Tablette nach dem Frühstück reicht.",
+            "fr": "Un comprimé après le petit déjeuner suffit.",
+            "uk": "Однієї таблетки після сніданку досить."
+          }
+        }
+      ],
+      "id": "cc9f1676-fc45-56b6-8958-a33c18d84296",
+      "translations": {
+        "pl": "tabletka",
+        "en": "tablet",
+        "es": "pastilla",
+        "de": "Tablette",
+        "fr": "comprimé",
+        "uk": "таблетка"
+      }
+    },
+    {
+      "term": "o xarope",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Toma o xarope três vezes por dia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 13
+            }
+          ],
+          "id": "7b334d60-6f78-5911-89ab-7935a1cc3142",
+          "translations": {
+            "pl": "Bierz syrop trzy razy dziennie.",
+            "en": "Take the cough syrup three times a day.",
+            "es": "Toma el jarabe tres veces al día.",
+            "de": "Nimm den Hustensaft dreimal am Tag.",
+            "fr": "Prends le sirop trois fois par jour.",
+            "uk": "Приймай сироп тричі на день."
+          }
+        }
+      ],
+      "id": "8888497b-e99e-5240-aff4-d1e3e5a3f642",
+      "translations": {
+        "pl": "syrop",
+        "en": "cough syrup",
+        "es": "jarabe",
+        "de": "Hustensaft",
+        "fr": "sirop",
+        "uk": "сироп"
+      }
+    },
+    {
+      "term": "o creme",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Põe este creme nas costas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 14
+            }
+          ],
+          "id": "e8717213-520b-5cce-82fd-f2e3d771473b",
+          "translations": {
+            "pl": "Posmaruj plecy tym kremem.",
+            "en": "Put this cream on your back.",
+            "es": "Ponte esta crema en la espalda.",
+            "de": "Reib dir den Rücken mit dieser Salbe ein.",
+            "fr": "Mets cette crème sur ton dos.",
+            "uk": "Намасти спину цим кремом."
+          }
+        }
+      ],
+      "id": "11dd0ed3-5d91-5dca-ba2b-9d8174b783da",
+      "translations": {
+        "pl": "maść; krem",
+        "en": "cream",
+        "es": "crema",
+        "de": "Salbe",
+        "fr": "crème",
+        "uk": "крем"
+      }
+    },
+    {
+      "term": "a receita médica",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Só to vendem com receita médica.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 31
+            }
+          ],
+          "id": "9b208238-839b-575e-abd8-ec56ed73a19c",
+          "translations": {
+            "pl": "Bez recepty nie sprzedadzą ci tego leku.",
+            "en": "They won't sell you this drug without a prescription.",
+            "es": "Te lo venden solo con receta médica.",
+            "de": "Ohne Rezept verkaufen sie dir das nicht.",
+            "fr": "Sans ordonnance, on ne te le vendra pas.",
+            "uk": "Без рецепта тобі це не продадуть."
+          }
+        }
+      ],
+      "id": "b68d7b76-1f61-50a6-bc3d-3319ebd53c20",
+      "translations": {
+        "pl": "recepta",
+        "en": "prescription",
+        "es": "receta médica",
+        "de": "Rezept",
+        "fr": "ordonnance",
+        "uk": "рецепт"
+      }
+    },
+    {
+      "term": "a injeção",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quase não me doeu a injeção.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "2b957216-f58b-5118-85b5-58a0bca6b975",
+          "translations": {
+            "pl": "Zastrzyk prawie nie bolał.",
+            "en": "The injection hardly hurt.",
+            "es": "Casi no me dolió la inyección.",
+            "de": "Die Spritze hat fast nicht wehgetan.",
+            "fr": "La piqûre ne m'a presque pas fait mal.",
+            "uk": "Укол майже не болів."
+          }
+        }
+      ],
+      "id": "a89e2bca-cc45-5943-8873-3394a77bdd94",
+      "translations": {
+        "pl": "zastrzyk",
+        "en": "injection",
+        "es": "inyección",
+        "de": "Spritze",
+        "fr": "piqûre",
+        "uk": "укол"
+      }
+    },
+    {
+      "term": "o penso rápido",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tens um penso rápido? Cortei-me no dedo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 20
+            }
+          ],
+          "id": "0bf147e2-d0ae-5de9-9537-3807429ddd34",
+          "translations": {
+            "pl": "Masz plaster? Skaleczyłem się.",
+            "en": "Do you have a plaster? I've cut my finger.",
+            "es": "¿Tienes una tirita? Me he cortado el dedo.",
+            "de": "Hast du ein Pflaster? Ich habe mir in den Finger geschnitten.",
+            "fr": "Tu as un pansement ? Je me suis coupé le doigt.",
+            "uk": "Маєш пластир? Я порізав палець."
+          }
+        }
+      ],
+      "id": "d98a3267-81a1-584f-b847-a666c495a6d8",
+      "translations": {
+        "pl": "plaster",
+        "en": "plaster",
+        "es": "tirita",
+        "de": "Pflaster",
+        "fr": "pansement",
+        "uk": "пластир"
+      }
+    },
+    {
+      "term": "a ligadura",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A enfermeira mudou-me a ligadura.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 32
+            }
+          ],
+          "id": "eabd455c-dba3-5180-9470-d78befaf16d5",
+          "translations": {
+            "pl": "Pielęgniarka zmieniła mi bandaż.",
+            "en": "The nurse changed my bandage.",
+            "es": "La enfermera me cambió la venda.",
+            "de": "Die Krankenschwester hat mir den Verband gewechselt.",
+            "fr": "L'infirmière a changé mon bandage.",
+            "uk": "Медсестра змінила мені бинт."
+          }
+        }
+      ],
+      "id": "69fcddeb-7099-5935-aa91-d4d17a050483",
+      "translations": {
+        "pl": "bandaż",
+        "en": "bandage",
+        "es": "venda",
+        "de": "Verband",
+        "fr": "bandage",
+        "uk": "бинт"
+      }
+    },
+    {
+      "term": "a ambulância",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Em cinco minutos chegou a ambulância.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 36
+            }
+          ],
+          "id": "c3ff3156-9d64-5038-bd59-0b8d11b2a8e4",
+          "translations": {
+            "pl": "Karetka przyjechała w pięć minut.",
+            "en": "The ambulance arrived in five minutes.",
+            "es": "En cinco minutos llegó la ambulancia.",
+            "de": "Der Krankenwagen war in fünf Minuten da.",
+            "fr": "L'ambulance est arrivée en cinq minutes.",
+            "uk": "Швидка допомога приїхала за п'ять хвилин."
+          }
+        }
+      ],
+      "id": "84ba9523-4686-5ba2-bf8e-ff7f730a57f8",
+      "translations": {
+        "pl": "karetka",
+        "en": "ambulance",
+        "es": "ambulancia",
+        "de": "Krankenwagen",
+        "fr": "ambulance",
+        "uk": "швидка допомога"
+      }
+    },
+    {
+      "term": "a emergência",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Numa emergência, liga para o 112.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "75caa1bb-324a-5564-bd3b-8d1b5a81f492",
+          "translations": {
+            "pl": "W nagłym wypadku zadzwoń pod 112.",
+            "en": "In an emergency, call 112.",
+            "es": "En una emergencia, llama al 112.",
+            "de": "Ruf im Notfall die 112 an.",
+            "fr": "En cas d'urgence, appelle le 112.",
+            "uk": "У надзвичайній ситуації дзвони 112."
+          }
+        }
+      ],
+      "id": "3b74a479-7108-5c6b-91c2-6d834cfc5fa7",
+      "translations": {
+        "pl": "nagły wypadek",
+        "en": "emergency",
+        "es": "emergencia",
+        "de": "Notfall",
+        "fr": "urgence",
+        "uk": "надзвичайна ситуація"
+      }
+    },
+    {
+      "term": "curar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Os médicos querem curar o doente sem operação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "5f524beb-1938-505c-9be0-a43674f36247",
+          "translations": {
+            "pl": "Lekarze chcą go wyleczyć bez operacji.",
+            "en": "The doctors want to cure him without an operation.",
+            "es": "Los médicos lo quieren curar sin operarlo.",
+            "de": "Die Ärzte wollen ihn ohne Operation heilen.",
+            "fr": "Les médecins veulent le guérir sans opération.",
+            "uk": "Лікарі хочуть лікувати його без операції."
+          }
+        }
+      ],
+      "id": "686fc793-babf-5106-81f5-201813cb94c3",
+      "translations": {
+        "pl": "leczyć",
+        "en": "cure",
+        "es": "curar",
+        "de": "heilen",
+        "fr": "guérir",
+        "uk": "лікувати"
+      }
+    },
+    {
+      "term": "ir ao médico",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Estás a tossir há uma semana, tens de ir ao médico.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 50
+            }
+          ],
+          "id": "6d43da2b-6655-5bf6-b533-d67ba201eb9f",
+          "translations": {
+            "pl": "Kaszlesz od tygodnia, musisz pójść do lekarza.",
+            "en": "You've been coughing for a week, you must go to the doctor.",
+            "es": "Llevas una semana tosiendo, tienes que ir al médico.",
+            "de": "Du hustest seit einer Woche, du musst zum Arzt gehen.",
+            "fr": "Tu tousses depuis une semaine, tu dois aller chez le médecin.",
+            "uk": "Ти кашляєш уже тиждень, тобі треба піти до лікаря."
+          }
+        }
+      ],
+      "id": "1013bbb4-07d2-514e-8de9-3d427b6a20ba",
+      "translations": {
+        "pl": "pójść do lekarza",
+        "en": "go to the doctor",
+        "es": "ir al médico",
+        "de": "zum Arzt gehen",
+        "fr": "aller chez le médecin",
+        "uk": "піти до лікаря"
+      }
+    },
+    {
+      "term": "a garganta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde ontem que me dói a garganta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 33
+            }
+          ],
+          "id": "30abfa00-3ed2-5a88-9e6e-20d51eee0e27",
+          "translations": {
+            "pl": "Od wczoraj boli mnie gardło.",
+            "en": "My throat has been hurting since yesterday.",
+            "es": "Desde ayer me duele la garganta.",
+            "de": "Seit gestern tut mir der Rachen weh.",
+            "fr": "J'ai mal à la gorge depuis hier.",
+            "uk": "З учора в мене болить горло."
+          }
+        }
+      ],
+      "id": "d8b546a9-27f1-57e9-a668-459ad10d8a8c",
+      "translations": {
+        "pl": "gardło",
+        "en": "throat",
+        "es": "garganta",
+        "de": "Rachen",
+        "fr": "gorge",
+        "uk": "горло"
+      }
+    },
+    {
+      "term": "o ombro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Leva a mala no outro ombro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "aa8dc0bb-7e75-5ab0-b202-618a1795d280",
+          "translations": {
+            "pl": "Noś torbę na drugim ramieniu.",
+            "en": "Carry the bag on your other shoulder.",
+            "es": "Lleva la bolsa en el otro hombro.",
+            "de": "Trag die Tasche auf der anderen Schulter.",
+            "fr": "Porte le sac sur l'autre épaule.",
+            "uk": "Носи сумку на іншому плечі."
+          }
+        }
+      ],
+      "id": "0aa21f6d-8141-5ab1-bcb0-1575ce821a3c",
+      "translations": {
+        "pl": "ramię; bark",
+        "en": "shoulder",
+        "es": "hombro",
+        "de": "Schulter",
+        "fr": "épaule",
+        "uk": "плече"
+      }
+    },
+    {
+      "term": "o cotovelo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Bati com o cotovelo na porta.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 19
+            }
+          ],
+          "id": "ae02b1ac-8a47-5e5d-b146-a4546450538a",
+          "translations": {
+            "pl": "Uderzyłem się w łokieć o drzwi.",
+            "en": "I hit my elbow on the door.",
+            "es": "Me di un golpe en el codo con la puerta.",
+            "de": "Ich habe mir den Ellbogen an der Tür gestoßen.",
+            "fr": "Je me suis cogné le coude contre la porte.",
+            "uk": "Я вдарився ліктем об двері."
+          }
+        }
+      ],
+      "id": "0277fa85-07e9-54b7-b5a5-8755295a1a06",
+      "translations": {
+        "pl": "łokieć",
+        "en": "elbow",
+        "es": "codo",
+        "de": "Ellbogen",
+        "fr": "coude",
+        "uk": "лікоть"
+      }
+    },
+    {
+      "term": "a pele",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No inverno tenho a pele muito seca.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 23
+            }
+          ],
+          "id": "046c0858-d363-50e2-a5e7-2f30c5d40b50",
+          "translations": {
+            "pl": "Zimą mam bardzo suchą skórę.",
+            "en": "My skin is very dry in winter.",
+            "es": "En invierno tengo la piel muy seca.",
+            "de": "Im Winter habe ich sehr trockene Haut.",
+            "fr": "En hiver, j'ai la peau très sèche.",
+            "uk": "Узимку в мене дуже суха шкіра."
+          }
+        }
+      ],
+      "id": "67704e6f-04ef-5049-88d2-3851a9072e2e",
+      "translations": {
+        "pl": "skóra",
+        "en": "skin",
+        "es": "piel",
+        "de": "Haut",
+        "fr": "peau",
+        "uk": "шкіра"
+      }
+    },
+    {
+      "term": "a dieta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A médica recomendou-me uma dieta sem sal.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 32
+            }
+          ],
+          "id": "37df9f52-4aa5-5cff-8cd0-cb385c339844",
+          "translations": {
+            "pl": "Lekarka zaleciła mi dietę bez soli.",
+            "en": "The doctor recommended a salt-free diet.",
+            "es": "La doctora me recomendó una dieta sin sal.",
+            "de": "Die Ärztin hat mir eine Diät ohne Salz empfohlen.",
+            "fr": "La médecin m'a conseillé un régime sans sel.",
+            "uk": "Лікарка порадила мені дієту без солі."
+          }
+        }
+      ],
+      "id": "c3287dd8-a35d-5d28-8505-98784848e99b",
+      "translations": {
+        "pl": "dieta",
+        "en": "diet",
+        "es": "dieta",
+        "de": "Diät",
+        "fr": "régime",
+        "uk": "дієта"
+      }
+    },
+    {
+      "term": "ficar de cama",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com febre é preciso ficar de cama.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 33
+            }
+          ],
+          "id": "b18ea30f-c0fa-5074-a510-6543f94ac522",
+          "translations": {
+            "pl": "Z gorączką trzeba odpoczywać w łóżku.",
+            "en": "With a fever you have to stay in bed.",
+            "es": "Con fiebre hay que guardar cama.",
+            "de": "Mit Fieber muss man im Bett bleiben.",
+            "fr": "Avec de la fièvre, il faut garder le lit.",
+            "uk": "З температурою треба лежати в ліжку."
+          }
+        }
+      ],
+      "id": "61dd54b0-3bf2-5249-b544-c59d08c8e5f2",
+      "translations": {
+        "pl": "odpoczywać w łóżku",
+        "en": "stay in bed",
+        "es": "guardar cama",
+        "de": "im Bett bleiben",
+        "fr": "garder le lit",
+        "uk": "лежати в ліжку"
+      }
+    },
+    {
+      "term": "recuperar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Precisa de um mês para recuperar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 32
+            }
+          ],
+          "id": "49f03ca4-fdf1-5765-bbf9-72423314add1",
+          "translations": {
+            "pl": "Potrzebuje miesiąca, żeby wyzdrowieć.",
+            "en": "He needs a month to get better.",
+            "es": "Necesita un mes para recuperarse.",
+            "de": "Er braucht einen Monat, um sich zu erholen.",
+            "fr": "Il lui faut un mois pour se remettre.",
+            "uk": "Йому потрібен місяць, щоб одужати."
+          }
+        }
+      ],
+      "id": "03df7372-5ec9-52aa-af8f-dbe6e408685c",
+      "translations": {
+        "pl": "wyzdrowieć",
+        "en": "get better",
+        "es": "recuperarse",
+        "de": "sich erholen",
+        "fr": "se remettre",
+        "uk": "одужати"
+      }
+    },
+    {
+      "term": "fumar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A mãe decidiu não fumar mais.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "205e8e2d-ab4c-521e-90bc-2ab5d339dfd0",
+          "translations": {
+            "pl": "Mama postanowiła już nie palić.",
+            "en": "Mum has decided not to smoke any more.",
+            "es": "Mamá ha decidido no fumar más.",
+            "de": "Mama hat beschlossen, nicht mehr zu rauchen.",
+            "fr": "Maman a décidé de ne plus fumer.",
+            "uk": "Мама вирішила більше не курити."
+          }
+        }
+      ],
+      "id": "0ba8f33a-0384-5310-b6ec-f37156ec4c0e",
+      "translations": {
+        "pl": "palić",
+        "en": "smoke",
+        "es": "fumar",
+        "de": "rauchen",
+        "fr": "fumer",
+        "uk": "курити"
+      }
+    },
+    {
+      "term": "nervoso",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Antes da operação estava muito nervoso.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 38
+            }
+          ],
+          "id": "b065af28-13c5-55f2-9ea3-dd048492e654",
+          "translations": {
+            "pl": "Przed operacją był bardzo zdenerwowany.",
+            "en": "He was very nervous before the operation.",
+            "es": "Antes de la operación estaba muy nervioso.",
+            "de": "Vor der Operation war er sehr nervös.",
+            "fr": "Il était très nerveux avant l'opération.",
+            "uk": "Перед операцією він був дуже знервований."
+          }
+        }
+      ],
+      "id": "9aae0c1c-bc7a-5b04-b0d8-55b106676a4c",
+      "translations": {
+        "pl": "zdenerwowany",
+        "en": "nervous",
+        "es": "nervioso",
+        "de": "nervös",
+        "fr": "nerveux",
+        "uk": "знервований"
+      }
+    },
+    {
+      "term": "estar em forma",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Subo pelas escadas para estar em forma.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 38
+            }
+          ],
+          "id": "285c398d-ad38-5048-af54-038d0317eb20",
+          "translations": {
+            "pl": "Chodzę po schodach, żeby być w formie.",
+            "en": "I use the stairs because I want to be fit.",
+            "es": "Subo por las escaleras para estar en forma.",
+            "de": "Ich nehme die Treppe, um fit zu sein.",
+            "fr": "Je prends l'escalier pour être en forme.",
+            "uk": "Я ходжу сходами, щоб бути у формі."
+          }
+        }
+      ],
+      "id": "686ca892-e822-58bc-bd5b-ed1a26aaa297",
+      "translations": {
+        "pl": "być w formie",
+        "en": "be fit",
+        "es": "estar en forma",
+        "de": "fit sein",
+        "fr": "être en forme",
+        "uk": "бути у формі"
+      }
+    },
+    {
+      "term": "As melhoras!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "As melhoras! Ligo-te amanhã.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 12
+            }
+          ],
+          "id": "8623fcee-c556-5ed9-b9b1-b9a54fb6786c",
+          "translations": {
+            "pl": "Szybkiego powrotu do zdrowia! Zadzwonię jutro.",
+            "en": "Get well soon! I'll call you tomorrow.",
+            "es": "¡Que te mejores! Te llamo mañana.",
+            "de": "Gute Besserung! Ich rufe dich morgen an.",
+            "fr": "Bon rétablissement ! Je t'appelle demain.",
+            "uk": "Швидкого одужання! Зателефоную завтра."
+          }
+        }
+      ],
+      "id": "c91e8560-7e6c-5b5a-b22f-d5b126b53827",
+      "translations": {
+        "pl": "Szybkiego powrotu do zdrowia!",
+        "en": "Get well soon!",
+        "es": "¡Que te mejores!",
+        "de": "Gute Besserung!",
+        "fr": "Bon rétablissement !",
+        "uk": "Швидкого одужання!"
+      }
+    }
+  ]
+}

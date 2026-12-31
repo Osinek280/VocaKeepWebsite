@@ -1,0 +1,1407 @@
+{
+  "packageId": "4eac0061-f77b-5ed7-8143-4409cc13bffd",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "frying pan",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Heat the frying pan before you pour in the oil.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 19
+            }
+          ],
+          "id": "a9929dd5-2fcb-50bb-8bbe-953af8790148",
+          "translations": {
+            "pl": "Rozgrzej patelnię, zanim wlejesz olej.",
+            "es": "Calienta la sartén antes de echar el aceite.",
+            "de": "Erhitze die Bratpfanne, bevor du das Öl hineingibst.",
+            "fr": "Fais chauffer la poêle avant de verser l'huile.",
+            "uk": "Розігрій сковороду, перш ніж налити олію."
+          }
+        }
+      ],
+      "id": "0a68bed7-5814-5a6b-96ce-28999feb1dea",
+      "translations": {
+        "pl": "patelnia",
+        "es": "sartén",
+        "de": "Bratpfanne",
+        "fr": "poêle",
+        "uk": "сковорода"
+      }
+    },
+    {
+      "term": "saucepan",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This saucepan is too small to cook pasta for six.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 13
+            }
+          ],
+          "id": "2d47d90d-4903-56d9-ac35-a44eab5f76c1",
+          "translations": {
+            "pl": "Ten garnek jest za mały na makaron dla sześciu osób.",
+            "es": "Esta olla es pequeña para cocer pasta para seis.",
+            "de": "Dieser Kochtopf ist zu klein, um Nudeln für sechs zu kochen.",
+            "fr": "Cette casserole est trop petite pour cuire des pâtes pour six.",
+            "uk": "Ця каструля замала, щоб варити макарони на шістьох."
+          }
+        }
+      ],
+      "id": "79707663-55eb-5cc5-bfe2-56d5a3c31f0d",
+      "translations": {
+        "pl": "garnek",
+        "es": "olla",
+        "de": "Kochtopf",
+        "fr": "casserole",
+        "uk": "каструля"
+      }
+    },
+    {
+      "term": "lid",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Take the lid off to let the steam out.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 12
+            }
+          ],
+          "id": "5d4ec789-f012-528e-b5e5-1940334322c8",
+          "translations": {
+            "pl": "Zdejmij pokrywkę, żeby para mogła uciec.",
+            "es": "Quita la tapa para que salga el vapor.",
+            "de": "Nimm den Deckel ab, damit der Dampf entweicht.",
+            "fr": "Enlève le couvercle pour laisser sortir la vapeur.",
+            "uk": "Зніми кришку, щоб вийшла пара."
+          }
+        }
+      ],
+      "id": "76e781e7-9231-5e17-b20a-6d691b2119f8",
+      "translations": {
+        "pl": "pokrywka",
+        "es": "tapa",
+        "de": "Deckel",
+        "fr": "couvercle",
+        "uk": "кришка"
+      }
+    },
+    {
+      "term": "plate",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's better to throw away a cracked plate.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 41
+            }
+          ],
+          "id": "2d8806d8-83e4-54f0-af8f-f9a3f33837d9",
+          "translations": {
+            "pl": "Pęknięty talerz lepiej wyrzucić.",
+            "es": "Es mejor tirar un plato roto.",
+            "de": "Einen gesprungenen Teller wirft man besser weg.",
+            "fr": "Il vaut mieux jeter une assiette fêlée.",
+            "uk": "Тріснуту тарілку краще викинути."
+          }
+        }
+      ],
+      "id": "7418ddf2-dfa8-5e0d-a75a-5efa10b965d6",
+      "translations": {
+        "pl": "talerz",
+        "es": "plato",
+        "de": "Teller",
+        "fr": "assiette",
+        "uk": "тарілка"
+      }
+    },
+    {
+      "term": "bowl",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Beat the eggs in a large bowl.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 29
+            }
+          ],
+          "id": "34b78d83-064d-59a6-b579-ae75810587d0",
+          "translations": {
+            "pl": "Wymieszaj jajka w dużej misce.",
+            "es": "Bate los huevos en un cuenco grande.",
+            "de": "Verrühre die Eier in einer großen Schüssel.",
+            "fr": "Bats les œufs dans un grand bol.",
+            "uk": "Збий яйця у великій мисці."
+          }
+        }
+      ],
+      "id": "62493c55-bcf0-5017-a43b-b6029978dd7d",
+      "translations": {
+        "pl": "miska",
+        "es": "cuenco",
+        "de": "Schüssel",
+        "fr": "bol",
+        "uk": "миска"
+      }
+    },
+    {
+      "term": "fork",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mash the potatoes with a fork.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 29
+            }
+          ],
+          "id": "03df56e6-7918-5d4a-a49b-c20036ab5bf8",
+          "translations": {
+            "pl": "Rozgnieć ziemniaki widelcem.",
+            "es": "Aplasta las patatas con un tenedor.",
+            "de": "Zerdrücke die Kartoffeln mit einer Gabel.",
+            "fr": "Écrase les pommes de terre avec une fourchette.",
+            "uk": "Розімни картоплю виделкою."
+          }
+        }
+      ],
+      "id": "7f3bd27f-8f09-5a97-82bf-50ec96d60ffb",
+      "translations": {
+        "pl": "widelec",
+        "es": "tenedor",
+        "de": "Gabel",
+        "fr": "fourchette",
+        "uk": "виделка"
+      }
+    },
+    {
+      "term": "knife",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A sharp knife is safer than a blunt one.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "299128b4-1ff2-5ffe-ba3c-ef81118a1f20",
+          "translations": {
+            "pl": "Ostry nóż jest bezpieczniejszy niż tępy.",
+            "es": "Es más seguro un cuchillo afilado que uno que no corta.",
+            "de": "Ein scharfes Messer ist sicherer als ein stumpfes.",
+            "fr": "Un couteau bien aiguisé est plus sûr qu'un couteau qui coupe mal.",
+            "uk": "Гострий ніж безпечніший за тупий."
+          }
+        }
+      ],
+      "id": "bb0b20af-fb53-592f-a0aa-8c41b38d9ce3",
+      "translations": {
+        "pl": "nóż",
+        "es": "cuchillo",
+        "de": "Messer",
+        "fr": "couteau",
+        "uk": "ніж"
+      }
+    },
+    {
+      "term": "spoon",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Taste the soup with this spoon.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 30
+            }
+          ],
+          "id": "c33448b0-8dc5-540e-8550-ec8af0136c01",
+          "translations": {
+            "pl": "Spróbuj zupy tą łyżką.",
+            "es": "Prueba la sopa con esta cuchara.",
+            "de": "Probier die Suppe mit diesem Löffel.",
+            "fr": "Goûte la soupe avec cette cuillère.",
+            "uk": "Скуштуй суп цією ложкою."
+          }
+        }
+      ],
+      "id": "496a14c0-d209-52d2-9736-3a5d2c4dbf17",
+      "translations": {
+        "pl": "łyżka",
+        "es": "cuchara",
+        "de": "Löffel",
+        "fr": "cuillère",
+        "uk": "ложка"
+      }
+    },
+    {
+      "term": "chopping board",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Use a separate chopping board for meat.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 29
+            }
+          ],
+          "id": "7986914a-bd05-50b5-a31f-7b695cacbfbc",
+          "translations": {
+            "pl": "Do mięsa używaj osobnej deski do krojenia.",
+            "es": "Para la carne usa otra tabla de cortar.",
+            "de": "Benutze für Fleisch ein eigenes Schneidebrett.",
+            "fr": "Pour la viande, utilise une autre planche à découper.",
+            "uk": "Для м'яса бери окрему дошку для нарізання."
+          }
+        }
+      ],
+      "id": "8ecdfbeb-4d2d-5f7b-aaea-77665097af7b",
+      "translations": {
+        "pl": "deska do krojenia",
+        "es": "tabla de cortar",
+        "de": "Schneidebrett",
+        "fr": "planche à découper",
+        "uk": "дошка для нарізання"
+      }
+    },
+    {
+      "term": "microwave",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Heat the soup in the microwave for two minutes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "bbdb93ca-3c91-518d-9e11-28cd3793b2f1",
+          "translations": {
+            "pl": "Podgrzej zupę w mikrofalówce przez dwie minuty.",
+            "es": "Calienta la sopa dos minutos en el microondas.",
+            "de": "Wärm die Suppe zwei Minuten in der Mikrowelle auf.",
+            "fr": "Réchauffe la soupe deux minutes au micro-ondes.",
+            "uk": "Підігрій суп дві хвилини в мікрохвильовій печі."
+          }
+        }
+      ],
+      "id": "bbbb438b-bd4f-51c7-90c2-b5ad5daf3d8a",
+      "translations": {
+        "pl": "kuchenka mikrofalowa",
+        "es": "microondas",
+        "de": "Mikrowelle",
+        "fr": "micro-ondes",
+        "uk": "мікрохвильова піч"
+      }
+    },
+    {
+      "term": "dishwasher",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Don't put this wine glass in the dishwasher.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 43
+            }
+          ],
+          "id": "87029e72-7df9-519d-a094-646ebf1df3da",
+          "translations": {
+            "pl": "Tego kieliszka nie wkładaj do zmywarki.",
+            "es": "No metas esta copa en el lavavajillas.",
+            "de": "Stell dieses Weinglas nicht in den Geschirrspüler.",
+            "fr": "Ne mets pas ce verre au lave-vaisselle.",
+            "uk": "Не став цей келих у посудомийну машину."
+          }
+        }
+      ],
+      "id": "a77ca353-db2b-5707-91e7-30de2b7e084d",
+      "translations": {
+        "pl": "zmywarka",
+        "es": "lavavajillas",
+        "de": "Geschirrspüler",
+        "fr": "lave-vaisselle",
+        "uk": "посудомийна машина"
+      }
+    },
+    {
+      "term": "freezer",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's still some spinach in the freezer.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 41
+            }
+          ],
+          "id": "fa9ddf46-3b67-5b1e-a76f-f1610b26d2ab",
+          "translations": {
+            "pl": "W zamrażarce został jeszcze szpinak.",
+            "es": "Todavía quedan espinacas en el congelador.",
+            "de": "Im Gefrierschrank ist noch Spinat.",
+            "fr": "Il reste des épinards au congélateur.",
+            "uk": "У морозильній камері ще є шпинат."
+          }
+        }
+      ],
+      "id": "d200efc5-365e-58f8-b62d-48ad1f65720d",
+      "translations": {
+        "pl": "zamrażarka",
+        "es": "congelador",
+        "de": "Gefrierschrank",
+        "fr": "congélateur",
+        "uk": "морозильна камера"
+      }
+    },
+    {
+      "term": "apron",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Put on an apron or you'll stain your shirt.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "65861cc5-dbc4-5feb-89a4-54b028a3fb66",
+          "translations": {
+            "pl": "Załóż fartuch, bo poplamisz koszulę.",
+            "es": "Ponte un delantal o te mancharás la camisa.",
+            "de": "Zieh eine Schürze an, sonst bekommt dein Hemd Flecken.",
+            "fr": "Mets un tablier, sinon tu vas tacher ta chemise.",
+            "uk": "Одягни фартух, бо заплямуєш сорочку."
+          }
+        }
+      ],
+      "id": "ef8cd6db-2edc-5102-a3f4-b7aa9ce47913",
+      "translations": {
+        "pl": "fartuch",
+        "es": "delantal",
+        "de": "Schürze",
+        "fr": "tablier",
+        "uk": "фартух"
+      }
+    },
+    {
+      "term": "ingredient",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The secret ingredient is cinnamon.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 21
+            }
+          ],
+          "id": "c867a64a-4181-5d44-aa4d-51c2210f7654",
+          "translations": {
+            "pl": "Sekretnym składnikiem jest cynamon.",
+            "es": "La canela es el ingrediente secreto.",
+            "de": "Die geheime Zutat ist Zimt.",
+            "fr": "L'ingrédient secret est la cannelle.",
+            "uk": "Секретний інгредієнт — кориця."
+          }
+        }
+      ],
+      "id": "f6c0f6bd-f20c-5517-a110-3d4ad902c917",
+      "translations": {
+        "pl": "składnik",
+        "es": "ingrediente",
+        "de": "Zutat",
+        "fr": "ingrédient",
+        "uk": "інгредієнт"
+      }
+    },
+    {
+      "term": "spice",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Saffron is the most expensive spice in the world.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 35
+            }
+          ],
+          "id": "3f767268-32ed-5883-b9a4-6c91114e2ff9",
+          "translations": {
+            "pl": "Szafran to najdroższa przyprawa świata.",
+            "es": "No hay especia más cara que el azafrán.",
+            "de": "Safran ist das teuerste Gewürz der Welt.",
+            "fr": "Le safran est l'épice la plus chère du monde.",
+            "uk": "Шафран — найдорожчі прянощі у світі."
+          }
+        }
+      ],
+      "id": "8c591ada-7051-5f2e-b14f-92b67b8c067e",
+      "translations": {
+        "pl": "przyprawa",
+        "es": "especia",
+        "de": "Gewürz",
+        "fr": "épice",
+        "uk": "прянощі"
+      }
+    },
+    {
+      "term": "black pepper",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Don't hold back on the black pepper, the sauce is bland.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 35
+            }
+          ],
+          "id": "06e874fd-9e9e-5907-9b77-78576fb19f0e",
+          "translations": {
+            "pl": "Nie żałuj pieprzu, sos jest mdły.",
+            "es": "Échale más pimienta, la salsa está sosa.",
+            "de": "Nimm mehr Pfeffer, die Soße ist fade.",
+            "fr": "Mets plus de poivre, la sauce est fade.",
+            "uk": "Додай більше чорного перцю, соус прісний."
+          }
+        }
+      ],
+      "id": "e3c11f70-bdef-5540-af5e-5460bc5e8639",
+      "translations": {
+        "pl": "pieprz",
+        "es": "pimienta",
+        "de": "Pfeffer",
+        "fr": "poivre",
+        "uk": "чорний перець"
+      }
+    },
+    {
+      "term": "vinegar",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Vinegar also helps to clean the kettle.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 7
+            }
+          ],
+          "id": "dc0c96cf-f7a5-5c8b-a4da-786bc4da66f0",
+          "translations": {
+            "pl": "Ocet pomaga też usunąć kamień z czajnika.",
+            "es": "Para limpiar el hervidor también sirve el vinagre.",
+            "de": "Essig hilft auch beim Reinigen des Wasserkochers.",
+            "fr": "Le vinaigre sert aussi à nettoyer la bouilloire.",
+            "uk": "Оцет допомагає також чистити чайник."
+          }
+        }
+      ],
+      "id": "40ae8434-0a47-5ba5-bf3e-788ffa4b8724",
+      "translations": {
+        "pl": "ocet",
+        "es": "vinagre",
+        "de": "Essig",
+        "fr": "vinaigre",
+        "uk": "оцет"
+      }
+    },
+    {
+      "term": "parsley",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Finally, sprinkle the dish with chopped parsley.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 47
+            }
+          ],
+          "id": "a083e613-2879-59b8-b4b7-a7ef27405bbf",
+          "translations": {
+            "pl": "Na koniec posyp danie posiekaną pietruszką.",
+            "es": "Al final pon por encima perejil picado.",
+            "de": "Zum Schluss streust du gehackte Petersilie darüber.",
+            "fr": "À la fin, parsème le plat de persil haché.",
+            "uk": "Наприкінці посип страву нарізаною петрушкою."
+          }
+        }
+      ],
+      "id": "491b14aa-3296-5880-a9ea-85a1a6027da4",
+      "translations": {
+        "pl": "pietruszka",
+        "es": "perejil",
+        "de": "Petersilie",
+        "fr": "persil",
+        "uk": "петрушка"
+      }
+    },
+    {
+      "term": "stock",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The rice will absorb all the stock in twenty minutes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 34
+            }
+          ],
+          "id": "3f672fbc-d8cb-5680-92a0-bcd9951083fd",
+          "translations": {
+            "pl": "Ryż wchłonie cały bulion w dwadzieścia minut.",
+            "es": "En veinte minutos el arroz absorberá el caldo.",
+            "de": "Der Reis nimmt die Brühe in zwanzig Minuten auf.",
+            "fr": "Le riz absorbera le bouillon en vingt minutes.",
+            "uk": "Рис вбере весь бульйон за двадцять хвилин."
+          }
+        }
+      ],
+      "id": "4b96de4d-eb34-56ba-a846-7d4d51f33825",
+      "translations": {
+        "pl": "bulion",
+        "es": "caldo",
+        "de": "Brühe",
+        "fr": "bouillon",
+        "uk": "бульйон"
+      }
+    },
+    {
+      "term": "dough",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Leave the dough under a cloth for an hour.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "c4d71edc-cea4-56fb-ab8f-43249192d386",
+          "translations": {
+            "pl": "Zostaw ciasto na godzinę pod ściereczką.",
+            "es": "Deja reposar la masa una hora bajo un paño.",
+            "de": "Lass den Teig eine Stunde unter einem Tuch ruhen.",
+            "fr": "Laisse reposer la pâte une heure sous un torchon.",
+            "uk": "Залиш тісто на годину під рушником."
+          }
+        }
+      ],
+      "id": "4d70295a-94ac-5187-95cb-4c2b490bbcf9",
+      "translations": {
+        "pl": "ciasto (surowe)",
+        "es": "masa",
+        "de": "Teig",
+        "fr": "pâte",
+        "uk": "тісто"
+      }
+    },
+    {
+      "term": "beans",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dried beans need to soak overnight.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 11
+            }
+          ],
+          "id": "bdcef7db-f446-58b3-b7f1-31051ede07a1",
+          "translations": {
+            "pl": "Suchą fasolę trzeba namoczyć na noc.",
+            "es": "Hay que dejar en remojo toda la noche las alubias secas.",
+            "de": "Trockene Bohnen muss man über Nacht einweichen.",
+            "fr": "Il faut faire tremper les haricots secs toute la nuit.",
+            "uk": "Суху квасолю треба замочити на ніч."
+          }
+        }
+      ],
+      "id": "0e082630-c4c5-53a8-8de1-083a811c54dd",
+      "translations": {
+        "pl": "fasola",
+        "es": "alubias",
+        "de": "Bohnen",
+        "fr": "haricots",
+        "uk": "квасоля"
+      }
+    },
+    {
+      "term": "double cream",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can use yoghurt instead of double cream.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 43
+            }
+          ],
+          "id": "8bf36161-b75f-52e3-8d68-3aae4076a4d8",
+          "translations": {
+            "pl": "Zamiast śmietany możesz użyć jogurtu.",
+            "es": "En lugar de nata puedes usar yogur.",
+            "de": "Statt Sahne kannst du Joghurt nehmen.",
+            "fr": "Tu peux remplacer la crème fraîche par du yaourt.",
+            "uk": "Замість сметани можна взяти йогурт."
+          }
+        }
+      ],
+      "id": "355a7390-74f4-58c3-9752-3a58697598cc",
+      "translations": {
+        "pl": "śmietana",
+        "es": "nata",
+        "de": "Sahne",
+        "fr": "crème fraîche",
+        "uk": "сметана"
+      }
+    },
+    {
+      "term": "recipe",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I got this recipe from my mother-in-law.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "bf184655-a288-53de-b136-b9022866cc44",
+          "translations": {
+            "pl": "Ten przepis mam od teściowej.",
+            "es": "Esta receta me la dio mi suegra.",
+            "de": "Dieses Kochrezept habe ich von meiner Schwiegermutter.",
+            "fr": "C'est ma belle-mère qui m'a donné cette recette.",
+            "uk": "Цей кулінарний рецепт мені дала свекруха."
+          }
+        }
+      ],
+      "id": "ec607cfc-c88e-5bc3-a26d-c0ccb2adacb3",
+      "translations": {
+        "pl": "przepis",
+        "es": "receta",
+        "de": "Kochrezept",
+        "fr": "recette",
+        "uk": "кулінарний рецепт"
+      }
+    },
+    {
+      "term": "boil",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You have to boil the water from this well.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "2a1d9739-89c8-5849-a32e-942b384e184a",
+          "translations": {
+            "pl": "Wodę z tej studni trzeba przegotować.",
+            "es": "Hay que hervir el agua de este pozo.",
+            "de": "Das Wasser aus diesem Brunnen muss man erst kochen lassen.",
+            "fr": "Il faut faire bouillir l'eau de ce puits.",
+            "uk": "Воду з цього колодязя треба кип'ятити."
+          }
+        }
+      ],
+      "id": "65b0f3da-6490-5e4a-a34f-2141c6f68bea",
+      "translations": {
+        "pl": "gotować (w wodzie)",
+        "es": "hervir",
+        "de": "kochen lassen",
+        "fr": "faire bouillir",
+        "uk": "кип'ятити"
+      }
+    },
+    {
+      "term": "fry",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'm going to fry the fish for lunch.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 16
+            }
+          ],
+          "id": "5fc47e11-73b5-559a-a915-39d8a62e8f82",
+          "translations": {
+            "pl": "Usmażę rybę na obiad.",
+            "es": "Voy a freír el pescado para comer.",
+            "de": "Ich will den Fisch zum Mittagessen braten.",
+            "fr": "Je vais faire frire le poisson pour midi.",
+            "uk": "Я буду смажити рибу на обід."
+          }
+        }
+      ],
+      "id": "e340556d-caf2-5c22-b8a6-6a4ed6336786",
+      "translations": {
+        "pl": "smażyć",
+        "es": "freír",
+        "de": "braten",
+        "fr": "faire frire",
+        "uk": "смажити"
+      }
+    },
+    {
+      "term": "bake",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You need to bake the bread for forty minutes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "fb2de4d3-e8f8-5d3c-83b8-6f6982a54853",
+          "translations": {
+            "pl": "Chleb trzeba piec czterdzieści minut.",
+            "es": "Hay que hornear el pan cuarenta minutos.",
+            "de": "Das Brot muss man vierzig Minuten backen.",
+            "fr": "Ce pain doit cuire au four pendant quarante minutes.",
+            "uk": "Хліб треба пекти сорок хвилин."
+          }
+        }
+      ],
+      "id": "0c4a571e-e387-588c-9e19-0e913d96d805",
+      "translations": {
+        "pl": "piec",
+        "es": "hornear",
+        "de": "backen",
+        "fr": "cuire au four",
+        "uk": "пекти"
+      }
+    },
+    {
+      "term": "chop",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Wet the knife before you chop the onion.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 29
+            }
+          ],
+          "id": "d7bba775-f76c-5bdf-935a-63a53de3d73c",
+          "translations": {
+            "pl": "Zanim zaczniesz kroić cebulę, zmocz nóż.",
+            "es": "Antes de cortar en trozos la cebolla, moja el cuchillo.",
+            "de": "Bevor wir die Zwiebel klein schneiden, machen wir das Messer nass.",
+            "fr": "Avant de couper en morceaux l'oignon, mouille le couteau.",
+            "uk": "Перш ніж нарізати цибулю, змочи ніж."
+          }
+        }
+      ],
+      "id": "157055ac-377a-5dd6-bd8a-45eb44ddd3df",
+      "translations": {
+        "pl": "kroić",
+        "es": "cortar en trozos",
+        "de": "klein schneiden",
+        "fr": "couper en morceaux",
+        "uk": "нарізати"
+      }
+    },
+    {
+      "term": "peel",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You don't have to peel new potatoes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 22
+            }
+          ],
+          "id": "cb6790c4-b9ff-501c-92e7-6da7f050ac58",
+          "translations": {
+            "pl": "Młodych ziemniaków nie trzeba obierać.",
+            "es": "No hace falta pelar las patatas nuevas.",
+            "de": "Neue Kartoffeln muss man nicht schälen.",
+            "fr": "Les pommes de terre nouvelles, inutile de les éplucher.",
+            "uk": "Молоду картоплю не треба чистити."
+          }
+        }
+      ],
+      "id": "613e4774-0d93-527a-980c-0c9531db3620",
+      "translations": {
+        "pl": "obierać",
+        "es": "pelar",
+        "de": "schälen",
+        "fr": "éplucher",
+        "uk": "чистити (овочі)"
+      }
+    },
+    {
+      "term": "stir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You must stir risotto all the time.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 13
+            }
+          ],
+          "id": "c88ffa60-a438-5f7b-bfad-4bb6daea3674",
+          "translations": {
+            "pl": "Risotto trzeba ciągle mieszać.",
+            "es": "Hay que remover el risotto sin parar.",
+            "de": "Risotto muss man ständig umrühren.",
+            "fr": "Il faut remuer le risotto sans arrêt.",
+            "uk": "Різото треба постійно помішувати."
+          }
+        }
+      ],
+      "id": "02106598-4734-5dd6-97be-83b7178496fe",
+      "translations": {
+        "pl": "mieszać",
+        "es": "remover",
+        "de": "umrühren",
+        "fr": "remuer",
+        "uk": "помішувати"
+      }
+    },
+    {
+      "term": "add",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Can I add a little more garlic?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 9
+            }
+          ],
+          "id": "c77dd5d1-5bf7-5190-be43-b3529a4f3abe",
+          "translations": {
+            "pl": "Czy mogę dodać trochę więcej czosnku?",
+            "es": "¿Puedo añadir un poco más de ajo?",
+            "de": "Darf ich noch etwas Knoblauch hinzufügen?",
+            "fr": "Je peux ajouter un peu plus d'ail ?",
+            "uk": "Можна додавати ще трохи часнику?"
+          }
+        }
+      ],
+      "id": "8173f905-6721-5abe-b510-f100d88e9f35",
+      "translations": {
+        "pl": "dodawać",
+        "es": "añadir",
+        "de": "hinzufügen",
+        "fr": "ajouter",
+        "uk": "додавати"
+      }
+    },
+    {
+      "term": "heat up",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Just heat up the stew left over from yesterday.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "db22ebb0-e351-5dcb-bcaa-8f9bc09d250e",
+          "translations": {
+            "pl": "Wystarczy podgrzać gulasz, który został z wczoraj.",
+            "es": "Basta con calentar el guiso que sobró ayer.",
+            "de": "Man muss nur den Eintopf von gestern aufwärmen.",
+            "fr": "Il suffit de réchauffer le ragoût d'hier.",
+            "uk": "Досить підігріти рагу, що лишилося з учора."
+          }
+        }
+      ],
+      "id": "e9261828-5c9b-584d-bcb6-762a8e397ca6",
+      "translations": {
+        "pl": "podgrzewać",
+        "es": "calentar",
+        "de": "aufwärmen",
+        "fr": "réchauffer",
+        "uk": "підігрівати"
+      }
+    },
+    {
+      "term": "pour",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You have to pour the milk in very slowly.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 16
+            }
+          ],
+          "id": "ad944df1-8553-59a8-8733-b398c479a335",
+          "translations": {
+            "pl": "Mleko trzeba wlewać bardzo powoli.",
+            "es": "Hay que verter la leche muy despacio.",
+            "de": "Man muss die Milch sehr langsam in den Teig gießen.",
+            "fr": "Il faut verser le lait très lentement.",
+            "uk": "Молоко треба вливати дуже повільно."
+          }
+        }
+      ],
+      "id": "1e65404c-ac01-5094-9223-0fe2975bd01a",
+      "translations": {
+        "pl": "wlewać",
+        "es": "verter",
+        "de": "gießen",
+        "fr": "verser",
+        "uk": "вливати"
+      }
+    },
+    {
+      "term": "burn",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "How can anyone burn a simple omelette?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 19
+            }
+          ],
+          "id": "bb900c83-28f7-5905-81f4-4c23db427f68",
+          "translations": {
+            "pl": "Jak można przypalić zwykły omlet?",
+            "es": "¿Cómo se puede quemar una simple tortilla?",
+            "de": "Wie kann man nur ein Omelett anbrennen lassen?",
+            "fr": "Comment peut-on brûler une simple omelette ?",
+            "uk": "Як можна припалити звичайний омлет?"
+          }
+        }
+      ],
+      "id": "4a8aac3d-9ff3-5abc-a439-95726473548c",
+      "translations": {
+        "pl": "przypalić",
+        "es": "quemar",
+        "de": "anbrennen lassen",
+        "fr": "brûler",
+        "uk": "припалити"
+      }
+    },
+    {
+      "term": "wash the dishes",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Whoever cooks doesn't have to wash the dishes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 45
+            }
+          ],
+          "id": "202d2519-9ea0-50ff-a692-afde04b94cea",
+          "translations": {
+            "pl": "Kto gotuje, nie musi zmywać naczyń.",
+            "es": "Quien cocina no tiene que fregar los platos.",
+            "de": "Wer kocht, muss nicht abwaschen.",
+            "fr": "Celui qui cuisine n'a pas à faire la vaisselle.",
+            "uk": "Хто готує, той не мусить мити посуд."
+          }
+        }
+      ],
+      "id": "91763806-04f6-5ea8-8440-8d147d37bcad",
+      "translations": {
+        "pl": "zmywać naczynia",
+        "es": "fregar los platos",
+        "de": "abwaschen",
+        "fr": "faire la vaisselle",
+        "uk": "мити посуд"
+      }
+    },
+    {
+      "term": "flavour",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This sauce has a strange flavour.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 32
+            }
+          ],
+          "id": "8e163102-aee5-5451-8ef9-9680429ca909",
+          "translations": {
+            "pl": "Ten sos ma dziwny smak.",
+            "es": "Esta salsa tiene un sabor extraño.",
+            "de": "Diese Soße hat einen seltsamen Geschmack.",
+            "fr": "Cette sauce a un drôle de goût.",
+            "uk": "Цей соус має дивний смак."
+          }
+        }
+      ],
+      "id": "3c4f02df-35e6-5ceb-845d-8955480514f8",
+      "translations": {
+        "pl": "smak",
+        "es": "sabor",
+        "de": "Geschmack",
+        "fr": "goût",
+        "uk": "смак"
+      }
+    },
+    {
+      "term": "smell",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We were woken by the smell of fresh coffee.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 26
+            }
+          ],
+          "id": "f9e31b0e-6e29-5c9b-9ad0-d098d205ed62",
+          "translations": {
+            "pl": "Obudził nas zapach świeżej kawy.",
+            "es": "Nos despertó el olor a café recién hecho.",
+            "de": "Der Geruch von frischem Kaffee weckte uns.",
+            "fr": "L'odeur du café frais nous a réveillés.",
+            "uk": "Нас розбудив запах свіжої кави."
+          }
+        }
+      ],
+      "id": "6d22cdfa-de8b-5318-99e9-9c2c88269fc0",
+      "translations": {
+        "pl": "zapach",
+        "es": "olor",
+        "de": "Geruch",
+        "fr": "odeur",
+        "uk": "запах"
+      }
+    },
+    {
+      "term": "salty",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This cheese is too salty for me.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 24
+            }
+          ],
+          "id": "a3747f30-1ddd-56e3-9083-3d45cb7c4a88",
+          "translations": {
+            "pl": "Ten ser jest dla mnie za słony.",
+            "es": "Este queso es demasiado salado para mí.",
+            "de": "Dieser Käse ist mir zu salzig.",
+            "fr": "Ce fromage est trop salé pour moi.",
+            "uk": "Цей сир для мене надто солоний."
+          }
+        }
+      ],
+      "id": "7623ee09-a008-52ea-9526-eaffa8146fb6",
+      "translations": {
+        "pl": "słony",
+        "es": "salado",
+        "de": "salzig",
+        "fr": "salé",
+        "uk": "солоний"
+      }
+    },
+    {
+      "term": "bitter",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Without sugar, chocolate is bitter.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 34
+            }
+          ],
+          "id": "56f9f893-7409-55fd-a67f-27b5f88393cc",
+          "translations": {
+            "pl": "Bez cukru czekolada jest gorzka.",
+            "es": "Sin azúcar el chocolate es amargo.",
+            "de": "Ohne Zucker ist Schokolade bitter.",
+            "fr": "Sans sucre, le chocolat est amer.",
+            "uk": "Без цукру шоколад гіркий."
+          }
+        }
+      ],
+      "id": "42adee28-fb2d-571b-a92b-cd8bbb7032b7",
+      "translations": {
+        "pl": "gorzki",
+        "es": "amargo",
+        "de": "bitter",
+        "fr": "amer",
+        "uk": "гіркий"
+      }
+    },
+    {
+      "term": "raw",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The steak is still raw in the middle.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 22
+            }
+          ],
+          "id": "e125060f-7d77-56fe-9850-29fe8849c444",
+          "translations": {
+            "pl": "W środku stek jest jeszcze surowy.",
+            "es": "Por dentro el filete todavía está crudo.",
+            "de": "Innen ist das Steak noch roh.",
+            "fr": "Le steak est encore cru à l'intérieur.",
+            "uk": "Усередині стейк ще сирий."
+          }
+        }
+      ],
+      "id": "f8e06767-fa5a-503d-93cb-dee3dcec8119",
+      "translations": {
+        "pl": "surowy",
+        "es": "crudo",
+        "de": "roh",
+        "fr": "cru",
+        "uk": "сирий"
+      }
+    },
+    {
+      "term": "fatty",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The doctor told me to avoid fatty cheese.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 33
+            }
+          ],
+          "id": "94781da7-88a0-58eb-8924-d9bdae384b0b",
+          "translations": {
+            "pl": "Lekarz zabronił mi tłustego sera.",
+            "es": "El médico me ha prohibido el queso graso.",
+            "de": "Der Arzt hat mir Käse verboten, weil er zu fettig ist.",
+            "fr": "Le médecin m'a interdit le fromage gras.",
+            "uk": "Лікар заборонив мені жирний сир."
+          }
+        }
+      ],
+      "id": "1011ed1c-aff0-5717-b4ac-ff1ca521c06a",
+      "translations": {
+        "pl": "tłusty",
+        "es": "graso",
+        "de": "fettig",
+        "fr": "gras",
+        "uk": "жирний"
+      }
+    }
+  ]
+}

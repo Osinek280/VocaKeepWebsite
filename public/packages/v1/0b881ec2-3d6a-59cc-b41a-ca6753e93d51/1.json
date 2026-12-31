@@ -1,0 +1,1477 @@
+{
+  "packageId": "0b881ec2-3d6a-59cc-b41a-ca6753e93d51",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "mandarin",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A mandarin is easy to peel by hand.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 10
+            }
+          ],
+          "id": "21b301a6-ce9b-5bda-828a-7c1e532ece02",
+          "translations": {
+            "pl": "Mandarynkę łatwo obrać rękami.",
+            "es": "Es fácil pelar una mandarina con las manos.",
+            "de": "Eine Mandarine kann man leicht mit den Händen schälen.",
+            "fr": "On épluche facilement une mandarine à la main.",
+            "uk": "Мандарин легко почистити руками."
+          }
+        }
+      ],
+      "id": "560dd721-185f-5899-8385-afb46a3301dd",
+      "translations": {
+        "pl": "mandarynka",
+        "es": "mandarina",
+        "de": "Mandarine",
+        "fr": "mandarine",
+        "uk": "мандарин"
+      }
+    },
+    {
+      "term": "pear",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This pear is very sweet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 9
+            }
+          ],
+          "id": "ade2e403-255f-5716-92cf-69a977defe99",
+          "translations": {
+            "pl": "Ta gruszka jest bardzo słodka.",
+            "es": "Esta pera está muy dulce.",
+            "de": "Diese Birne ist sehr süß.",
+            "fr": "Cette poire est très sucrée.",
+            "uk": "Ця груша дуже солодка."
+          }
+        }
+      ],
+      "id": "694bac1f-bf97-5fd4-b56d-e7fc7e9ce6bf",
+      "translations": {
+        "pl": "gruszka",
+        "es": "pera",
+        "de": "Birne",
+        "fr": "poire",
+        "uk": "груша"
+      }
+    },
+    {
+      "term": "grapes",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Grapes are very good in September.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 6
+            }
+          ],
+          "id": "d9a547e4-ac8f-51b8-aef5-c285da9c3066",
+          "translations": {
+            "pl": "We wrześniu winogrona są bardzo dobre.",
+            "es": "En septiembre son muy buenas las uvas.",
+            "de": "Im September sind Trauben sehr gut.",
+            "fr": "En septembre, le raisin est très bon.",
+            "uk": "У вересні виноград дуже смачний."
+          }
+        }
+      ],
+      "id": "d22dac82-be8d-5429-be7b-49df683e43c9",
+      "translations": {
+        "pl": "winogrona",
+        "es": "uvas",
+        "de": "Trauben",
+        "fr": "raisin",
+        "uk": "виноград"
+      }
+    },
+    {
+      "term": "peach",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A peach has soft skin.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 7
+            }
+          ],
+          "id": "a9c8d09e-b497-5da3-97f4-5b21655f7e89",
+          "translations": {
+            "pl": "Skórka brzoskwini jest miękka.",
+            "es": "La piel del durazno es suave.",
+            "de": "Der Pfirsich hat eine weiche Haut.",
+            "fr": "La pêche a la peau douce.",
+            "uk": "Персик має м'яку шкірку."
+          }
+        }
+      ],
+      "id": "0e60560f-42d4-5894-8b56-6fcbb396eb37",
+      "translations": {
+        "pl": "brzoskwinia",
+        "es": "durazno",
+        "de": "Pfirsich",
+        "fr": "pêche",
+        "uk": "персик"
+      }
+    },
+    {
+      "term": "watermelon",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cold watermelon is the best summer dessert.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "2c585309-9948-5ac6-9dea-9ccb8ed2a919",
+          "translations": {
+            "pl": "Zimny arbuz to najlepszy deser w lecie.",
+            "es": "En verano no hay postre mejor que la sandía.",
+            "de": "Im Sommer ist kalte Wassermelone der beste Nachtisch.",
+            "fr": "En été, il n'y a pas de meilleur dessert que la pastèque.",
+            "uk": "Холодний кавун улітку найкращий десерт."
+          }
+        }
+      ],
+      "id": "e28a5ce1-4259-5d46-95a4-7e38bbe29628",
+      "translations": {
+        "pl": "arbuz",
+        "es": "sandía",
+        "de": "Wassermelone",
+        "fr": "pastèque",
+        "uk": "кавун"
+      }
+    },
+    {
+      "term": "melon",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We eat melon with ham.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 12
+            }
+          ],
+          "id": "766ab4b8-7ab6-5654-ba89-0e6d4fb344e0",
+          "translations": {
+            "pl": "Jemy melona z szynką.",
+            "es": "Comemos el melón con jamón.",
+            "de": "Wir essen Honigmelone mit Schinken.",
+            "fr": "Nous mangeons du melon avec du jambon.",
+            "uk": "Ми їмо диню з шинкою."
+          }
+        }
+      ],
+      "id": "0c4bb58f-9e05-570b-a3fe-36fe90cbed2c",
+      "translations": {
+        "pl": "melon",
+        "es": "melón",
+        "de": "Honigmelone",
+        "fr": "melon",
+        "uk": "диня"
+      }
+    },
+    {
+      "term": "pineapple",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's hard to peel a pineapple.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 29
+            }
+          ],
+          "id": "7d38cf8a-c582-542a-a8a8-e563b6f0adfc",
+          "translations": {
+            "pl": "Trudno jest obrać ananasa.",
+            "es": "Es difícil pelar una piña.",
+            "de": "Es ist schwer, eine Ananas zu schälen.",
+            "fr": "C'est difficile d'éplucher un ananas.",
+            "uk": "Важко почистити ананас."
+          }
+        }
+      ],
+      "id": "5304dc9d-5719-5f87-b6eb-ead216063ec8",
+      "translations": {
+        "pl": "ananas",
+        "es": "piña",
+        "de": "Ananas",
+        "fr": "ananas",
+        "uk": "ананас"
+      }
+    },
+    {
+      "term": "cherry",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is one cherry left on the cake.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "d7cf1582-f3ab-5c98-aa5f-af519d229bec",
+          "translations": {
+            "pl": "Na torcie została jedna czereśnia.",
+            "es": "En la tarta queda una cereza.",
+            "de": "Auf der Torte ist noch eine Kirsche.",
+            "fr": "Il reste une cerise sur le gâteau.",
+            "uk": "На торті залишилася одна вишня."
+          }
+        }
+      ],
+      "id": "6b79b716-e999-5ca8-a98d-4d7405e3675e",
+      "translations": {
+        "pl": "wiśnia; czereśnia",
+        "es": "cereza",
+        "de": "Kirsche",
+        "fr": "cerise",
+        "uk": "вишня"
+      }
+    },
+    {
+      "term": "walnut",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Add a chopped walnut to the salad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 20
+            }
+          ],
+          "id": "c0a4ca3e-b7b4-5a9f-ae59-9c8be2955abd",
+          "translations": {
+            "pl": "Do sałatki dodaj pokrojony orzech włoski.",
+            "es": "Añade una nuez picada a la ensalada.",
+            "de": "Gib eine gehackte Walnuss in den Salat.",
+            "fr": "Ajoute une noix hachée à la salade.",
+            "uk": "Додай до салату подрібнений волоський горіх."
+          }
+        }
+      ],
+      "id": "e9728008-d917-5ad2-98fe-b5ec102f5362",
+      "translations": {
+        "pl": "orzech włoski",
+        "es": "nuez",
+        "de": "Walnuss",
+        "fr": "noix",
+        "uk": "волоський горіх"
+      }
+    },
+    {
+      "term": "carrot",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We gave the rabbit a carrot.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 27
+            }
+          ],
+          "id": "221c8571-d124-5b25-ad9e-3eb030bd866c",
+          "translations": {
+            "pl": "Królik dostał marchewkę.",
+            "es": "Le dimos una zanahoria al conejo.",
+            "de": "Wir haben dem Kaninchen eine Karotte gegeben.",
+            "fr": "Nous avons donné une carotte au lapin.",
+            "uk": "Ми дали кролику моркву."
+          }
+        }
+      ],
+      "id": "5500a137-7069-536c-9ed3-074bf7415707",
+      "translations": {
+        "pl": "marchewka",
+        "es": "zanahoria",
+        "de": "Karotte",
+        "fr": "carotte",
+        "uk": "морква"
+      }
+    },
+    {
+      "term": "cucumber",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cut the cucumber into thin slices.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 16
+            }
+          ],
+          "id": "2a5b8d75-f025-52f9-a8ae-462ba8248c90",
+          "translations": {
+            "pl": "Pokrój ogórek w cienkie plasterki.",
+            "es": "Corta el pepino en rodajas finas.",
+            "de": "Schneide die Gurke in dünne Scheiben.",
+            "fr": "Coupe le concombre en fines rondelles.",
+            "uk": "Наріж огірок тонкими скибками."
+          }
+        }
+      ],
+      "id": "5e627872-244d-5c99-9f72-52f609141006",
+      "translations": {
+        "pl": "ogórek",
+        "es": "pepino",
+        "de": "Gurke",
+        "fr": "concombre",
+        "uk": "огірок"
+      }
+    },
+    {
+      "term": "lettuce",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Wash the lettuce in cold water.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "571706c0-d454-5e32-95d1-d57aae93113d",
+          "translations": {
+            "pl": "Umyj sałatę zimną wodą.",
+            "es": "Lava la lechuga con agua fría.",
+            "de": "Wasch den Kopfsalat mit kaltem Wasser.",
+            "fr": "Lave la laitue à l'eau froide.",
+            "uk": "Помий салат-латук холодною водою."
+          }
+        }
+      ],
+      "id": "f23fa6eb-27fb-5e65-a182-5cf001e0fc3c",
+      "translations": {
+        "pl": "sałata",
+        "es": "lechuga",
+        "de": "Kopfsalat",
+        "fr": "laitue",
+        "uk": "салат-латук"
+      }
+    },
+    {
+      "term": "pepper",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A red pepper is sweeter than a green one.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 12
+            }
+          ],
+          "id": "5f57fa3b-6041-5c0c-91ab-55ef0a5e610e",
+          "translations": {
+            "pl": "Czerwona papryka jest słodsza od zielonej.",
+            "es": "El pimiento rojo es más dulce que el verde.",
+            "de": "Rote Paprika ist süßer als grüne.",
+            "fr": "Le poivron rouge est plus sucré que le vert.",
+            "uk": "Червоний перець солодший за зелений."
+          }
+        }
+      ],
+      "id": "5cf13ba6-91ff-5024-876e-53c9e82b1738",
+      "translations": {
+        "pl": "papryka",
+        "es": "pimiento",
+        "de": "Paprika",
+        "fr": "poivron",
+        "uk": "перець"
+      }
+    },
+    {
+      "term": "garlic",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's too much garlic in this sauce.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 23
+            }
+          ],
+          "id": "bddb1e9b-81f2-52f7-8be5-04368ed12d1e",
+          "translations": {
+            "pl": "Ten sos ma za dużo czosnku.",
+            "es": "Esta salsa tiene demasiado ajo.",
+            "de": "In dieser Soße ist zu viel Knoblauch.",
+            "fr": "Il y a trop d'ail dans cette sauce.",
+            "uk": "У цьому соусі забагато часнику."
+          }
+        }
+      ],
+      "id": "49d73b92-b9b0-53b5-b475-6c79a31a46e9",
+      "translations": {
+        "pl": "czosnek",
+        "es": "ajo",
+        "de": "Knoblauch",
+        "fr": "ail",
+        "uk": "часник"
+      }
+    },
+    {
+      "term": "mushroom",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Don't eat that mushroom, it could be poisonous.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 23
+            }
+          ],
+          "id": "52331edc-8988-58bf-8669-4e2a3fb8f9f2",
+          "translations": {
+            "pl": "Nie jedz tego grzyba, może być trujący.",
+            "es": "No comas esa seta, puede ser venenosa.",
+            "de": "Iss diesen Pilz nicht, er kann giftig sein.",
+            "fr": "Ne mange pas ce champignon, il est peut-être toxique.",
+            "uk": "Не їж цей гриб, він може бути отруйний."
+          }
+        }
+      ],
+      "id": "6d0a9a43-e60a-58fe-83b4-76e7689dca6d",
+      "translations": {
+        "pl": "grzyb",
+        "es": "seta",
+        "de": "Pilz",
+        "fr": "champignon",
+        "uk": "гриб"
+      }
+    },
+    {
+      "term": "peas",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "My son doesn't like peas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 24
+            }
+          ],
+          "id": "22fb4649-b763-5def-8a8d-e92e8c4ffab9",
+          "translations": {
+            "pl": "Mój syn nie lubi groszku.",
+            "es": "A mi hijo no le gustan los guisantes.",
+            "de": "Mein Sohn mag keine Erbsen.",
+            "fr": "Mon fils n'aime pas les petits pois.",
+            "uk": "Мій син не любить горошок."
+          }
+        }
+      ],
+      "id": "f1725671-85b3-550b-a5e3-e5ab9419a6e5",
+      "translations": {
+        "pl": "groszek",
+        "es": "guisantes",
+        "de": "Erbsen",
+        "fr": "petits pois",
+        "uk": "горошок"
+      }
+    },
+    {
+      "term": "sweetcorn",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We add sweetcorn to the tuna salad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 16
+            }
+          ],
+          "id": "9c9a73db-0ce5-5dca-b5ef-fbedb2df865f",
+          "translations": {
+            "pl": "Dodajemy kukurydzę do sałatki z tuńczykiem.",
+            "es": "A la ensalada de atún le ponemos maíz.",
+            "de": "In den Thunfischsalat geben wir Mais.",
+            "fr": "Nous mettons du maïs dans la salade de thon.",
+            "uk": "Ми додаємо кукурудзу до салату з тунцем."
+          }
+        }
+      ],
+      "id": "9c657caf-7b2a-51f9-86e9-d4417c0c7bf1",
+      "translations": {
+        "pl": "kukurydza",
+        "es": "maíz",
+        "de": "Mais",
+        "fr": "maïs",
+        "uk": "кукурудза"
+      }
+    },
+    {
+      "term": "cabbage",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Soup made with cabbage is cheap and healthy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 22
+            }
+          ],
+          "id": "9f62b8ad-91bf-5eb0-b235-921c5048723b",
+          "translations": {
+            "pl": "Zupa z kapusty jest tania i zdrowa.",
+            "es": "La sopa de col es barata y sana.",
+            "de": "Suppe aus Kohl ist billig und gesund.",
+            "fr": "La soupe au chou est bon marché et saine.",
+            "uk": "Суп із капусти дешевий і корисний."
+          }
+        }
+      ],
+      "id": "a03ceda6-024c-503a-9817-e9c387859401",
+      "translations": {
+        "pl": "kapusta",
+        "es": "col",
+        "de": "Kohl",
+        "fr": "chou",
+        "uk": "капуста"
+      }
+    },
+    {
+      "term": "pumpkin",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We'll make soup with this pumpkin.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "06cad882-e106-5c95-9bd0-f3370bc06443",
+          "translations": {
+            "pl": "Z tej dyni zrobimy zupę.",
+            "es": "Con esta calabaza haremos una crema.",
+            "de": "Aus diesem Kürbis machen wir Suppe.",
+            "fr": "Avec cette citrouille, nous ferons une soupe.",
+            "uk": "Із цього гарбуза ми зробимо суп."
+          }
+        }
+      ],
+      "id": "8d80bfc5-e82c-5050-9ce1-f6c0f0da64a7",
+      "translations": {
+        "pl": "dynia",
+        "es": "calabaza",
+        "de": "Kürbis",
+        "fr": "citrouille",
+        "uk": "гарбуз"
+      }
+    },
+    {
+      "term": "ham",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ten slices of ham, please.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 17
+            }
+          ],
+          "id": "9a3f3ae2-7ccf-55e3-a69a-6a5b21e4fc97",
+          "translations": {
+            "pl": "Poproszę dziesięć plasterków szynki.",
+            "es": "Diez lonchas de jamón, por favor.",
+            "de": "Zehn Scheiben Schinken, bitte.",
+            "fr": "Dix tranches de jambon, s'il vous plaît.",
+            "uk": "Десять скибок шинки, будь ласка."
+          }
+        }
+      ],
+      "id": "ecafcea3-46d0-556c-9bc9-c076f43863ea",
+      "translations": {
+        "pl": "szynka",
+        "es": "jamón",
+        "de": "Schinken",
+        "fr": "jambon",
+        "uk": "шинка"
+      }
+    },
+    {
+      "term": "sausage",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The dog stole a sausage from the barbecue.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "b24ce5d6-abf0-5ef4-b471-ea8a568da1be",
+          "translations": {
+            "pl": "Pies ukradł kiełbasę z grilla.",
+            "es": "El perro robó una salchicha de la barbacoa.",
+            "de": "Der Hund hat eine Wurst vom Grill gestohlen.",
+            "fr": "Le chien a volé une saucisse sur le barbecue.",
+            "uk": "Собака вкрав ковбасу з гриля."
+          }
+        }
+      ],
+      "id": "d6861223-938c-558d-a589-5f1a13c6b546",
+      "translations": {
+        "pl": "kiełbasa",
+        "es": "salchicha",
+        "de": "Wurst",
+        "fr": "saucisse",
+        "uk": "ковбаса"
+      }
+    },
+    {
+      "term": "beef",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Beef is better for this dish.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 4
+            }
+          ],
+          "id": "75e89d46-9666-5d62-93b7-c80d8e9d64e4",
+          "translations": {
+            "pl": "Do tego dania lepsza jest wołowina.",
+            "es": "Para este plato es mejor la carne de vaca.",
+            "de": "Für dieses Gericht ist Rindfleisch besser.",
+            "fr": "Pour ce plat, le bœuf est meilleur.",
+            "uk": "Для цієї страви краща яловичина."
+          }
+        }
+      ],
+      "id": "436b108d-682e-5028-8e84-9c07fd016079",
+      "translations": {
+        "pl": "wołowina",
+        "es": "carne de vaca",
+        "de": "Rindfleisch",
+        "fr": "bœuf",
+        "uk": "яловичина"
+      }
+    },
+    {
+      "term": "salmon",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The salmon is on special offer today.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 10
+            }
+          ],
+          "id": "426f34f8-b731-5082-8499-e39cc27ae85d",
+          "translations": {
+            "pl": "Łosoś jest dziś w promocji.",
+            "es": "Hoy está de oferta el salmón.",
+            "de": "Der Lachs ist heute im Angebot.",
+            "fr": "Le saumon est en promotion aujourd'hui.",
+            "uk": "Лосось сьогодні за акцією."
+          }
+        }
+      ],
+      "id": "a3fb219c-59d9-5862-a1fa-3e9841f0859c",
+      "translations": {
+        "pl": "łosoś",
+        "es": "salmón",
+        "de": "Lachs",
+        "fr": "saumon",
+        "uk": "лосось"
+      }
+    },
+    {
+      "term": "prawn",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There is one last prawn on the plate.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "77f316a8-49c3-56f9-b691-59005b3beb5e",
+          "translations": {
+            "pl": "Na talerzu została ostatnia krewetka.",
+            "es": "En el plato queda la última gamba.",
+            "de": "Auf dem Teller liegt die letzte Garnele.",
+            "fr": "Il reste une dernière crevette dans l'assiette.",
+            "uk": "На тарілці залишилася остання креветка."
+          }
+        }
+      ],
+      "id": "7051ddb9-aace-52e3-8375-417656cf853d",
+      "translations": {
+        "pl": "krewetka",
+        "es": "gamba",
+        "de": "Garnele",
+        "fr": "crevette",
+        "uk": "креветка"
+      }
+    },
+    {
+      "term": "seafood",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "They sell fresh seafood in this harbour.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "dddc277e-84ba-5adc-b262-b74183a2a70e",
+          "translations": {
+            "pl": "W tym porcie sprzedają świeże owoce morza.",
+            "es": "En este puerto venden marisco fresco.",
+            "de": "In diesem Hafen verkauft man frische Meeresfrüchte.",
+            "fr": "Dans ce port, on vend des fruits de mer frais.",
+            "uk": "У цьому порту продають свіжі морепродукти."
+          }
+        }
+      ],
+      "id": "2504f0b1-e68e-57a2-b5d5-8ddb2181055b",
+      "translations": {
+        "pl": "owoce morza",
+        "es": "marisco",
+        "de": "Meeresfrüchte",
+        "fr": "fruits de mer",
+        "uk": "морепродукти"
+      }
+    },
+    {
+      "term": "flour",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You need half a kilo of flour for the cake.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "35a97050-c5e0-56dc-9cf4-641d7f6e6b85",
+          "translations": {
+            "pl": "Do ciasta potrzeba pół kilo mąki.",
+            "es": "Para el pastel hace falta medio kilo de harina.",
+            "de": "Für den Kuchen braucht man ein halbes Kilo Mehl.",
+            "fr": "Pour le gâteau, il faut une livre de farine.",
+            "uk": "Для пирога потрібно пів кіло борошна."
+          }
+        }
+      ],
+      "id": "584f506e-1a2d-55bd-a5b5-4e91933dc05a",
+      "translations": {
+        "pl": "mąka",
+        "es": "harina",
+        "de": "Mehl",
+        "fr": "farine",
+        "uk": "борошно"
+      }
+    },
+    {
+      "term": "honey",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I sweeten my tea with honey.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 27
+            }
+          ],
+          "id": "8f393872-6618-5bf5-a1df-ab625837d195",
+          "translations": {
+            "pl": "Słodzę herbatę miodem.",
+            "es": "Endulzo el té con miel.",
+            "de": "Ich süße meinen Tee mit Honig.",
+            "fr": "Je sucre mon thé avec du miel.",
+            "uk": "Я підсолоджую чай медом."
+          }
+        }
+      ],
+      "id": "31d87ab2-ee2d-52b4-8402-af304e87d3e7",
+      "translations": {
+        "pl": "miód",
+        "es": "miel",
+        "de": "Honig",
+        "fr": "miel",
+        "uk": "мед"
+      }
+    },
+    {
+      "term": "jam",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Grandma makes fig jam.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 21
+            }
+          ],
+          "id": "28535982-b4b2-5725-b97a-b2dc15c76fbd",
+          "translations": {
+            "pl": "Babcia robi dżem z fig.",
+            "es": "La abuela hace mermelada de higos.",
+            "de": "Oma macht Marmelade aus Feigen.",
+            "fr": "Grand-mère fait de la confiture de figues.",
+            "uk": "Бабуся варить варення з інжиру."
+          }
+        }
+      ],
+      "id": "b6f39b20-9811-567b-89e4-9198a5642691",
+      "translations": {
+        "pl": "dżem",
+        "es": "mermelada",
+        "de": "Marmelade",
+        "fr": "confiture",
+        "uk": "варення"
+      }
+    },
+    {
+      "term": "yoghurt",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I have yoghurt with fruit for breakfast.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 14
+            }
+          ],
+          "id": "912b1210-6cc0-5a94-bac0-9b7a3e1e3863",
+          "translations": {
+            "pl": "Na śniadanie jem jogurt z owocami.",
+            "es": "Desayuno un yogur con fruta.",
+            "de": "Zum Frühstück esse ich Joghurt mit Obst.",
+            "fr": "Au petit déjeuner, je mange un yaourt avec des fruits.",
+            "uk": "На сніданок я їм йогурт із фруктами."
+          }
+        }
+      ],
+      "id": "17e6d1f9-9d8b-518a-ab0e-c58818fe6ee6",
+      "translations": {
+        "pl": "jogurt",
+        "es": "yogur",
+        "de": "Joghurt",
+        "fr": "yaourt",
+        "uk": "йогурт"
+      }
+    },
+    {
+      "term": "olive",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Every olive on this pizza has a stone.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 11
+            }
+          ],
+          "id": "2efdd291-51ba-5375-ac66-cb1d9dec06bf",
+          "translations": {
+            "pl": "Każda oliwka na pizzy ma pestkę.",
+            "es": "Cada aceituna de esta pizza tiene hueso.",
+            "de": "Jede Olive auf dieser Pizza hat einen Kern.",
+            "fr": "Chaque olive de cette pizza a un noyau.",
+            "uk": "Кожна оливка на цій піці має кісточку."
+          }
+        }
+      ],
+      "id": "ca049742-530d-5800-8d56-77e60c461dcb",
+      "translations": {
+        "pl": "oliwka",
+        "es": "aceituna",
+        "de": "Olive",
+        "fr": "olive",
+        "uk": "оливка"
+      }
+    },
+    {
+      "term": "stall",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This stall has the best fruit.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 10
+            }
+          ],
+          "id": "fa76ea82-969d-5d31-91fc-e3c4ae599ee1",
+          "translations": {
+            "pl": "Ten stragan ma najlepsze owoce.",
+            "es": "Este puesto tiene la mejor fruta.",
+            "de": "Dieser Marktstand hat das beste Obst.",
+            "fr": "Cet étal a les meilleurs fruits.",
+            "uk": "Ця ятка має найкращі фрукти."
+          }
+        }
+      ],
+      "id": "43b392d3-8b7e-5970-a156-b9501e42f20a",
+      "translations": {
+        "pl": "stragan",
+        "es": "puesto",
+        "de": "Marktstand",
+        "fr": "étal",
+        "uk": "ятка"
+      }
+    },
+    {
+      "term": "butcher's",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's a queue at the butcher's.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 32
+            }
+          ],
+          "id": "f84ac998-5893-5185-a9a4-ceae052992a5",
+          "translations": {
+            "pl": "W sklepie mięsnym jest kolejka.",
+            "es": "Hay cola en la carnicería.",
+            "de": "In der Metzgerei ist eine Schlange.",
+            "fr": "Il y a la queue à la boucherie.",
+            "uk": "У м'ясній крамниці черга."
+          }
+        }
+      ],
+      "id": "20add95d-ebf2-50dc-90aa-4489c8d1866e",
+      "translations": {
+        "pl": "sklep mięsny",
+        "es": "carnicería",
+        "de": "Metzgerei",
+        "fr": "boucherie",
+        "uk": "м'ясна крамниця"
+      }
+    },
+    {
+      "term": "fishmonger's",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The fishmonger's is closed on Mondays.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 16
+            }
+          ],
+          "id": "4c95e050-a778-5fb9-8ba7-43e22be740ef",
+          "translations": {
+            "pl": "W poniedziałki sklep rybny jest zamknięty.",
+            "es": "Los lunes está cerrada la pescadería.",
+            "de": "Montags ist das Fischgeschäft geschlossen.",
+            "fr": "Le lundi, la poissonnerie est fermée.",
+            "uk": "У понеділок рибна крамниця зачинена."
+          }
+        }
+      ],
+      "id": "7ec82638-9f89-5f4f-82a7-529fb71236da",
+      "translations": {
+        "pl": "sklep rybny",
+        "es": "pescadería",
+        "de": "Fischgeschäft",
+        "fr": "poissonnerie",
+        "uk": "рибна крамниця"
+      }
+    },
+    {
+      "term": "piece",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Would you like to try a piece of cheese?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 29
+            }
+          ],
+          "id": "ff78da13-f649-554f-9303-cc87ace502d0",
+          "translations": {
+            "pl": "Chce pan spróbować kawałek sera?",
+            "es": "¿Quiere probar un trozo de queso?",
+            "de": "Möchten Sie ein Stück Käse probieren?",
+            "fr": "Vous voulez goûter un morceau de fromage ?",
+            "uk": "Хочете скуштувати шматок сиру?"
+          }
+        }
+      ],
+      "id": "ffd2fa46-3390-5685-af58-67fbf357ecda",
+      "translations": {
+        "pl": "kawałek",
+        "es": "trozo",
+        "de": "Stück",
+        "fr": "morceau",
+        "uk": "шматок"
+      }
+    },
+    {
+      "term": "freshly made",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This bread is freshly made, it's still warm.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 26
+            }
+          ],
+          "id": "74a4a072-e3a1-5983-8afc-df6245508eb3",
+          "translations": {
+            "pl": "Ten chleb jest świeżo zrobiony, jeszcze ciepły.",
+            "es": "Este pan está recién hecho, todavía está caliente.",
+            "de": "Dieses Brot ist frisch gemacht, es ist noch warm.",
+            "fr": "Ce pain est tout frais, il est encore chaud.",
+            "uk": "Цей хліб щойно приготований, ще теплий."
+          }
+        }
+      ],
+      "id": "6748becb-72d7-57d9-89b8-f15edbc1a06c",
+      "translations": {
+        "pl": "świeżo zrobiony",
+        "es": "recién hecho",
+        "de": "frisch gemacht",
+        "fr": "tout frais",
+        "uk": "щойно приготований"
+      }
+    },
+    {
+      "term": "sweet",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This melon is as sweet as honey.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "72b5b2db-2daf-56c8-a2f9-f848757346e8",
+          "translations": {
+            "pl": "Ten melon jest słodki jak miód.",
+            "es": "Este melón es dulce como la miel.",
+            "de": "Diese Melone ist süß wie Honig.",
+            "fr": "Ce melon est sucré comme le miel.",
+            "uk": "Ця диня солодка, як мед."
+          }
+        }
+      ],
+      "id": "7e7a6def-1e7a-52c4-9418-d9f4c4bda4e6",
+      "translations": {
+        "pl": "słodki",
+        "es": "dulce",
+        "de": "süß",
+        "fr": "sucré",
+        "uk": "солодкий"
+      }
+    },
+    {
+      "term": "sour",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Without sugar this juice is too sour.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 36
+            }
+          ],
+          "id": "f6648116-6020-5db6-adf9-67910a8d7405",
+          "translations": {
+            "pl": "Bez cukru ten sok jest zbyt kwaśny.",
+            "es": "Sin azúcar este zumo está muy ácido.",
+            "de": "Ohne Zucker ist dieser Saft zu sauer.",
+            "fr": "Sans sucre, ce jus est trop acide.",
+            "uk": "Без цукру цей сік надто кислий."
+          }
+        }
+      ],
+      "id": "282453ef-c2a4-52ff-8aa5-194fe8a907f9",
+      "translations": {
+        "pl": "kwaśny",
+        "es": "ácido",
+        "de": "sauer",
+        "fr": "acide",
+        "uk": "кислий"
+      }
+    },
+    {
+      "term": "ripe",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This melon isn't ripe yet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 21
+            }
+          ],
+          "id": "d64ad2ce-961c-5065-bf01-a69cde89d1d0",
+          "translations": {
+            "pl": "Ten melon nie jest jeszcze dojrzały.",
+            "es": "El melón todavía no está maduro.",
+            "de": "Diese Melone ist noch nicht reif.",
+            "fr": "Ce melon n'est pas encore mûr.",
+            "uk": "Ця диня ще не стигла."
+          }
+        }
+      ],
+      "id": "197b47d6-f545-5aae-a5a3-77f2de65c801",
+      "translations": {
+        "pl": "dojrzały",
+        "es": "maduro",
+        "de": "reif",
+        "fr": "mûr",
+        "uk": "стиглий"
+      }
+    },
+    {
+      "term": "cost",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "How much can a fish like this cost?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 34
+            }
+          ],
+          "id": "58d5bbb7-2ac9-53ce-b863-f96c8589ed36",
+          "translations": {
+            "pl": "Ile może kosztować taka ryba?",
+            "es": "¿Cuánto puede costar un pescado así?",
+            "de": "Wie viel kann so ein Fisch kosten?",
+            "fr": "Combien peut coûter un poisson comme ça ?",
+            "uk": "Скільки може коштувати така риба?"
+          }
+        }
+      ],
+      "id": "ac00bee3-3eef-5dad-8a40-670698322c3e",
+      "translations": {
+        "pl": "kosztować",
+        "es": "costar",
+        "de": "kosten",
+        "fr": "coûter",
+        "uk": "коштувати"
+      }
+    },
+    {
+      "term": "taste",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You must taste these strawberries.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 14
+            }
+          ],
+          "id": "1390e75b-29b3-5a43-a4f9-bdb27fbcd177",
+          "translations": {
+            "pl": "Proszę spróbować tych truskawek.",
+            "es": "Tiene que probar estas fresas.",
+            "de": "Sie müssen diese Erdbeeren probieren.",
+            "fr": "Vous devez goûter ces fraises.",
+            "uk": "Ви маєте скуштувати ці полуниці."
+          }
+        }
+      ],
+      "id": "d1a2eae9-0d0f-5306-826e-70c0c7128573",
+      "translations": {
+        "pl": "próbować (jedzenia)",
+        "es": "probar",
+        "de": "probieren",
+        "fr": "goûter",
+        "uk": "куштувати"
+      }
+    },
+    {
+      "term": "weigh",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Can you weigh these apples, please?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "4df8f2a0-8c31-592e-aa2c-8490f6f22804",
+          "translations": {
+            "pl": "Czy może pani zważyć te jabłka?",
+            "es": "¿Me puede pesar estas manzanas?",
+            "de": "Können Sie diese Äpfel wiegen?",
+            "fr": "Vous pouvez peser ces pommes ?",
+            "uk": "Ви можете зважити ці яблука?"
+          }
+        }
+      ],
+      "id": "40c7ea39-0c8a-57a9-ba96-0292b070a6f6",
+      "translations": {
+        "pl": "ważyć",
+        "es": "pesar",
+        "de": "wiegen",
+        "fr": "peser",
+        "uk": "важити"
+      }
+    },
+    {
+      "term": "Anything else?",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Here's your cheese. Anything else?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 34
+            }
+          ],
+          "id": "c4754a0c-03c7-5177-bf34-8f99db1a1141",
+          "translations": {
+            "pl": "Oto pana ser. Coś jeszcze?",
+            "es": "Aquí tiene el queso. ¿Algo más?",
+            "de": "Hier ist Ihr Käse. Sonst noch etwas?",
+            "fr": "Voici votre fromage. Autre chose ?",
+            "uk": "Ось ваш сир. Ще щось?"
+          }
+        }
+      ],
+      "id": "9655005f-2c5c-5879-8ab0-33d96cdb018d",
+      "translations": {
+        "pl": "Coś jeszcze?",
+        "es": "¿Algo más?",
+        "de": "Sonst noch etwas?",
+        "fr": "Autre chose ?",
+        "uk": "Ще щось?"
+      }
+    }
+  ]
+}

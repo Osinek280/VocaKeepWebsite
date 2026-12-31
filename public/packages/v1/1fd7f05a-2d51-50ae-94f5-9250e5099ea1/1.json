@@ -1,0 +1,1407 @@
+{
+  "packageId": "1fd7f05a-2d51-50ae-94f5-9250e5099ea1",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "housework",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We share the housework equally.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 22
+            }
+          ],
+          "id": "56568040-1c71-55fd-96ce-f131dd514554",
+          "translations": {
+            "pl": "Dzielimy się pracami domowymi po równo.",
+            "es": "Repartimos a medias las tareas de la casa.",
+            "de": "Wir teilen uns die Hausarbeit gerecht auf.",
+            "fr": "Nous partageons équitablement les tâches ménagères.",
+            "uk": "Ми порівну ділимо хатню роботу."
+          }
+        }
+      ],
+      "id": "32b25824-9f4b-582b-a02c-1fde096bb0e8",
+      "translations": {
+        "pl": "prace domowe",
+        "es": "tareas de la casa",
+        "de": "Hausarbeit",
+        "fr": "tâches ménagères",
+        "uk": "хатня робота"
+      }
+    },
+    {
+      "term": "vacuum cleaner",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The cat runs away as soon as I turn on the vacuum cleaner.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 43,
+              "endExclusive": 57
+            }
+          ],
+          "id": "fc2802f6-757d-5616-960d-1e6a725e8278",
+          "translations": {
+            "pl": "Kot ucieka, gdy tylko włączę odkurzacz.",
+            "es": "El gato huye en cuanto enciendo la aspiradora.",
+            "de": "Die Katze flüchtet, sobald ich den Staubsauger einschalte.",
+            "fr": "Le chat s'enfuit dès que j'allume l'aspirateur.",
+            "uk": "Кіт тікає, щойно я вмикаю пилосос."
+          }
+        }
+      ],
+      "id": "2ba41479-39f3-5dce-b695-d2240524f20f",
+      "translations": {
+        "pl": "odkurzacz",
+        "es": "aspiradora",
+        "de": "Staubsauger",
+        "fr": "aspirateur",
+        "uk": "пилосос"
+      }
+    },
+    {
+      "term": "broom",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There's an old broom behind the door.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 20
+            }
+          ],
+          "id": "a86f5aea-0652-5762-92ed-92a0b9c93bee",
+          "translations": {
+            "pl": "Za drzwiami stoi stara miotła.",
+            "es": "Detrás de la puerta hay una escoba vieja.",
+            "de": "Hinter der Tür steht ein alter Besen.",
+            "fr": "Il y a un vieux balai derrière la porte.",
+            "uk": "За дверима стоїть стара мітла."
+          }
+        }
+      ],
+      "id": "dd0f972c-869a-5efe-b972-6ac068ae997e",
+      "translations": {
+        "pl": "miotła",
+        "es": "escoba",
+        "de": "Besen",
+        "fr": "balai",
+        "uk": "мітла"
+      }
+    },
+    {
+      "term": "mop",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Put the mop back in the bucket.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 11
+            }
+          ],
+          "id": "bdf57e72-5aa3-5160-87fc-43861b6cfb37",
+          "translations": {
+            "pl": "Mop odstaw do wiadra.",
+            "es": "Deja en el cubo la fregona.",
+            "de": "Stell den Wischmopp in den Eimer zurück.",
+            "fr": "Remets la serpillière dans le seau.",
+            "uk": "Постав швабру назад у відро."
+          }
+        }
+      ],
+      "id": "883e2a47-235e-5c20-b883-f349e3c81b6e",
+      "translations": {
+        "pl": "mop",
+        "es": "fregona",
+        "de": "Wischmopp",
+        "fr": "serpillière",
+        "uk": "швабра"
+      }
+    },
+    {
+      "term": "bucket",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The roof leaks, so we put a bucket on the floor.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 34
+            }
+          ],
+          "id": "e526142b-fece-54ab-bfb1-1cf6e391ed9d",
+          "translations": {
+            "pl": "Dach przecieka, więc postawiliśmy na podłodze wiadro.",
+            "es": "Hay goteras y hemos puesto un cubo en el suelo.",
+            "de": "Das Dach ist undicht, deshalb steht ein Eimer auf dem Boden.",
+            "fr": "Le toit fuit, alors on a mis un seau par terre.",
+            "uk": "Дах протікає, тому ми поставили на підлогу відро."
+          }
+        }
+      ],
+      "id": "7754edac-172b-5544-94f4-ba3e41b7ce13",
+      "translations": {
+        "pl": "wiadro",
+        "es": "cubo",
+        "de": "Eimer",
+        "fr": "seau",
+        "uk": "відро"
+      }
+    },
+    {
+      "term": "dust",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The books on the top shelf are covered in dust.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 42,
+              "endExclusive": 46
+            }
+          ],
+          "id": "9f741912-0f22-5a80-b057-3aa19851cdfb",
+          "translations": {
+            "pl": "Książki na górnej półce pokrył kurz.",
+            "es": "Los libros de arriba están llenos de polvo.",
+            "de": "Die Bücher ganz oben sind voller Staub.",
+            "fr": "Les livres du haut sont couverts de poussière.",
+            "uk": "Книжки на верхній полиці вкрив пил."
+          }
+        }
+      ],
+      "id": "9bbdc328-8ec4-53ed-bc17-9c81e43bdb25",
+      "translations": {
+        "pl": "kurz",
+        "es": "polvo",
+        "de": "Staub",
+        "fr": "poussière",
+        "uk": "пил"
+      }
+    },
+    {
+      "term": "rubbish",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Whose turn is it to take out the rubbish?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 40
+            }
+          ],
+          "id": "c0a332c3-3021-50c2-a76e-fae4aed66a55",
+          "translations": {
+            "pl": "Czyja kolej wyrzucić śmieci?",
+            "es": "¿A quién le toca sacar la basura?",
+            "de": "Wer ist dran, den Müll rauszubringen?",
+            "fr": "À qui le tour de sortir les ordures ?",
+            "uk": "Чия черга виносити сміття?"
+          }
+        }
+      ],
+      "id": "a9f95640-336c-57c7-b5c2-cfd01997b4e5",
+      "translations": {
+        "pl": "śmieci",
+        "es": "basura",
+        "de": "Müll",
+        "fr": "ordures",
+        "uk": "сміття"
+      }
+    },
+    {
+      "term": "stain",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You can't remove this stain with ordinary soap.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 27
+            }
+          ],
+          "id": "5f72973b-2727-5148-b32e-ba91d0b63ea7",
+          "translations": {
+            "pl": "Tej plamy nie da się usunąć zwykłym mydłem.",
+            "es": "Esta mancha no se quita con jabón normal.",
+            "de": "Dieser Fleck geht mit normaler Seife nicht raus.",
+            "fr": "Cette tache ne part pas avec du savon ordinaire.",
+            "uk": "Цю пляму звичайним милом не вивести."
+          }
+        }
+      ],
+      "id": "db0ce532-b128-56c4-866e-abc478750339",
+      "translations": {
+        "pl": "plama",
+        "es": "mancha",
+        "de": "Fleck",
+        "fr": "tache",
+        "uk": "пляма"
+      }
+    },
+    {
+      "term": "sweep",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "After the party we had to sweep until two.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 31
+            }
+          ],
+          "id": "daa5be4f-40e9-50ee-8f77-e6561464a4e3",
+          "translations": {
+            "pl": "Po imprezie musieliśmy zamiatać aż do drugiej.",
+            "es": "Después de la fiesta nos tocó barrer hasta las dos.",
+            "de": "Nach der Party mussten wir bis zwei Uhr fegen.",
+            "fr": "Après la fête, il a fallu balayer jusqu'à deux heures.",
+            "uk": "Після вечірки ми мусили підмітати до другої."
+          }
+        }
+      ],
+      "id": "34e4b4ff-3e70-560c-86af-5bbbb764cbba",
+      "translations": {
+        "pl": "zamiatać",
+        "es": "barrer",
+        "de": "fegen",
+        "fr": "balayer",
+        "uk": "підмітати"
+      }
+    },
+    {
+      "term": "tidy up",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We need to tidy up before the guests arrive.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 18
+            }
+          ],
+          "id": "673b7c16-9b27-5693-b1dc-9e054e37fcbc",
+          "translations": {
+            "pl": "Zanim przyjdą goście, trzeba posprzątać salon.",
+            "es": "Hay que ordenar el salón antes de que lleguen los invitados.",
+            "de": "Wir müssen aufräumen, bevor die Gäste kommen.",
+            "fr": "Il faut ranger le salon avant que les invités arrivent.",
+            "uk": "Треба прибирати вітальню, поки не прийшли гості."
+          }
+        }
+      ],
+      "id": "4a081e9b-e44a-5aca-b589-7c1df589f76d",
+      "translations": {
+        "pl": "sprzątać; porządkować",
+        "es": "ordenar",
+        "de": "aufräumen",
+        "fr": "ranger",
+        "uk": "прибирати"
+      }
+    },
+    {
+      "term": "throw away",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I don't want to throw away toys that still work.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 26
+            }
+          ],
+          "id": "fc5295b2-426a-5020-885b-227cafc0bfa7",
+          "translations": {
+            "pl": "Nie chcę wyrzucać zabawek, które jeszcze działają.",
+            "es": "No quiero tirar juguetes que todavía funcionan.",
+            "de": "Ich will kein Spielzeug wegwerfen, das noch funktioniert.",
+            "fr": "Je ne veux pas jeter des jouets qui marchent encore.",
+            "uk": "Я не хочу викидати іграшки, які ще працюють."
+          }
+        }
+      ],
+      "id": "de9cb59f-74cf-5a7f-9da0-be8bc3ca9f32",
+      "translations": {
+        "pl": "wyrzucać",
+        "es": "tirar",
+        "de": "wegwerfen",
+        "fr": "jeter",
+        "uk": "викидати"
+      }
+    },
+    {
+      "term": "recycle",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Everyone in our building tries to recycle.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 41
+            }
+          ],
+          "id": "d0f623df-60e3-5b61-a7a4-7c04ffad790a",
+          "translations": {
+            "pl": "W naszym bloku wszyscy starają się segregować śmieci.",
+            "es": "En nuestro edificio todos intentan reciclar.",
+            "de": "In unserem Haus versuchen alle zu recyceln.",
+            "fr": "Dans notre immeuble, tout le monde essaie de recycler.",
+            "uk": "У нашому будинку всі намагаються переробляти сміття."
+          }
+        }
+      ],
+      "id": "ae0a2aac-fd8e-56cd-82a3-874c1b61ebe5",
+      "translations": {
+        "pl": "segregować śmieci",
+        "es": "reciclar",
+        "de": "recyceln",
+        "fr": "recycler",
+        "uk": "переробляти сміття"
+      }
+    },
+    {
+      "term": "washing machine",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The washing machine stopped halfway through.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 19
+            }
+          ],
+          "id": "2487e333-6e7b-5177-bd24-b5eba62828e7",
+          "translations": {
+            "pl": "Pralka zatrzymała się w połowie prania.",
+            "es": "A mitad del lavado se paró la lavadora.",
+            "de": "Die Waschmaschine ist mitten im Waschgang stehen geblieben.",
+            "fr": "Le lave-linge s'est arrêté au milieu du lavage.",
+            "uk": "Пральна машина зупинилася посеред прання."
+          }
+        }
+      ],
+      "id": "c3f88f51-ac83-5daf-940d-a4716c981300",
+      "translations": {
+        "pl": "pralka",
+        "es": "lavadora",
+        "de": "Waschmaschine",
+        "fr": "lave-linge",
+        "uk": "пральна машина"
+      }
+    },
+    {
+      "term": "iron",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Make sure you've switched off the iron.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 38
+            }
+          ],
+          "id": "775ffe49-1021-5631-8adc-bef6fddb23b5",
+          "translations": {
+            "pl": "Sprawdź, czy wyłączyłeś żelazko.",
+            "es": "Comprueba que has apagado la plancha.",
+            "de": "Schau nach, ob du das Bügeleisen ausgeschaltet hast.",
+            "fr": "Vérifie que tu as éteint le fer à repasser.",
+            "uk": "Перевір, чи ти вимкнув праску."
+          }
+        }
+      ],
+      "id": "cc5759ce-6495-55c0-a60f-d05224241af0",
+      "translations": {
+        "pl": "żelazko",
+        "es": "plancha",
+        "de": "Bügeleisen",
+        "fr": "fer à repasser",
+        "uk": "праска"
+      }
+    },
+    {
+      "term": "washing powder",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Use less washing powder or the clothes will be stiff.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 23
+            }
+          ],
+          "id": "df6399d3-899a-5808-aad9-c1e57fdeb5e8",
+          "translations": {
+            "pl": "Wsyp mniej proszku, bo ubrania będą sztywne.",
+            "es": "Pon menos detergente o la ropa quedará dura.",
+            "de": "Nimm weniger Waschpulver, sonst wird die Wäsche hart.",
+            "fr": "Mets moins de lessive, sinon le linge sera raide.",
+            "uk": "Сип менше прального порошку, бо одяг буде жорсткий."
+          }
+        }
+      ],
+      "id": "f7901560-76b8-51be-9f32-00c43668ccd0",
+      "translations": {
+        "pl": "proszek do prania",
+        "es": "detergente",
+        "de": "Waschpulver",
+        "fr": "lessive",
+        "uk": "пральний порошок"
+      }
+    },
+    {
+      "term": "iron clothes",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I hate having to iron clothes in the heat.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 29
+            }
+          ],
+          "id": "b89a1bc4-6213-5ee2-90e0-eff0c62aa425",
+          "translations": {
+            "pl": "Nie znoszę prasować ubrań w upał.",
+            "es": "Odio planchar cuando hace calor.",
+            "de": "Ich hasse es, bei Hitze zu bügeln.",
+            "fr": "Je déteste repasser quand il fait chaud.",
+            "uk": "Ненавиджу прасувати в спеку."
+          }
+        }
+      ],
+      "id": "ec36782a-6d34-5626-9e40-70a8308a8312",
+      "translations": {
+        "pl": "prasować",
+        "es": "planchar",
+        "de": "bügeln",
+        "fr": "repasser",
+        "uk": "прасувати"
+      }
+    },
+    {
+      "term": "do the laundry",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "On Saturday morning I usually do the laundry.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 44
+            }
+          ],
+          "id": "c8256d75-5cb8-5ec3-a0cc-5deb7f2914bc",
+          "translations": {
+            "pl": "W sobotę rano zwykle robię pranie.",
+            "es": "Los sábados suelo hacer la colada.",
+            "de": "Samstags muss ich die Wäsche waschen.",
+            "fr": "Le samedi, j'ai l'habitude de faire la lessive.",
+            "uk": "У суботу мені треба прати білизну."
+          }
+        }
+      ],
+      "id": "68faf662-c0b1-5c24-ac44-703ebaebcf0d",
+      "translations": {
+        "pl": "robić pranie",
+        "es": "hacer la colada",
+        "de": "die Wäsche waschen",
+        "fr": "faire la lessive",
+        "uk": "прати білизну"
+      }
+    },
+    {
+      "term": "hang out the washing",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's about to rain, so don't hang out the washing.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 49
+            }
+          ],
+          "id": "e4258132-c425-5fb0-b47c-6edb59a493bb",
+          "translations": {
+            "pl": "Zaraz będzie padać, nie warto wieszać prania.",
+            "es": "Va a llover, no merece la pena tender la ropa.",
+            "de": "Es regnet gleich, du solltest nicht die Wäsche aufhängen.",
+            "fr": "Il va pleuvoir, inutile d'étendre le linge.",
+            "uk": "Зараз піде дощ, не варто розвішувати білизну."
+          }
+        }
+      ],
+      "id": "d24713fe-cce1-52b0-859f-91021baa42c8",
+      "translations": {
+        "pl": "wieszać pranie",
+        "es": "tender la ropa",
+        "de": "die Wäsche aufhängen",
+        "fr": "étendre le linge",
+        "uk": "розвішувати білизну"
+      }
+    },
+    {
+      "term": "tool",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You won't get it open without the right tool.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 44
+            }
+          ],
+          "id": "050f6f9f-5525-57d7-a2ad-c6076958cff9",
+          "translations": {
+            "pl": "Bez odpowiedniego narzędzia tego nie odkręcisz.",
+            "es": "Sin la herramienta adecuada no lo abrirás.",
+            "de": "Ohne das richtige Werkzeug bekommst du es nicht auf.",
+            "fr": "Sans le bon outil, tu n'arriveras pas à l'ouvrir.",
+            "uk": "Без потрібного інструмента ти цього не відкрутиш."
+          }
+        }
+      ],
+      "id": "284d4950-2a0a-5c23-8c16-be5a09d96585",
+      "translations": {
+        "pl": "narzędzie",
+        "es": "herramienta",
+        "de": "Werkzeug",
+        "fr": "outil",
+        "uk": "інструмент"
+      }
+    },
+    {
+      "term": "hammer",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I borrowed a hammer from my neighbour.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 19
+            }
+          ],
+          "id": "9e36c451-962f-52bd-a200-852b01b1365c",
+          "translations": {
+            "pl": "Pożyczyłem od sąsiada młotek.",
+            "es": "Un vecino me ha dejado un martillo.",
+            "de": "Ich habe mir vom Nachbarn einen Hammer geliehen.",
+            "fr": "Un voisin m'a prêté un marteau.",
+            "uk": "Я позичив у сусіда молоток."
+          }
+        }
+      ],
+      "id": "a3e6ec4a-28ed-5041-9f0f-d0f839919189",
+      "translations": {
+        "pl": "młotek",
+        "es": "martillo",
+        "de": "Hammer",
+        "fr": "marteau",
+        "uk": "молоток"
+      }
+    },
+    {
+      "term": "nail",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The picture hangs from a single nail.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 36
+            }
+          ],
+          "id": "6c680607-2878-536d-be69-7a2b960927e9",
+          "translations": {
+            "pl": "Obraz wisi na jednym gwoździu.",
+            "es": "El cuadro cuelga de un solo clavo.",
+            "de": "Das Bild hängt an einem einzigen Nagel.",
+            "fr": "Le tableau tient par un seul clou.",
+            "uk": "Картина висить на одному цвяху."
+          }
+        }
+      ],
+      "id": "b3a8875d-2a8f-5c58-ae01-63f398ddef5f",
+      "translations": {
+        "pl": "gwóźdź",
+        "es": "clavo",
+        "de": "Nagel",
+        "fr": "clou",
+        "uk": "цвях"
+      }
+    },
+    {
+      "term": "screw",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I had one screw left after putting the wardrobe together.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 15
+            }
+          ],
+          "id": "ae1dbab5-5cd9-5d57-b5f4-e619ad90fef5",
+          "translations": {
+            "pl": "Po złożeniu szafy została mi jedna śruba.",
+            "es": "Monté el armario y me sobró un tornillo.",
+            "de": "Nach dem Aufbau des Schranks blieb eine Schraube übrig.",
+            "fr": "J'ai monté l'armoire et il me reste une vis.",
+            "uk": "Я зібрав шафу, і в мене лишився один гвинт."
+          }
+        }
+      ],
+      "id": "51d899a1-f90f-5423-9363-b3e17098813a",
+      "translations": {
+        "pl": "śruba",
+        "es": "tornillo",
+        "de": "Schraube",
+        "fr": "vis",
+        "uk": "гвинт"
+      }
+    },
+    {
+      "term": "screwdriver",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Pass me the smaller screwdriver.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 31
+            }
+          ],
+          "id": "4883a3c9-d0ff-5fc3-9924-556799c1023c",
+          "translations": {
+            "pl": "Podaj mi mniejszy śrubokręt.",
+            "es": "Pásame el destornillador más pequeño.",
+            "de": "Gib mir den kleineren Schraubenzieher.",
+            "fr": "Passe-moi le plus petit tournevis.",
+            "uk": "Подай мені меншу викрутку."
+          }
+        }
+      ],
+      "id": "4d569be4-a2fe-5a6a-8c76-e5ef25502ab8",
+      "translations": {
+        "pl": "śrubokręt",
+        "es": "destornillador",
+        "de": "Schraubenzieher",
+        "fr": "tournevis",
+        "uk": "викрутка"
+      }
+    },
+    {
+      "term": "ladder",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hold the ladder until I come down.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 15
+            }
+          ],
+          "id": "59c5dc20-4be7-5dc4-9bbb-876042a53126",
+          "translations": {
+            "pl": "Przytrzymaj drabinę, dopóki nie zejdę.",
+            "es": "Sujeta la escalera de mano hasta que baje.",
+            "de": "Halt die Leiter fest, bis ich unten bin.",
+            "fr": "Tiens l'échelle jusqu'à ce que je descende.",
+            "uk": "Притримай драбину, доки я не злізу."
+          }
+        }
+      ],
+      "id": "789fcb0b-8498-54aa-8b9e-97249076d9be",
+      "translations": {
+        "pl": "drabina",
+        "es": "escalera de mano",
+        "de": "Leiter",
+        "fr": "échelle",
+        "uk": "драбина"
+      }
+    },
+    {
+      "term": "light bulb",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The light bulb in the hall has gone.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 14
+            }
+          ],
+          "id": "264d2688-14f9-531f-8f51-366af08c7fbc",
+          "translations": {
+            "pl": "Przepaliła się żarówka w korytarzu.",
+            "es": "Se ha fundido la bombilla del pasillo.",
+            "de": "Die Glühbirne im Flur ist durchgebrannt.",
+            "fr": "L'ampoule du couloir a grillé.",
+            "uk": "У коридорі перегоріла лампочка."
+          }
+        }
+      ],
+      "id": "6f4529c8-68df-50f4-b739-8cce12b6e275",
+      "translations": {
+        "pl": "żarówka",
+        "es": "bombilla",
+        "de": "Glühbirne",
+        "fr": "ampoule",
+        "uk": "лампочка"
+      }
+    },
+    {
+      "term": "socket",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There isn't a single socket near the bed.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 27
+            }
+          ],
+          "id": "983a4dd4-aaa7-5253-a042-70b984982372",
+          "translations": {
+            "pl": "Przy łóżku nie ma ani jednego gniazdka.",
+            "es": "Cerca de la cama no hay ningún enchufe.",
+            "de": "Neben dem Bett gibt es keine einzige Steckdose.",
+            "fr": "Il n'y a aucune prise près du lit.",
+            "uk": "Біля ліжка немає жодної розетки."
+          }
+        }
+      ],
+      "id": "f6d56f9a-6a66-59e1-ad9f-e4e12764d714",
+      "translations": {
+        "pl": "gniazdko",
+        "es": "enchufe",
+        "de": "Steckdose",
+        "fr": "prise",
+        "uk": "розетка"
+      }
+    },
+    {
+      "term": "tap",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "All night I could hear the tap dripping.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 30
+            }
+          ],
+          "id": "fedc4f77-f3ca-5107-a3f8-e57bea141fea",
+          "translations": {
+            "pl": "Całą noc słyszałem, jak kapie kran.",
+            "es": "Toda la noche oí gotear el grifo.",
+            "de": "Die ganze Nacht hörte ich den Wasserhahn tropfen.",
+            "fr": "J'ai entendu le robinet goutter toute la nuit.",
+            "uk": "Усю ніч я чув, як крапає кран."
+          }
+        }
+      ],
+      "id": "bc32402b-effd-59c6-9c7a-401e021a3903",
+      "translations": {
+        "pl": "kran",
+        "es": "grifo",
+        "de": "Wasserhahn",
+        "fr": "robinet",
+        "uk": "кран"
+      }
+    },
+    {
+      "term": "pipe",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The cold made a pipe burst.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 20
+            }
+          ],
+          "id": "50c2a86f-dece-5ee6-8a74-1c12517cc9ec",
+          "translations": {
+            "pl": "Mróz sprawił, że pękła rura.",
+            "es": "Con las heladas reventó una tubería.",
+            "de": "Durch die Kälte ist ein Rohr geplatzt.",
+            "fr": "Un tuyau a éclaté à cause du gel.",
+            "uk": "Через мороз лопнула труба."
+          }
+        }
+      ],
+      "id": "a04dfdca-7b1e-52e9-aabd-392ad030c5be",
+      "translations": {
+        "pl": "rura",
+        "es": "tubería",
+        "de": "Rohr",
+        "fr": "tuyau",
+        "uk": "труба"
+      }
+    },
+    {
+      "term": "plumber",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The plumber promised to come before noon.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "0a67c025-9b63-5f3d-ae82-71511dcbc8c4",
+          "translations": {
+            "pl": "Hydraulik obiecał, że przyjdzie przed południem.",
+            "es": "Antes del mediodía vendrá el fontanero.",
+            "de": "Der Klempner hat versprochen, vormittags zu kommen.",
+            "fr": "Le plombier a promis de venir avant midi.",
+            "uk": "Сантехнік обіцяв прийти до полудня."
+          }
+        }
+      ],
+      "id": "b745b158-d69e-51ee-a069-281d7bf5c73a",
+      "translations": {
+        "pl": "hydraulik",
+        "es": "fontanero",
+        "de": "Klempner",
+        "fr": "plombier",
+        "uk": "сантехнік"
+      }
+    },
+    {
+      "term": "electrician",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Don't touch that, we'll call an electrician.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 32,
+              "endExclusive": 43
+            }
+          ],
+          "id": "a14f3c9f-89f9-50cc-814c-057b0259d096",
+          "translations": {
+            "pl": "Tego nie ruszaj, zadzwonimy po elektryka.",
+            "es": "No toques eso, llamaremos a un electricista.",
+            "de": "Fass das nicht an, wir rufen einen Elektriker.",
+            "fr": "N'y touche pas, on va appeler un électricien.",
+            "uk": "Не чіпай цього, ми викличемо електрика."
+          }
+        }
+      ],
+      "id": "de488c82-3f9f-5705-9751-83e8c65a23ab",
+      "translations": {
+        "pl": "elektryk",
+        "es": "electricista",
+        "de": "Elektriker",
+        "fr": "électricien",
+        "uk": "електрик"
+      }
+    },
+    {
+      "term": "paint",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We'd like to paint the bedroom green.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 18
+            }
+          ],
+          "id": "9c279ad8-0070-525c-9e19-b9b4527a084c",
+          "translations": {
+            "pl": "Chcielibyśmy pomalować sypialnię na zielono.",
+            "es": "Nos gustaría pintar de verde el dormitorio.",
+            "de": "Wir möchten das Schlafzimmer grün streichen.",
+            "fr": "Nous aimerions peindre la chambre en vert.",
+            "uk": "Ми хотіли б фарбувати спальню в зелений."
+          }
+        }
+      ],
+      "id": "b737ba0e-5974-532f-aa6b-f7d24341822d",
+      "translations": {
+        "pl": "malować (ściany)",
+        "es": "pintar",
+        "de": "streichen",
+        "fr": "peindre",
+        "uk": "фарбувати"
+      }
+    },
+    {
+      "term": "fix",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Do you know how to fix the sink or should I call someone?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 22
+            }
+          ],
+          "id": "b6da2cac-c964-521e-b97f-aa01dbc80a78",
+          "translations": {
+            "pl": "Umiesz naprawić zlew, czy mam kogoś wezwać?",
+            "es": "¿Sabes arreglar el lavabo o llamo a alguien?",
+            "de": "Kannst du das Waschbecken in Ordnung bringen?",
+            "fr": "Tu sais réparer le lavabo ou j'appelle quelqu'un ?",
+            "uk": "Ти вмієш полагодити раковину чи мені когось викликати?"
+          }
+        }
+      ],
+      "id": "284aeec2-dd7b-5237-9620-a06acfeb81a6",
+      "translations": {
+        "pl": "naprawić",
+        "es": "arreglar",
+        "de": "in Ordnung bringen",
+        "fr": "réparer",
+        "uk": "полагодити"
+      }
+    },
+    {
+      "term": "rent",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The rent has gone up since we moved in.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 8
+            }
+          ],
+          "id": "18e5bcd9-c452-5dc2-a4af-eb286e2e6f50",
+          "translations": {
+            "pl": "Czynsz wzrósł, odkąd się wprowadziliśmy.",
+            "es": "Desde que nos mudamos ha subido el alquiler.",
+            "de": "Die Miete ist gestiegen, seit wir eingezogen sind.",
+            "fr": "Le loyer a augmenté depuis notre arrivée.",
+            "uk": "Відколи ми заселилися, орендна плата зросла."
+          }
+        }
+      ],
+      "id": "0a0de7e5-625f-542d-9d22-9fb8d2648779",
+      "translations": {
+        "pl": "czynsz",
+        "es": "alquiler",
+        "de": "Miete",
+        "fr": "loyer",
+        "uk": "орендна плата"
+      }
+    },
+    {
+      "term": "landlord",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The landlord doesn't allow dogs.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 12
+            }
+          ],
+          "id": "0a2e3885-2b40-5121-b20a-d63eb837db32",
+          "translations": {
+            "pl": "Właściciel mieszkania nie pozwala na psy.",
+            "es": "No permite perros el casero.",
+            "de": "Der Vermieter erlaubt keine Hunde.",
+            "fr": "Le propriétaire n'accepte pas les chiens.",
+            "uk": "Орендодавець не дозволяє собак."
+          }
+        }
+      ],
+      "id": "7971dcbe-1938-532e-9a70-048132253af4",
+      "translations": {
+        "pl": "właściciel mieszkania",
+        "es": "casero",
+        "de": "Vermieter",
+        "fr": "propriétaire",
+        "uk": "орендодавець"
+      }
+    },
+    {
+      "term": "flatmate",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We're looking for a flatmate who doesn't smoke.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 28
+            }
+          ],
+          "id": "ccae981d-1021-528a-88d7-f1b88cd71e19",
+          "translations": {
+            "pl": "Szukamy współlokatora, który nie pali.",
+            "es": "Buscamos un compañero de piso que no fume.",
+            "de": "Wir suchen einen Mitbewohner, der nicht raucht.",
+            "fr": "Nous cherchons un colocataire qui ne fume pas.",
+            "uk": "Ми шукаємо співмешканця, який не курить."
+          }
+        }
+      ],
+      "id": "cf0c488f-a2e4-5a35-b289-76c78b75176b",
+      "translations": {
+        "pl": "współlokator",
+        "es": "compañero de piso",
+        "de": "Mitbewohner",
+        "fr": "colocataire",
+        "uk": "співмешканець"
+      }
+    },
+    {
+      "term": "moving house",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Six friends helped us with moving house.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 39
+            }
+          ],
+          "id": "c863b2cc-fdcb-5cd7-aa8e-77c6a26930f7",
+          "translations": {
+            "pl": "W przeprowadzce pomogło nam sześcioro przyjaciół.",
+            "es": "Seis amigos nos ayudaron con la mudanza.",
+            "de": "Sechs Freunde halfen uns beim Umzug.",
+            "fr": "Six amis nous ont aidés pour le déménagement.",
+            "uk": "З переїздом нам допомогли шестеро друзів."
+          }
+        }
+      ],
+      "id": "373225d4-ae1f-5833-86bc-17b566c8f9c4",
+      "translations": {
+        "pl": "przeprowadzka",
+        "es": "mudanza",
+        "de": "Umzug",
+        "fr": "déménagement",
+        "uk": "переїзд"
+      }
+    },
+    {
+      "term": "heating",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Turn up the heating, the children are cold.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 19
+            }
+          ],
+          "id": "c9ed60da-34fa-5b5e-a219-2835166cc12f",
+          "translations": {
+            "pl": "Podkręć ogrzewanie, bo dzieci marzną.",
+            "es": "Sube la calefacción, que los niños tienen frío.",
+            "de": "Dreh die Heizung auf, die Kinder frieren.",
+            "fr": "Monte le chauffage, les enfants ont froid.",
+            "uk": "Зроби опалення сильнішим, бо діти мерзнуть."
+          }
+        }
+      ],
+      "id": "a1084996-185e-581b-9281-4049472d9f65",
+      "translations": {
+        "pl": "ogrzewanie",
+        "es": "calefacción",
+        "de": "Heizung",
+        "fr": "chauffage",
+        "uk": "опалення"
+      }
+    },
+    {
+      "term": "noise",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The neighbours complain about the noise from the bar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 39
+            }
+          ],
+          "id": "5a4f82ae-b673-591d-8924-cef2054642e5",
+          "translations": {
+            "pl": "Sąsiedzi skarżą się na hałas z baru.",
+            "es": "Los vecinos protestan por el ruido del bar.",
+            "de": "Die Nachbarn beschweren sich über den Lärm aus der Bar.",
+            "fr": "Les voisins se plaignent du bruit du bar.",
+            "uk": "Сусіди скаржаться на шум із бару."
+          }
+        }
+      ],
+      "id": "965cb4d8-0fca-5ef0-a38e-806b089f9552",
+      "translations": {
+        "pl": "hałas",
+        "es": "ruido",
+        "de": "Lärm",
+        "fr": "bruit",
+        "uk": "шум"
+      }
+    },
+    {
+      "term": "pet",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A pet is a responsibility for years.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 5
+            }
+          ],
+          "id": "20c527d5-06d6-53b5-9c0d-e3d933da7607",
+          "translations": {
+            "pl": "Zwierzę domowe to odpowiedzialność na lata.",
+            "es": "Una mascota es una responsabilidad para muchos años.",
+            "de": "Ein Haustier bedeutet Verantwortung für viele Jahre.",
+            "fr": "Un animal de compagnie, c'est une responsabilité pour des années.",
+            "uk": "Домашній улюбленець — це відповідальність на роки."
+          }
+        }
+      ],
+      "id": "c19f8cc9-06bd-564d-80c1-75f1874e537d",
+      "translations": {
+        "pl": "zwierzę domowe",
+        "es": "mascota",
+        "de": "Haustier",
+        "fr": "animal de compagnie",
+        "uk": "домашній улюбленець"
+      }
+    },
+    {
+      "term": "rent out",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In summer they want to rent out their flat to tourists.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 31
+            }
+          ],
+          "id": "4d0a108d-5eed-5540-8490-e15dba1fc365",
+          "translations": {
+            "pl": "Latem chcą wynajmować mieszkanie turystom.",
+            "es": "En verano quieren alquilar su piso a turistas.",
+            "de": "Im Sommer wollen sie ihre Wohnung an Touristen vermieten.",
+            "fr": "En été, ils veulent louer leur appartement à des touristes.",
+            "uk": "Улітку вони хочуть здавати квартиру в оренду туристам."
+          }
+        }
+      ],
+      "id": "5e9e7990-55b1-58e8-b3a1-039ad8266801",
+      "translations": {
+        "pl": "wynajmować",
+        "es": "alquilar",
+        "de": "vermieten",
+        "fr": "louer",
+        "uk": "здавати в оренду"
+      }
+    }
+  ]
+}

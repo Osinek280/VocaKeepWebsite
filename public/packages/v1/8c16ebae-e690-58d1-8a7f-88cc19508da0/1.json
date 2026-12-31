@@ -1,0 +1,1450 @@
+{
+  "packageId": "8c16ebae-e690-58d1-8a7f-88cc19508da0",
+  "sourceLanguage": "pt",
+  "translationLanguages": ["pl", "en", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "a economia",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A economia do país depende do turismo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 10
+            }
+          ],
+          "id": "06634626-1ddc-59d6-98c5-3c31dc9038fe",
+          "translations": {
+            "pl": "Gospodarka kraju opiera się na turystyce.",
+            "en": "The country's economy depends on tourism.",
+            "es": "La economía del país depende del turismo.",
+            "de": "Die Wirtschaft des Landes hängt vom Tourismus ab.",
+            "fr": "L'économie du pays dépend du tourisme.",
+            "uk": "Економіка країни залежить від туризму."
+          }
+        }
+      ],
+      "id": "51246633-c6d9-514b-a798-dbc40d345249",
+      "translations": {
+        "pl": "gospodarka",
+        "en": "economy",
+        "es": "economía",
+        "de": "Wirtschaft",
+        "fr": "économie",
+        "uk": "економіка"
+      }
+    },
+    {
+      "term": "o empréstimo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O banco recusou-lhes um empréstimo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 34
+            }
+          ],
+          "id": "3696a09a-6c04-5fad-aefd-1dc2b3787bac",
+          "translations": {
+            "pl": "Bank odmówił im kredytu.",
+            "en": "The bank refused them a loan.",
+            "es": "El banco les negó un préstamo.",
+            "de": "Die Bank verweigerte ihnen einen Kredit.",
+            "fr": "La banque leur a refusé un prêt.",
+            "uk": "Банк відмовив їм у кредиті."
+          }
+        }
+      ],
+      "id": "4423448e-b41b-5a4c-8b1f-ff28ae5eed8f",
+      "translations": {
+        "pl": "kredyt",
+        "en": "loan",
+        "es": "préstamo",
+        "de": "Kredit",
+        "fr": "prêt",
+        "uk": "кредит"
+      }
+    },
+    {
+      "term": "a hipoteca",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ainda lhes faltam vinte e cinco anos de hipoteca.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 48
+            }
+          ],
+          "id": "a0829561-a64b-50f3-84d5-ab300b185de1",
+          "translations": {
+            "pl": "Będą spłacać kredyt hipoteczny jeszcze przez dwadzieścia pięć lat.",
+            "en": "They'll be paying off their mortgage for another twenty-five years.",
+            "es": "Todavía les quedan veinticinco años de hipoteca.",
+            "de": "Sie müssen ihre Hypothek noch fünfundzwanzig Jahre abzahlen.",
+            "fr": "Il leur reste encore vingt-cinq ans d'hypothèque.",
+            "uk": "Їм ще двадцять п'ять років виплачувати іпотеку."
+          }
+        }
+      ],
+      "id": "386a8ee3-55d4-52ac-981c-50dbbdef6912",
+      "translations": {
+        "pl": "kredyt hipoteczny",
+        "en": "mortgage",
+        "es": "hipoteca",
+        "de": "Hypothek",
+        "fr": "hypothèque",
+        "uk": "іпотека"
+      }
+    },
+    {
+      "term": "a dívida",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Herdaram a casa juntamente com uma dívida enorme.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 41
+            }
+          ],
+          "id": "1ecd4098-3608-51f1-832a-73a434b8711c",
+          "translations": {
+            "pl": "Odziedziczyli dom razem z długiem.",
+            "en": "They inherited the house along with a debt.",
+            "es": "Heredaron la casa junto con una deuda enorme.",
+            "de": "Sie erbten das Haus samt einer hohen Schuld.",
+            "fr": "Ils ont hérité de la maison et d'une énorme dette.",
+            "uk": "Вони успадкували будинок разом із боргом."
+          }
+        }
+      ],
+      "id": "887a77ba-a045-531d-b1ba-baeba0ab049c",
+      "translations": {
+        "pl": "dług",
+        "en": "debt",
+        "es": "deuda",
+        "de": "Schuld",
+        "fr": "dette",
+        "uk": "борг"
+      }
+    },
+    {
+      "term": "o imposto",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Anunciaram um imposto novo sobre os iates de luxo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 21
+            }
+          ],
+          "id": "d2d56fef-d7e0-55d9-9494-2e4eb9291c33",
+          "translations": {
+            "pl": "Rząd zapowiedział nowy podatek od luksusowych jachtów.",
+            "en": "The government has announced a new tax on luxury yachts.",
+            "es": "Anunciaron un impuesto nuevo sobre los yates de lujo.",
+            "de": "Man kündigte eine neue Steuer auf Luxusjachten an.",
+            "fr": "On a annoncé un nouvel impôt sur les yachts de luxe.",
+            "uk": "Уряд оголосив про новий податок на розкішні яхти."
+          }
+        }
+      ],
+      "id": "4a7e3209-7a24-5893-91cd-8c713db9b071",
+      "translations": {
+        "pl": "podatek",
+        "en": "tax",
+        "es": "impuesto",
+        "de": "Steuer",
+        "fr": "impôt",
+        "uk": "податок"
+      }
+    },
+    {
+      "term": "a conta bancária",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoje abre-se uma conta bancária em cinco minutos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 31
+            }
+          ],
+          "id": "da6f6f8e-d753-533f-a2f9-a2eef411f8b5",
+          "translations": {
+            "pl": "Konto bankowe można dziś otworzyć w pięć minut.",
+            "en": "These days you can open a bank account in five minutes.",
+            "es": "Hoy se abre una cuenta bancaria en cinco minutos.",
+            "de": "Heute eröffnet man ein Bankkonto in fünf Minuten.",
+            "fr": "Aujourd'hui, on ouvre un compte bancaire en cinq minutes.",
+            "uk": "Сьогодні банківський рахунок відкривають за п'ять хвилин."
+          }
+        }
+      ],
+      "id": "d0513fd7-b58c-5354-a77b-0fa6cdc82612",
+      "translations": {
+        "pl": "konto bankowe",
+        "en": "bank account",
+        "es": "cuenta bancaria",
+        "de": "Bankkonto",
+        "fr": "compte bancaire",
+        "uk": "банківський рахунок"
+      }
+    },
+    {
+      "term": "as poupanças",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Investiu todas as suas poupanças no café.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 32
+            }
+          ],
+          "id": "7a0f6500-2ad2-593c-a038-bda37b645c3c",
+          "translations": {
+            "pl": "Wszystkie oszczędności włożyła w kawiarnię.",
+            "en": "She put all her savings into the café.",
+            "es": "Metió todos sus ahorros en la cafetería.",
+            "de": "Sie steckte alle ihre Ersparnisse in das Café.",
+            "fr": "Elle a mis toutes ses économies dans le café.",
+            "uk": "Вона вклала всі заощадження в кав'ярню."
+          }
+        }
+      ],
+      "id": "f1643fc2-11d6-5e62-8f38-cefa29b2476e",
+      "translations": {
+        "pl": "oszczędności",
+        "en": "savings",
+        "es": "ahorros",
+        "de": "Ersparnisse",
+        "fr": "économies",
+        "uk": "заощадження"
+      }
+    },
+    {
+      "term": "a taxa de juro",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Se subir a taxa de juro, muitas famílias terão problemas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 23
+            }
+          ],
+          "id": "536b4daa-62df-5c57-b020-2b33ee01af8d",
+          "translations": {
+            "pl": "Jeśli stopa procentowa wzrośnie, wiele rodzin będzie miało kłopoty.",
+            "en": "If the interest rate goes up, many families will be in trouble.",
+            "es": "Si sube el tipo de interés, muchas familias tendrán problemas.",
+            "de": "Wenn der Zinssatz steigt, bekommen viele Familien Probleme.",
+            "fr": "Si le taux d'intérêt augmente, beaucoup de familles auront des problèmes.",
+            "uk": "Якщо відсоткова ставка зросте, багато родин матимуть клопоти."
+          }
+        }
+      ],
+      "id": "b1352f55-2245-552d-b53d-5972c696bea7",
+      "translations": {
+        "pl": "stopa procentowa",
+        "en": "interest rate",
+        "es": "tipo de interés",
+        "de": "Zinssatz",
+        "fr": "taux d'intérêt",
+        "uk": "відсоткова ставка"
+      }
+    },
+    {
+      "term": "o orçamento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com as obras ultrapassaram o orçamento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 38
+            }
+          ],
+          "id": "b4e48d2c-27ee-59b0-a001-a79f131cb537",
+          "translations": {
+            "pl": "Remont przekroczył budżet o połowę.",
+            "en": "The renovation went fifty per cent over budget.",
+            "es": "Con la reforma superaron el presupuesto.",
+            "de": "Die Renovierung sprengte das Budget.",
+            "fr": "Les travaux ont dépassé le budget.",
+            "uk": "Ремонт перевищив бюджет наполовину."
+          }
+        }
+      ],
+      "id": "84d723f2-0d7d-54c6-bdc8-ef4ce0711017",
+      "translations": {
+        "pl": "budżet",
+        "en": "budget",
+        "es": "presupuesto",
+        "de": "Budget",
+        "fr": "budget",
+        "uk": "бюджет"
+      }
+    },
+    {
+      "term": "o investimento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não há melhor investimento do que a educação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 26
+            }
+          ],
+          "id": "ff5d1e9b-8a27-5bae-9a29-4732e244230f",
+          "translations": {
+            "pl": "Edukacja to najlepsza inwestycja.",
+            "en": "Education is the best investment.",
+            "es": "No hay mejor inversión que la educación.",
+            "de": "Bildung ist die beste Investition.",
+            "fr": "L'éducation est le meilleur investissement.",
+            "uk": "Освіта — найкраща інвестиція."
+          }
+        }
+      ],
+      "id": "b27adcd1-3407-584f-8e4c-3017c013e3d1",
+      "translations": {
+        "pl": "inwestycja",
+        "en": "investment",
+        "es": "inversión",
+        "de": "Investition",
+        "fr": "investissement",
+        "uk": "інвестиція"
+      }
+    },
+    {
+      "term": "o lucro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Gastaram todo o lucro em máquinas novas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "7b9db8ad-86a8-5f49-bff8-a75ef6cd48be",
+          "translations": {
+            "pl": "Zysk przeznaczyli na nowe maszyny.",
+            "en": "They spent the profit on new machines.",
+            "es": "Gastaron todo el beneficio en máquinas nuevas.",
+            "de": "Den Gewinn steckten sie in neue Maschinen.",
+            "fr": "Ils ont dépensé tout le bénéfice en nouvelles machines.",
+            "uk": "Прибуток вони витратили на нові машини."
+          }
+        }
+      ],
+      "id": "c52d70fa-8a6a-50f0-b137-03db1f8ecc8d",
+      "translations": {
+        "pl": "zysk",
+        "en": "profit",
+        "es": "beneficio",
+        "de": "Gewinn",
+        "fr": "bénéfice",
+        "uk": "прибуток"
+      }
+    },
+    {
+      "term": "a bolsa de valores",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com a notícia caiu a bolsa de valores.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 37
+            }
+          ],
+          "id": "db9dfc88-5576-5c04-9db4-2cba8e250103",
+          "translations": {
+            "pl": "Po tej wiadomości giełda gwałtownie spadła.",
+            "en": "The stock market fell sharply after the news.",
+            "es": "Con la noticia cayó la bolsa de valores.",
+            "de": "Nach dieser Nachricht brach die Börse ein.",
+            "fr": "À cette nouvelle, la bourse a chuté.",
+            "uk": "Після цієї новини біржа різко впала."
+          }
+        }
+      ],
+      "id": "429f0b61-71f0-5018-a289-08015a643cf4",
+      "translations": {
+        "pl": "giełda",
+        "en": "stock market",
+        "es": "bolsa de valores",
+        "de": "Börse",
+        "fr": "bourse",
+        "uk": "біржа"
+      }
+    },
+    {
+      "term": "a crise",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ninguém previu uma crise tão profunda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 19,
+              "endExclusive": 24
+            }
+          ],
+          "id": "3b7ec7be-5b01-5aa2-8840-52149199403f",
+          "translations": {
+            "pl": "Nikt nie przewidział tak głębokiego kryzysu.",
+            "en": "Nobody foresaw such a deep crisis.",
+            "es": "Nadie previó una crisis tan profunda.",
+            "de": "Niemand hatte eine so tiefe Krise vorhergesehen.",
+            "fr": "Personne n'avait prévu une crise aussi profonde.",
+            "uk": "Ніхто не передбачив такої глибокої кризи."
+          }
+        }
+      ],
+      "id": "9f125122-0a48-5d95-83d3-0d2fc7a35289",
+      "translations": {
+        "pl": "kryzys",
+        "en": "crisis",
+        "es": "crisis",
+        "de": "Krise",
+        "fr": "crise",
+        "uk": "криза"
+      }
+    },
+    {
+      "term": "o desemprego",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aos jovens afetou mais o desemprego.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 35
+            }
+          ],
+          "id": "fe6d5e99-1b64-5541-a6a0-c6bdd080d2f2",
+          "translations": {
+            "pl": "Bezrobocie najmocniej dotknęło młodych.",
+            "en": "Unemployment hit young people hardest.",
+            "es": "A los jóvenes les afectó más el paro.",
+            "de": "Die Arbeitslosigkeit traf die Jungen am härtesten.",
+            "fr": "Le chômage a surtout touché les jeunes.",
+            "uk": "Безробіття найдужче вдарило по молоді."
+          }
+        }
+      ],
+      "id": "3e934a0c-8352-580b-827c-de4bddec687c",
+      "translations": {
+        "pl": "bezrobocie",
+        "en": "unemployment",
+        "es": "paro",
+        "de": "Arbeitslosigkeit",
+        "fr": "chômage",
+        "uk": "безробіття"
+      }
+    },
+    {
+      "term": "o desempregado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O curso é gratuito para qualquer desempregado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 45
+            }
+          ],
+          "id": "60f32e81-e662-5631-96c0-7ac6f7cc1449",
+          "translations": {
+            "pl": "Kurs jest bezpłatny dla każdego bezrobotnego.",
+            "en": "The course is free for any unemployed person.",
+            "es": "El curso es gratuito para cualquier parado.",
+            "de": "Der Kurs ist gratis, auch wenn man Arbeitsloser ist.",
+            "fr": "Le cours est gratuit pour tout chômeur.",
+            "uk": "Курс безкоштовний, якщо ти безробітний."
+          }
+        }
+      ],
+      "id": "306b5d7a-dc8d-5970-89cf-7f932e493375",
+      "translations": {
+        "pl": "bezrobotny",
+        "en": "unemployed person",
+        "es": "parado",
+        "de": "Arbeitsloser",
+        "fr": "chômeur",
+        "uk": "безробітний"
+      }
+    },
+    {
+      "term": "a inflação",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Comeu-nos o aumento a inflação.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 30
+            }
+          ],
+          "id": "a687b9d0-05f1-5aed-a449-26ccab05ad2d",
+          "translations": {
+            "pl": "Inflacja zjadła nam całą podwyżkę.",
+            "en": "Inflation ate up our whole pay rise.",
+            "es": "Nos comió el aumento la inflación.",
+            "de": "Die Inflation hat unsere ganze Gehaltserhöhung aufgefressen.",
+            "fr": "L'inflation a mangé toute notre augmentation.",
+            "uk": "Інфляція з'їла все наше підвищення."
+          }
+        }
+      ],
+      "id": "0579066c-e505-5dd2-9542-50248c08e9a4",
+      "translations": {
+        "pl": "inflacja",
+        "en": "inflation",
+        "es": "inflación",
+        "de": "Inflation",
+        "fr": "inflation",
+        "uk": "інфляція"
+      }
+    },
+    {
+      "term": "a bolha especulativa",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Todos compravam casas até que rebentou a bolha especulativa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 41,
+              "endExclusive": 59
+            }
+          ],
+          "id": "cbd9da05-6af5-50aa-9e1f-1852039e417e",
+          "translations": {
+            "pl": "Wszyscy kupowali domy, aż pękła bańka spekulacyjna.",
+            "en": "Everyone was buying houses until the speculative bubble burst.",
+            "es": "Todos compraban pisos hasta que estalló la burbuja.",
+            "de": "Alle kauften Häuser, bis die Spekulationsblase platzte.",
+            "fr": "Tout le monde achetait des maisons jusqu'à ce que la bulle spéculative éclate.",
+            "uk": "Усі купували будинки, доки не луснула спекулятивна бульбашка."
+          }
+        }
+      ],
+      "id": "2e81083b-f741-51e2-ba7d-bf4573c57559",
+      "translations": {
+        "pl": "bańka spekulacyjna",
+        "en": "speculative bubble",
+        "es": "burbuja",
+        "de": "Spekulationsblase",
+        "fr": "bulle spéculative",
+        "uk": "спекулятивна бульбашка"
+      }
+    },
+    {
+      "term": "a falência",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A companhia aérea está à beira da falência.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 42
+            }
+          ],
+          "id": "be8bd81b-120a-5d6d-95b9-bd7ca07a9b96",
+          "translations": {
+            "pl": "Linia lotnicza jest na skraju bankructwa.",
+            "en": "The airline is on the verge of bankruptcy.",
+            "es": "La aerolínea está al borde de la quiebra.",
+            "de": "Die Fluggesellschaft steht kurz vor der Pleite.",
+            "fr": "La compagnie aérienne est au bord de la faillite.",
+            "uk": "Авіакомпанія на межі банкрутства."
+          }
+        }
+      ],
+      "id": "ce22a24f-15ec-50e7-95a3-233e45c7a58a",
+      "translations": {
+        "pl": "bankructwo",
+        "en": "bankruptcy",
+        "es": "quiebra",
+        "de": "Pleite",
+        "fr": "faillite",
+        "uk": "банкрутство"
+      }
+    },
+    {
+      "term": "os cortes",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Os médicos protestam contra os cortes.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 31,
+              "endExclusive": 37
+            }
+          ],
+          "id": "7fef4a51-fa5b-5ede-b2fa-7618eae0eb5c",
+          "translations": {
+            "pl": "Lekarze protestują przeciwko cięciom w szpitalach.",
+            "en": "Doctors are protesting against spending cuts in hospitals.",
+            "es": "Los médicos protestan contra los recortes.",
+            "de": "Ärzte protestieren gegen die Kürzungen in Krankenhäusern.",
+            "fr": "Les médecins protestent contre les coupes budgétaires.",
+            "uk": "Лікарі протестують проти скорочення витрат у лікарнях."
+          }
+        }
+      ],
+      "id": "31979474-d902-5de7-ba97-2ca88b8f5609",
+      "translations": {
+        "pl": "cięcia",
+        "en": "spending cuts",
+        "es": "recortes",
+        "de": "Kürzungen",
+        "fr": "coupes budgétaires",
+        "uk": "скорочення витрат"
+      }
+    },
+    {
+      "term": "o despejo",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Os vizinhos juntaram-se para impedir um despejo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 40,
+              "endExclusive": 47
+            }
+          ],
+          "id": "7d1c3f0d-da9f-55e8-a4d2-42bf601d6c5f",
+          "translations": {
+            "pl": "Sąsiedzi zebrali się, żeby powstrzymać eksmisję.",
+            "en": "The neighbours gathered to stop the eviction.",
+            "es": "Los vecinos se reunieron para impedir un desahucio.",
+            "de": "Die Nachbarn versammelten sich, um eine Zwangsräumung zu verhindern.",
+            "fr": "Les voisins se sont réunis pour empêcher une expulsion.",
+            "uk": "Сусіди зібралися, щоб зупинити виселення."
+          }
+        }
+      ],
+      "id": "81c5de55-4d6b-5b23-9bf6-92974ea3def0",
+      "translations": {
+        "pl": "eksmisja",
+        "en": "eviction",
+        "es": "desahucio",
+        "de": "Zwangsräumung",
+        "fr": "expulsion",
+        "uk": "виселення"
+      }
+    },
+    {
+      "term": "a pobreza",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Uma em cada cinco crianças vive na pobreza.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 42
+            }
+          ],
+          "id": "ddba1cae-7fe1-5b64-b6ad-bba3fb16afa9",
+          "translations": {
+            "pl": "Jedno na pięcioro dzieci żyje w ubóstwie.",
+            "en": "One in five children lives in poverty.",
+            "es": "Uno de cada cinco niños vive en la pobreza.",
+            "de": "Jedes fünfte Kind lebt in Armut.",
+            "fr": "Un enfant sur cinq vit dans la pauvreté.",
+            "uk": "Кожна п'ята дитина живе в бідності."
+          }
+        }
+      ],
+      "id": "96b928ad-f2e3-5f47-b31b-72202c7974f7",
+      "translations": {
+        "pl": "ubóstwo",
+        "en": "poverty",
+        "es": "pobreza",
+        "de": "Armut",
+        "fr": "pauvreté",
+        "uk": "бідність"
+      }
+    },
+    {
+      "term": "a corrupção",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Uma jornalista denunciou um caso de corrupção.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 36,
+              "endExclusive": 45
+            }
+          ],
+          "id": "767379ac-8b4a-5b6a-9d38-aac8128e46eb",
+          "translations": {
+            "pl": "Dziennikarka ujawniła korupcję w ratuszu.",
+            "en": "A journalist exposed corruption at the town hall.",
+            "es": "Una periodista destapó un caso de corrupción.",
+            "de": "Eine Journalistin deckte Korruption im Rathaus auf.",
+            "fr": "Une journaliste a révélé une affaire de corruption.",
+            "uk": "Журналістка викрила корупцію в ратуші."
+          }
+        }
+      ],
+      "id": "3357332a-4576-5bae-9f26-c8cecabad67b",
+      "translations": {
+        "pl": "korupcja",
+        "en": "corruption",
+        "es": "corrupción",
+        "de": "Korruption",
+        "fr": "corruption",
+        "uk": "корупція"
+      }
+    },
+    {
+      "term": "o subsídio de desemprego",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Recebe um subsídio de desemprego que mal chega para a renda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 10,
+              "endExclusive": 32
+            }
+          ],
+          "id": "5306a77a-515a-56c5-b677-d25db4b4da13",
+          "translations": {
+            "pl": "Zasiłek wystarcza mu ledwie na czynsz.",
+            "en": "His unemployment benefit barely covers the rent.",
+            "es": "Cobra un subsidio de desempleo que apenas cubre el alquiler.",
+            "de": "Sein Arbeitslosengeld reicht kaum für die Miete.",
+            "fr": "Son allocation chômage couvre à peine le loyer.",
+            "uk": "Допомоги з безробіття йому ледве вистачає на оренду."
+          }
+        }
+      ],
+      "id": "55633126-68d6-54d3-a8c5-d641bbb48884",
+      "translations": {
+        "pl": "zasiłek",
+        "en": "unemployment benefit",
+        "es": "subsidio de desempleo",
+        "de": "Arbeitslosengeld",
+        "fr": "allocation chômage",
+        "uk": "допомога з безробіття"
+      }
+    },
+    {
+      "term": "a descida",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A descida das vendas surpreendeu os especialistas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 2,
+              "endExclusive": 9
+            }
+          ],
+          "id": "45e4a307-0428-510a-a426-d52fdc6b1850",
+          "translations": {
+            "pl": "Spadek sprzedaży zaskoczył wszystkich ekspertów.",
+            "en": "The sharp drop in sales surprised all the experts.",
+            "es": "La caída de las ventas sorprendió a los expertos.",
+            "de": "Der Rückgang der Verkäufe überraschte alle Experten.",
+            "fr": "La baisse des ventes a surpris tous les experts.",
+            "uk": "Спад продажів здивував усіх експертів."
+          }
+        }
+      ],
+      "id": "d942ea0d-b5db-50ea-a788-d448be5920d2",
+      "translations": {
+        "pl": "spadek",
+        "en": "sharp drop",
+        "es": "caída",
+        "de": "Rückgang",
+        "fr": "baisse",
+        "uk": "спад"
+      }
+    },
+    {
+      "term": "a retoma",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Às vilas ainda não chegou a retoma.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 28,
+              "endExclusive": 34
+            }
+          ],
+          "id": "edfd65c0-7459-553f-b1de-392a1bbfee96",
+          "translations": {
+            "pl": "Ożywienie gospodarcze nie dotarło jeszcze do małych miast.",
+            "en": "The recovery hasn't reached small towns yet.",
+            "es": "A los pueblos aún no ha llegado la recuperación.",
+            "de": "Der Aufschwung hat die Kleinstädte noch nicht erreicht.",
+            "fr": "La reprise n'a pas encore atteint les petites villes.",
+            "uk": "Пожвавлення ще не дійшло до малих міст."
+          }
+        }
+      ],
+      "id": "3f3e69c6-0963-5462-8dbe-c2824f040d2b",
+      "translations": {
+        "pl": "ożywienie gospodarcze",
+        "en": "recovery",
+        "es": "recuperación",
+        "de": "Aufschwung",
+        "fr": "reprise",
+        "uk": "пожвавлення"
+      }
+    },
+    {
+      "term": "o empresário",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "O jovem empresário começou na garagem dos pais.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 18
+            }
+          ],
+          "id": "98972766-89e6-53bb-aa84-e4702c40fc4e",
+          "translations": {
+            "pl": "Młody przedsiębiorca zaczynał w garażu rodziców.",
+            "en": "The young entrepreneur started out in his parents' garage.",
+            "es": "El joven empresario empezó en el garaje de sus padres.",
+            "de": "Der junge Unternehmer fing in der Garage seiner Eltern an.",
+            "fr": "Le jeune entrepreneur a débuté dans le garage de ses parents.",
+            "uk": "Молодий підприємець починав у гаражі батьків."
+          }
+        }
+      ],
+      "id": "94da4f2a-f8a3-57eb-a62e-9f4a43b36a86",
+      "translations": {
+        "pl": "przedsiębiorca",
+        "en": "entrepreneur",
+        "es": "empresario",
+        "de": "Unternehmer",
+        "fr": "entrepreneur",
+        "uk": "підприємець"
+      }
+    },
+    {
+      "term": "a concorrência",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De um dia para o outro baixou os preços a concorrência.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 42,
+              "endExclusive": 54
+            }
+          ],
+          "id": "e8e1895f-eca9-59b6-b5a5-0fe92fbd0c8b",
+          "translations": {
+            "pl": "Konkurencja obniżyła ceny z dnia na dzień.",
+            "en": "Our competitors cut their prices overnight.",
+            "es": "De un día para otro bajó los precios la competencia.",
+            "de": "Die Konkurrenz senkte über Nacht die Preise.",
+            "fr": "La concurrence a baissé ses prix du jour au lendemain.",
+            "uk": "Конкуренція знизила ціни за одну ніч."
+          }
+        }
+      ],
+      "id": "0adca171-77b5-54d4-a809-589b3e7321bd",
+      "translations": {
+        "pl": "konkurencja",
+        "en": "competitors",
+        "es": "competencia",
+        "de": "Konkurrenz",
+        "fr": "concurrence",
+        "uk": "конкуренція"
+      }
+    },
+    {
+      "term": "o consumidor",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Todo o consumidor tem o direito de saber a origem de um produto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 17
+            }
+          ],
+          "id": "7afe3796-5a66-5758-abf2-e2f840dedd4f",
+          "translations": {
+            "pl": "Konsument ma prawo wiedzieć, skąd pochodzi produkt.",
+            "en": "The consumer has a right to know where a product comes from.",
+            "es": "Todo consumidor tiene derecho a saber el origen de un producto.",
+            "de": "Jeder Verbraucher darf wissen, woher ein Produkt kommt.",
+            "fr": "Tout consommateur a le droit de connaître l'origine d'un produit.",
+            "uk": "Споживач має право знати, звідки походить товар."
+          }
+        }
+      ],
+      "id": "f25c55b6-f901-57d7-a091-83d93a307000",
+      "translations": {
+        "pl": "konsument",
+        "en": "consumer",
+        "es": "consumidor",
+        "de": "Verbraucher",
+        "fr": "consommateur",
+        "uk": "споживач"
+      }
+    },
+    {
+      "term": "a fábrica",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Quando fechou a fábrica, a vila ficou vazia.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "cc1eb247-0760-5e03-8b31-2431b4538bf7",
+          "translations": {
+            "pl": "Kiedy zamknięto fabrykę, miasto opustoszało.",
+            "en": "When the factory closed, the town emptied.",
+            "es": "Cuando cerró la fábrica, el pueblo se vació.",
+            "de": "Als die Fabrik schloss, leerte sich die Stadt.",
+            "fr": "Quand l'usine a fermé, la ville s'est vidée.",
+            "uk": "Коли закрили фабрику, місто спорожніло."
+          }
+        }
+      ],
+      "id": "ecb3f9af-fe3b-56ed-98db-477872b95e1f",
+      "translations": {
+        "pl": "fabryka",
+        "en": "factory",
+        "es": "fábrica",
+        "de": "Fabrik",
+        "fr": "usine",
+        "uk": "фабрика"
+      }
+    },
+    {
+      "term": "a indústria",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A região vive da indústria automóvel.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 26
+            }
+          ],
+          "id": "51447736-a715-518a-a61a-0616f394654c",
+          "translations": {
+            "pl": "Region żyje z przemysłu samochodowego.",
+            "en": "The region lives off the car industry.",
+            "es": "La región vive de la industria del automóvil.",
+            "de": "Die Region lebt von der Industrie.",
+            "fr": "La région vit de l'industrie automobile.",
+            "uk": "Регіон живе з автомобільної промисловості."
+          }
+        }
+      ],
+      "id": "3e0b83fc-b398-5058-91dd-87ad14d74a6d",
+      "translations": {
+        "pl": "przemysł",
+        "en": "industry",
+        "es": "industria",
+        "de": "Industrie",
+        "fr": "industrie",
+        "uk": "промисловість"
+      }
+    },
+    {
+      "term": "a agricultura",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sem água não tem futuro a agricultura.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 37
+            }
+          ],
+          "id": "66b1cdf1-ce11-5cbd-a2e7-60cae39b360a",
+          "translations": {
+            "pl": "Bez wody rolnictwo nie ma tu przyszłości.",
+            "en": "Without water, agriculture has no future here.",
+            "es": "Sin agua no tiene futuro la agricultura.",
+            "de": "Ohne Wasser hat die Landwirtschaft hier keine Zukunft.",
+            "fr": "Sans eau, l'agriculture n'a pas d'avenir ici.",
+            "uk": "Без води сільське господарство не має тут майбутнього."
+          }
+        }
+      ],
+      "id": "65ba4261-238f-5b7a-a6f8-dfb972a41c74",
+      "translations": {
+        "pl": "rolnictwo",
+        "en": "agriculture",
+        "es": "agricultura",
+        "de": "Landwirtschaft",
+        "fr": "agriculture",
+        "uk": "сільське господарство"
+      }
+    },
+    {
+      "term": "o comércio",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Com o comércio de especiarias enriqueceu a cidade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "1fb74480-7c87-5ccb-836f-7db1beff691f",
+          "translations": {
+            "pl": "Handel przyprawami uczynił miasto bogatym.",
+            "en": "The spice trade made the city rich.",
+            "es": "Con el comercio de especias se enriqueció la ciudad.",
+            "de": "Der Handel mit Gewürzen machte die Stadt reich.",
+            "fr": "Le commerce des épices a enrichi la ville.",
+            "uk": "Торгівля прянощами збагатила місто."
+          }
+        }
+      ],
+      "id": "0547705d-f190-51ef-a910-61d370016130",
+      "translations": {
+        "pl": "handel",
+        "en": "trade",
+        "es": "comercio",
+        "de": "Handel",
+        "fr": "commerce",
+        "uk": "торгівля"
+      }
+    },
+    {
+      "term": "os imóveis",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Fez uma fortuna com imóveis.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 27
+            }
+          ],
+          "id": "52e5cf3c-d5de-581a-8cb1-9553696ba7ad",
+          "translations": {
+            "pl": "Zbiła fortunę na nieruchomościach.",
+            "en": "She made a fortune in real estate.",
+            "es": "Hizo una fortuna con bienes inmuebles.",
+            "de": "Mit Immobilien machte sie ein Vermögen.",
+            "fr": "Elle a fait fortune dans l'immobilier.",
+            "uk": "Вона збила статок на нерухомості."
+          }
+        }
+      ],
+      "id": "1a81b6a9-0f4e-5605-9879-2acb791931be",
+      "translations": {
+        "pl": "nieruchomości",
+        "en": "real estate",
+        "es": "bienes inmuebles",
+        "de": "Immobilien",
+        "fr": "immobilier",
+        "uk": "нерухомість"
+      }
+    },
+    {
+      "term": "as matérias-primas",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Num ano duplicou o preço das matérias-primas.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 44
+            }
+          ],
+          "id": "22894a7f-f300-5268-b171-dea3e146bdd8",
+          "translations": {
+            "pl": "Ceny surowców podwoiły się w rok.",
+            "en": "The price of raw materials doubled in a year.",
+            "es": "En un año se duplicó el precio de las materias primas.",
+            "de": "Die Preise für Rohstoffe haben sich in einem Jahr verdoppelt.",
+            "fr": "Le prix des matières premières a doublé en un an.",
+            "uk": "Ціни на сировину за рік подвоїлися."
+          }
+        }
+      ],
+      "id": "1216543d-4be5-5852-ba0e-ce647df0e874",
+      "translations": {
+        "pl": "surowce",
+        "en": "raw materials",
+        "es": "materias primas",
+        "de": "Rohstoffe",
+        "fr": "matières premières",
+        "uk": "сировина"
+      }
+    },
+    {
+      "term": "investir",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Não convém investir dinheiro que não podes perder.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 19
+            }
+          ],
+          "id": "044805d9-4aba-5186-aba0-ca37eee7b8aa",
+          "translations": {
+            "pl": "Nie należy inwestować pieniędzy, na których stratę nas nie stać.",
+            "en": "You shouldn't invest money you can't afford to lose.",
+            "es": "No conviene invertir dinero que no puedes perder.",
+            "de": "Man sollte kein Geld investieren, das man braucht.",
+            "fr": "Il ne faut pas investir l'argent qu'on ne peut pas perdre.",
+            "uk": "Не варто інвестувати гроші, які боїшся втратити."
+          }
+        }
+      ],
+      "id": "29fd29c9-c444-54e6-8140-b9a6e700db5b",
+      "translations": {
+        "pl": "inwestować",
+        "en": "invest",
+        "es": "invertir",
+        "de": "investieren",
+        "fr": "investir",
+        "uk": "інвестувати"
+      }
+    },
+    {
+      "term": "emprestar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nunca quis emprestar dinheiro à família.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 20
+            }
+          ],
+          "id": "67aadb87-34aa-597b-9c23-4b0269a04a51",
+          "translations": {
+            "pl": "Nigdy nie chciał pożyczać pieniędzy krewnym.",
+            "en": "He never wanted to lend money to relatives.",
+            "es": "Nunca quiso prestar dinero a la familia.",
+            "de": "Er wollte Verwandten nie Geld leihen.",
+            "fr": "Il n'a jamais voulu prêter de l'argent à sa famille.",
+            "uk": "Він ніколи не хотів позичати гроші родичам."
+          }
+        }
+      ],
+      "id": "fc7718fb-8a6d-57e6-b762-49375d05573e",
+      "translations": {
+        "pl": "pożyczać (komuś)",
+        "en": "lend",
+        "es": "prestar",
+        "de": "leihen",
+        "fr": "prêter",
+        "uk": "позичати"
+      }
+    },
+    {
+      "term": "dever",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Detesto dever dinheiro aos amigos.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 8,
+              "endExclusive": 13
+            }
+          ],
+          "id": "e3511e9b-2c40-5948-b2a8-b6f5c7345644",
+          "translations": {
+            "pl": "Nie znoszę być komuś winnym pieniędzy.",
+            "en": "I hate to owe people money.",
+            "es": "Odio deber dinero a los amigos.",
+            "de": "Ich hasse es, jemandem Geld zu schulden.",
+            "fr": "Je déteste devoir de l'argent à mes amis.",
+            "uk": "Не люблю бути винним гроші друзям."
+          }
+        }
+      ],
+      "id": "7a079ce3-a838-519f-91cc-ffad05c15c58",
+      "translations": {
+        "pl": "być winnym (pieniądze)",
+        "en": "owe",
+        "es": "deber",
+        "de": "schulden",
+        "fr": "devoir",
+        "uk": "бути винним"
+      }
+    },
+    {
+      "term": "exportar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Começaram a exportar azeite para o Japão.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 20
+            }
+          ],
+          "id": "62707657-f004-56ac-bd8b-d488515088fa",
+          "translations": {
+            "pl": "Zaczęli eksportować oliwę do Japonii.",
+            "en": "They've started to export olive oil to Japan.",
+            "es": "Han empezado a exportar aceite a Japón.",
+            "de": "Sie haben begonnen, Olivenöl nach Japan zu exportieren.",
+            "fr": "Ils ont commencé à exporter de l'huile d'olive au Japon.",
+            "uk": "Вони почали експортувати олію до Японії."
+          }
+        }
+      ],
+      "id": "dc2bc292-d2c0-547f-a603-f0f3141957f3",
+      "translations": {
+        "pl": "eksportować",
+        "en": "export",
+        "es": "exportar",
+        "de": "exportieren",
+        "fr": "exporter",
+        "uk": "експортувати"
+      }
+    },
+    {
+      "term": "aumentar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Espera-se que os preços voltem a aumentar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 41
+            }
+          ],
+          "id": "309424f2-fa22-5f5a-a4b6-a1b37b961b39",
+          "translations": {
+            "pl": "Oczekuje się, że ceny dalej będą wzrastać.",
+            "en": "Prices are expected to increase further.",
+            "es": "Se espera que los precios vuelvan a aumentar.",
+            "de": "Die Preise dürften weiter steigen.",
+            "fr": "Les prix devraient encore augmenter.",
+            "uk": "Очікується, що ціни й далі будуть збільшуватися."
+          }
+        }
+      ],
+      "id": "b96bdcda-4037-528b-b707-f2aa0247292b",
+      "translations": {
+        "pl": "wzrastać",
+        "en": "increase",
+        "es": "aumentar",
+        "de": "steigen",
+        "fr": "augmenter",
+        "uk": "збільшуватися"
+      }
+    }
+  ]
+}

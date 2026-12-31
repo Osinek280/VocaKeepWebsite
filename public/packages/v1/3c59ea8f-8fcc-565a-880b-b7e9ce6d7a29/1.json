@@ -1,0 +1,1337 @@
+{
+  "packageId": "3c59ea8f-8fcc-565a-880b-b7e9ce6d7a29",
+  "sourceLanguage": "en",
+  "translationLanguages": ["pl", "es", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "table for two",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Do you have a table for two?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 27
+            }
+          ],
+          "id": "3456adaf-4a03-525a-8ab4-c1af28100f9d",
+          "translations": {
+            "pl": "Czy jest wolny stolik na dwie osoby?",
+            "es": "¿Tienen una mesa para dos?",
+            "de": "Haben Sie einen Tisch für zwei?",
+            "fr": "Vous avez une table pour deux ?",
+            "uk": "У вас є столик на двох?"
+          }
+        }
+      ],
+      "id": "c4f2cd67-7677-5328-b419-41ecdb087427",
+      "translations": {
+        "pl": "stolik na dwie osoby",
+        "es": "mesa para dos",
+        "de": "Tisch für zwei",
+        "fr": "table pour deux",
+        "uk": "столик на двох"
+      }
+    },
+    {
+      "term": "menu",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Could you bring us the menu in English?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 27
+            }
+          ],
+          "id": "3bc32fa0-07ac-5d56-b7ea-3dca289e59ec",
+          "translations": {
+            "pl": "Czy mogłaby pani przynieść menu po angielsku?",
+            "es": "¿Nos podría traer la carta en inglés?",
+            "de": "Könnten Sie uns die Speisekarte auf Englisch bringen?",
+            "fr": "Vous pourriez nous apporter la carte en anglais ?",
+            "uk": "Ви могли б принести нам меню англійською?"
+          }
+        }
+      ],
+      "id": "0ab2c3a6-74de-5443-8c3c-73819ede9997",
+      "translations": {
+        "pl": "menu",
+        "es": "carta",
+        "de": "Speisekarte",
+        "fr": "carte",
+        "uk": "меню"
+      }
+    },
+    {
+      "term": "set menu",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The set menu includes a drink and dessert.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 12
+            }
+          ],
+          "id": "cc55f79c-db5f-5897-a547-946d0280b234",
+          "translations": {
+            "pl": "Menu dnia zawiera napój i deser.",
+            "es": "Bebida y postre incluye el menú del día.",
+            "de": "Das Tagesmenü enthält Getränk und Nachtisch.",
+            "fr": "Le menu du jour comprend une boisson et un dessert.",
+            "uk": "Комплексний обід містить напій і десерт."
+          }
+        }
+      ],
+      "id": "bff6d1f2-015f-5d6b-90fb-ef5bf897c1f9",
+      "translations": {
+        "pl": "menu dnia",
+        "es": "menú del día",
+        "de": "Tagesmenü",
+        "fr": "menu du jour",
+        "uk": "комплексний обід"
+      }
+    },
+    {
+      "term": "outdoor seating",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'd prefer the outdoor seating, if there's room.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 30
+            }
+          ],
+          "id": "6feecbb0-fe32-52f9-a154-c80a629a9b1e",
+          "translations": {
+            "pl": "Wolałbym usiąść w ogródku, jeśli jest miejsce.",
+            "es": "Preferiría sentarme en la terraza, si hay sitio.",
+            "de": "Ich würde lieber auf der Terrasse sitzen, wenn Platz ist.",
+            "fr": "Je préférerais m'asseoir en terrasse, s'il y a de la place.",
+            "uk": "Я волів би сісти на літній терасі, якщо є місце."
+          }
+        }
+      ],
+      "id": "7d8ec284-8bdd-5527-b573-7333ca24bb8d",
+      "translations": {
+        "pl": "taras; ogródek",
+        "es": "terraza",
+        "de": "Terrasse",
+        "fr": "terrasse",
+        "uk": "літня тераса"
+      }
+    },
+    {
+      "term": "head chef",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The head chef picks the fish at the harbour himself.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "7dec7eea-4123-51eb-b192-4c1dfb556765",
+          "translations": {
+            "pl": "Szef kuchni sam wybiera ryby w porcie.",
+            "es": "En el puerto elige el pescado el jefe de cocina.",
+            "de": "Der Küchenchef sucht den Fisch selbst im Hafen aus.",
+            "fr": "Le chef cuisinier choisit lui-même le poisson au port.",
+            "uk": "Шеф-кухар сам вибирає рибу в порту."
+          }
+        }
+      ],
+      "id": "fec72686-d78f-5618-9616-dd890bbdfd89",
+      "translations": {
+        "pl": "szef kuchni",
+        "es": "jefe de cocina",
+        "de": "Küchenchef",
+        "fr": "chef cuisinier",
+        "uk": "шеф-кухар"
+      }
+    },
+    {
+      "term": "service",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The food was good, but the service was slow.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 34
+            }
+          ],
+          "id": "e5839271-9331-5de4-a995-c202e86bf8bc",
+          "translations": {
+            "pl": "Jedzenie było dobre, ale obsługa powolna.",
+            "es": "La comida estaba buena, pero fue lento el servicio.",
+            "de": "Das Essen war gut, aber die Bedienung war langsam.",
+            "fr": "On a bien mangé, mais le service était lent.",
+            "uk": "Їжа була смачна, але обслуговування повільне."
+          }
+        }
+      ],
+      "id": "766d67ad-0f1c-571c-aaa0-521388f59a05",
+      "translations": {
+        "pl": "obsługa",
+        "es": "servicio",
+        "de": "Bedienung",
+        "fr": "service",
+        "uk": "обслуговування"
+      }
+    },
+    {
+      "term": "napkin",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "He wrote the number on a napkin.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 31
+            }
+          ],
+          "id": "0abd265e-eca1-5c18-ba26-75043fc22477",
+          "translations": {
+            "pl": "Zapisał numer na serwetce.",
+            "es": "Apuntó el número en una servilleta.",
+            "de": "Er schrieb die Nummer auf eine Serviette.",
+            "fr": "Il a noté le numéro sur une serviette de table.",
+            "uk": "Він записав номер на серветці."
+          }
+        }
+      ],
+      "id": "d1a90b52-16b5-56db-824f-b42ba24f1d91",
+      "translations": {
+        "pl": "serwetka",
+        "es": "servilleta",
+        "de": "Serviette",
+        "fr": "serviette de table",
+        "uk": "серветка"
+      }
+    },
+    {
+      "term": "tablecloth",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The wine left a stain on the tablecloth.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 39
+            }
+          ],
+          "id": "3f3e721c-6d3f-55d2-a126-52b98d649710",
+          "translations": {
+            "pl": "Wino zostawiło plamę na obrusie.",
+            "es": "El vino dejó una mancha en el mantel.",
+            "de": "Der Wein hat einen Fleck auf der Tischdecke hinterlassen.",
+            "fr": "Le vin a laissé une tache sur la nappe.",
+            "uk": "Вино залишило пляму на скатертині."
+          }
+        }
+      ],
+      "id": "0b0e330c-5d48-50e0-bcf0-31d7bbe3b705",
+      "translations": {
+        "pl": "obrus",
+        "es": "mantel",
+        "de": "Tischdecke",
+        "fr": "nappe",
+        "uk": "скатертина"
+      }
+    },
+    {
+      "term": "appetiser",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "We can share an appetiser.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 25
+            }
+          ],
+          "id": "3097ccc6-87fe-5d0e-9a15-5d920659d00a",
+          "translations": {
+            "pl": "Możemy wziąć jedną przystawkę na spółkę.",
+            "es": "Podemos compartir un aperitivo.",
+            "de": "Wir können uns eine Vorspeise teilen.",
+            "fr": "On peut partager un amuse-bouche.",
+            "uk": "Ми можемо взяти одну закуску на двох."
+          }
+        }
+      ],
+      "id": "df880557-53ae-5373-ac85-64b3cdc304e7",
+      "translations": {
+        "pl": "przystawka",
+        "es": "aperitivo",
+        "de": "Vorspeise",
+        "fr": "amuse-bouche",
+        "uk": "закуска"
+      }
+    },
+    {
+      "term": "main course",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I recommend the lamb as a main course.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 37
+            }
+          ],
+          "id": "157edf53-7bfc-53d9-8d61-2a9763d635b3",
+          "translations": {
+            "pl": "Na danie główne proponuję jagnięcinę.",
+            "es": "De plato principal le recomiendo el cordero.",
+            "de": "Als Hauptgericht empfehle ich das Lamm.",
+            "fr": "Comme plat principal, je vous conseille l'agneau.",
+            "uk": "На головну страву раджу ягнятину."
+          }
+        }
+      ],
+      "id": "8b90656b-542b-554a-8f73-4f3b22281adb",
+      "translations": {
+        "pl": "danie główne",
+        "es": "plato principal",
+        "de": "Hauptgericht",
+        "fr": "plat principal",
+        "uk": "головна страва"
+      }
+    },
+    {
+      "term": "dessert",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Those who eat their vegetables get dessert.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 35,
+              "endExclusive": 42
+            }
+          ],
+          "id": "74244e5e-ed8f-50cd-8a86-2606c9254664",
+          "translations": {
+            "pl": "Kto zje warzywa, dostanie deser.",
+            "es": "Quien se coma la verdura tendrá postre.",
+            "de": "Wer das Gemüse isst, bekommt Nachtisch.",
+            "fr": "Ceux qui mangent leurs légumes auront un dessert.",
+            "uk": "Хто з'їсть овочі, отримає десерт."
+          }
+        }
+      ],
+      "id": "bb3ed1f9-ff27-5034-a4c4-839b21e7a03f",
+      "translations": {
+        "pl": "deser",
+        "es": "postre",
+        "de": "Nachtisch",
+        "fr": "dessert",
+        "uk": "десерт"
+      }
+    },
+    {
+      "term": "side dish",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The side dish can be chips or salad.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 13
+            }
+          ],
+          "id": "a7293d10-d83d-5e1b-b768-58528be222fb",
+          "translations": {
+            "pl": "Jako dodatek mogą być frytki albo sałatka.",
+            "es": "De guarnición hay patatas fritas o ensalada.",
+            "de": "Als Beilage gibt es Pommes oder Salat.",
+            "fr": "Comme accompagnement, il y a des frites ou de la salade.",
+            "uk": "На гарнір є картопля фрі або салат."
+          }
+        }
+      ],
+      "id": "1a7a5c40-4934-5e8c-9f9f-45d7853e150d",
+      "translations": {
+        "pl": "dodatek (do dania)",
+        "es": "guarnición",
+        "de": "Beilage",
+        "fr": "accompagnement",
+        "uk": "гарнір"
+      }
+    },
+    {
+      "term": "portion",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "One portion is enough for two people.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 4,
+              "endExclusive": 11
+            }
+          ],
+          "id": "47e33039-ed09-5bc4-bb95-a364b56ed1d0",
+          "translations": {
+            "pl": "Jedna porcja wystarczy dla dwóch osób.",
+            "es": "Con una ración comen dos personas.",
+            "de": "Eine Portion reicht für zwei Personen.",
+            "fr": "Une portion suffit pour deux personnes.",
+            "uk": "Однієї порції вистачить на двох."
+          }
+        }
+      ],
+      "id": "5615b834-c5e6-584a-8374-22a6e8cfe542",
+      "translations": {
+        "pl": "porcja",
+        "es": "ración",
+        "de": "Portion",
+        "fr": "portion",
+        "uk": "порція"
+      }
+    },
+    {
+      "term": "sauce",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Could I have the sauce separately?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "fe5c8bc6-ff94-582a-a213-0f08e13fd894",
+          "translations": {
+            "pl": "Czy można podać sos osobno?",
+            "es": "¿Me puede poner la salsa aparte?",
+            "de": "Kann ich die Soße extra bekommen?",
+            "fr": "Je peux avoir la sauce à part ?",
+            "uk": "Можна подати соус окремо?"
+          }
+        }
+      ],
+      "id": "301b187d-f8c0-522e-a537-6f3f3e748481",
+      "translations": {
+        "pl": "sos",
+        "es": "salsa",
+        "de": "Soße",
+        "fr": "sauce",
+        "uk": "соус"
+      }
+    },
+    {
+      "term": "steak",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I'd like a medium steak, please.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 23
+            }
+          ],
+          "id": "016c0183-65f1-580f-9a44-9b6ceede8b8e",
+          "translations": {
+            "pl": "Poproszę średnio wysmażony stek.",
+            "es": "Quisiera un filete al punto, por favor.",
+            "de": "Ich hätte gern ein Steak, medium bitte.",
+            "fr": "Je voudrais un steak à point, s'il vous plaît.",
+            "uk": "Я хотів би стейк середнього просмаження."
+          }
+        }
+      ],
+      "id": "b84528ef-3882-596d-af7c-b7366a2a7752",
+      "translations": {
+        "pl": "stek",
+        "es": "filete",
+        "de": "Steak",
+        "fr": "steak",
+        "uk": "стейк"
+      }
+    },
+    {
+      "term": "chips",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The children only ate the chips.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 31
+            }
+          ],
+          "id": "51ec0d42-4777-5c92-9f09-5ab2de2e85e7",
+          "translations": {
+            "pl": "Dzieci zjadły same frytki.",
+            "es": "Los niños solo comieron patatas fritas.",
+            "de": "Die Kinder haben nur Pommes gegessen.",
+            "fr": "Les enfants n'ont mangé que des frites.",
+            "uk": "Діти з'їли саму картоплю фрі."
+          }
+        }
+      ],
+      "id": "c303eb05-4b1d-54dc-aded-49d112a17758",
+      "translations": {
+        "pl": "frytki",
+        "es": "patatas fritas",
+        "de": "Pommes",
+        "fr": "frites",
+        "uk": "картопля фрі"
+      }
+    },
+    {
+      "term": "omelette",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "An omelette with or without onion? People can't agree.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 3,
+              "endExclusive": 11
+            }
+          ],
+          "id": "6b51de09-963f-5130-9827-a2e4108975ce",
+          "translations": {
+            "pl": "Omlet z cebulą czy bez? Kraj jest podzielony.",
+            "es": "¿Prefieres la tortilla con cebolla o sin cebolla?",
+            "de": "Magst du das Omelett mit oder ohne Zwiebeln?",
+            "fr": "Tu préfères l'omelette avec ou sans oignons ?",
+            "uk": "Тобі більше смакує омлет із цибулею чи без?"
+          }
+        }
+      ],
+      "id": "830a2050-984c-5a0d-ba52-6dc807a9b388",
+      "translations": {
+        "pl": "omlet",
+        "es": "tortilla",
+        "de": "Omelett",
+        "fr": "omelette",
+        "uk": "омлет"
+      }
+    },
+    {
+      "term": "glass of wine",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I only had one glass of wine with dinner.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 28
+            }
+          ],
+          "id": "abe839b8-b780-5759-965f-f83f22efad87",
+          "translations": {
+            "pl": "Do kolacji wypiłem tylko jeden kieliszek wina.",
+            "es": "En la cena solo tomé una copa de vino.",
+            "de": "Zum Abendessen hatte ich nur ein Glas Wein.",
+            "fr": "Je n'ai bu qu'un verre de vin au dîner.",
+            "uk": "За вечерею я випив лише один келих вина."
+          }
+        }
+      ],
+      "id": "087494b4-b803-561b-aa8a-08a02f9ba76d",
+      "translations": {
+        "pl": "kieliszek wina",
+        "es": "copa de vino",
+        "de": "Glas Wein",
+        "fr": "verre de vin",
+        "uk": "келих вина"
+      }
+    },
+    {
+      "term": "sparkling water",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Sparkling water with lemon for me.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 0,
+              "endExclusive": 15
+            }
+          ],
+          "id": "dfae30bf-955c-5f7c-bc7b-d67eb770106b",
+          "translations": {
+            "pl": "Dla mnie woda gazowana z cytryną.",
+            "es": "Para mí, agua con gas y limón.",
+            "de": "Für mich ein Sprudelwasser mit Zitrone.",
+            "fr": "Pour moi, une eau gazeuse avec du citron.",
+            "uk": "Мені газовану воду з лимоном."
+          }
+        }
+      ],
+      "id": "d0a1310c-b6eb-5a06-a41a-c5d04a162535",
+      "translations": {
+        "pl": "woda gazowana",
+        "es": "agua con gas",
+        "de": "Sprudelwasser",
+        "fr": "eau gazeuse",
+        "uk": "газована вода"
+      }
+    },
+    {
+      "term": "takeaway",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "On Fridays we order a takeaway.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 30
+            }
+          ],
+          "id": "9d2bcfa2-9a0d-5ee5-b3e5-294dd1e1d476",
+          "translations": {
+            "pl": "W piątki zamawiamy jedzenie na wynos.",
+            "es": "Los viernes pedimos comida para llevar.",
+            "de": "Freitags bestellen wir Essen zum Mitnehmen.",
+            "fr": "Le vendredi, nous commandons un plat à emporter.",
+            "uk": "У п'ятницю ми замовляємо їжу навинос."
+          }
+        }
+      ],
+      "id": "689ca017-821d-5f91-b3fe-6fd5b3f8b902",
+      "translations": {
+        "pl": "jedzenie na wynos",
+        "es": "comida para llevar",
+        "de": "Essen zum Mitnehmen",
+        "fr": "plat à emporter",
+        "uk": "їжа навинос"
+      }
+    },
+    {
+      "term": "order",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Are you ready to order?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "9ce9e175-6170-513d-83f7-1b92403c406f",
+          "translations": {
+            "pl": "Czy są państwo gotowi, żeby zamówić?",
+            "es": "¿Ya saben lo que van a pedir?",
+            "de": "Möchten Sie schon bestellen?",
+            "fr": "Vous êtes prêts à commander ?",
+            "uk": "Ви вже готові замовляти?"
+          }
+        }
+      ],
+      "id": "1c4628a2-524f-5055-9989-5094dc184a9f",
+      "translations": {
+        "pl": "zamawiać",
+        "es": "pedir",
+        "de": "bestellen",
+        "fr": "commander",
+        "uk": "замовляти"
+      }
+    },
+    {
+      "term": "recommend",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "What can you recommend?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 22
+            }
+          ],
+          "id": "dcb360fd-3677-5e97-9b2e-ddfabc50a5ce",
+          "translations": {
+            "pl": "Co może nam pan polecić?",
+            "es": "¿Qué nos puede recomendar?",
+            "de": "Was können Sie uns empfehlen?",
+            "fr": "Que pouvez-vous nous recommander ?",
+            "uk": "Що ви можете нам рекомендувати?"
+          }
+        }
+      ],
+      "id": "32c8fd60-1d1b-5feb-a509-1799a1219803",
+      "translations": {
+        "pl": "polecać",
+        "es": "recomendar",
+        "de": "empfehlen",
+        "fr": "recommander",
+        "uk": "рекомендувати"
+      }
+    },
+    {
+      "term": "serve",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "You should serve this dish cold.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 16
+            }
+          ],
+          "id": "a4a66e1c-9e2a-5f55-904e-ff8af3dafbb4",
+          "translations": {
+            "pl": "To danie należy podawać na zimno.",
+            "es": "Este plato se debe servir frío.",
+            "de": "Dieses Gericht sollte man kalt servieren.",
+            "fr": "Il faut servir ce plat froid.",
+            "uk": "Цю страву слід подавати холодною."
+          }
+        }
+      ],
+      "id": "4719c155-9bd8-5857-8c0c-81f4d43653b1",
+      "translations": {
+        "pl": "podawać (do stołu)",
+        "es": "servir",
+        "de": "servieren",
+        "fr": "servir",
+        "uk": "подавати"
+      }
+    },
+    {
+      "term": "choose",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "There are so many dishes I don't know what to choose.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 46,
+              "endExclusive": 52
+            }
+          ],
+          "id": "0884d8b6-0184-5e15-9048-0045256dff59",
+          "translations": {
+            "pl": "Tyle dań, że nie wiem, co wybrać.",
+            "es": "Hay tantos platos que no sé cuál elegir.",
+            "de": "Es gibt so viele Gerichte, dass ich nicht weiß, welches ich auswählen soll.",
+            "fr": "Il y a tant de plats que je ne sais pas lequel choisir.",
+            "uk": "Страв стільки, що я не знаю, що вибирати."
+          }
+        }
+      ],
+      "id": "8720ddb6-eb1c-53fa-b26e-955dabbc2bce",
+      "translations": {
+        "pl": "wybierać",
+        "es": "elegir",
+        "de": "auswählen",
+        "fr": "choisir",
+        "uk": "вибирати"
+      }
+    },
+    {
+      "term": "complain",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The soup was cold, so the customer was right to complain.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 48,
+              "endExclusive": 56
+            }
+          ],
+          "id": "6f4d634c-0d5e-5b4f-b3e1-01a0ddeaf590",
+          "translations": {
+            "pl": "Zupa była zimna, więc klient miał prawo narzekać.",
+            "es": "La sopa estaba fría y el cliente decidió quejarse.",
+            "de": "Die Suppe war kalt und der Gast wollte sich beschweren.",
+            "fr": "La soupe était froide et le client a décidé de se plaindre.",
+            "uk": "Суп був холодний, і клієнт вирішив скаржитися."
+          }
+        }
+      ],
+      "id": "843ab740-5444-5e12-8469-5b847ddf3b28",
+      "translations": {
+        "pl": "narzekać",
+        "es": "quejarse",
+        "de": "sich beschweren",
+        "fr": "se plaindre",
+        "uk": "скаржитися"
+      }
+    },
+    {
+      "term": "bill",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Could we have the bill when you have a moment?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 22
+            }
+          ],
+          "id": "66d529e3-a5c9-59f2-adec-b079ffe330d0",
+          "translations": {
+            "pl": "Poproszę rachunek, kiedy będzie pani miała chwilę.",
+            "es": "Cuando pueda, nos trae la cuenta.",
+            "de": "Bringen Sie uns bitte die Rechnung, wenn Sie Zeit haben.",
+            "fr": "Apportez-nous l'addition quand vous pourrez.",
+            "uk": "Принесіть нам, будь ласка, рахунок, коли матимете хвилинку."
+          }
+        }
+      ],
+      "id": "b218ddf9-7337-5896-867d-2a88c4d58e29",
+      "translations": {
+        "pl": "rachunek",
+        "es": "cuenta",
+        "de": "Rechnung",
+        "fr": "addition",
+        "uk": "рахунок"
+      }
+    },
+    {
+      "term": "tip",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "In this country leaving a tip is not compulsory.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 29
+            }
+          ],
+          "id": "1ba8f718-8fe6-5fa1-981e-2eb752daeb77",
+          "translations": {
+            "pl": "W tym kraju napiwek nie jest obowiązkowy.",
+            "es": "En este país no es obligatoria la propina.",
+            "de": "In diesem Land ist Trinkgeld keine Pflicht.",
+            "fr": "Dans ce pays, le pourboire n'est pas obligatoire.",
+            "uk": "У цій країні чайові не обов'язкові."
+          }
+        }
+      ],
+      "id": "24e51a6e-8f9a-5bff-94cc-6952bb11a717",
+      "translations": {
+        "pl": "napiwek",
+        "es": "propina",
+        "de": "Trinkgeld",
+        "fr": "pourboire",
+        "uk": "чайові"
+      }
+    },
+    {
+      "term": "Enjoy your meal!",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Be careful, the plate is hot. Enjoy your meal!",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 46
+            }
+          ],
+          "id": "2f496386-1a29-5430-8728-05187ecc91e6",
+          "translations": {
+            "pl": "Proszę uważać, talerz jest gorący. Smacznego!",
+            "es": "Cuidado, el plato quema. ¡Que aproveche!",
+            "de": "Vorsicht, der Teller ist heiß. Guten Appetit!",
+            "fr": "Attention, l'assiette est chaude. Bon appétit !",
+            "uk": "Обережно, тарілка гаряча. Смачного!"
+          }
+        }
+      ],
+      "id": "6610da3e-2ced-5ae0-b089-f33f1f57cb1f",
+      "translations": {
+        "pl": "Smacznego!",
+        "es": "¡Que aproveche!",
+        "de": "Guten Appetit!",
+        "fr": "Bon appétit !",
+        "uk": "Смачного!"
+      }
+    },
+    {
+      "term": "pay separately",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Can we pay separately?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 7,
+              "endExclusive": 21
+            }
+          ],
+          "id": "081133f9-ba9b-57f5-a4d0-531a1f47a2b6",
+          "translations": {
+            "pl": "Czy możemy zapłacić osobno?",
+            "es": "¿Podemos pagar por separado?",
+            "de": "Können wir getrennt zahlen?",
+            "fr": "On peut payer séparément ?",
+            "uk": "Ми можемо платити окремо?"
+          }
+        }
+      ],
+      "id": "0cf4f4fd-6a94-5965-b47a-e85223bd334b",
+      "translations": {
+        "pl": "płacić osobno",
+        "es": "pagar por separado",
+        "de": "getrennt zahlen",
+        "fr": "payer séparément",
+        "uk": "платити окремо"
+      }
+    },
+    {
+      "term": "eat out",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "If I had more money, I would eat out more often.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 36
+            }
+          ],
+          "id": "1592537d-7c3e-57b4-a19a-a67dc12450aa",
+          "translations": {
+            "pl": "Gdybym miała więcej pieniędzy, częściej jadłabym na mieście.",
+            "es": "Si tuviera más dinero, podría comer fuera más a menudo.",
+            "de": "Hätte ich mehr Geld, würde ich öfter auswärts essen.",
+            "fr": "Si j'avais plus d'argent, je pourrais manger au restaurant plus souvent.",
+            "uk": "Якби я мала більше грошей, могла б частіше їсти не вдома."
+          }
+        }
+      ],
+      "id": "3cb2db25-548f-5d26-aa32-2218400bbe21",
+      "translations": {
+        "pl": "jeść na mieście",
+        "es": "comer fuera",
+        "de": "auswärts essen",
+        "fr": "manger au restaurant",
+        "uk": "їсти не вдома"
+      }
+    },
+    {
+      "term": "spicy",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "I warn you, this stew is very spicy.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 35
+            }
+          ],
+          "id": "a5119ead-3a4a-5152-83c6-ca3e15944dbb",
+          "translations": {
+            "pl": "Uprzedzam, że ten gulasz jest bardzo ostry.",
+            "es": "Te aviso: el guiso está muy picante.",
+            "de": "Ich warne dich, dieser Eintopf ist sehr scharf.",
+            "fr": "Je te préviens, ce plat est très épicé.",
+            "uk": "Попереджаю: цей гуляш дуже гострий."
+          }
+        }
+      ],
+      "id": "c6383257-8dbb-5bfb-9b38-f1a07d9be55f",
+      "translations": {
+        "pl": "ostry; pikantny",
+        "es": "picante",
+        "de": "scharf",
+        "fr": "épicé",
+        "uk": "гострий"
+      }
+    },
+    {
+      "term": "crispy",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The chicken should be crispy on the outside.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 22,
+              "endExclusive": 28
+            }
+          ],
+          "id": "897e8f61-4775-5884-bc14-a08f125e3396",
+          "translations": {
+            "pl": "Kurczak powinien być chrupiący z wierzchu.",
+            "es": "El pollo tiene que quedar crujiente por fuera.",
+            "de": "Das Hähnchen muss außen knusprig sein.",
+            "fr": "Le poulet doit être croustillant à l'extérieur.",
+            "uk": "Смажений півень зовні має бути хрусткий."
+          }
+        }
+      ],
+      "id": "cef62c80-5478-548c-bf32-fff8ae670f8f",
+      "translations": {
+        "pl": "chrupiący",
+        "es": "crujiente",
+        "de": "knusprig",
+        "fr": "croustillant",
+        "uk": "хрусткий"
+      }
+    },
+    {
+      "term": "vegetarian",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Is there a vegetarian dish?",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 21
+            }
+          ],
+          "id": "753c30ef-2eb3-5575-b356-ef66e3ee5686",
+          "translations": {
+            "pl": "Czy jest jakieś danie wegetariańskie?",
+            "es": "¿Hay algún plato vegetariano?",
+            "de": "Gibt es etwas, das vegetarisch ist?",
+            "fr": "Il y a un plat végétarien ?",
+            "uk": "У вас є якийсь вегетаріанський суп?"
+          }
+        }
+      ],
+      "id": "2a51bdbd-0532-5e2a-a0f6-a90bc3d6edf2",
+      "translations": {
+        "pl": "wegetariański",
+        "es": "vegetariano",
+        "de": "vegetarisch",
+        "fr": "végétarien",
+        "uk": "вегетаріанський"
+      }
+    },
+    {
+      "term": "homemade",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This sorbet is homemade.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 23
+            }
+          ],
+          "id": "b96edae3-9eaa-598a-879a-5782f9a723a3",
+          "translations": {
+            "pl": "Ten sorbet jest domowej roboty.",
+            "es": "Este sorbete está hecho en casa.",
+            "de": "Dieses Sorbet ist hausgemacht.",
+            "fr": "Ce sorbet, c'est du fait maison.",
+            "uk": "Цей сорбет домашній."
+          }
+        }
+      ],
+      "id": "aace9aa6-f874-5474-887f-ebd954266e69",
+      "translations": {
+        "pl": "domowej roboty",
+        "es": "hecho en casa",
+        "de": "hausgemacht",
+        "fr": "fait maison",
+        "uk": "домашній"
+      }
+    },
+    {
+      "term": "filling",
+      "kind": "WORD",
+      "partOfSpeech": "ADJECTIVE",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "This stew is so filling that I can't manage dessert.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 23
+            }
+          ],
+          "id": "cbe43828-ab86-59f8-a9f0-4c63c75ec839",
+          "translations": {
+            "pl": "Ten gulasz jest tak sycący, że nie zmieszczę deseru.",
+            "es": "Este plato es tan contundente que no puedo con nada más.",
+            "de": "Der Eintopf ist so sättigend, dass ich keinen Nachtisch schaffe.",
+            "fr": "Ce plat est si nourrissant que je ne peux plus rien avaler.",
+            "uk": "Цей суп такий ситний, що десерт уже не влізе."
+          }
+        }
+      ],
+      "id": "29ce6eb2-051c-574a-96e0-d41b0ddebd6f",
+      "translations": {
+        "pl": "sycący",
+        "es": "contundente",
+        "de": "sättigend",
+        "fr": "nourrissant",
+        "uk": "ситний"
+      }
+    },
+    {
+      "term": "feel like",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "After a meal I often feel like something sweet.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 21,
+              "endExclusive": 30
+            }
+          ],
+          "id": "e84c2b69-693c-5550-995b-788a3d714abb",
+          "translations": {
+            "pl": "To normalne mieć po jedzeniu ochotę na coś słodkiego.",
+            "es": "Es normal tener ganas de dulce después de comer.",
+            "de": "Man kann nach dem Essen Lust haben auf etwas Süßes.",
+            "fr": "C'est normal d'avoir envie de sucré après le repas.",
+            "uk": "Після їжі нормально мати бажання з'їсти солодке."
+          }
+        }
+      ],
+      "id": "e876f0ab-9ba5-528f-8771-7de11cb6c5a5",
+      "translations": {
+        "pl": "mieć ochotę na",
+        "es": "tener ganas de",
+        "de": "Lust haben auf",
+        "fr": "avoir envie de",
+        "uk": "мати бажання"
+      }
+    },
+    {
+      "term": "be on a diet",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "It's hard to be on a diet when you live above a bakery.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 13,
+              "endExclusive": 25
+            }
+          ],
+          "id": "e3856564-6b8c-55f6-a676-89531b3ab3a7",
+          "translations": {
+            "pl": "Trudno być na diecie, kiedy mieszka się nad piekarnią.",
+            "es": "Es difícil estar a dieta si vives encima de una panadería.",
+            "de": "Es ist schwer, auf Diät zu sein, wenn man über einer Bäckerei wohnt.",
+            "fr": "C'est dur d'être au régime quand on habite au-dessus d'une boulangerie.",
+            "uk": "Важко бути на дієті, коли живеш над пекарнею."
+          }
+        }
+      ],
+      "id": "ecc9b2cf-fdcd-5ffc-a0da-f3c153f0bdf3",
+      "translations": {
+        "pl": "być na diecie",
+        "es": "estar a dieta",
+        "de": "auf Diät sein",
+        "fr": "être au régime",
+        "uk": "бути на дієті"
+      }
+    },
+    {
+      "term": "gone off",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "The fish smelled as if it had gone off.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 38
+            }
+          ],
+          "id": "087a1b13-2f8d-5874-9719-deb774340f8e",
+          "translations": {
+            "pl": "Ryba pachniała, jakby była zepsuta.",
+            "es": "El pescado olía como si estuviera en mal estado.",
+            "de": "Der Fisch roch, als wäre er verdorben.",
+            "fr": "Le poisson sentait comme s'il était avarié.",
+            "uk": "Лосось пахнув так, ніби був зіпсований."
+          }
+        }
+      ],
+      "id": "59b991f4-863b-50b3-bc35-abe0dd2eb22d",
+      "translations": {
+        "pl": "zepsuty (o jedzeniu)",
+        "es": "en mal estado",
+        "de": "verdorben",
+        "fr": "avarié",
+        "uk": "зіпсований"
+      }
+    }
+  ]
+}

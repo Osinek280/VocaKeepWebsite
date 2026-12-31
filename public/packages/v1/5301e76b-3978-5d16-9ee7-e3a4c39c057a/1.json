@@ -1,0 +1,1407 @@
+{
+  "packageId": "5301e76b-3978-5d16-9ee7-e3a4c39c057a",
+  "sourceLanguage": "es",
+  "translationLanguages": ["pl", "en", "de", "fr", "uk"],
+  "entries": [
+    {
+      "term": "el campo de fútbol",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con la lluvia está lleno de barro el campo de fútbol.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 52
+            }
+          ],
+          "id": "798b5a03-2363-50c5-8423-f296181db483",
+          "translations": {
+            "pl": "Po deszczu boisko jest całe w błocie.",
+            "en": "After the rain the pitch is covered in mud.",
+            "de": "Nach dem Regen ist der Fußballplatz voller Schlamm.",
+            "fr": "Après la pluie, le terrain de foot est plein de boue.",
+            "uk": "Після дощу футбольне поле все в болоті."
+          }
+        }
+      ],
+      "id": "ed8f6d2f-f6ba-5270-9abb-24631f26f2f2",
+      "translations": {
+        "pl": "boisko",
+        "en": "pitch",
+        "de": "Fußballplatz",
+        "fr": "terrain de foot",
+        "uk": "футбольне поле"
+      }
+    },
+    {
+      "term": "la portería",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Chutó desde lejos a la portería.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 20,
+              "endExclusive": 31
+            }
+          ],
+          "id": "03243176-8869-5bbd-b4da-6e81fec86129",
+          "translations": {
+            "pl": "Strzelił z daleka w stronę bramki.",
+            "en": "He shot from far away and hit the goal frame.",
+            "de": "Er schoss von weitem auf das Fußballtor.",
+            "fr": "Il a tiré de loin vers la cage.",
+            "uk": "Він ударив по воротах здалека."
+          }
+        }
+      ],
+      "id": "c1f43641-06d7-5392-b4ac-631a118b0289",
+      "translations": {
+        "pl": "bramka",
+        "en": "goal frame",
+        "de": "Fußballtor",
+        "fr": "cage",
+        "uk": "ворота"
+      }
+    },
+    {
+      "term": "el gol",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Metió un gol en el último minuto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 12
+            }
+          ],
+          "id": "217d7754-7b6a-5937-b327-72d3fea0020a",
+          "translations": {
+            "pl": "Strzeliła gola w ostatniej minucie.",
+            "en": "She scored a goal in the last minute.",
+            "de": "Sie schoss in der letzten Minute ein Tor.",
+            "fr": "Elle a marqué un but à la dernière minute.",
+            "uk": "Вона забила гол на останній хвилині."
+          }
+        }
+      ],
+      "id": "553fb347-8f3d-533d-a28d-bac9b208ded8",
+      "translations": {
+        "pl": "gol",
+        "en": "goal",
+        "de": "Tor",
+        "fr": "but",
+        "uk": "гол"
+      }
+    },
+    {
+      "term": "la grada",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Desde la grada se oían canciones.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 6,
+              "endExclusive": 14
+            }
+          ],
+          "id": "525677f5-1e24-5863-9ffb-71e76c63ae04",
+          "translations": {
+            "pl": "Z trybuny słychać było śpiew.",
+            "en": "You could hear singing from the stand.",
+            "de": "Von der Tribüne hörte man Gesang.",
+            "fr": "On entendait des chants depuis la tribune.",
+            "uk": "З трибуни було чути спів."
+          }
+        }
+      ],
+      "id": "29e3cf07-0a2a-5885-94e3-98bc107bd524",
+      "translations": {
+        "pl": "trybuna",
+        "en": "stand",
+        "de": "Tribüne",
+        "fr": "tribune",
+        "uk": "трибуна"
+      }
+    },
+    {
+      "term": "el aficionado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Cada aficionado llevaba una bufanda del club.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 15
+            }
+          ],
+          "id": "bf5e1a53-dcbb-5b32-b7c3-d37e94d4fca1",
+          "translations": {
+            "pl": "Każdy kibic miał szalik klubu.",
+            "en": "Every fan had a club scarf.",
+            "de": "Jeder Fan hatte einen Vereinsschal.",
+            "fr": "Chaque supporter avait une écharpe du club.",
+            "uk": "Кожен уболівальник мав клубний шарф."
+          }
+        }
+      ],
+      "id": "63b0d0c7-ebfc-5b13-8d6d-6d2bddd3c85d",
+      "translations": {
+        "pl": "kibic",
+        "en": "fan",
+        "de": "Fan",
+        "fr": "supporter",
+        "uk": "уболівальник"
+      }
+    },
+    {
+      "term": "el público",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "De pie aplaudía el público.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 26
+            }
+          ],
+          "id": "6277c70b-366c-5baa-9e05-f5e2cc250a71",
+          "translations": {
+            "pl": "Publiczność wstała z miejsc.",
+            "en": "The crowd stood up.",
+            "de": "Das Publikum stand auf.",
+            "fr": "Le public s'est levé.",
+            "uk": "Глядачі підвелися з місць."
+          }
+        }
+      ],
+      "id": "084928ad-421b-57fd-b2d6-66df6e0f0c5c",
+      "translations": {
+        "pl": "publiczność",
+        "en": "crowd",
+        "de": "Publikum",
+        "fr": "public",
+        "uk": "глядачі"
+      }
+    },
+    {
+      "term": "el marcador",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Dos a cero indica el marcador.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 29
+            }
+          ],
+          "id": "fd799daf-5bc8-5f4a-8153-cb4825e0e8ca",
+          "translations": {
+            "pl": "Na tablicy wyników jest dwa do zera.",
+            "en": "The scoreboard shows two-nil.",
+            "de": "Auf der Anzeigetafel steht zwei zu null.",
+            "fr": "Le tableau d'affichage indique deux à zéro.",
+            "uk": "На табло два — нуль."
+          }
+        }
+      ],
+      "id": "b9b88fe8-c553-543d-bb89-b19999e16da6",
+      "translations": {
+        "pl": "tablica wyników",
+        "en": "scoreboard",
+        "de": "Anzeigetafel",
+        "fr": "tableau d'affichage",
+        "uk": "табло"
+      }
+    },
+    {
+      "term": "el vestuario",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El equipo lo celebró en el vestuario.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 36
+            }
+          ],
+          "id": "9c59e3e2-1a47-5d0a-bb73-d3b7b81f1cbc",
+          "translations": {
+            "pl": "Drużyna świętowała w szatni.",
+            "en": "The team celebrated in the changing room.",
+            "de": "Die Mannschaft feierte in der Umkleide.",
+            "fr": "L'équipe a fait la fête dans le vestiaire.",
+            "uk": "Команда святкувала в роздягальні."
+          }
+        }
+      ],
+      "id": "b8f92c7b-76e4-5096-bba7-96afbf8af292",
+      "translations": {
+        "pl": "szatnia",
+        "en": "changing room",
+        "de": "Umkleide",
+        "fr": "vestiaire",
+        "uk": "роздягальня"
+      }
+    },
+    {
+      "term": "el portero",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con una mano paró el balón el portero.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 37
+            }
+          ],
+          "id": "62138219-6822-55c0-84f8-c53dd0ea6a15",
+          "translations": {
+            "pl": "Bramkarz złapał piłkę jedną ręką.",
+            "en": "The goalkeeper caught the ball with one hand.",
+            "de": "Der Torwart fing den Ball mit einer Hand.",
+            "fr": "Le gardien de but a attrapé le ballon d'une main.",
+            "uk": "Воротар упіймав м'яч однією рукою."
+          }
+        }
+      ],
+      "id": "8ea1550b-755b-54dd-a40d-47fd3bdbeeeb",
+      "translations": {
+        "pl": "bramkarz",
+        "en": "goalkeeper",
+        "de": "Torwart",
+        "fr": "gardien de but",
+        "uk": "воротар"
+      }
+    },
+    {
+      "term": "el defensa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este defensa es lento, pero listo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 12
+            }
+          ],
+          "id": "02721bfc-1c27-5de4-86d0-056213f849c3",
+          "translations": {
+            "pl": "Ten obrońca jest wolny, ale mądry.",
+            "en": "This defender is slow but clever.",
+            "de": "Dieser Verteidiger ist langsam, aber klug.",
+            "fr": "Ce défenseur est lent mais malin.",
+            "uk": "Цей захисник повільний, але розумний."
+          }
+        }
+      ],
+      "id": "5c8b5630-6aa3-574b-8d4f-e8229887f56c",
+      "translations": {
+        "pl": "obrońca",
+        "en": "defender",
+        "de": "Verteidiger",
+        "fr": "défenseur",
+        "uk": "захисник"
+      }
+    },
+    {
+      "term": "el delantero",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Necesitamos un delantero rápido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 24
+            }
+          ],
+          "id": "724d2036-c8ad-5fd7-a10b-d53d8e8a8d99",
+          "translations": {
+            "pl": "Potrzebujemy szybkiego napastnika.",
+            "en": "We need a fast striker.",
+            "de": "Wir brauchen einen schnellen Stürmer.",
+            "fr": "Nous avons besoin d'un attaquant rapide.",
+            "uk": "Нам потрібен швидкий нападник."
+          }
+        }
+      ],
+      "id": "04d13bee-2760-5c52-9e13-6ffbf5e6538f",
+      "translations": {
+        "pl": "napastnik",
+        "en": "striker",
+        "de": "Stürmer",
+        "fr": "attaquant",
+        "uk": "нападник"
+      }
+    },
+    {
+      "term": "el árbitro",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No vio nada el árbitro.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 12,
+              "endExclusive": 22
+            }
+          ],
+          "id": "aa81d027-d1f3-5063-b0a7-6d42768b64cf",
+          "translations": {
+            "pl": "Sędzia nic nie widział.",
+            "en": "The referee didn't see anything.",
+            "de": "Der Schiedsrichter hat nichts gesehen.",
+            "fr": "L'arbitre n'a rien vu.",
+            "uk": "Суддя нічого не бачив."
+          }
+        }
+      ],
+      "id": "f53842d6-495f-5eeb-bf6e-34ab2fb78440",
+      "translations": {
+        "pl": "sędzia",
+        "en": "referee",
+        "de": "Schiedsrichter",
+        "fr": "arbitre",
+        "uk": "суддя"
+      }
+    },
+    {
+      "term": "el capitán",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Con el entrenador habla el capitán.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 34
+            }
+          ],
+          "id": "0cfe1c37-11fc-5f15-ba03-b69ef8878ed5",
+          "translations": {
+            "pl": "Kapitan rozmawia z trenerem.",
+            "en": "The captain is talking to the coach.",
+            "de": "Der Kapitän spricht mit dem Trainer.",
+            "fr": "Le capitaine parle avec l'entraîneur.",
+            "uk": "Капітан розмовляє з тренером."
+          }
+        }
+      ],
+      "id": "6f739ad9-c5ad-5491-99ef-45e7faf82f10",
+      "translations": {
+        "pl": "kapitan",
+        "en": "captain",
+        "de": "Kapitän",
+        "fr": "capitaine",
+        "uk": "капітан"
+      }
+    },
+    {
+      "term": "el suplente",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En la segunda parte entró un suplente.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 29,
+              "endExclusive": 37
+            }
+          ],
+          "id": "3ae7021d-1da1-5f36-99cc-10b47f5a47bc",
+          "translations": {
+            "pl": "Rezerwowy wszedł na boisko w drugiej połowie.",
+            "en": "A substitute came on in the second half.",
+            "de": "In der zweiten Halbzeit kam ein Ersatzspieler.",
+            "fr": "Un remplaçant est entré en deuxième mi-temps.",
+            "uk": "У другому таймі вийшов запасний гравець."
+          }
+        }
+      ],
+      "id": "d5b3892d-d850-54e5-9ae8-9fb5f24de20f",
+      "translations": {
+        "pl": "rezerwowy",
+        "en": "substitute",
+        "de": "Ersatzspieler",
+        "fr": "remplaçant",
+        "uk": "запасний гравець"
+      }
+    },
+    {
+      "term": "el rival",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este año nuestro rival es fuerte.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 22
+            }
+          ],
+          "id": "c7658f88-a6b8-5591-827c-f3ddcf899c15",
+          "translations": {
+            "pl": "Nasz przeciwnik jest w tym roku mocny.",
+            "en": "Our opponent is strong this year.",
+            "de": "Unser Gegner ist dieses Jahr stark.",
+            "fr": "Notre adversaire est fort cette année.",
+            "uk": "Наш суперник цього року сильний."
+          }
+        }
+      ],
+      "id": "8571dabc-a328-51d1-92b4-277678b41e3a",
+      "translations": {
+        "pl": "przeciwnik",
+        "en": "opponent",
+        "de": "Gegner",
+        "fr": "adversaire",
+        "uk": "суперник"
+      }
+    },
+    {
+      "term": "el club",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Este club tiene su propia escuela.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 5,
+              "endExclusive": 9
+            }
+          ],
+          "id": "a0a3f447-8632-5edc-ade3-a597e957f28c",
+          "translations": {
+            "pl": "Ten klub ma własną szkołę piłkarską.",
+            "en": "This club has its own football school.",
+            "de": "Dieser Verein hat eine eigene Schule.",
+            "fr": "Ce club a sa propre école.",
+            "uk": "Цей клуб має власну школу."
+          }
+        }
+      ],
+      "id": "2f68435c-b5f4-5cf2-addc-cea041083759",
+      "translations": {
+        "pl": "klub",
+        "en": "club",
+        "de": "Verein",
+        "fr": "club",
+        "uk": "клуб"
+      }
+    },
+    {
+      "term": "el profesional",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Entrena seis días a la semana como un profesional.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 38,
+              "endExclusive": 49
+            }
+          ],
+          "id": "8727125f-4587-5136-959c-394056bdf0fb",
+          "translations": {
+            "pl": "Trenuje sześć dni w tygodniu jak zawodowiec.",
+            "en": "He trains six days a week like a professional.",
+            "de": "Er trainiert sechs Tage pro Woche wie ein Profi.",
+            "fr": "Il s'entraîne six jours par semaine comme un professionnel.",
+            "uk": "Він тренується шість днів на тиждень, як професіонал."
+          }
+        }
+      ],
+      "id": "4042eda2-c859-566a-99c3-d47ac16bbcc1",
+      "translations": {
+        "pl": "zawodowiec",
+        "en": "professional",
+        "de": "Profi",
+        "fr": "professionnel",
+        "uk": "професіонал"
+      }
+    },
+    {
+      "term": "la primera parte",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "No hubo goles en la primera parte.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 33
+            }
+          ],
+          "id": "14de3a60-8b3a-5b90-893c-35e3cfb536c0",
+          "translations": {
+            "pl": "W pierwszej połowie nie padł żaden gol.",
+            "en": "There were no goals in the first half.",
+            "de": "In der ersten Halbzeit fiel kein Tor.",
+            "fr": "Il n'y a pas eu de but en première mi-temps.",
+            "uk": "У першому таймі голів не було."
+          }
+        }
+      ],
+      "id": "92839e2a-7133-53ed-8bb2-1d2c94ee65a7",
+      "translations": {
+        "pl": "pierwsza połowa",
+        "en": "first half",
+        "de": "erste Halbzeit",
+        "fr": "première mi-temps",
+        "uk": "перший тайм"
+      }
+    },
+    {
+      "term": "la prórroga",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ganaron en la prórroga.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 22
+            }
+          ],
+          "id": "b298a11a-ce3c-55b7-a011-ab1a92d9569e",
+          "translations": {
+            "pl": "Wygrali dopiero w dogrywce.",
+            "en": "They only won in extra time.",
+            "de": "Sie gewannen erst in der Verlängerung.",
+            "fr": "Ils n'ont gagné qu'en prolongation.",
+            "uk": "Вони виграли лише в додатковий час."
+          }
+        }
+      ],
+      "id": "f7c3fa0b-de23-5885-966a-d780eac5d34c",
+      "translations": {
+        "pl": "dogrywka",
+        "en": "extra time",
+        "de": "Verlängerung",
+        "fr": "prolongation",
+        "uk": "додатковий час"
+      }
+    },
+    {
+      "term": "el penalti",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "El mejor jugador falló un penalti.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 26,
+              "endExclusive": 33
+            }
+          ],
+          "id": "2bc20421-6863-54fc-a455-3e0526111fba",
+          "translations": {
+            "pl": "Najlepszy zawodnik nie trafił karnego.",
+            "en": "The best player missed a penalty.",
+            "de": "Der beste Spieler verschoss einen Elfmeter.",
+            "fr": "Le meilleur joueur a raté un penalty.",
+            "uk": "Найкращий гравець не забив пенальті."
+          }
+        }
+      ],
+      "id": "b7c848d4-6ce6-505d-9bb9-eac77b06baeb",
+      "translations": {
+        "pl": "rzut karny",
+        "en": "penalty",
+        "de": "Elfmeter",
+        "fr": "penalty",
+        "uk": "пенальті"
+      }
+    },
+    {
+      "term": "el saque de esquina",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Casi marcan en un saque de esquina.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 34
+            }
+          ],
+          "id": "943fe61c-8bc9-5fc8-8daf-24aa88b16ad6",
+          "translations": {
+            "pl": "Po rzucie rożnym zrobiło się groźnie.",
+            "en": "The corner almost ended in a goal.",
+            "de": "Nach einem Eckball wurde es gefährlich.",
+            "fr": "Le corner a failli finir en but.",
+            "uk": "Кутовий удар ледь не закінчився голом."
+          }
+        }
+      ],
+      "id": "5c0b39b1-acf4-5267-8cf8-cbd6dda2eb70",
+      "translations": {
+        "pl": "rzut rożny",
+        "en": "corner",
+        "de": "Eckball",
+        "fr": "corner",
+        "uk": "кутовий удар"
+      }
+    },
+    {
+      "term": "la falta",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Eso ha sido una falta clara.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 16,
+              "endExclusive": 21
+            }
+          ],
+          "id": "fed42aec-2184-5886-94ef-50cd17debfdc",
+          "translations": {
+            "pl": "To był wyraźny faul.",
+            "en": "That was a clear foul.",
+            "de": "Das war ein klares Foul.",
+            "fr": "C'était une faute évidente.",
+            "uk": "Це був очевидний фол."
+          }
+        }
+      ],
+      "id": "bf6bdf94-4917-5526-b618-85ff6670277d",
+      "translations": {
+        "pl": "faul",
+        "en": "foul",
+        "de": "Foul",
+        "fr": "faute",
+        "uk": "фол"
+      }
+    },
+    {
+      "term": "la tarjeta roja",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Por la patada le sacaron la tarjeta roja.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 40
+            }
+          ],
+          "id": "c00ddcac-f69b-5d01-b32b-2fabe4247702",
+          "translations": {
+            "pl": "Za kopnięcie dostał czerwoną kartkę.",
+            "en": "He got a red card for kicking a player.",
+            "de": "Für den Tritt sah er die rote Karte.",
+            "fr": "Il a reçu un carton rouge pour ce coup de pied.",
+            "uk": "За удар він отримав червону картку."
+          }
+        }
+      ],
+      "id": "32f36f55-56dd-57f7-ba57-083c57dd069b",
+      "translations": {
+        "pl": "czerwona kartka",
+        "en": "red card",
+        "de": "rote Karte",
+        "fr": "carton rouge",
+        "uk": "червона картка"
+      }
+    },
+    {
+      "term": "el resultado",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "A todos nos sorprendió el resultado.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 35
+            }
+          ],
+          "id": "fda555a4-68f6-5229-a331-ba620f270319",
+          "translations": {
+            "pl": "Wynik wszystkich zaskoczył.",
+            "en": "The result surprised everyone.",
+            "de": "Das Ergebnis überraschte alle.",
+            "fr": "Le résultat a surpris tout le monde.",
+            "uk": "Результат усіх здивував."
+          }
+        }
+      ],
+      "id": "ac2e8c5c-c4aa-5653-9568-a2a4def38cca",
+      "translations": {
+        "pl": "wynik",
+        "en": "result",
+        "de": "Ergebnis",
+        "fr": "résultat",
+        "uk": "результат"
+      }
+    },
+    {
+      "term": "el gol del empate",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tres minutos después llegó el gol del empate.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 44
+            }
+          ],
+          "id": "8491a32c-aba8-55a9-b995-967f34f86269",
+          "translations": {
+            "pl": "Trzy minuty później padł wyrównujący gol.",
+            "en": "The equaliser came three minutes later.",
+            "de": "Drei Minuten später fiel das Ausgleichstor.",
+            "fr": "Le but égalisateur est arrivé trois minutes plus tard.",
+            "uk": "Через три хвилини забили зрівняльний гол."
+          }
+        }
+      ],
+      "id": "125218bc-bf3f-543e-884e-c893c6e6000b",
+      "translations": {
+        "pl": "wyrównujący gol",
+        "en": "equaliser",
+        "de": "Ausgleichstor",
+        "fr": "but égalisateur",
+        "uk": "зрівняльний гол"
+      }
+    },
+    {
+      "term": "la victoria",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Es la primera victoria de la temporada.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 14,
+              "endExclusive": 22
+            }
+          ],
+          "id": "51f0f4a1-bef6-58eb-8ddb-a1b5a014b5ec",
+          "translations": {
+            "pl": "To pierwsze zwycięstwo w tym sezonie.",
+            "en": "It's their first victory this season.",
+            "de": "Das ist der erste Sieg der Saison.",
+            "fr": "C'est la première victoire de la saison.",
+            "uk": "Це перша перемога в сезоні."
+          }
+        }
+      ],
+      "id": "883ec295-d918-5843-8f03-456e47a9593b",
+      "translations": {
+        "pl": "zwycięstwo",
+        "en": "victory",
+        "de": "Sieg",
+        "fr": "victoire",
+        "uk": "перемога"
+      }
+    },
+    {
+      "term": "la derrota",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Nadie habló después de la derrota.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 23,
+              "endExclusive": 33
+            }
+          ],
+          "id": "186567d9-8a19-5ac3-bdf9-d66b1931f17b",
+          "translations": {
+            "pl": "Po porażce nikt nic nie mówił.",
+            "en": "Nobody spoke after the defeat.",
+            "de": "Nach der Niederlage sagte niemand etwas.",
+            "fr": "Personne n'a parlé après la défaite.",
+            "uk": "Після поразки ніхто нічого не казав."
+          }
+        }
+      ],
+      "id": "55f797d2-93ff-58ec-8b90-76611510ff45",
+      "translations": {
+        "pl": "porażka",
+        "en": "defeat",
+        "de": "Niederlage",
+        "fr": "défaite",
+        "uk": "поразка"
+      }
+    },
+    {
+      "term": "marcar un gol",
+      "kind": "PHRASE",
+      "partOfSpeech": null,
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En este partido es difícil marcar un gol.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 27,
+              "endExclusive": 40
+            }
+          ],
+          "id": "e65463ad-523b-53e3-ad7f-d52140b40107",
+          "translations": {
+            "pl": "W tym meczu trudno strzelić gola.",
+            "en": "It's hard to score in this match.",
+            "de": "In diesem Spiel ist es schwer, ein Tor zu schießen.",
+            "fr": "Dans ce match, c'est difficile de marquer un but.",
+            "uk": "У цьому матчі важко забивати голи."
+          }
+        }
+      ],
+      "id": "18bb4289-3b95-5894-9986-0b47ad30299f",
+      "translations": {
+        "pl": "strzelać gola",
+        "en": "score",
+        "de": "ein Tor schießen",
+        "fr": "marquer un but",
+        "uk": "забивати гол"
+      }
+    },
+    {
+      "term": "pasar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tienes que pasar el balón más rápido.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 16
+            }
+          ],
+          "id": "f8f455f3-2cac-5285-a339-0b93c85b3f0e",
+          "translations": {
+            "pl": "Musisz szybciej podawać piłkę.",
+            "en": "You need to pass the ball faster.",
+            "de": "Du musst den Ball schneller abspielen.",
+            "fr": "Tu dois faire une passe plus vite.",
+            "uk": "Тобі треба швидше передавати м'яч."
+          }
+        }
+      ],
+      "id": "ced27faa-7170-59b2-b9c2-e2c2c2dd1294",
+      "translations": {
+        "pl": "podawać",
+        "en": "pass",
+        "de": "abspielen",
+        "fr": "faire une passe",
+        "uk": "передавати"
+      }
+    },
+    {
+      "term": "chutar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Aprendió a chutar con la izquierda.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 11,
+              "endExclusive": 17
+            }
+          ],
+          "id": "efc3cff7-ece3-5494-bda1-9f47627c2387",
+          "translations": {
+            "pl": "Nauczyła się kopać lewą nogą.",
+            "en": "She learned to kick with her left foot.",
+            "de": "Sie hat gelernt, mit links zu kicken.",
+            "fr": "Elle a appris à tirer du pied gauche.",
+            "uk": "Вона навчилася бити лівою ногою."
+          }
+        }
+      ],
+      "id": "658d572c-01ef-5d58-b4b9-b9ecc5aa3465",
+      "translations": {
+        "pl": "kopać",
+        "en": "kick",
+        "de": "kicken",
+        "fr": "tirer",
+        "uk": "бити (по м'ячу)"
+      }
+    },
+    {
+      "term": "el entrenamiento",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hoy es bajo techo el entrenamiento.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 18,
+              "endExclusive": 34
+            }
+          ],
+          "id": "c70a2210-8b33-5113-8d2d-133c31fb6b26",
+          "translations": {
+            "pl": "Dziś trening jest w hali.",
+            "en": "Today's training session is indoors.",
+            "de": "Heute ist das Training in der Halle.",
+            "fr": "Aujourd'hui, l'entraînement est en salle.",
+            "uk": "Сьогодні тренування в залі."
+          }
+        }
+      ],
+      "id": "fcfa5a3f-f88f-52a4-82ea-8f2a8376b47c",
+      "translations": {
+        "pl": "trening",
+        "en": "training session",
+        "de": "Training",
+        "fr": "entraînement",
+        "uk": "тренування"
+      }
+    },
+    {
+      "term": "saltar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Los jugadores de baloncesto saben saltar muy alto.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 34,
+              "endExclusive": 40
+            }
+          ],
+          "id": "2b020d85-7dee-5033-a9ca-4182b4c5feb5",
+          "translations": {
+            "pl": "Koszykarze umieją wysoko skakać.",
+            "en": "Basketball players can jump very high.",
+            "de": "Basketballspieler können sehr hoch springen.",
+            "fr": "Les basketteurs savent sauter très haut.",
+            "uk": "Баскетболісти вміють високо стрибати."
+          }
+        }
+      ],
+      "id": "b4139b7f-7fb1-599c-adf9-13227344e0f3",
+      "translations": {
+        "pl": "skakać",
+        "en": "jump",
+        "de": "springen",
+        "fr": "sauter",
+        "uk": "стрибати"
+      }
+    },
+    {
+      "term": "animar",
+      "kind": "WORD",
+      "partOfSpeech": "VERB",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Hemos venido a animar a nuestro colegio.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 21
+            }
+          ],
+          "id": "b489a398-32ef-5c8f-bdc6-e306d5e33edb",
+          "translations": {
+            "pl": "Przyszliśmy kibicować naszej szkole.",
+            "en": "We came to support our school.",
+            "de": "Wir sind gekommen, um unsere Schule anzufeuern.",
+            "fr": "Nous sommes venus encourager notre école.",
+            "uk": "Ми прийшли вболівати за нашу школу."
+          }
+        }
+      ],
+      "id": "ba49abb0-49eb-532f-81a3-424b2bb9a433",
+      "translations": {
+        "pl": "kibicować",
+        "en": "support",
+        "de": "anfeuern",
+        "fr": "encourager",
+        "uk": "уболівати"
+      }
+    },
+    {
+      "term": "la competición",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Tres días dura la competición.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 15,
+              "endExclusive": 29
+            }
+          ],
+          "id": "b1ffec7f-eb77-5b46-a55d-894989faf4d6",
+          "translations": {
+            "pl": "Zawody trwają trzy dni.",
+            "en": "The competition lasts three days.",
+            "de": "Der Wettkampf dauert drei Tage.",
+            "fr": "La compétition dure trois jours.",
+            "uk": "Змагання тривають три дні."
+          }
+        }
+      ],
+      "id": "e6cba1b6-1288-5dad-a2ce-bdccc693a0fc",
+      "translations": {
+        "pl": "zawody",
+        "en": "competition",
+        "de": "Wettkampf",
+        "fr": "compétition",
+        "uk": "змагання"
+      }
+    },
+    {
+      "term": "la liga",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Mi hermano juega en una liga escolar.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 24,
+              "endExclusive": 28
+            }
+          ],
+          "id": "672d8b57-a190-5b6f-bb4a-dc2ddc93c5ea",
+          "translations": {
+            "pl": "Mój brat gra w szkolnej lidze.",
+            "en": "My brother plays in a school league.",
+            "de": "Mein Bruder spielt in einer Liga für Schulen.",
+            "fr": "Mon frère joue dans une ligue scolaire.",
+            "uk": "Мій брат грає в шкільній лізі."
+          }
+        }
+      ],
+      "id": "1bcf58e2-ba58-5888-97e2-e05b7442d4e5",
+      "translations": {
+        "pl": "liga",
+        "en": "league",
+        "de": "Liga",
+        "fr": "ligue",
+        "uk": "ліга"
+      }
+    },
+    {
+      "term": "la final",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Media ciudad vio la final.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 17,
+              "endExclusive": 25
+            }
+          ],
+          "id": "4992385a-5d7b-5ca9-ae76-d79cb03f4922",
+          "translations": {
+            "pl": "Finał oglądało pół miasta.",
+            "en": "Half the city watched the final.",
+            "de": "Die halbe Stadt sah das Finale.",
+            "fr": "La moitié de la ville a regardé la finale.",
+            "uk": "Фінал дивилося пів міста."
+          }
+        }
+      ],
+      "id": "c5116383-8253-586b-91b3-922a0511a948",
+      "translations": {
+        "pl": "finał",
+        "en": "final",
+        "de": "Finale",
+        "fr": "finale",
+        "uk": "фінал"
+      }
+    },
+    {
+      "term": "la copa",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En una vitrina guarda el club la copa.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 30,
+              "endExclusive": 37
+            }
+          ],
+          "id": "e4c55c3a-2d4e-56b9-b4dd-c184e8c1ca2d",
+          "translations": {
+            "pl": "Klub trzyma puchar w gablocie.",
+            "en": "The club keeps the cup in a glass case.",
+            "de": "Der Verein bewahrt den Pokal in einer Vitrine auf.",
+            "fr": "Le club garde la coupe dans une vitrine.",
+            "uk": "Клуб тримає кубок у вітрині."
+          }
+        }
+      ],
+      "id": "e592f8a5-b900-550a-8bd7-b1eff8789934",
+      "translations": {
+        "pl": "puchar",
+        "en": "cup",
+        "de": "Pokal",
+        "fr": "coupe",
+        "uk": "кубок"
+      }
+    },
+    {
+      "term": "la medalla",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Ganó una medalla en natación.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 9,
+              "endExclusive": 16
+            }
+          ],
+          "id": "31201399-f103-50a5-9aa3-f0464cbbb89d",
+          "translations": {
+            "pl": "Zdobyła medal w pływaniu.",
+            "en": "She won a medal in swimming.",
+            "de": "Sie hat eine Medaille im Schwimmen gewonnen.",
+            "fr": "Elle a gagné une médaille en natation.",
+            "uk": "Вона здобула медаль із плавання."
+          }
+        }
+      ],
+      "id": "ecc8731c-be6b-55d9-8595-74c161248418",
+      "translations": {
+        "pl": "medal",
+        "en": "medal",
+        "de": "Medaille",
+        "fr": "médaille",
+        "uk": "медаль"
+      }
+    },
+    {
+      "term": "el campeón",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "En nuestra calle vive un campeón del mundo.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 25,
+              "endExclusive": 32
+            }
+          ],
+          "id": "51dcb5be-10a7-55d1-8d26-6856c766f67e",
+          "translations": {
+            "pl": "Mistrz świata mieszka na naszej ulicy.",
+            "en": "The world champion lives in our street.",
+            "de": "Der Meister der Welt wohnt in unserer Straße.",
+            "fr": "Un champion du monde habite dans notre rue.",
+            "uk": "На нашій вулиці живе чемпіон світу."
+          }
+        }
+      ],
+      "id": "bc06c15e-0441-5066-bd7f-98994f8b22b8",
+      "translations": {
+        "pl": "mistrz",
+        "en": "champion",
+        "de": "Meister",
+        "fr": "champion",
+        "uk": "чемпіон"
+      }
+    },
+    {
+      "term": "la carrera",
+      "kind": "WORD",
+      "partOfSpeech": "NOUN",
+      "meanings": {},
+      "numericValue": null,
+      "contexts": [
+        {
+          "sentence": "Delante del ayuntamiento empieza la carrera.",
+          "position": 0,
+          "highlights": [
+            {
+              "start": 33,
+              "endExclusive": 43
+            }
+          ],
+          "id": "88329187-229c-5217-9c02-4cc6b71aff54",
+          "translations": {
+            "pl": "Wyścig startuje spod ratusza.",
+            "en": "The race starts at the town hall.",
+            "de": "Das Rennen beginnt am Rathaus.",
+            "fr": "La course part de la mairie.",
+            "uk": "Перегони стартують від ратуші."
+          }
+        }
+      ],
+      "id": "e34cbc15-5445-5226-a2ea-acc308bd8cd8",
+      "translations": {
+        "pl": "wyścig",
+        "en": "race",
+        "de": "Rennen",
+        "fr": "course",
+        "uk": "перегони"
+      }
+    }
+  ]
+}
